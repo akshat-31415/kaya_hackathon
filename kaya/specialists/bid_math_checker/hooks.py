@@ -13,6 +13,7 @@ from pydantic import BaseModel, Field
 from kaya.engine import ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import quote_matches
+from kaya.specialists.award_memo_writer.facts import FactBook
 from kaya.specialists.bid_exclusions_extractor.hooks import bidder_evidence, input_budget, is_readable
 from kaya.specialists.bid_math_checker import core
 from kaya.specialists.bid_math_checker.models import Input, MathError, Result
@@ -47,13 +48,19 @@ TASK = ("Copy every price line of the bid above into `lines`: line number, descr
         "Return JSON: {\"bidder\": ..., \"lines\": [...], \"stated_total\": ..., \"total_quote\": ...}.")
 
 
-def _from_input_lines(inp: Input) -> list[core.ParsedBid]:
+def _from_input_lines(inp: Input, ctx: RunContext) -> list[tuple[ingest.Document | None, core.ParsedBid]]:
+    """Lines given directly: they are written as a citable text (one line per BidLine) so errors can cite them."""
+    if not inp.lines:
+        return []
+    book = FactBook("bid lines (input)")
+    idx = [book.add_line(f"lines[{i}]", ln.model_dump()) for i, ln in enumerate(inp.lines)]
+    book.register(ctx)
     by: dict[str, core.ParsedBid] = {}
-    for ln in inp.lines:
+    for ln, i in zip(inp.lines, idx):
         pb = by.setdefault(ln.bidder, core.ParsedBid(bidder=ln.bidder))
         pb.lines.append(core.LineRec(ln.bidder, str(ln.line_no), ln.description, ln.qty, ln.unit, ln.unit_price,
-                                     ln.extended))
-    return list(by.values())
+                                     ln.extended, locator=book.span(i), quote=book.lines[i]))
+    return [(book.document, pb) for pb in by.values()]
 
 
 def _llm_parse(doc: ingest.Document, ctx: RunContext) -> list[core.ParsedBid]:
@@ -87,7 +94,7 @@ def _llm_parse(doc: ingest.Document, ctx: RunContext) -> list[core.ParsedBid]:
 
 def collect(inp: Input, ctx: RunContext) -> tuple[list[tuple[ingest.Document | None, core.ParsedBid]], list[str]]:
     """Parse every bid. Returns ((document, parsed bid) pairs, titles of bids that cannot be read)."""
-    pairs: list[tuple[ingest.Document | None, core.ParsedBid]] = [(None, pb) for pb in _from_input_lines(inp)]
+    pairs: list[tuple[ingest.Document | None, core.ParsedBid]] = _from_input_lines(inp, ctx)
     unreadable: list[str] = []
     for ref in inp.bids:
         doc = ctx.ingest(ref)

@@ -128,6 +128,10 @@ class Grid:
     bidder: str | None = None             # bidder named just above the table (PDF) or on its sheet (XLSX), if any
 
 
+_ALT_LINE = re.compile(r"^\W*(?:add(?:itive)?[\s-]+|deduct(?:ive)?[\s-]+)?(?:alternate|alt\b\.?|option)\s*(?:no\.?|#)?\s*[a-z0-9]{1,2}\b|"
+                       r"^\W*(?:optional|add[\s-]alt)", re.I)
+
+
 @dataclass
 class LineRec:
     """One price line of one bid, with its locator and a verbatim quote."""
@@ -142,6 +146,11 @@ class LineRec:
     price_text: str | None = None
     locator: dict = field(default_factory=dict)
     quote: str = ""
+
+    @property
+    def is_alternate(self) -> bool:
+        """True for lines printed as alternates or options ('Alternate 1: ...'): not part of the base price."""
+        return bool(_ALT_LINE.match(self.description))
 
     @property
     def amount(self) -> float | None:
@@ -403,15 +412,19 @@ def check_extensions(lines: Iterable[LineRec]) -> list[MathErr]:
 
 
 def check_sum(bid: ParsedBid) -> list[MathErr]:
-    """Sum error: stated bid total against the sum of line amounts (needs every line to have an amount)."""
+    """Sum error: the stated bid total against the sum of the stated line amounts.
+
+    Lines marked 'Excluded' and the like carry no amount and are skipped. Alternate lines count only if the stated
+    total includes them: an error is reported only when the total matches neither sum."""
     if bid.stated_total is None:
         return []
-    amounts = [ln.stated for ln in bid.lines]
-    if not amounts or any(a is None for a in amounts):
+    priced = [ln for ln in bid.lines if ln.stated is not None]
+    if not priced:
         return []
-    expected = round(sum(amounts), 2)
-    if abs(expected - bid.stated_total.value) > TOL:
-        return [MathErr(bid.bidder, None, "sum", expected, bid.stated_total.value, bid.stated_total.locator,
+    base = round(sum(ln.stated for ln in priced if not ln.is_alternate), 2)
+    with_alt = round(sum(ln.stated for ln in priced), 2)
+    if min(abs(base - bid.stated_total.value), abs(with_alt - bid.stated_total.value)) > TOL:
+        return [MathErr(bid.bidder, None, "sum", base, bid.stated_total.value, bid.stated_total.locator,
                         bid.stated_total.quote)]
     return []
 
@@ -495,7 +508,7 @@ def check_bid_lines(bids: list[ParsedBid], groups: list[list[LineRec]] | None = 
 
 
 def _bid_total(b: ParsedBid) -> float | None:
-    amounts = [ln.amount for ln in b.lines if ln.amount is not None]
+    amounts = [ln.amount for ln in b.lines if ln.amount is not None and not ln.is_alternate]
     return round(sum(amounts), 2) if amounts else None
 
 

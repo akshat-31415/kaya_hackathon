@@ -3,10 +3,10 @@ number: 16
 name: Exclusions and qualifications extractor
 tier: 2
 wp: WP-A
-status: beta
+status: active
 version: 0.1.0
 description: >
-  Extracts exclusions, clarifications, conditions, assumptions, alternates and validity statements from one bid. Call it with the bid document. Returns the bidder and a list of typed statements, each citing the bid.
+  Extracts exclusions, clarifications, conditions, assumptions, alternates and validity statements from one bid (PDF or XLSX), including ones buried in letter prose. Call it with the bid document. Returns the bidder and a list of typed statements, each a verbatim sentence with its page or sheet and row; needs_review when the bid has no readable text.
 input_model: kaya.specialists.bid_exclusions_extractor.models:Input
 result_model: kaya.specialists.bid_exclusions_extractor.models:Result
 prompt: prompt.md

@@ -292,3 +292,31 @@ def test_xlsx_with_one_sheet_per_bidder(tmp_path):
     assert [(b.bidder, core.bid_total(b), b.lines[0].locator) for b in bids] == [
         ("Orchid Works", 200.0, {"sheet": "Orchid Works", "row": 1}),
         ("Birch Supply", 240.0, {"sheet": "Birch Supply", "row": 1})]
+
+
+def test_sum_check_skips_excluded_rows_and_alternates():
+    base = [line("A", "1", "Panel", 2, "EA", 10.0), core.LineRec("A", "2", "Cable", 1.0, "LS", None, None, "Excluded")]
+    ok = core.ParsedBid("A", base, core.TotalRec(20.0, {}, "Total 20.00"))
+    assert core.check_sum(ok) == []
+    wrong = core.ParsedBid("A", base, core.TotalRec(25.0, {"page": 1}, "Total 25.00"))
+    (err,) = core.check_sum(wrong)
+    assert (err.kind, err.expected, err.found) == ("sum", 20.0, 25.0)
+    alt = base + [line("A", "3", "Alternate 1: extra panel", 1, "EA", 7.0)]
+    assert core.bid_total(core.ParsedBid("A", alt)) == 20.0  # alternates are not part of the base price
+    assert core.check_sum(core.ParsedBid("A", alt, core.TotalRec(20.0, {}, "t"))) == []
+    assert core.check_sum(core.ParsedBid("A", alt, core.TotalRec(27.0, {}, "t"))) == []  # total includes the alternate
+    assert core.check_sum(core.ParsedBid("A", alt, core.TotalRec(30.0, {}, "t")))
+
+
+@needs_engine
+def test_pipeline_with_lines_input_cites_the_input_lines(state_dir):
+    from kaya.engine.runner import run_specialist
+
+    lines = [{"bidder": b, "line_no": "1", "description": "Panel", "qty": 2, "unit": "EA", "unit_price": p,
+              "extended": e} for b, p, e in (("Orchid Works", 10.0, 25.0), ("Birch Supply", 11.0, 22.0),
+                                             ("Cedar Co", 10.5, 21.0), ("Dune Ltd", 40.0, 80.0))]
+    env = run_specialist("bid_math_checker", {"lines": lines}).model_dump(mode="json")
+    kinds = sorted((e["bidder"], e["kind"]) for e in env["result"]["errors"])
+    assert kinds == [("Dune Ltd", "outlier"), ("Orchid Works", "extension")]
+    assert env["status"] == "ok" and env["evidence"] and all(e["verified"] for e in env["evidence"])
+    assert env["usage"]["llm_calls"] == 0

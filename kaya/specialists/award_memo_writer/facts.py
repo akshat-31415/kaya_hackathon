@@ -72,6 +72,16 @@ class FactBook:
                     out.append(ev)
         return out
 
+    @property
+    def document(self) -> ingest.Document:
+        """The registered document (after `register`)."""
+        assert self._doc is not None
+        return self._doc
+
+    def span(self, line: int) -> dict:
+        """Locator (character range) of an input line (after `register`)."""
+        return {"char_start": self._starts[line], "char_end": self._starts[line] + len(self.lines[line])}
+
     def facts_text(self) -> str:
         """The facts as lines for the prompt."""
         return "\n".join(f"{f.id}: {f.text}" for f in self.facts.values())
