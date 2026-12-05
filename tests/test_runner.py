@@ -135,3 +135,24 @@ def test_pilot_value_hints_skip_bracketed_options():
     assert value_hints("IEEE C37.20.1 section 7.1.4.1") == []
     assert _value_in_text("10,000", "Short time rating: 10,000 amperes")
     assert not _value_in_text("1000", "Short time rating: 10,000 amperes")
+
+
+def test_web_fetch_only_allowed_urls(state_dir):
+    import pytest
+
+    from kaya.engine import webtools
+
+    ctx = SimpleNamespace(allowed_urls=set(), web_searches=0, pages_fetched=0)
+    with pytest.raises(PermissionError):
+        webtools.web_fetch("https://example.org/not-from-search", ctx)
+
+
+def test_timeout_gives_failed_envelope(state_dir, fake_llm):
+    from kaya.engine import llm
+
+    def slow(**kwargs):
+        raise llm.RunTimeout("deadline")
+
+    llm.set_fake(slow)
+    env = run_specialist("spec_requirements_extractor", {"spec_doc": {"path": str(MINI_SPEC)}})
+    assert env.status == "failed" and "timed out" in env.handoff.reason

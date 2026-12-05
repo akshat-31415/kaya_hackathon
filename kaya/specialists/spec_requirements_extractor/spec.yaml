@@ -3,18 +3,23 @@ number: 1
 name: Spec requirements extractor
 tier: 2
 wp: WP-0
-status: beta
+status: active
 version: 0.1.0
 description: >
-  Reads one specification section (UFGS .SEC XML or PDF) and returns its numbered requirements. Call it first in a procurement chain, with a spec document and an optional focus topic. Returns the section number and title, and a list of requirements with paragraph reference, parameter, value, unit, comparator and mandatory flag, each citing a verbatim quote.
+  Reads one specification section (UFGS SpecsIntact .SEC XML, or a spec PDF with numbered paragraphs) and returns its
+  requirements. Call it first in a procurement chain, with a spec document and an optional focus topic (e.g.
+  "ratings"). Returns the section number and title and a list of SpecRequirement items (paragraph ref, parameter,
+  value, unit, comparator, mandatory flag), each citing the verbatim paragraph text. Paragraph refs come from a
+  deterministic parser and every value is checked against its paragraph; a document that is not a spec section
+  returns needs_review.
 input_model: kaya.specialists.spec_requirements_extractor.models:Input
 result_model: kaya.specialists.spec_requirements_extractor.models:Result
 prompt: prompt.md
-tools: [read_document, search_documents]
+tools: []
 model_role: main
 effort: medium
 max_tokens: 16000
-max_turns: 8
+max_turns: 0
 timeout_s: 600
 confidence_threshold: 0.70
 consumes: []
