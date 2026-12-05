@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# shared runtime state (lives only in the main checkout, see plan.md section 6)
+.cache/
+runs/
+data/downloads/
+
+# held-out test cases stay out of git (and so out of every worktree) until final scoring, see plan.md section 10
+evals/heldout/
+
+# worktrees created by Claude Code agents
+.claude/worktrees/
+
+# per-worktree settings (ledger tag), see plan.md section 12.3
+.kaya-local.env
