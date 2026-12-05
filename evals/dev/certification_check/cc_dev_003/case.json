@@ -1,0 +1,37 @@
+{
+  "case_id": "cc_dev_003",
+  "specialist": "certification_check",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "product": {
+      "item_key": "genset-800kw-dev3",
+      "description": "800 kW diesel generator set",
+      "manufacturer": "Cummins",
+      "model": "C800D6E"
+    },
+    "claimed": [
+      "UL 568",
+      "NEMA VE 1"
+    ],
+    "docs": [
+      {
+        "path": "docs/other_product.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "certs": {}
+  },
+  "provenance": {
+    "generator": "evals.dev.certification_check.build_cases",
+    "seed": 4201,
+    "sources": []
+  },
+  "notes": "Trap: the only document describes a different product; its listings must not be attributed to the generator set."
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "epf_dev_008",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "dry-type distribution transformer"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "Transformer shall be rated at least 30000 kVA.",
+        "category": "rating",
+        "parameter": "rated capacity",
+        "value": "30000",
+        "unit": "kVA",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "99 99 99 2.2",
+        "text": "Primary voltage shall be 480 volts.",
+        "category": "rating",
+        "parameter": "primary voltage",
+        "value": "480",
+        "unit": "V",
+        "comparator": "eq",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "docs/siofe_dt-410a.pdf"
+      },
+      {
+        "path": "docs/brefaza_kt-520b.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "alternatives": []
+  },
+  "provenance": {
+    "generator": "evals.dev.product_equivalents_finder.build_cases",
+    "seed": 4103,
+    "sources": []
+  },
+  "notes": "Trap: impossible rating; one candidate sheet does not state the rated value (unknown)."
+}
