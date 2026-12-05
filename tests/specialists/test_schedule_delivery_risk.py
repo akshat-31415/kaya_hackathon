@@ -60,3 +60,27 @@ def test_cycle_and_unknown_ids_are_errors():
         core.run_cpm(acts(), ["ZZ"])
     with pytest.raises(core.ScheduleError, match="unknown predecessor"):
         core.run_cpm(core.parse_schedule(CSV.replace("C;D", "C;Q")), ["E"])
+
+
+def test_dev_cases_match_independent_answer_keys():
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[2] / "evals" / "dev" / "schedule_delivery_risk"
+    checked = 0
+    for cj in sorted(root.glob("*/case.json")):
+        case = json.loads(cj.read_text())
+        key = case["answer_key"]
+        text = (cj.parent / case["input"]["schedule"]["path"]).read_text()
+        inp = case["input"]
+        if key["expected_status"] != "ok":
+            with pytest.raises(core.ScheduleError):
+                core.run_cpm(core.parse_schedule(text), inp["milestones"])
+            continue
+        exp = core.expected_dates(inp["pos"], inp["updates"])
+        risks, joint, _ = core.assess(core.parse_schedule(text), inp["project_start"], inp["milestones"],
+                                      {k: v[0] for k, v in exp.items()})
+        assert joint == key["milestone_impacts"]
+        assert {r.item_key for r in risks if r.impact_days > 0} == set(key["critical_items"])
+        assert {r.item_key for r in risks[:len(key["critical_items"])]} == set(key["critical_items"])
+        checked += 1
+    assert checked >= 4

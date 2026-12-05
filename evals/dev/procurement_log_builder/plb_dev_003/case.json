@@ -1,0 +1,35 @@
+{
+  "case_id": "plb_dev_003",
+  "specialist": "procurement_log_builder",
+  "split": "dev",
+  "kind": "trap",
+  "input": {
+    "items": [
+      {
+        "item_key": "unknown-cb20bd",
+        "description": "Quantum busbar, superconducting",
+        "need_on_site_date": "2027-11-01"
+      }
+    ],
+    "schedule": null,
+    "lead_times": null,
+    "submittal_review_days": 14,
+    "shipping_days": 14,
+    "today": "2026-12-05"
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "log": {}
+  },
+  "provenance": {
+    "generator": "kaya.specialists.procurement_log_builder.datagen",
+    "seed": 33,
+    "sources": [
+      "data/processed/lead_time_reference.csv"
+    ]
+  },
+  "notes": "Made-up item with no lead time and no reference rows: needs_review."
+}

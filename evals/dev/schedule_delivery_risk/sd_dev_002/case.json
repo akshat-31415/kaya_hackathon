@@ -1,0 +1,183 @@
+{
+  "case_id": "sd_dev_002",
+  "specialist": "schedule_delivery_risk",
+  "split": "dev",
+  "kind": "synthetic",
+  "input": {
+    "schedule": {
+      "path": "docs/schedule.csv"
+    },
+    "project_start": "2027-01-07",
+    "milestones": [
+      "A096",
+      "A100"
+    ],
+    "pos": [
+      {
+        "po_number": "PO-7200",
+        "vendor": {
+          "name": "Gacolear Fabrication",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "medium-voltage-switchgear-fa0ac3",
+            "description": "Set medium-voltage switchgear 1.",
+            "qty": 1,
+            "unit_price": 179000.0,
+            "promised_date": "2027-01-22",
+            "need_date": "2027-02-10"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7201",
+        "vendor": {
+          "name": "Goncio Switchgear Works",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-transformer-71ecaa",
+            "description": "Set power transformer 2. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 551000.0,
+            "promised_date": "2027-03-28",
+            "need_date": "2027-03-25"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7202",
+        "vendor": {
+          "name": "Gionfozu Controls",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "standby-generator-af81fe",
+            "description": "Set standby generator 3. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 232000.0,
+            "promised_date": "2027-05-11",
+            "need_date": "2027-04-09"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7203",
+        "vendor": {
+          "name": "Feazocin Distribution Equipment",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "ups-system-3144f4",
+            "description": "Set UPS system 4.",
+            "qty": 1,
+            "unit_price": 864000.0,
+            "promised_date": "2027-01-19",
+            "need_date": "2027-02-06"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7204",
+        "vendor": {
+          "name": "Driociosis Switchgear Works",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-distribution-unit-28edbc",
+            "description": "Set power distribution unit 5. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 692000.0,
+            "promised_date": "2027-05-25",
+            "need_date": "2027-03-22"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7205",
+        "vendor": {
+          "name": "Comai Switchgear Works",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "automatic-transfer-switch-b678bd",
+            "description": "Set automatic transfer switch 6. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 103000.0,
+            "promised_date": "2027-06-17",
+            "need_date": "2027-04-28"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7206",
+        "vendor": {
+          "name": "Vahis Controls",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "busway-d5d3a0",
+            "description": "Set busway 7. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 707000.0,
+            "promised_date": "2027-05-18",
+            "need_date": "2027-02-08"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7207",
+        "vendor": {
+          "name": "Brunai Mechanical Supply",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "paralleling-switchgear-4c20c8",
+            "description": "Set paralleling switchgear 8. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 548000.0,
+            "promised_date": "2027-05-23",
+            "need_date": "2027-05-15"
+          }
+        ]
+      }
+    ],
+    "updates": null,
+    "lead_times": null
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "milestone_impacts": {
+      "A096": 14,
+      "A100": 17
+    },
+    "critical_items": [
+      "power-transformer-71ecaa",
+      "standby-generator-af81fe",
+      "automatic-transfer-switch-b678bd",
+      "paralleling-switchgear-4c20c8"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.schedule_delivery_risk.datagen",
+    "seed": 202,
+    "sources": []
+  },
+  "notes": "100 activities, 4 seeded critical late POs, 2 late POs with float, others on time"
+}

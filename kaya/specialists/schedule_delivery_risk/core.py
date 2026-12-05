@@ -193,3 +193,31 @@ def assess(acts: list[Activity], project_start: str, milestones: list[str],
     risks.sort(key=lambda r: (-r.impact_days, -r.delay_days, r.total_float, r.item_key))
     joint = milestone_impacts(acts, base, milestones, delays)
     return risks, joint, base
+
+
+def expected_dates(pos: list[dict], updates: list[dict] | None = None) -> dict[str, tuple[str, str, str]]:
+    """Expected delivery per item_key from PO lines, as {item_key: (date, po_number, line)}.
+
+    A later `promised_date` update (from expediting_tracker results, applied in order) replaces the PO's date.
+    When an item has several PO lines the latest date wins (the item is complete only when all lines arrive).
+    """
+    promised: dict[tuple[str, str], str] = {}
+    keys: dict[tuple[str, str], str] = {}
+    for po in pos:
+        for ln in po.get("lines", []):
+            k = (po["po_number"], str(ln["line"]))
+            keys[k] = ln["item_key"]
+            if ln.get("promised_date"):
+                promised[k] = ln["promised_date"][:10]
+    for res in updates or []:
+        for u in res.get("updates", []):
+            if u.get("field") == "promised_date" and u.get("new"):
+                k = (u["po_number"], str(u["line"]))
+                if k in keys:
+                    promised[k] = u["new"][:10]
+    out: dict[str, tuple[str, str, str]] = {}
+    for k, date_ in promised.items():
+        item = keys[k]
+        if item not in out or date_ > out[item][0]:
+            out[item] = (date_, k[0], k[1])
+    return out

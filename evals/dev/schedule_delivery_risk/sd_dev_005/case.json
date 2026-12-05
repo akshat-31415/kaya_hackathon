@@ -1,0 +1,31 @@
+{
+  "case_id": "sd_dev_005",
+  "specialist": "schedule_delivery_risk",
+  "split": "dev",
+  "kind": "trap",
+  "input": {
+    "schedule": {
+      "path": "docs/schedule.csv"
+    },
+    "project_start": "2027-01-04",
+    "milestones": [
+      "A080",
+      "A084"
+    ],
+    "pos": [],
+    "updates": null,
+    "lead_times": null
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.schedule_delivery_risk.datagen",
+    "seed": 505,
+    "sources": []
+  },
+  "notes": "Dependency cycle in the schedule: must not rank."
+}

@@ -1,0 +1,230 @@
+{
+  "case_id": "sd_dev_003",
+  "specialist": "schedule_delivery_risk",
+  "split": "dev",
+  "kind": "synthetic",
+  "input": {
+    "schedule": {
+      "path": "docs/schedule.csv"
+    },
+    "project_start": "2027-01-17",
+    "milestones": [
+      "A104",
+      "A108"
+    ],
+    "pos": [
+      {
+        "po_number": "PO-7300",
+        "vendor": {
+          "name": "Regifer Fabrication",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "medium-voltage-switchgear-474f75",
+            "description": "Set medium-voltage switchgear 1. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 518000.0,
+            "promised_date": "2027-03-26",
+            "need_date": "2027-04-05"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7301",
+        "vendor": {
+          "name": "Bonpora Power Products",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-transformer-d74b55",
+            "description": "Set power transformer 2. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 66000.0,
+            "promised_date": "2027-05-01",
+            "need_date": "2027-03-29"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7302",
+        "vendor": {
+          "name": "Dripe Fabrication",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "standby-generator-66a0b3",
+            "description": "Set standby generator 3. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 446000.0,
+            "promised_date": "2027-02-11",
+            "need_date": "2027-02-15"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7303",
+        "vendor": {
+          "name": "Venres Controls",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "ups-system-986568",
+            "description": "Set UPS system 4. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 119000.0,
+            "promised_date": "2027-04-14",
+            "need_date": "2027-03-15"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7304",
+        "vendor": {
+          "name": "Winkol Grid Equipment",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-distribution-unit-95fa3b",
+            "description": "Set power distribution unit 5. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 556000.0,
+            "promised_date": "2027-04-16",
+            "need_date": "2027-04-23"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7305",
+        "vendor": {
+          "name": "Nindix Backup Power",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "automatic-transfer-switch-bf2f33",
+            "description": "Set automatic transfer switch 6. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 203000.0,
+            "promised_date": "2027-05-10",
+            "need_date": "2027-04-24"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7306",
+        "vendor": {
+          "name": "Tidrunpai Electrical Products",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "busway-1af806",
+            "description": "Set busway 7.",
+            "qty": 1,
+            "unit_price": 592000.0,
+            "promised_date": "2027-03-19",
+            "need_date": "2027-03-29"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7307",
+        "vendor": {
+          "name": "Ragem Fabrication",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "paralleling-switchgear-830be6",
+            "description": "Set paralleling switchgear 8. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 537000.0,
+            "promised_date": "2027-03-16",
+            "need_date": "2027-02-14"
+          }
+        ]
+      }
+    ],
+    "updates": [
+      {
+        "updates": [
+          {
+            "po_number": "PO-7300",
+            "line": "1",
+            "field": "promised_date",
+            "old": "2027-03-26",
+            "new": "2027-04-24",
+            "message_id": "m0"
+          }
+        ],
+        "slips": [],
+        "chase_emails": [],
+        "state_version": 1
+      },
+      {
+        "updates": [
+          {
+            "po_number": "PO-7302",
+            "line": "1",
+            "field": "promised_date",
+            "old": "2027-02-11",
+            "new": "2027-03-13",
+            "message_id": "m2"
+          }
+        ],
+        "slips": [],
+        "chase_emails": [],
+        "state_version": 1
+      },
+      {
+        "updates": [
+          {
+            "po_number": "PO-7304",
+            "line": "1",
+            "field": "promised_date",
+            "old": "2027-04-16",
+            "new": "2027-05-10",
+            "message_id": "m4"
+          }
+        ],
+        "slips": [],
+        "chase_emails": [],
+        "state_version": 1
+      }
+    ],
+    "lead_times": null
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "milestone_impacts": {
+      "A104": 19,
+      "A108": 17
+    },
+    "critical_items": [
+      "medium-voltage-switchgear-474f75",
+      "power-transformer-d74b55",
+      "ups-system-986568",
+      "power-distribution-unit-95fa3b",
+      "automatic-transfer-switch-bf2f33"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.schedule_delivery_risk.datagen",
+    "seed": 303,
+    "sources": []
+  },
+  "notes": "108 activities, 5 seeded critical late POs, 2 late POs with float, others on time; some slips only appear in the expediting updates"
+}

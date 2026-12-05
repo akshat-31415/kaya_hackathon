@@ -1,0 +1,32 @@
+{
+  "case_id": "lt_dev_001",
+  "specialist": "lead_time_predictor",
+  "split": "dev",
+  "kind": "real",
+  "input": {
+    "item": {
+      "item_key": "item-b82713",
+      "description": "13.8 kV metal-clad switchgear lineup, 3000 A main bus"
+    },
+    "category": null,
+    "region": "US",
+    "order_date": "2026-12-05"
+  },
+  "answer_key": {
+    "category": "switchgear",
+    "published_value_weeks": 44.0,
+    "excluded_source_url": "https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf",
+    "expected_status": "ok"
+  },
+  "provenance": {
+    "generator": "kaya.specialists.lead_time_predictor.datagen",
+    "seed": null,
+    "sources": [
+      "data/processed/lead_time_reference.csv"
+    ]
+  },
+  "notes": "Leave one source out: the excluded source's published value must fall inside P10-P90.",
+  "eval_env": {
+    "KAYA_LEADTIME_EXCLUDE_URLS": "https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf"
+  }
+}

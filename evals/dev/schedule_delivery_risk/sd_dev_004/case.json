@@ -1,0 +1,249 @@
+{
+  "case_id": "sd_dev_004",
+  "specialist": "schedule_delivery_risk",
+  "split": "dev",
+  "kind": "synthetic",
+  "input": {
+    "schedule": {
+      "path": "docs/schedule.csv"
+    },
+    "project_start": "2027-01-31",
+    "milestones": [
+      "A128",
+      "A132"
+    ],
+    "pos": [
+      {
+        "po_number": "PO-7400",
+        "vendor": {
+          "name": "Drisiohos Distribution Equipment",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "medium-voltage-switchgear-ebf2ad",
+            "description": "Set medium-voltage switchgear 1. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 151000.0,
+            "promised_date": "2027-04-23",
+            "need_date": "2027-05-01"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7401",
+        "vendor": {
+          "name": "Suken Power Products",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-transformer-b14027",
+            "description": "Set power transformer 2. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 472000.0,
+            "promised_date": "2027-05-20",
+            "need_date": "2027-05-09"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7402",
+        "vendor": {
+          "name": "Sitroba Distribution Equipment",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "standby-generator-2d3a79",
+            "description": "Set standby generator 3.",
+            "qty": 1,
+            "unit_price": 411000.0,
+            "promised_date": "2027-02-15",
+            "need_date": "2027-03-05"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7403",
+        "vendor": {
+          "name": "Jeaniox Power Equipment",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "ups-system-dbf5db",
+            "description": "Set UPS system 4.",
+            "qty": 1,
+            "unit_price": 564000.0,
+            "promised_date": "2027-02-20",
+            "need_date": "2027-03-17"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7404",
+        "vendor": {
+          "name": "Venres Controls",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-distribution-unit-31358a",
+            "description": "Set power distribution unit 5.",
+            "qty": 1,
+            "unit_price": 193000.0,
+            "promised_date": "2027-03-15",
+            "need_date": "2027-03-16"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7405",
+        "vendor": {
+          "name": "Todral Controls",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "automatic-transfer-switch-45ff94",
+            "description": "Set automatic transfer switch 6.",
+            "qty": 1,
+            "unit_price": 84000.0,
+            "promised_date": "2027-03-30",
+            "need_date": "2027-04-17"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7406",
+        "vendor": {
+          "name": "Dreabrairom Mechanical Supply",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "busway-e15a6f",
+            "description": "Set busway 7.",
+            "qty": 1,
+            "unit_price": 542000.0,
+            "promised_date": "2027-04-13",
+            "need_date": "2027-05-05"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7407",
+        "vendor": {
+          "name": "Trurio Power Products",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "paralleling-switchgear-07568c",
+            "description": "Set paralleling switchgear 8. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 232000.0,
+            "promised_date": "2027-05-24",
+            "need_date": "2027-03-18"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7408",
+        "vendor": {
+          "name": "Nentras Mechanical Supply",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "static-transfer-switch-65a06f",
+            "description": "Set static transfer switch 9. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 639000.0,
+            "promised_date": "2027-02-20",
+            "need_date": "2027-03-01"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7409",
+        "vendor": {
+          "name": "Maizios Grid Equipment",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "battery-cabinet-1d5aed",
+            "description": "Set battery cabinet 10. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 119000.0,
+            "promised_date": "2027-05-16",
+            "need_date": "2027-05-02"
+          }
+        ]
+      }
+    ],
+    "updates": [
+      {
+        "updates": [
+          {
+            "po_number": "PO-7400",
+            "line": "1",
+            "field": "promised_date",
+            "old": "2027-04-23",
+            "new": "2027-05-07",
+            "message_id": "m0"
+          }
+        ],
+        "slips": [],
+        "chase_emails": [],
+        "state_version": 1
+      },
+      {
+        "updates": [
+          {
+            "po_number": "PO-7408",
+            "line": "1",
+            "field": "promised_date",
+            "old": "2027-02-20",
+            "new": "2027-05-07",
+            "message_id": "m8"
+          }
+        ],
+        "slips": [],
+        "chase_emails": [],
+        "state_version": 1
+      }
+    ],
+    "lead_times": null
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "milestone_impacts": {
+      "A128": 11,
+      "A132": 14
+    },
+    "critical_items": [
+      "medium-voltage-switchgear-ebf2ad",
+      "power-transformer-b14027",
+      "battery-cabinet-1d5aed"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.schedule_delivery_risk.datagen",
+    "seed": 404,
+    "sources": []
+  },
+  "notes": "132 activities, 3 seeded critical late POs, 2 late POs with float, others on time; some slips only appear in the expediting updates"
+}

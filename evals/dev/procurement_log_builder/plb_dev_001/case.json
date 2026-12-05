@@ -1,0 +1,119 @@
+{
+  "case_id": "plb_dev_001",
+  "specialist": "procurement_log_builder",
+  "split": "dev",
+  "kind": "synthetic",
+  "input": {
+    "items": [
+      {
+        "item_key": "main-distribution-board-f0b9bf",
+        "description": "Main distribution board",
+        "need_on_site_date": "2027-02-04"
+      },
+      {
+        "item_key": "rack-power-module-af1036",
+        "description": "Rack power module",
+        "need_on_site_date": "2027-04-20"
+      },
+      {
+        "item_key": "cooling-plant-starter-9ab474",
+        "description": "Cooling plant starter",
+        "need_on_site_date": "2028-01-18"
+      },
+      {
+        "item_key": "grounding-bus-12a98b",
+        "description": "Grounding bus",
+        "need_on_site_date": "2028-01-18"
+      },
+      {
+        "item_key": "cable-tray-system-bb2d00",
+        "description": "Cable tray system",
+        "need_on_site_date": "2027-09-22"
+      }
+    ],
+    "schedule": null,
+    "lead_times": [
+      {
+        "item_key": "main-distribution-board-f0b9bf",
+        "p10_weeks": 6,
+        "p50_weeks": 9,
+        "p90_weeks": 27,
+        "as_of": "2026-12-05"
+      },
+      {
+        "item_key": "rack-power-module-af1036",
+        "p10_weeks": 12,
+        "p50_weeks": 15,
+        "p90_weeks": 24,
+        "as_of": "2026-12-05"
+      },
+      {
+        "item_key": "cooling-plant-starter-9ab474",
+        "p10_weeks": 30,
+        "p50_weeks": 33,
+        "p90_weeks": 42,
+        "as_of": "2026-12-05"
+      },
+      {
+        "item_key": "grounding-bus-12a98b",
+        "p10_weeks": 51,
+        "p50_weeks": 54,
+        "p90_weeks": 62,
+        "as_of": "2026-12-05"
+      },
+      {
+        "item_key": "cable-tray-system-bb2d00",
+        "p10_weeks": 6,
+        "p50_weeks": 9,
+        "p90_weeks": 25,
+        "as_of": "2026-12-05"
+      }
+    ],
+    "submittal_review_days": 14,
+    "shipping_days": 14,
+    "today": "2026-12-05"
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "log": {
+      "main-distribution-board-f0b9bf": {
+        "order_by_p50": "2026-11-05",
+        "order_by_p90": "2026-07-02",
+        "long_lead": false,
+        "status": "late"
+      },
+      "rack-power-module-af1036": {
+        "order_by_p50": "2026-12-08",
+        "order_by_p90": "2026-10-06",
+        "long_lead": false,
+        "status": "at_risk"
+      },
+      "cooling-plant-starter-9ab474": {
+        "order_by_p50": "2027-05-04",
+        "order_by_p90": "2027-03-02",
+        "long_lead": true,
+        "status": "on_track"
+      },
+      "grounding-bus-12a98b": {
+        "order_by_p50": "2026-12-08",
+        "order_by_p90": "2026-10-13",
+        "long_lead": true,
+        "status": "at_risk"
+      },
+      "cable-tray-system-bb2d00": {
+        "order_by_p50": "2027-06-23",
+        "order_by_p90": "2027-03-03",
+        "long_lead": false,
+        "status": "on_track"
+      }
+    }
+  },
+  "provenance": {
+    "generator": "kaya.specialists.procurement_log_builder.datagen",
+    "seed": 11,
+    "sources": [
+      "data/processed/lead_time_reference.csv"
+    ]
+  },
+  "notes": "Lead times supplied: pure order-by date math, statuses and long-lead flags."
+}
