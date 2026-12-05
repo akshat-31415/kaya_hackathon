@@ -204,3 +204,91 @@ def test_text_bid_uses_model_copy_then_python_checks(tmp_path, fake_llm, state_d
     assert kinds == [("1", "extension")]  # the stated total equals the sum of the stated extensions: no sum error
     assert any("dropped a price line" in w for w in env["warnings"])
     assert env["usage"]["llm_calls"] == 1
+
+
+def _variant_pdf(path, rows, grid):
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import letter
+    from reportlab.lib.styles import getSampleStyleSheet
+    from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+
+    st = getSampleStyleSheet()
+    t = Table(rows)
+    t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), 0.4, colors.grey)] if grid
+                          else [("LINEBELOW", (0, 0), (-1, 0), 0.5, colors.black)]))
+    SimpleDocTemplate(str(path), pagesize=letter).build(
+        [Paragraph("Bid Proposal - Orchid Works", st["Title"]), Paragraph("Bidder: Orchid Works", st["BodyText"]),
+         Spacer(1, 10), t])
+
+
+VARIANTS = {
+    "no gridlines": ([["Item", "Description", "Qty", "Unit", "Unit Price", "Extended"],
+                      ["1", "Switchgear lineup", "1", "LS", "218,000.00", "218,000.00"],
+                      ["2", "Feeder breakers", "12", "EA", "5,200.00", "62,400.00"],
+                      ["", "Total Bid", "", "", "", "280,400.00"]], False),
+    "dollar signs and long total label": ([["Item #", "Description of Work", "Quantity", "UOM", "Unit Price (USD)",
+                                            "Total (USD)"],
+                                           ["1", "Switchgear lineup", "1", "LS", "$218,000.00", "$218,000.00"],
+                                           ["2", "Feeder breakers", "12", "EA", "$5,200.00", "$62,400.00"],
+                                           ["", "TOTAL BASE BID (USD)", "", "", "", "$280,400.00"]], True),
+    "quantity and unit in one cell": ([["No.", "Description", "Qty/Unit", "Price", "Amount"],
+                                       ["1", "Switchgear lineup", "1 LS", "218,000.00", "218,000.00"],
+                                       ["2", "Feeder breakers", "12 EA", "5,200.00", "62,400.00"],
+                                       ["", "Total", "", "", "280,400.00"]], True),
+    "amounts only": ([["Item", "Description", "Amount"], ["1", "Switchgear lineup", "218,000.00"],
+                      ["2", "Feeder breakers", "62,400.00"], ["", "Total", "280,400.00"]], True),
+    "alternates total does not replace the bid total": ([["Item", "Description", "Amount"],
+                                                         ["1", "Switchgear lineup", "280,400.00"],
+                                                         ["", "Total Bid", "280,400.00"],
+                                                         ["", "Total alternates", "5,000.00"]], True),
+}
+
+
+@pytest.mark.parametrize("name", list(VARIANTS))
+def test_parser_handles_other_table_layouts(tmp_path, name):
+    rows, grid = VARIANTS[name]
+    f = tmp_path / "bid.pdf"
+    _variant_pdf(f, rows, grid)
+    (bid,) = core.parse_bid_file(f)
+    assert bid.bidder == "Orchid Works" and core.bid_total(bid) == 280400.0
+    assert bid.stated_total is not None and bid.stated_total.value == 280400.0
+    assert core.check_bid_lines([bid]) == []
+
+
+def test_pdf_with_one_table_per_bidder(tmp_path):
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import letter
+    from reportlab.lib.styles import getSampleStyleSheet
+    from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+
+    st = getSampleStyleSheet()
+    flow = []
+    for name, up in (("Orchid Works", 100.0), ("Birch Supply", 120.0)):
+        t = Table([["Item", "Description", "Qty", "Unit", "Unit Price", "Extended"],
+                   ["1", "Panel", "2", "EA", f"{up:.2f}", f"{2 * up:.2f}"],
+                   ["", "Total Bid", "", "", "", f"{2 * up:.2f}"]])
+        t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), 0.4, colors.grey)]))
+        flow += [Paragraph(f"Bidder: {name}", st["Heading3"]), t, Spacer(1, 18)]
+    f = tmp_path / "tab.pdf"
+    SimpleDocTemplate(str(f), pagesize=letter).build(flow)
+    bids = core.parse_bid_file(f)
+    assert [(b.bidder, core.bid_total(b), b.stated_total.value) for b in bids] == [("Orchid Works", 200.0, 200.0),
+                                                                                  ("Birch Supply", 240.0, 240.0)]
+
+
+def test_xlsx_with_one_sheet_per_bidder(tmp_path):
+    from openpyxl import Workbook
+
+    wb = Workbook()
+    wb.remove(wb.active)
+    for name, up in (("Orchid Works", 100.0), ("Birch Supply", 120.0)):
+        ws = wb.create_sheet(name[:31])
+        ws.append(["Item", "Description", "Qty", "Unit", "Unit Price", "Extended"])
+        ws.append([1, "Panel", 2, "EA", up, 2 * up])
+        ws.append(["", "Total", None, None, None, 2 * up])
+    f = tmp_path / "tab.xlsx"
+    wb.save(f)
+    bids = core.parse_bid_file(f)
+    assert [(b.bidder, core.bid_total(b), b.lines[0].locator) for b in bids] == [
+        ("Orchid Works", 200.0, {"sheet": "Orchid Works", "row": 1}),
+        ("Birch Supply", 240.0, {"sheet": "Birch Supply", "row": 1})]

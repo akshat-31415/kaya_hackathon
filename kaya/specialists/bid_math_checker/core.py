@@ -41,8 +41,9 @@ _HEADER_SYNONYMS: dict[str, tuple[str, ...]] = {
 }
 _NOT_PRICE_WORDS = re.compile(r"^(excl(uded)?\.?|n/?i|nic|n/?a|none|incl(uded)?\.?|by others|-+|—|tbd|nb|no bid|"
                               r"not included)$", re.I)
-_TOTAL_ROW = re.compile(r"^\W*(grand\s+total|total\s+bid(\s+price)?|bid\s+total|total\s+base\s+bid|"
-                        r"total\s+lump\s+sum|total\s+price|total|base\s+bid\s+total|total\s+bid\s+amount)\W*$", re.I)
+_TOTAL_ROW = re.compile(r"^\W*(grand\s+total|total\b|bid\s+total|base\s+bid\b|bid\s+price|total\s+bid)", re.I)
+_TOTAL_STRONG = re.compile(r"grand|bid|base|contract|lump", re.I)
+_TOTAL_PARTIAL = re.compile(r"alternate|option|add\b|deduct|tax|sub-?\s*total|per\b", re.I)
 _SUBTOTAL_ROW = re.compile(r"sub-?\s*total", re.I)
 
 _UNIT_CANON = {
@@ -124,6 +125,7 @@ class Grid:
     page: int | None = None
     sheet: str | None = None
     row_numbers: list[int] | None = None  # 1-based data-row number per grid row (xlsx), header excluded by ingest rule
+    bidder: str | None = None             # bidder named just above the table (PDF) or on its sheet (XLSX), if any
 
 
 @dataclass
@@ -219,7 +221,12 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
         if not any(c.strip() for c in row):
             continue
         desc = re.sub(r"\s+", " ", _cell(row, cols, "description")).strip()
-        qty, up = parse_number(_cell(row, cols, "qty")), parse_number(_cell(row, cols, "unit_price"))
+        qty_text = _cell(row, cols, "qty")
+        qty, up = parse_number(qty_text), parse_number(_cell(row, cols, "unit_price"))
+        unit_text = _cell(row, cols, "unit")
+        m_qu = re.fullmatch(r"([\d,]+(?:\.\d+)?)\s*([A-Za-z][A-Za-z. ]{0,14})", qty_text)
+        if qty is None and m_qu and not unit_text:  # 'Qty/Unit' printed in one cell, e.g. '12 EA'
+            qty, unit_text = parse_number(m_qu.group(1)), m_qu.group(2).strip()
         ext_text, up_text = _cell(row, cols, "extended"), _cell(row, cols, "unit_price")
         ext = parse_number(ext_text)
         quote = " ".join(re.sub(r"\s+", " ", c).strip() for c in row if c.strip())
@@ -237,8 +244,9 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
             continue
         if _TOTAL_ROW.match(desc) and qty is None and up is None:
             val = ext if ext is not None else parse_number(_cell(row, cols, "unit_price"))
-            if val is not None:
-                total = TotalRec(val, loc, quote)
+            if val is not None and not _TOTAL_PARTIAL.search(desc):
+                if total is None or _TOTAL_STRONG.search(desc) or not _TOTAL_STRONG.search(total.quote):
+                    total = TotalRec(val, loc, quote)
                 if "bidder" in cols:
                     totals_by[_row_bidder(row, cols, bidder)] = total
             continue
@@ -248,7 +256,7 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
             continue  # a continuation page must show numbers
         line_no = _cell(row, cols, "line_no") or str(len(lines) + 1)
         lines.append(LineRec(bidder=_row_bidder(row, cols, bidder), line_no=line_no, description=desc, qty=qty,
-                             unit=_cell(row, cols, "unit") or None, unit_price=up, extended=ext,
+                             unit=unit_text or None, unit_price=up, extended=ext,
                              price_text=(ext_text or up_text) if ext is None and up is None else None,
                              locator=loc, quote=quote))
     return lines, total, cols, totals_by
@@ -259,19 +267,19 @@ def parse_grids(grids: Iterable[Grid], bidder: str) -> list[ParsedBid]:
     (a bid tab) gives one ParsedBid per bidder, in order of first appearance; otherwise one ParsedBid."""
     lines_all: list[LineRec] = []
     totals_all: dict[str, TotalRec] = {}
-    last_total: TotalRec | None = None
     carry = None
     for g in grids:
-        lines, total, carry, tb = parse_grid(g, bidder, carry)
+        eff = g.bidder or bidder
+        lines, total, carry, tb = parse_grid(g, eff, carry)
         lines_all += lines
         totals_all.update(tb)
-        if total is not None:
-            last_total = total
+        if total is not None and not tb:
+            totals_all[eff] = total
     names = list(dict.fromkeys(ln.bidder for ln in lines_all)) or [bidder]
     out = []
     for n in names:
         pb = ParsedBid(bidder=n, lines=[ln for ln in lines_all if ln.bidder == n])
-        pb.stated_total = totals_all.get(n) or (last_total if len(names) == 1 else None)
+        pb.stated_total = totals_all.get(n)
         out.append(pb)
     return out
 
@@ -291,14 +299,22 @@ def grids_from_pdf(path: str | Path) -> tuple[list[Grid], list[int], list[str]]:
             texts.append(text)
             if len(re.sub(r"\W", "", text)) < 40 and (page.images or not text.strip()):
                 blank.append(n)
-            tables = page.extract_tables()
-            if not tables:
+            found = page.find_tables()
+            if not found:
                 try:
-                    tables = page.extract_tables({"vertical_strategy": "text", "horizontal_strategy": "text"})
+                    found = page.find_tables({"vertical_strategy": "text", "horizontal_strategy": "text"})
                 except Exception:  # noqa: BLE001 (pdfplumber raises assorted errors on odd pages)
-                    tables = []
-            for t in tables:
-                grids.append(Grid([[c or "" for c in r] for r in t], page=n))
+                    found = []
+            prev_bottom = 0.0
+            for t in sorted(found, key=lambda t: t.bbox[1]):
+                band = ""
+                if t.bbox[1] - prev_bottom > 4:
+                    try:
+                        band = page.crop((0, prev_bottom, page.width, t.bbox[1])).extract_text() or ""
+                    except Exception:  # noqa: BLE001
+                        band = ""
+                prev_bottom = t.bbox[3]
+                grids.append(Grid([[c or "" for c in r] for r in t.extract()], page=n, bidder=find_bidder(band)))
     return grids, blank, texts
 
 
@@ -325,6 +341,10 @@ def grids_from_xlsx(path: str | Path) -> list[Grid]:
             continue
         body = rows[hdr:]
         grids.append(Grid(body, sheet=ws.title, row_numbers=[0] + list(range(1, len(body)))))
+    priced = [g for g in grids if any(map_header(r) for r in g.rows[:6])]
+    if len(priced) >= 2:  # one price sheet per bidder: the sheet's own label, else the sheet name
+        for g in priced:
+            g.bidder = find_bidder("\n".join(" | ".join(r) for r in g.rows[:12])) or g.sheet
     return grids
 
 
