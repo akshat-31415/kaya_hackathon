@@ -1,0 +1,401 @@
+page,line_no,item_code,description,qty,unit,bidder,unit_price,extended
+1,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Century Construction Group, Inc.",15.00,8010.00
+1,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Gibson & Associates, Inc.",44.00,23496.00
+1,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Talbot Brothers Contracting Co., Inc.",18.00,9612.00
+1,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Century Construction Group, Inc.",4.50,3600.00
+1,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Gibson & Associates, Inc.",4.40,3520.00
+1,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Talbot Brothers Contracting Co., Inc.",4.00,3200.00
+1,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Century Construction Group, Inc.",75.00,8700.00
+1,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Gibson & Associates, Inc.",55.00,6380.00
+1,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Talbot Brothers Contracting Co., Inc.",54.00,6264.00
+1,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Century Construction Group, Inc.",5.00,2670.00
+1,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Gibson & Associates, Inc.",7.70,4111.80
+1,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Talbot Brothers Contracting Co., Inc.",5.00,2670.00
+1,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Century Construction Group, Inc.",125.00,11125.00
+1,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Gibson & Associates, Inc.",325.00,28925.00
+1,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Talbot Brothers Contracting Co., Inc.",90.00,8010.00
+1,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Century Construction Group, Inc.",20.00,24920.00
+1,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Gibson & Associates, Inc.",13.20,16447.20
+1,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Talbot Brothers Contracting Co., Inc.",20.00,24920.00
+1,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Century Construction Group, Inc.",10.00,8240.00
+1,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Gibson & Associates, Inc.",5.00,4120.00
+1,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Talbot Brothers Contracting Co., Inc.",10.00,8240.00
+1,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Century Construction Group, Inc.",40.00,24000.00
+1,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Gibson & Associates, Inc.",38.50,23100.00
+1,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Talbot Brothers Contracting Co., Inc.",36.42,21852.00
+1,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Century Construction Group, Inc.",4500.00,18000.00
+1,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Gibson & Associates, Inc.",4345.00,17380.00
+1,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Talbot Brothers Contracting Co., Inc.",4110.30,16441.20
+1,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Century Construction Group, Inc.",4500.00,18000.00
+1,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Gibson & Associates, Inc.",4372.50,17490.00
+1,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Talbot Brothers Contracting Co., Inc.",4136.32,16545.28
+1,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Century Construction Group, Inc.",2.00,9220.00
+1,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Gibson & Associates, Inc.",2.20,10142.00
+1,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Talbot Brothers Contracting Co., Inc.",2.00,9220.00
+1,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Century Construction Group, Inc.",4.00,18440.00
+1,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Gibson & Associates, Inc.",4.40,20284.00
+1,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Talbot Brothers Contracting Co., Inc.",4.00,18440.00
+1,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Century Construction Group, Inc.",2.00,4610.00
+1,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Gibson & Associates, Inc.",2.20,5071.00
+1,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Talbot Brothers Contracting Co., Inc.",2.00,4610.00
+1,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Century Construction Group, Inc.",11.50,437.00
+1,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Gibson & Associates, Inc.",11.00,418.00
+1,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Talbot Brothers Contracting Co., Inc.",10.50,399.00
+1,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Century Construction Group, Inc.",11.50,1932.00
+1,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Gibson & Associates, Inc.",11.00,1848.00
+1,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Talbot Brothers Contracting Co., Inc.",10.50,1764.00
+1,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Century Construction Group, Inc.",50.00,115000.00
+1,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Gibson & Associates, Inc.",44.00,101200.00
+1,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Talbot Brothers Contracting Co., Inc.",80.00,184000.00
+1,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Century Construction Group, Inc.",22.00,50600.00
+1,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Gibson & Associates, Inc.",7.00,16100.00
+1,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Talbot Brothers Contracting Co., Inc.",20.00,46000.00
+1,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Century Construction Group, Inc.",26.25,630.00
+1,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Gibson & Associates, Inc.",25.30,607.20
+1,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Talbot Brothers Contracting Co., Inc.",24.50,588.00
+1,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Century Construction Group, Inc.",51.00,816.00
+1,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Gibson & Associates, Inc.",49.50,792.00
+1,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Talbot Brothers Contracting Co., Inc.",47.50,760.00
+1,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Century Construction Group, Inc.",142.00,568.00
+1,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Gibson & Associates, Inc.",137.50,550.00
+1,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Talbot Brothers Contracting Co., Inc.",131.00,524.00
+1,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Century Construction Group, Inc.",5000.00,10000.00
+1,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Gibson & Associates, Inc.",5500.00,11000.00
+1,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Talbot Brothers Contracting Co., Inc.",4712.00,9424.00
+1,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Century Construction Group, Inc.",3500.00,7000.00
+1,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Gibson & Associates, Inc.",3900.00,7800.00
+1,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Talbot Brothers Contracting Co., Inc.",3665.00,7330.00
+1,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Century Construction Group, Inc.",2000.00,4000.00
+1,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Gibson & Associates, Inc.",3500.00,7000.00
+1,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Talbot Brothers Contracting Co., Inc.",2100.00,4200.00
+1,0240,620-A001,Mobilization,1.000,LS,"Century Construction Group, Inc.",265000.00,265000.00
+1,0240,620-A001,Mobilization,1.000,LS,"Gibson & Associates, Inc.",288000.00,288000.00
+1,0240,620-A001,Mobilization,1.000,LS,"Talbot Brothers Contracting Co., Inc.",235000.00,235000.00
+1,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Century Construction Group, Inc.",30.00,840.00
+1,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Gibson & Associates, Inc.",28.60,800.80
+1,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Talbot Brothers Contracting Co., Inc.",27.06,757.68
+1,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Century Construction Group, Inc.",225.00,73125.00
+1,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Gibson & Associates, Inc.",220.00,71500.00
+1,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Talbot Brothers Contracting Co., Inc.",300.00,97500.00
+2,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Century Construction Group, Inc.",5.50,1177.00
+2,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Gibson & Associates, Inc.",5.50,1177.00
+2,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Talbot Brothers Contracting Co., Inc.",5.25,1123.50
+2,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Century Construction Group, Inc.",60000.00,60000.00
+2,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Gibson & Associates, Inc.",77000.00,77000.00
+2,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Talbot Brothers Contracting Co., Inc.",65000.00,65000.00
+2,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Century Construction Group, Inc.",5500.00,11000.00
+2,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Gibson & Associates, Inc.",5280.00,10560.00
+2,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Talbot Brothers Contracting Co., Inc.",5027.00,10054.00
+2,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Century Construction Group, Inc.",13000.00,26000.00
+2,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Gibson & Associates, Inc.",12320.00,24640.00
+2,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Talbot Brothers Contracting Co., Inc.",11728.00,23456.00
+2,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Century Construction Group, Inc.",4.50,20745.00
+2,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Gibson & Associates, Inc.",4.40,20284.00
+2,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Talbot Brothers Contracting Co., Inc.",4.00,18440.00
+2,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Century Construction Group, Inc.",3.40,7837.00
+2,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Gibson & Associates, Inc.",3.30,7606.50
+2,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Talbot Brothers Contracting Co., Inc.",3.00,6915.00
+2,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Century Construction Group, Inc.",30.00,900.00
+2,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Gibson & Associates, Inc.",33.00,990.00
+2,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Talbot Brothers Contracting Co., Inc.",30.00,900.00
+2,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Century Construction Group, Inc.",105.00,15750.00
+2,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Gibson & Associates, Inc.",240.00,36000.00
+2,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Talbot Brothers Contracting Co., Inc.",99.00,14850.00
+2,0350,815-E001,Geotextile under Riprap,100.000,SY,"Century Construction Group, Inc.",10.00,1000.00
+2,0350,815-E001,Geotextile under Riprap,100.000,SY,"Gibson & Associates, Inc.",7.70,770.00
+2,0350,815-E001,Geotextile under Riprap,100.000,SY,"Talbot Brothers Contracting Co., Inc.",15.00,1500.00
+2,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Century Construction Group, Inc.",80.00,648800.00
+2,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Gibson & Associates, Inc.",90.00,729900.00
+2,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Talbot Brothers Contracting Co., Inc.",90.00,729900.00
+2,0370,907-420-A001,Undersealing,4000.000,LBS,"Century Construction Group, Inc.",5.00,20000.00
+2,0370,907-420-A001,Undersealing,4000.000,LBS,"Gibson & Associates, Inc.",5.50,22000.00
+2,0370,907-420-A001,Undersealing,4000.000,LBS,"Talbot Brothers Contracting Co., Inc.",7.00,28000.00
+2,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Century Construction Group, Inc.",1200.00,544800.00
+2,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Gibson & Associates, Inc.",1767.00,802218.00
+2,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Talbot Brothers Contracting Co., Inc.",1700.00,771800.00
+2,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Century Construction Group, Inc.",75.00,30375.00
+2,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Gibson & Associates, Inc.",1.10,445.50
+2,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Talbot Brothers Contracting Co., Inc.",1.00,405.00
+2,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Century Construction Group, Inc.",2700.00,113400.00
+2,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Gibson & Associates, Inc.",3700.00,155400.00
+2,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Talbot Brothers Contracting Co., Inc.",3317.00,139314.00
+2,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Century Construction Group, Inc.",37.00,6105.00
+2,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Gibson & Associates, Inc.",55.00,9075.00
+2,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Talbot Brothers Contracting Co., Inc.",100.00,16500.00
+2,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Century Construction Group, Inc.",11.00,3564.00
+2,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Gibson & Associates, Inc.",6.60,2138.40
+2,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Talbot Brothers Contracting Co., Inc.",1.00,324.00
+2,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Century Construction Group, Inc.",500.00,2500.00
+2,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Gibson & Associates, Inc.",750.00,3750.00
+2,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Talbot Brothers Contracting Co., Inc.",1500.00,7500.00
+2,0440,907-824-C001,Cap Cleaning,13.000,EA,"Century Construction Group, Inc.",1400.00,18200.00
+2,0440,907-824-C001,Cap Cleaning,13.000,EA,"Gibson & Associates, Inc.",2000.00,26000.00
+2,0440,907-824-C001,Cap Cleaning,13.000,EA,"Talbot Brothers Contracting Co., Inc.",1800.00,23400.00
+2,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Century Construction Group, Inc.",8500.00,255000.00
+2,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Gibson & Associates, Inc.",6000.00,180000.00
+2,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Talbot Brothers Contracting Co., Inc.",5500.00,165000.00
+2,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Century Construction Group, Inc.",60.00,60000.00
+2,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Gibson & Associates, Inc.",112.00,112000.00
+2,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Talbot Brothers Contracting Co., Inc.",154.00,154000.00
+2,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Century Construction Group, Inc.",100.00,40000.00
+2,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Gibson & Associates, Inc.",28.00,11200.00
+2,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Talbot Brothers Contracting Co., Inc.",103.00,41200.00
+2,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Century Construction Group, Inc.",500.00,6000.00
+2,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Gibson & Associates, Inc.",600.00,7200.00
+2,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Talbot Brothers Contracting Co., Inc.",200.00,2400.00
+2,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Century Construction Group, Inc.",25.00,95000.00
+2,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Gibson & Associates, Inc.",18.50,70300.00
+2,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Talbot Brothers Contracting Co., Inc.",25.00,95000.00
+2,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Century Construction Group, Inc.",75.00,6075.00
+2,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Gibson & Associates, Inc.",12.00,972.00
+2,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Talbot Brothers Contracting Co., Inc.",15.00,1215.00
+3,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Key, LLC",15.50,8277.00
+3,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Phillips Contracting Co., Inc.",35.00,18690.00
+3,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Cekra, Inc.",45.00,24030.00
+3,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Key, LLC",11.00,8800.00
+3,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Phillips Contracting Co., Inc.",5.00,4000.00
+3,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Cekra, Inc.",4.00,3200.00
+3,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Key, LLC",18.00,2088.00
+3,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Phillips Contracting Co., Inc.",80.00,9280.00
+3,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Cekra, Inc.",40.00,4640.00
+3,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Key, LLC",5.00,2670.00
+3,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Phillips Contracting Co., Inc.",3.50,1869.00
+3,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Cekra, Inc.",4.00,2136.00
+3,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Key, LLC",220.00,19580.00
+3,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Phillips Contracting Co., Inc.",75.00,6675.00
+3,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Cekra, Inc.",150.00,13350.00
+3,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Key, LLC",15.00,18690.00
+3,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Phillips Contracting Co., Inc.",25.00,31150.00
+3,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Cekra, Inc.",24.00,29904.00
+3,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Key, LLC",15.00,12360.00
+3,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Phillips Contracting Co., Inc.",15.00,12360.00
+3,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Cekra, Inc.",8.00,6592.00
+3,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Key, LLC",33.00,19800.00
+3,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Phillips Contracting Co., Inc.",44.00,26400.00
+3,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Cekra, Inc.",35.00,21000.00
+3,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Key, LLC",3815.00,15260.00
+3,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Phillips Contracting Co., Inc.",5000.00,20000.00
+3,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Cekra, Inc.",3950.00,15800.00
+3,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Key, LLC",3815.00,15260.00
+3,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Phillips Contracting Co., Inc.",5000.00,20000.00
+3,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Cekra, Inc.",3975.00,15900.00
+3,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Key, LLC",2.20,10142.00
+3,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Phillips Contracting Co., Inc.",2.35,10833.50
+3,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Cekra, Inc.",2.00,9220.00
+3,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Key, LLC",4.40,20284.00
+3,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Phillips Contracting Co., Inc.",4.70,21667.00
+3,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Cekra, Inc.",4.00,18440.00
+3,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Key, LLC",2.20,5071.00
+3,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Phillips Contracting Co., Inc.",2.35,5416.75
+3,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Cekra, Inc.",2.00,4610.00
+3,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Key, LLC",11.50,437.00
+3,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Phillips Contracting Co., Inc.",7.10,269.80
+3,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Cekra, Inc.",6.00,228.00
+3,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Key, LLC",11.50,1932.00
+3,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Phillips Contracting Co., Inc.",7.10,1192.80
+3,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Cekra, Inc.",6.00,1008.00
+3,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Key, LLC",70.00,161000.00
+3,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Phillips Contracting Co., Inc.",84.00,193200.00
+3,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Cekra, Inc.",45.00,103500.00
+3,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Key, LLC",36.00,82800.00
+3,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Phillips Contracting Co., Inc.",25.00,57500.00
+3,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Cekra, Inc.",27.00,62100.00
+3,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Key, LLC",26.00,624.00
+3,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Phillips Contracting Co., Inc.",23.50,564.00
+3,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Cekra, Inc.",20.00,480.00
+3,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Key, LLC",51.00,816.00
+3,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Phillips Contracting Co., Inc.",47.00,752.00
+3,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Cekra, Inc.",40.00,640.00
+3,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Key, LLC",142.00,568.00
+3,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Phillips Contracting Co., Inc.",120.00,480.00
+3,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Cekra, Inc.",100.00,400.00
+3,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Key, LLC",5100.00,10200.00
+3,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Phillips Contracting Co., Inc.",8475.00,16950.00
+3,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Cekra, Inc.",7200.00,14400.00
+3,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Key, LLC",4000.00,8000.00
+3,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Phillips Contracting Co., Inc.",4100.00,8200.00
+3,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Cekra, Inc.",3500.00,7000.00
+3,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Key, LLC",2300.00,4600.00
+3,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Phillips Contracting Co., Inc.",3765.00,7530.00
+3,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Cekra, Inc.",3200.00,6400.00
+3,0240,620-A001,Mobilization,1.000,LS,"Key, LLC",85000.00,85000.00
+3,0240,620-A001,Mobilization,1.000,LS,"Phillips Contracting Co., Inc.",350000.00,350000.00
+3,0240,620-A001,Mobilization,1.000,LS,"Cekra, Inc.",440000.00,440000.00
+3,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Key, LLC",55.00,1540.00
+3,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Phillips Contracting Co., Inc.",32.50,910.00
+3,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Cekra, Inc.",26.00,728.00
+3,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Key, LLC",225.00,73125.00
+3,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Phillips Contracting Co., Inc.",300.00,97500.00
+3,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Cekra, Inc.",350.00,113750.00
+4,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Key, LLC",5.60,1198.40
+4,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Phillips Contracting Co., Inc.",6.25,1337.50
+4,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Cekra, Inc.",4.00,856.00
+4,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Key, LLC",65000.00,65000.00
+4,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Phillips Contracting Co., Inc.",50000.00,50000.00
+4,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Cekra, Inc.",115000.00,115000.00
+4,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Key, LLC",5500.00,11000.00
+4,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Phillips Contracting Co., Inc.",6000.00,12000.00
+4,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Cekra, Inc.",10000.00,20000.00
+4,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Key, LLC",12700.00,25400.00
+4,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Phillips Contracting Co., Inc.",17650.00,35300.00
+4,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Cekra, Inc.",20000.00,40000.00
+4,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Key, LLC",4.50,20745.00
+4,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Phillips Contracting Co., Inc.",4.71,21713.10
+4,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Cekra, Inc.",4.00,18440.00
+4,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Key, LLC",3.50,8067.50
+4,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Phillips Contracting Co., Inc.",3.55,8182.75
+4,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Cekra, Inc.",3.00,6915.00
+4,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Key, LLC",33.00,990.00
+4,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Phillips Contracting Co., Inc.",35.30,1059.00
+4,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Cekra, Inc.",30.00,900.00
+4,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Key, LLC",125.00,18750.00
+4,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Phillips Contracting Co., Inc.",100.00,15000.00
+4,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Cekra, Inc.",90.00,13500.00
+4,0350,815-E001,Geotextile under Riprap,100.000,SY,"Key, LLC",5.00,500.00
+4,0350,815-E001,Geotextile under Riprap,100.000,SY,"Phillips Contracting Co., Inc.",3.00,300.00
+4,0350,815-E001,Geotextile under Riprap,100.000,SY,"Cekra, Inc.",4.00,400.00
+4,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Key, LLC",105.00,851550.00
+4,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Phillips Contracting Co., Inc.",95.00,770450.00
+4,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Cekra, Inc.",138.00,1119180.00
+4,0370,907-420-A001,Undersealing,4000.000,LBS,"Key, LLC",5.56,22240.00
+4,0370,907-420-A001,Undersealing,4000.000,LBS,"Phillips Contracting Co., Inc.",6.25,25000.00
+4,0370,907-420-A001,Undersealing,4000.000,LBS,"Cekra, Inc.",6.00,24000.00
+4,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Key, LLC",1937.00,879398.00
+4,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Phillips Contracting Co., Inc.",1250.00,567500.00
+4,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Cekra, Inc.",2600.00,1180400.00
+4,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Key, LLC",1.10,445.50
+4,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Phillips Contracting Co., Inc.",1.25,506.25
+4,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Cekra, Inc.",10.00,4050.00
+4,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Key, LLC",3375.00,141750.00
+4,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Phillips Contracting Co., Inc.",1000.00,42000.00
+4,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Cekra, Inc.",4500.00,189000.00
+4,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Key, LLC",55.00,9075.00
+4,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Phillips Contracting Co., Inc.",62.50,10312.50
+4,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Cekra, Inc.",65.00,10725.00
+4,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Key, LLC",6.60,2138.40
+4,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Phillips Contracting Co., Inc.",7.50,2430.00
+4,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Cekra, Inc.",80.00,25920.00
+4,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Key, LLC",1270.00,6350.00
+4,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Phillips Contracting Co., Inc.",1485.00,7425.00
+4,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Cekra, Inc.",540.00,2700.00
+4,0440,907-824-C001,Cap Cleaning,13.000,EA,"Key, LLC",3800.00,49400.00
+4,0440,907-824-C001,Cap Cleaning,13.000,EA,"Phillips Contracting Co., Inc.",4000.00,52000.00
+4,0440,907-824-C001,Cap Cleaning,13.000,EA,"Cekra, Inc.",2000.00,26000.00
+4,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Key, LLC",7600.00,228000.00
+4,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Phillips Contracting Co., Inc.",35500.00,1065000.00
+4,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Cekra, Inc.",4500.00,135000.00
+4,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Key, LLC",198.00,198000.00
+4,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Phillips Contracting Co., Inc.",2.00,2000.00
+4,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Cekra, Inc.",100.00,100000.00
+4,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Key, LLC",180.00,72000.00
+4,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Phillips Contracting Co., Inc.",50.00,20000.00
+4,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Cekra, Inc.",250.00,100000.00
+4,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Key, LLC",290.00,3480.00
+4,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Phillips Contracting Co., Inc.",1000.00,12000.00
+4,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Cekra, Inc.",1000.00,12000.00
+4,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Key, LLC",19.00,72200.00
+4,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Phillips Contracting Co., Inc.",2.00,7600.00
+4,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Cekra, Inc.",85.00,323000.00
+4,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Key, LLC",11.00,891.00
+4,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Phillips Contracting Co., Inc.",12.50,1012.50
+4,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Cekra, Inc.",650.00,52650.00
+5,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Concrete Strategies, LLC",45.00,24030.00
+5,0010,202-B006,"Removal of Asphalt Paved Shoulders, All Depths",534.000,SY,"Southern Road & Bridge, LLC",44.00,23496.00
+5,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Concrete Strategies, LLC",20.00,16000.00
+5,0020,202-B150,"Removal of Guard Rail Including Post, Blockouts & Hardware",800.000,LF,"Southern Road & Bridge, LLC",41.00,32800.00
+5,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Concrete Strategies, LLC",155.00,17980.00
+5,0030,203-G002,"Excess Excavation, LVM, AH",116.000,CY,"Southern Road & Bridge, LLC",77.00,8932.00
+5,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Concrete Strategies, LLC",7.00,3738.00
+5,0040,209-A005,"Geotextile Stabilization, Type V, Non-Woven",534.000,SY,"Southern Road & Bridge, LLC",8.00,4272.00
+5,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Concrete Strategies, LLC",70.00,6230.00
+5,0050,304-D002,"Granular Material, Crushed Stone",89.000,TON,"Southern Road & Bridge, LLC",68.00,6052.00
+5,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Concrete Strategies, LLC",12.00,14952.00
+5,0060,406-D001,"Fine Milling of Bituminous Pavement, All Depths",1246.000,SY,"Southern Road & Bridge, LLC",22.00,27412.00
+5,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Concrete Strategies, LLC",10.00,8240.00
+5,0070,503-C010,"Saw Cut, Full Depth",824.000,LF,"Southern Road & Bridge, LLC",22.00,18128.00
+5,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Concrete Strategies, LLC",57.00,34200.00
+5,0080,606-B001,"Guard Rail, Class A, Type 1",600.000,LF,"Southern Road & Bridge, LLC",65.00,39000.00
+5,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Concrete Strategies, LLC",5600.00,22400.00
+5,0090,606-D022,"Guard Rail, Bridge End Section, Type I",4.000,EA,"Southern Road & Bridge, LLC",6500.00,26000.00
+5,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Concrete Strategies, LLC",5475.00,21900.00
+5,0100,606-E005,"Guard Rail, Terminal End Section, Flared",4.000,EA,"Southern Road & Bridge, LLC",6500.00,26000.00
+5,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Concrete Strategies, LLC",2.55,11755.50
+5,0110,619-A1002,"Temporary Traffic Stripe, Continuous White",4610.000,LF,"Southern Road & Bridge, LLC",3.00,13830.00
+5,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Concrete Strategies, LLC",5.10,23511.00
+5,0120,619-A1007,"Temporary Traffic Stripe, Continuous White, Type 1 or 2 Tape",4610.000,LF,"Southern Road & Bridge, LLC",4.00,18440.00
+5,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Concrete Strategies, LLC",2.55,5877.75
+5,0130,619-A4001,"Temporary Traffic Stripe, Skip Yellow",2305.000,LF,"Southern Road & Bridge, LLC",3.00,6915.00
+5,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Concrete Strategies, LLC",14.00,532.00
+5,0140,619-D1001,"Standard Roadside Construction Signs, Less than 10 Square Feet",38.000,SF,"Southern Road & Bridge, LLC",14.00,532.00
+5,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Concrete Strategies, LLC",14.00,2352.00
+5,0150,619-D2001,"Standard Roadside Construction Signs, 10 Square Feet or More",168.000,SF,"Southern Road & Bridge, LLC",14.00,2352.00
+5,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Concrete Strategies, LLC",102.00,234600.00
+5,0160,619-F1001,"Concrete Median Barrier, Precast",2300.000,LF,"Southern Road & Bridge, LLC",115.00,264500.00
+5,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Concrete Strategies, LLC",27.00,62100.00
+5,0170,619-F2001,"Remove and Reset Concrete Median Barrier, Precast",2300.000,LF,"Southern Road & Bridge, LLC",45.00,103500.00
+5,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Concrete Strategies, LLC",25.50,612.00
+5,0180,619-G4001,"Barricades, Type III, Double Faced",24.000,LF,"Southern Road & Bridge, LLC",25.00,600.00
+5,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Concrete Strategies, LLC",51.00,816.00
+5,0190,619-G5001,Free Standing Plastic Drums,16.000,EA,"Southern Road & Bridge, LLC",45.00,720.00
+5,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Concrete Strategies, LLC",76.50,306.00
+5,0200,619-G7001,"Warning Lights, Type ""B""",4.000,EA,"Southern Road & Bridge, LLC",75.00,300.00
+5,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Concrete Strategies, LLC",6350.00,12700.00
+5,0210,619-J1002,"Impact Attenuator, 45 MPH",2.000,EA,"Southern Road & Bridge, LLC",9500.00,19000.00
+5,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Concrete Strategies, LLC",1600.00,3200.00
+5,0220,619-J2002,"Impact Attenuator, 45 MPH, Replacement Package",2.000,EA,"Southern Road & Bridge, LLC",1500.00,3000.00
+5,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Concrete Strategies, LLC",4100.00,8200.00
+5,0230,619-J3001,Remove and Reset Impact Attenuator,2.000,EA,"Southern Road & Bridge, LLC",3200.00,6400.00
+5,0240,620-A001,Mobilization,1.000,LS,"Concrete Strategies, LLC",1086000.00,1086000.00
+5,0240,620-A001,Mobilization,1.000,LS,"Southern Road & Bridge, LLC",500000.00,500000.00
+5,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Concrete Strategies, LLC",41.00,1148.00
+5,0250,630-F006,"Delineators, Guard Rail, White",28.000,EA,"Southern Road & Bridge, LLC",75.00,2100.00
+5,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Concrete Strategies, LLC",415.00,134875.00
+5,0260,907-403-A015,"9.5-mm, ST, Asphalt Pavement",325.000,TON,"Southern Road & Bridge, LLC",550.00,178750.00
+6,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Concrete Strategies, LLC",6.40,1369.60
+6,0270,907-407-A001,Asphalt for Tack Coat,214.000,GAL,"Southern Road & Bridge, LLC",15.00,3210.00
+6,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Concrete Strategies, LLC",55000.00,55000.00
+6,0280,907-618-A001,Maintenance of Traffic,1.000,LS,"Southern Road & Bridge, LLC",350000.00,350000.00
+6,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Concrete Strategies, LLC",7650.00,15300.00
+6,0290,907-619-E3001,Changeable Message Sign,2.000,EA,"Southern Road & Bridge, LLC",7500.00,15000.00
+6,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Concrete Strategies, LLC",24800.00,49600.00
+6,0300,907-619-H2001Traffic,"Signal, Portable, Type 1",2.000,EA,"Southern Road & Bridge, LLC",22000.00,44000.00
+6,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Concrete Strategies, LLC",5.10,23511.00
+6,0310,907-626-C013,"6"" Thermoplastic Edge Stripe, Continuous White",4610.000,LF,"Southern Road & Bridge, LLC",4.00,18440.00
+6,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Concrete Strategies, LLC",3.80,8759.00
+6,0320,907-626-D006,"6"" Thermoplastic Traffic Stripe, Skip Yellow",2305.000,LF,"Southern Road & Bridge, LLC",4.00,9220.00
+6,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Concrete Strategies, LLC",38.50,1155.00
+6,0330,907-627-L001,Two-Way Yellow Reflective High Performance Raised Markers,30.000,EA,"Southern Road & Bridge, LLC",65.00,1950.00
+6,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Concrete Strategies, LLC",65.00,9750.00
+6,0340,815-A007,"Loose Riprap, Size 300",150.000,TON,"Southern Road & Bridge, LLC",55.00,8250.00
+6,0350,815-E001,Geotextile under Riprap,100.000,SY,"Concrete Strategies, LLC",11.50,1150.00
+6,0350,815-E001,Geotextile under Riprap,100.000,SY,"Southern Road & Bridge, LLC",12.00,1200.00
+6,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Concrete Strategies, LLC",110.00,892100.00
+6,0360,907-202-B001,"Removal of Bridge Deck, Hydrodemolition",8110.000,SY,"Southern Road & Bridge, LLC",105.00,851550.00
+6,0370,907-420-A001,Undersealing,4000.000,LBS,"Concrete Strategies, LLC",7.70,30800.00
+6,0370,907-420-A001,Undersealing,4000.000,LBS,"Southern Road & Bridge, LLC",9.00,36000.00
+6,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Concrete Strategies, LLC",1875.00,851250.00
+6,0380,907-804-O001,Bridge Deck Overlay Concrete,454.000,CY,"Southern Road & Bridge, LLC",2450.00,1112300.00
+6,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Concrete Strategies, LLC",30.00,12150.00
+6,0390,907-808-A003,Joint Repair Without Epoxy,405.000,LF,"Southern Road & Bridge, LLC",25.00,10125.00
+6,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Concrete Strategies, LLC",3140.00,131880.00
+6,0400,907-822-B006,"6 1/2"" Reinforced Elastomeric Molded Rubber Expansion Joint",42.000,LF,"Southern Road & Bridge, LLC",9285.00,389970.00
+6,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Concrete Strategies, LLC",75.00,12375.00
+6,0410,907-823-A001,"Preformed Joint Seal, Type I",165.000,LF,"Southern Road & Bridge, LLC",85.00,14025.00
+6,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Concrete Strategies, LLC",13.00,4212.00
+6,0420,907-823-B001,"Saw Cut, Type I",324.000,LF,"Southern Road & Bridge, LLC",10.00,3240.00
+6,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Concrete Strategies, LLC",940.00,4700.00
+6,0430,907-824-A003,General Epoxy Repair,5.000,SF,"Southern Road & Bridge, LLC",4400.00,22000.00
+6,0440,907-824-C001,Cap Cleaning,13.000,EA,"Concrete Strategies, LLC",8650.00,112450.00
+6,0440,907-824-C001,Cap Cleaning,13.000,EA,"Southern Road & Bridge, LLC",2500.00,32500.00
+6,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Concrete Strategies, LLC",17500.00,525000.00
+6,0450,907-824-D002,"Bearing Replacements, Prestressed Concrete Girder",30.000,EA,"Southern Road & Bridge, LLC",5200.00,156000.00
+6,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Concrete Strategies, LLC",129.00,129000.00
+6,0460,907-824-F001,Encapsulating Field Painting,1000.000,SF,"Southern Road & Bridge, LLC",634.00,634000.00
+6,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Concrete Strategies, LLC",79.00,31600.00
+6,0470,907-824-PP003,"Bridge Repair, Removal of Bridge Deck",400.000,SF,"Southern Road & Bridge, LLC",125.00,50000.00
+6,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Concrete Strategies, LLC",440.00,5280.00
+6,0480,907-824-PP006,"Bridge Repair, Scupper Cleaning",12.000,EA,"Southern Road & Bridge, LLC",2500.00,30000.00
+6,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Concrete Strategies, LLC",21.50,81700.00
+6,0490,907-824-PP008,"Bridge Repair, Class 2 Spray Finish",3800.000,LF,"Southern Road & Bridge, LLC",12.00,45600.00
+6,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Concrete Strategies, LLC",100.00,8100.00
+6,0500,907-824-PP008,"Bridge Repair, Finger Joint Cleaning",81.000,LF,"Southern Road & Bridge, LLC",15.00,1215.00
