@@ -12,6 +12,7 @@ postprocess (Python): every value must occur in its paragraph text (else it is d
 from __future__ import annotations
 
 import re
+from concurrent.futures import ThreadPoolExecutor
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -28,6 +29,7 @@ SKIP_TITLES = re.compile(r"^(references|related requirements|definitions|submitt
 BATCH_TOKENS_CLOUD = 6000
 BATCH_TOKENS_PRIVATE = 2500
 MAX_BATCHES = 6
+PARALLEL_CALLS = 3
 
 
 _UNIT_WORDS = (r"mm|millimeters?|inch(?:es)?|in\.|feet|foot|ft|meters?|m|percent|%|volts?|V|VAC|VDC|kV|amperes?|amps?|A|"
@@ -38,7 +40,7 @@ _VALUE_RE = re.compile(r"(?<![\w.])(-?\d[\d,]*(?:\.\d+)?)(?:\s*-\s*|\s+)(" + _UN
 
 
 def value_hints(text: str) -> list[str]:
-    """Numbers with units stated outside [bracketed editor options], e.g. '24 hours', '6.35 mm' (deterministic)."""
+    """Numbers with units stated outside [bracketed editor options], e.g. '12 hours', '4.5 mm' (deterministic)."""
     outside = re.sub(r"\[[^\[\]]*\]", " ", text)
     outside = re.sub(r"\[[^\[\]]*\]", " ", outside)
     seen, out = set(), []
@@ -54,7 +56,7 @@ class ExtractedRequirement(BaseModel):
     """One requirement the model found in one paragraph."""
 
     ref: str = Field(description="The paragraph ref exactly as given in <para ref=...>")
-    parameter: str = Field(description="Short name of what is required, e.g. 'insulating barrier thickness'")
+    parameter: str = Field(description="Short name of what is required, e.g. 'minimum enclosure rating'")
     value: str | None = Field(default=None, description="The required value exactly as written in the paragraph, "
                               "without the unit (null for a purely textual requirement)")
     unit: str | None = Field(default=None, description="Unit as written, e.g. 'mm', 'percent', 'volts'")
@@ -80,7 +82,8 @@ TASK = (
     "convert units or compute. When a paragraph gives the same value in two unit systems (e.g. metric then inch), "
     "report the first one.\n"
     "- Bracketed alternatives like [A][B] or blanks like [_____] are unselected editor options: report the "
-    "requirement with value null, comparator text, unless one fixed value is stated outside the brackets.\n"
+    "requirement with value null, comparator text, unless one fixed value is stated outside the brackets (a value "
+    "outside the brackets in the same paragraph is a fixed requirement: report it).\n"
     "- Each <para> may carry a `values` attribute listing every number-with-unit found in it by a parser. Account "
     "for each listed value: output one requirement per value (the same physical value given in two unit systems "
     "counts once), unless the value is clearly not a requirement.\n"
@@ -164,9 +167,8 @@ def run(inp: Input, ctx: RunContext) -> Final:
         batches = [paras[i:i + per] for i in range(0, len(paras), per)]
     by_ref = {p["ref"]: p for p in paras}
     system = ctx.spec.prompt_text()
-    extracted: list[ExtractedRequirement] = []
-    failed_batches = 0
-    for batch in batches:
+
+    def extract(batch: list[dict]) -> tuple[list[ExtractedRequirement] | None, str | None]:
         body = "\n".join(_render_para(p) for p in batch)
         user = (f'<document source_id="{sid}" title="{doc.title}" section="{doc.meta.get("section_number")}">\n'
                 f"{body}\n</document>\n\n{TASK}")
@@ -174,11 +176,20 @@ def run(inp: Input, ctx: RunContext) -> Final:
             user += f"\nFocus on: {inp.focus}"
         resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
                        result_model=ExtractionBatch)
-        if resp.parsed is None:
+        return (resp.parsed.requirements if resp.parsed is not None else None), resp.finish_reason
+
+    # batches are independent: run them in parallel in the cloud (the limiter still applies), one by one locally
+    workers = 1 if ctx.profile == "private" else min(PARALLEL_CALLS, len(batches))
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        results = list(pool.map(extract, batches))
+    extracted: list[ExtractedRequirement] = []
+    failed_batches = 0
+    for batch, (items, finish) in zip(batches, results):
+        if items is None:
             failed_batches += 1
-            ctx.warn(f"one batch of {len(batch)} paragraphs returned no usable answer ({resp.finish_reason})")
+            ctx.warn(f"one batch of {len(batch)} paragraphs returned no usable answer ({finish})")
             continue
-        extracted += resp.parsed.requirements
+        extracted += items
     return _assemble(doc, by_ref, extracted, failed_batches, len(batches), ctx)
 
 

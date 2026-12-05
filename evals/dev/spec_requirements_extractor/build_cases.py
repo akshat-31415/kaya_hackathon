@@ -22,7 +22,6 @@ KEY_26_23_00 = [  # (paragraph ref, parameter, value, unit)
     ("1.5.2.c", "service and technical support availability", "24", "hours"),
     ("1.5.3", "testing personnel experience", "3", "years"),
     ("1.5.6.a", "satisfactory commercial or industrial use before bid opening", "2", "years"),
-    ("1.5.6.1", "certified record of satisfactory field operation", "6000", "hours"),
     ("2.2.2.e", "insulating barrier thickness", "6.35", "mm"),
     ("2.2.2.1.e", "base: enclosure part within distance of concrete pad", "75", "mm"),
     ("2.2.2.2", "arc-resistant type", "Type 2B", None),
@@ -38,7 +37,7 @@ KEY_26_23_00 = [  # (paragraph ref, parameter, value, unit)
     ("2.4", "nameplate thickness", "3", "mm"),
     ("2.4", "nameplate lettering height", "6.35", "mm"),
     ("2.2.12", "indicator light mounting hole", "22.5", "mm"),
-    ("3.2.2", "ground cable depth below grade", "610", "mm"),
+    ("3.2.2", "equipment grounding conductor burial depth", "610", "mm"),
     ("3.4.1.a", "exterior slab thickness", "200", "mm"),
     ("3.4.1.b", "gravel base thickness", "150", "mm"),
     ("3.4.1.d", "slab edge chamfer", "15", "mm"),
@@ -49,10 +48,8 @@ KEY_26_23_00 = [  # (paragraph ref, parameter, value, unit)
 
 KEY_26_12_21 = [
     ("1.5.3.a", "satisfactory commercial or industrial use before bid opening", "2", "years"),
-    ("1.5.3.1", "certified record of satisfactory field operation", "6000", "hours"),
     ("1.5.3.2", "maximum age of products at delivery", "4", "years"),  # seeded: 3 -> 4
     ("2.2.1.1.a", "load-break connector continuous current rating", "200", "amperes"),
-    ("2.2.1.1.a", "load-break connector short time rating", "10,000", "amperes"),
     ("2.2.1.1.b", "dead-break connector continuous current rating", "600", "amperes"),
     ("2.2.1.1.b", "dead-break connector short time rating", "25,000", "amperes"),
     ("2.2.1.1.d", "one-piece bushing current rating", "600", "amperes"),

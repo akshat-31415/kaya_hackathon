@@ -1,0 +1,30 @@
+{
+  "_note": "FakeLLM fixture (synthetic, hand-written) for tests/fixtures/docs/mini_spec.SEC. See kaya/engine/fake.py for the rule format.",
+  "rules": [
+    {
+      "specialist": "spec_requirements_extractor",
+      "result_model": "ExtractionBatch",
+      "match": "EXAMPLE TEST EQUIPMENT",
+      "response": {
+        "parsed": {
+          "requirements": [
+            {"ref": "1.2", "parameter": "manufacturer experience", "value": "4", "unit": "years", "comparator": "min",
+             "value_max": null, "category": "general", "mandatory": true, "quote": "at least 4 years of experience", "confidence": 0.95},
+            {"ref": "2.1.a", "parameter": "rated voltage", "value": "480", "unit": "volts", "comparator": "eq",
+             "value_max": null, "category": "rating", "mandatory": true, "quote": "Rated voltage: 480 volts AC", "confidence": 0.95},
+            {"ref": "2.1.b", "parameter": "enclosure steel thickness", "value": "3", "unit": "mm", "comparator": "min",
+             "value_max": null, "category": "construction", "mandatory": true, "quote": "Enclosure steel thickness: 3 mm", "confidence": 0.9},
+            {"ref": "2.1.b", "parameter": "enclosure paint thickness", "value": "7", "unit": "mils", "comparator": "min",
+             "value_max": null, "category": "construction", "mandatory": true, "quote": "7 mils paint", "confidence": 0.9},
+            {"ref": "2.1.1", "parameter": "continuous current rating", "value": "800", "unit": "amperes", "comparator": "min",
+             "value_max": null, "category": "rating", "mandatory": true, "quote": "not less than 800 amperes", "confidence": 0.95},
+            {"ref": "9.9.9", "parameter": "unknown paragraph", "value": "1", "unit": "x", "comparator": "eq",
+             "value_max": null, "category": "general", "mandatory": true, "quote": "x", "confidence": 0.5},
+            {"ref": "3.1", "parameter": "test notice", "value": "10", "unit": "days", "comparator": "min",
+             "value_max": null, "category": "testing", "mandatory": true, "quote": "10 days before testing", "confidence": 0.9}
+          ]
+        }
+      }
+    }
+  ]
+}
