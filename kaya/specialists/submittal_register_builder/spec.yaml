@@ -1,0 +1,20 @@
+id: submittal_register_builder
+number: 2
+name: Submittal register builder
+tier: 2
+wp: WP-B
+status: beta
+version: 0.1.0
+description: >
+  Builds a submittal register from one or more specification sections. Call it with spec documents. Returns each required submittal with section, paragraph reference, description, SD type (SD-01 to SD-11) and whether government approval is required.
+input_model: kaya.specialists.submittal_register_builder.models:Input
+result_model: kaya.specialists.submittal_register_builder.models:Result
+prompt: prompt.md
+tools: [read_document, search_documents]
+model_role: main
+effort: medium
+max_tokens: 16000
+max_turns: 8
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []

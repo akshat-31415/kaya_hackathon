@@ -1,0 +1,20 @@
+id: addenda_ack_checker
+number: 14
+name: Addenda acknowledgement checker
+tier: 3
+wp: WP-H
+status: beta
+version: 0.1.0
+description: >
+  Checks which addenda each bid acknowledges. Call it with bid documents and the list of issued addenda. Returns, per bid, the acknowledged and missing addendum numbers with citations.
+input_model: kaya.specialists.addenda_ack_checker.models:Input
+result_model: kaya.specialists.addenda_ack_checker.models:Result
+prompt: prompt.md
+tools: [read_document, search_documents]
+model_role: light
+effort: low
+max_tokens: 16000
+max_turns: 6
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []

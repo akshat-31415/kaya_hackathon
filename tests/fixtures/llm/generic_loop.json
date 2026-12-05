@@ -1,0 +1,17 @@
+{
+  "_note": "FakeLLM fixture for the default tool loop test (tests/test_loop.py): one search tool call, then a final answer.",
+  "rules": [
+    {"specialist": "loop_test", "phase": "tools", "after_tool": false,
+     "response": {"content": "", "tool_calls": [{"name": "search_documents", "arguments": {"query": "current rating"}}]}},
+    {"specialist": "loop_test", "phase": "tools", "after_tool": true, "response": {"content": "Found it."}},
+    {"specialist": "loop_test", "result_model": "FinalAnswer",
+     "response": {"parsed": {
+       "result": {"answer": "800 amperes", "evidence_id": "M1"},
+       "evidence": [{"id": "M1", "source_id": "@MINI", "quote": "Continuous current rating of not less than 800 amperes", "section": "2.1.1"},
+                    {"id": "M2", "source_id": "@MINI", "quote": "This sentence is not in the document at all", "section": "2.1.1"}],
+       "findings": [{"claim": "The rating is at least 800 A.", "confidence": 0.9, "evidence_ids": ["M1"], "entities": []},
+                    {"claim": "Made by Imaginary Corp.", "confidence": 0.9, "evidence_ids": ["M1"], "entities": ["Imaginary Corp"]},
+                    {"claim": "Unsupported claim.", "confidence": 0.9, "evidence_ids": ["M2"], "entities": []}],
+       "status": "ok"}}}
+  ]
+}
