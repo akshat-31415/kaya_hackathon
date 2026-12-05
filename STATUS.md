@@ -1,12 +1,13 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 18:30 · **Phase:** P2 (G1 passed 18:24)
-- **Next action:** when WP-0's leakage follow-up lands → review its diff quickly, merge; start WP-E (then P, F, G, H).
-  WP-A/B/C/D merging main and gate-running on nemotron. Merge each WP after review (12.4) + pytest + leakage + MCP smoke.
+- **UTC:** 2026-12-05 18:27 · **Phase:** P2
+- **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
+  review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
+  Pilot dev re-gate on nemotron running in background (runs/orch_pilot_eval.log, tag ORCH).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
 - At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d.
+- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e.
 - At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
 
 ## Clock
@@ -28,7 +29,7 @@
 ## Work packages
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
-| WP-0 | merged 18:24 (ada5d24); leakage follow-up running | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Review 1 FAIL (4 blocking: leakage check misses names/money; case strings in prompts incl. held-out section id; tag cap bypass via failover; invented-entities metric ~always 0). Fixes sent 17:52 |
+| WP-0 | merged 18:24 (ada5d24) + follow-up e57ad43 (18:23) | wp-0 | done; main 11/100 | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Review 1 FAIL (4 blocking: leakage check misses names/money; case strings in prompts incl. held-out section id; tag cap bypass via failover; invented-entities metric ~always 0). Fixes sent 17:52 |
 | WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
 | WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
@@ -37,7 +38,8 @@
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
 | WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-P, E, F, G, H | queued (P2; order E, P, F, G, H by plan 9 priority) | | |
+| WP-E | running (~18:25) | wp-e | sonnet; cap 80; ≤40 searches |
+| WP-P, F, G, H | queued (order P, F, G, H) | | |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
@@ -79,3 +81,5 @@
     GROQ_API_KEY to .env, api_check can add them as further backups (team decision, not required).
 16. Final cloud held-out eval no longer depends on the 08:00 reset (nemotron) → it may start once specialists freeze;
     keep 08:00–12:30 as the window but start Tier 1 earlier if all Tier 1 are merged.
+17. Only the orchestrator runs evals/leakage_check.py (hit reports name held-out strings). WP-0 dropped 4 dev key items
+    that collided with common UFGS numbers in held-out cases; accepted (dev-side change only).
