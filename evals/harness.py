@@ -226,33 +226,63 @@ def _parse_deadline(text: str | None) -> float | None:
     return dt.timestamp()
 
 
+def _log_rec(rec: dict) -> None:
+    s, c = rec["score"], rec["common"]
+    log(f"  {rec['case_id']:<28} {rec['envelope']['status']:<12} primary={s.get('primary')} "
+        f"cites {c['evidence_verified']}/{c['evidence']} invented={c['invented_entities']} "
+        f"{c['model']} {c['latency_s']}s {s.get('notes', '')[:160]}")
+
+
+def _case_job(spec_id: str, case_dir: str, case: dict, split: str, profile: str, rerun: bool,
+              deadline: float | None) -> dict | None:
+    """Run one case in a worker process (its own os.environ, so eval_env stays isolated)."""
+    if deadline and time.time() > deadline:
+        return None
+    return run_case(registry.get_spec(spec_id), Path(case_dir), case, split, profile, rerun)
+
+
 def evaluate(spec_ids: list[str], split: str, limit: int | None = None, rerun: bool = False,
-             deadline: float | None = None, case_filter: str | None = None) -> dict[str, list[dict]]:
-    """Run the cases of several specialists; returns {spec_id: [records]}."""
+             deadline: float | None = None, case_filter: str | None = None, workers: int = 1) -> dict[str, list[dict]]:
+    """Run the cases of several specialists; returns {spec_id: [records]}.
+
+    workers > 1 runs cases in parallel worker processes (the shared limiter and caps still apply)."""
     profile = config.profile()
-    out: dict[str, list[dict]] = {}
+    jobs: list[tuple[str, Path, dict]] = []
     for sid in spec_ids:
-        spec = registry.get_spec(sid)
         cases = load_cases(sid, split)
         if case_filter:
             cases = [c for c in cases if c[1].get("case_id") == case_filter]
         if limit:
             cases = cases[:limit]
-        if not cases:
-            continue
-        log(f"== {sid} ({split}, {profile}): {len(cases)} cases")
-        recs = []
-        for case_dir, case in cases:
+        if cases:
+            log(f"== {sid} ({split}, {profile}): {len(cases)} cases")
+        jobs += [(sid, d, c) for d, c in cases]
+    out: dict[str, list[dict]] = {}
+    if workers <= 1:
+        for sid, case_dir, case in jobs:
             if deadline and time.time() > deadline:
                 log("  deadline reached: not starting more cases")
                 break
-            rec = run_case(spec, case_dir, case, split, profile, rerun)
-            s, c = rec["score"], rec["common"]
-            log(f"  {rec['case_id']:<28} {rec['envelope']['status']:<12} primary={s.get('primary')} "
-                f"cites {c['evidence_verified']}/{c['evidence']} invented={c['invented_entities']} "
-                f"{c['model']} {c['latency_s']}s {s.get('notes', '')[:160]}")
-            recs.append(rec)
-        out[sid] = recs
+            rec = run_case(registry.get_spec(sid), case_dir, case, split, profile, rerun)
+            _log_rec(rec)
+            out.setdefault(sid, []).append(rec)
+        return out
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        futs = {pool.submit(_case_job, sid, str(d), c, split, profile, rerun, deadline): sid for sid, d, c in jobs}
+        for f in as_completed(futs):
+            try:
+                rec = f.result()
+            except Exception as err:  # a crashed case must not stop the run
+                log(f"  {futs[f]}: case crashed: {err!r}")
+                continue
+            if rec is None:
+                continue
+            _log_rec(rec)
+            out.setdefault(futs[f], []).append(rec)
+    for sid in out:
+        out[sid].sort(key=lambda r: r["case_id"])
     return out
 
 
@@ -314,7 +344,8 @@ def main(args: argparse.Namespace) -> int:
         ids = [args.specialist]
     limit = args.per_specialist or args.limit
     results = evaluate(ids, args.split, limit=limit, rerun=args.rerun, deadline=_parse_deadline(args.deadline),
-                       case_filter=getattr(args, "case", None))
+                       case_filter=getattr(args, "case", None),
+                       workers=getattr(args, "workers", 1) or 1)
     rows = [summarize(sid, args.split, config.profile(), recs) for sid, recs in results.items() if recs]
     if rows and not args.no_scoreboard and not getattr(args, "case", None):
         write_scoreboard(rows)

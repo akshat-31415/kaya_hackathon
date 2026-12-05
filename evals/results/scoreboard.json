@@ -7,20 +7,21 @@
       "split": "dev",
       "profile": "cloud",
       "n": 3,
-      "primary": 0.641,
+      "primary": 0.9441,
       "schema_valid": 1.0,
       "citation_validity": 1.0,
       "invented_entities": 0,
       "traps_handled": "1/1",
-      "median_tokens": 11631,
+      "median_tokens": 28478,
       "median_cost_usd": 0.022346,
-      "latency_p50_s": 47.51,
-      "latency_p95_s": 98.29,
+      "latency_p50_s": 98.29,
+      "latency_p95_s": 504.35,
       "models": [
-        "gemini:gemini-3.6-flash"
+        "gemini:gemini-3.6-flash",
+        "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
       ],
-      "updated_at": "2026-12-05T18:28:43Z"
+      "updated_at": "2026-12-05T18:38:47Z"
     }
   },
-  "updated_at": "2026-12-05T18:28:43Z"
+  "updated_at": "2026-12-05T18:38:47Z"
 }
