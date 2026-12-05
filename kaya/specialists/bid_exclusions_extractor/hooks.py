@@ -44,6 +44,8 @@ class StatementDraft(BaseModel):
 class Extraction(BaseModel):
     """Statements found in one bid."""
 
+    is_bid: bool = Field(default=True, description="False when the document is not a bid, quotation or proposal "
+                         "submitted by a company (for example a specification, a drawing list or an unrelated letter)")
     bidder: str | None = Field(default=None, description="Name of the company submitting the bid, as written in it")
     statements: list[StatementDraft] = Field(default_factory=list)
 
@@ -58,7 +60,8 @@ TASK = (
     "the sentence.\n"
     "- Skip greetings, company descriptions, generic promises, and ordinary confirmations that the bid responds to the request documents; none of them changes what the price covers.\n"
     "- Give the bidder's company name as written in the bid.\n"
-    "Return JSON: {\"bidder\": ..., \"statements\": [...]}."
+    "- Set `is_bid` to false if the document is not a bid, quotation or proposal from a company.\n"
+    "Return JSON: {\"is_bid\": true, \"bidder\": ..., \"statements\": [...]}."
 )
 
 
@@ -149,6 +152,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
     drafts: list[StatementDraft] = []
     claimed: str | None = None
     failed = 0
+    not_bid = 0
     slices = _slices(doc, input_budget())
     for part in slices:
         user = f"{ingest.render_for_llm(doc, part)}\n\n{TASK}"
@@ -158,8 +162,14 @@ def run(inp: Input, ctx: RunContext) -> Final:
             failed += 1
             ctx.warn(f"one slice of the bid returned no usable answer ({resp.finish_reason})")
             continue
+        if not resp.parsed.is_bid:
+            not_bid += 1
         drafts += resp.parsed.statements
         claimed = claimed or resp.parsed.bidder
+    if not_bid == len(slices):
+        return Final(result=Result(bidder=None, items=[]), status="needs_review",
+                     reason="the document does not look like a bid, quotation or proposal",
+                     question=f"'{doc.title}' does not look like a bid. Which document holds the bid?")
     items, findings, _ = assemble(doc, drafts, ctx)
     bidder = resolve_bidder(doc, claimed)
     if bidder:

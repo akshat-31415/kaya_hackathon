@@ -95,3 +95,15 @@ def test_unreadable_bid_is_needs_review_without_a_model_call(fake_llm, state_dir
     env = _run(_case("be_dev_003"), fake_llm, None, state_dir)
     assert env["status"] == "needs_review" and env["handoff"]["question_for_human"]
     assert env["usage"]["llm_calls"] == 0
+
+
+@needs_engine
+def test_document_that_is_not_a_bid_needs_review(fake_llm, state_dir, tmp_path):
+    from kaya.engine.runner import run_specialist
+
+    f = tmp_path / "memo.txt"
+    f.write_text("Meeting notes of the design team. " * 20)
+    fake_llm.add({"parsed": {"is_bid": False, "bidder": None, "statements": []}},
+                 specialist="bid_exclusions_extractor", phase="final")
+    env = run_specialist("bid_exclusions_extractor", {"bid_doc": {"path": str(f)}}, base_dir=tmp_path)
+    assert env.status == "needs_review" and "does not look like a bid" in env.handoff.reason
