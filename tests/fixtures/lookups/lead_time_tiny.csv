@@ -1,0 +1,4 @@
+category,low_weeks,mid_weeks,high_weeks,as_of,source_url,quote,kind
+widget_transformer,,40,,2025-06,https://example.invalid/a,"Widget transformers average 40 weeks.",survey_average
+widget_transformer,30,,60,2024-04,https://example.invalid/b/,"Widget transformers take 30 to 60 weeks.",range
+gizmo_switch,10,12,14,2025-01,https://example.invalid/c,"Gizmo switches ship in 10-14 weeks.",vendor_claim

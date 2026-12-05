@@ -11,8 +11,8 @@ input_model: kaya.specialists.submittal_review_drafter.models:Input
 result_model: kaya.specialists.submittal_review_drafter.models:Result
 prompt: prompt.md
 tools: []
-model_role: main
-effort: medium
+model_role: light
+effort: low
 max_tokens: 16000
 max_turns: 8
 timeout_s: 420

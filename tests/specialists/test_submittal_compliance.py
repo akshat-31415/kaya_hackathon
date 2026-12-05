@@ -131,3 +131,73 @@ def test_scorer_trap_and_wrong_product():
     assert scorer.score(trap, {"status": "ok", "result": {"wrong_product": True, "items": []}})["primary"] == 0.0
     # a false wrong-product flag on a normal case is a failure
     assert scorer.score(_case(), _env(["complies", "deviates", "missing"], wrong=True))["primary"] == 0.0
+
+
+# ---------------------------------------------------------------- hook with the FakeLLM
+def _run_fake(tmp_path, product_check, results, requirements=None):
+    from kaya.engine import llm
+    from kaya.engine.fake import FakeLLM
+    from kaya.engine.runner import run_specialist
+
+    (tmp_path / "sheet.csv").write_text(
+        "Parameter,Value,Unit\nOutput voltage tolerance,1.5,%\nBattery design life,60,months\n"
+        "Safety listing,Listed to UL 1778,\nColour,white,\n")
+    fake = FakeLLM()
+    fake.add({"parsed": product_check}, specialist="submittal_compliance", result_model="ProductCheck")
+    fake.add({"parsed": {"results": results}}, specialist="submittal_compliance", result_model="SubmittedBatch")
+    llm.set_fake(fake)
+    reqs = requirements or [
+        {"req_id": "R1", "section_ref": "26 33 53 2.4.7.c.1", "text": "Balanced load: Plus or minus 1.0 percent.",
+         "category": "performance", "parameter": "output voltage regulation", "value": "1.0", "unit": "percent",
+         "comparator": "max", "mandatory": True},
+        {"req_id": "R2", "section_ref": "26 33 53 2.14.1.c", "text": "battery that is rated for 10 years.",
+         "category": "performance", "parameter": "battery life", "value": "10", "unit": "years", "comparator": "min",
+         "mandatory": True},
+        {"req_id": "R3", "section_ref": "26 33 53 2.3.3", "text": "in accordance with UL 1778.", "category": "standard",
+         "parameter": "UL 1778", "comparator": "text", "mandatory": False},
+        {"req_id": "R4", "section_ref": "26 33 53 2.14.8.c", "text": "Minimum of 120 days activity history.",
+         "category": "performance", "parameter": "activity history", "value": "120", "unit": "days",
+         "comparator": "min", "mandatory": True}]
+    try:
+        return run_specialist("submittal_compliance", {"requirements": reqs, "submittal_docs": [{"path": "sheet.csv"}]},
+                              base_dir=tmp_path)
+    finally:
+        llm.set_fake(None)
+
+
+def test_hook_decides_by_python_and_cites(tmp_path):
+    same = {"submittal_product": "UPS", "required_product": "UPS", "same_category": "yes"}
+    results = [
+        {"req_id": "R1", "found": True, "submitted_value": "1.5", "submitted_unit": "%",
+         "quote": "Output voltage tolerance | Value: 1.5 | Unit: %", "meets": "yes", "confidence": 0.9},   # model says yes; 1.5 > 1.0
+        {"req_id": "R2", "found": True, "submitted_value": "60", "submitted_unit": "months",
+         "quote": "Battery design life | Value: 60 | Unit: months", "meets": "yes", "confidence": 0.9},     # 5 years < 10
+        {"req_id": "R3", "found": True, "quote": "Listed to UL 1778", "meets": "yes", "confidence": 0.9},
+        {"req_id": "R4", "found": False, "confidence": 0.9}]
+    env = _run_fake(tmp_path, same, results)
+    by = {i["req_id"]: i for i in env.result["items"]}
+    assert by["R1"]["status"] == "deviates" and by["R2"]["status"] == "deviates"
+    assert by["R3"]["status"] == "complies" and by["R4"]["status"] == "missing"
+    assert by["R4"]["submittal_evidence_id"] is None and by["R4"]["spec_evidence_id"]
+    assert all(by[r]["spec_evidence_id"] and by[r]["submittal_evidence_id"] for r in ("R1", "R2", "R3"))
+    assert env.result["counts"] == {"complies": 1, "deviates": 2, "missing": 1, "not_applicable": 0}
+    assert by["R3"]["mandatory"] is False and by["R1"]["section_ref"] == "26 33 53 2.4.7.c.1"
+    assert not env.result["wrong_product"] and all(e.verified for e in env.evidence)
+    assert "Revise and resubmit" in env.result["recommended_action"]
+
+
+def test_hook_unverifiable_quote_is_not_trusted(tmp_path):
+    same = {"submittal_product": "UPS", "required_product": "UPS", "same_category": "yes"}
+    results = [{"req_id": "R1", "found": True, "submitted_value": "0.5", "submitted_unit": "%",
+                "quote": "Voltage tolerance is 0.5 percent", "meets": "yes", "confidence": 0.9}]
+    env = _run_fake(tmp_path, same, results)
+    by = {i["req_id"]: i for i in env.result["items"]}
+    assert by["R1"]["status"] == "missing" and by["R1"]["submittal_evidence_id"] is None  # never complies on an invented quote
+
+
+def test_hook_wrong_product_stops(tmp_path):
+    wrong = {"submittal_product": "diesel generator set", "required_product": "UPS", "same_category": "no",
+             "quote": "Parameter: Colour | Value: white", "source_id": None}
+    env = _run_fake(tmp_path, wrong, [])
+    assert env.status == "needs_review" and env.result["wrong_product"] is True and env.result["items"] == []
+    assert env.handoff.needed and env.handoff.question_for_human

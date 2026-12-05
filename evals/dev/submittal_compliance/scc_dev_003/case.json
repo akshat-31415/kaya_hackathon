@@ -60,19 +60,6 @@
       },
       {
         "req_id": "R5",
-        "section_ref": "26 33 53 2.4.8.1.a",
-        "text": "100 percent load step: Plus or minus 5 percent.",
-        "category": "performance",
-        "parameter": "output voltage deviation on 100 percent load step",
-        "value": "5",
-        "unit": "percent",
-        "comparator": "max",
-        "value_max": null,
-        "mandatory": true,
-        "evidence_id": null
-      },
-      {
-        "req_id": "R6",
         "section_ref": "26 33 53 2.14.1.c",
         "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules.",
         "category": "performance",
@@ -85,7 +72,7 @@
         "evidence_id": null
       },
       {
-        "req_id": "R7",
+        "req_id": "R6",
         "section_ref": "26 33 53 2.14.8.c",
         "text": "Minimum of 120 days activity history.",
         "category": "performance",
@@ -98,7 +85,7 @@
         "evidence_id": null
       },
       {
-        "req_id": "R8",
+        "req_id": "R7",
         "section_ref": "26 33 53 2.8.1.2",
         "text": "Meter Construction. Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel.",
         "category": "performance",
@@ -156,27 +143,20 @@
       },
       {
         "req_id": "R5",
-        "section_ref": "26 33 53 2.4.8.1.a",
-        "parameter": "output voltage deviation on 100 percent load step",
-        "status": "complies",
-        "seeded": false
-      },
-      {
-        "req_id": "R6",
         "section_ref": "26 33 53 2.14.1.c",
         "parameter": "battery rated service life",
         "status": "missing",
         "seeded": false
       },
       {
-        "req_id": "R7",
+        "req_id": "R6",
         "section_ref": "26 33 53 2.14.8.c",
         "parameter": "battery monitor activity history",
         "status": "missing",
         "seeded": false
       },
       {
-        "req_id": "R8",
+        "req_id": "R7",
         "section_ref": "26 33 53 2.8.1.2",
         "parameter": "display meter accuracy",
         "status": "missing",

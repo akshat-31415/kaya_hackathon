@@ -182,10 +182,12 @@ def apply_edits(doc: pymupdf.Document, edits: list[tuple[int, str, str]]) -> Non
                 page.insert_text((box.x0, box.y1 - 1.8), new, fontsize=7.2, fontname="helv")
 
 
-REAL_REQS = ["vreg_bal", "freg", "thd", "byp_ovl", "step", "life", "hist", "meter"]
+# The "step" requirement (100 percent load step) was dropped from the real-sheet cases: the sheet's "dynamic load
+# response" does not say which load step it refers to, so the key would have been ambiguous.
+REAL_REQS = ["vreg_bal", "freg", "thd", "byp_ovl", "life", "hist", "meter"]
 # key -> (status of the original sheet value, evidence in the sheet)
 ORIGINAL = {"vreg_bal": "complies", "freg": "complies", "thd": "complies", "byp_ovl": "complies",
-            "step": "complies", "life": "missing", "hist": "missing", "meter": "missing"}
+            "life": "missing", "hist": "missing", "meter": "missing"}
 EDIT_SETS = {
     "scc_dev_003": [  # (req key, page in excerpt, old text, new text, status after the edit)
         ("vreg_bal", 2, "Balanced load: ±1%, Unbalanced load: ±3%", "Output voltage tolerance, balanced load: ±2%, unbalanced load: ±3%",
@@ -196,7 +198,8 @@ EDIT_SETS = {
     ],
     "scc_dev_004": [
         ("freg", 2, "50/60 Hz ±0.1% (free-running)", "Output frequency, free-running: ±0.5%", "deviates"),
-        ("step", 2, "±5% after 2 ms, ±1% after 50 ms", "Dynamic load response: ±8% after 2 ms, ±3% after 50 ms", "deviates"),
+        ("byp_ovl", 2, "Bypass operation: 110%(11) continuous, 1000% for 60 milliseconds",
+         "Bypass operation: 100% continuous, 1000% for 60 milliseconds", "deviates"),
     ],
 }
 
