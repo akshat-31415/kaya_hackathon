@@ -263,7 +263,11 @@ def run(inp: Input, ctx: RunContext) -> Final:
             category_misses += 1
         else:
             found += _assemble_doc(inp, doc, ex, ref, ctx)
-    if inp.use_web and ctx.profile != "private" and not any(a.overall != "not_equivalent" for a, _, _ in found):
+    in_category = len(pairs) - failed - category_misses
+    if pairs and category_misses and in_category == 0:
+        # candidates were given and every readable one is out of category: not_found, no web step
+        return _finish(inp, found, category_misses, failed, len(pairs), ctx)
+    if inp.use_web and ctx.profile != "private" and in_category == 0:  # no local sheet in category: use the web
         for doc in _web_docs(inp, ctx):
             ref = DocumentRef(url=doc.meta.get("url"), source_id=doc.source_id, title=doc.title)
             ex = _extract(inp, doc, ctx)
@@ -278,31 +282,32 @@ def _rank(item: tuple[Alternative, list[str], str]) -> tuple:
     return (order, -sum(c.status == "meets" for c in alt.per_requirement))
 
 
-FAR_OFF = 2.0  # a shortfall counts as "impossible" when the best candidate is this many times off the requirement
+FAR_OFF = 2.0  # a shortfall counts as "impossible" when the best known value is this many times off the requirement
 
 
 def _unachievable(inp: Input, found: list) -> list[str]:
-    """Mandatory numeric requirements that every candidate misses by a factor of FAR_OFF or more (>= 2 candidates)."""
-    if len(found) < 2:
-        return []
+    """Mandatory numeric min/max requirements that no candidate meets, where at least one candidate has a known value
+    that falls short and the best known value misses by FAR_OFF or more. Unknown values are ignored."""
     out = []
     for r in inp.requirements:
         if not (r.mandatory and r.comparator in ("min", "max") and is_numeric_requirement(r.comparator, r.value)):
             continue
-        ratios = []
+        ratios, met = [], False
         for alt, _, _ in found:
             c = next((c for c in alt.per_requirement if c.req_id == r.req_id), None)
-            if c is None or c.status != "falls_short" or not c.value_found:
-                break
-            fv, _, fu = c.value_found.partition(" ")
-            m = margin(r.value, r.unit, fv, fu or None)
-            if m is None:
-                break
-            ratios.append(m)
-        else:
-            if r.comparator == "min" and all(m <= 1 / FAR_OFF for m in ratios) or \
-                    r.comparator == "max" and all(m >= FAR_OFF for m in ratios):
-                out.append(r.req_id)
+            if c is None:
+                continue
+            if c.status == "meets":
+                met = True
+            elif c.status == "falls_short" and c.value_found:
+                fv, _, fu = c.value_found.partition(" ")
+                m = margin(r.value, r.unit, fv, fu or None)
+                if m is not None:
+                    ratios.append(m)
+        if met or not ratios:
+            continue
+        if r.comparator == "min" and max(ratios) <= 1 / FAR_OFF or r.comparator == "max" and min(ratios) >= FAR_OFF:
+            out.append(r.req_id)
     return out
 
 
@@ -329,9 +334,9 @@ def _finish(inp: Input, found: list, category_misses: int, failed: int, n_docs: 
     common = _unachievable(inp, found)
     if common:
         return Final(result=result, findings=findings, status="needs_review",
-                     reason="requirement(s) " + ", ".join(common) + " fall short on every candidate; the "
+                     reason="requirement(s) " + ", ".join(common) + " is not met by any candidate and the best known value is far off; the "
                             "requirement may be unachievable as written",
-                     question="Every candidate falls short on " + ", ".join(common) +
+                     question="No candidate meets " + ", ".join(common) +
                               ". Should the requirement be relaxed or should other manufacturers be searched?")
     if failed:
         ctx.warn(f"{failed} of {n_docs} data sheets could not be processed")
@@ -345,18 +350,17 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
         return final
     ok = ctx.verified_evidence_ids()
     keep, keep_f = [], []
-    by_model = {f.entities[0]: f for f in final.findings if f.entities}
-    for alt in res.alternatives:
+    # findings were created in the same order as the alternatives, so pair them by position, not by model alone
+    paired = list(zip(res.alternatives, final.findings)) if len(res.alternatives) == len(final.findings) else []
+    for alt, f in paired:
         for c in alt.per_requirement:
             if c.evidence_id and c.evidence_id not in ok:
                 c.status, c.evidence_id, c.value_found = "unknown", None, None
         alt.overall = overall(alt.per_requirement, inp.requirements)
-        f = by_model.get(alt.model)
-        if f is not None and not any(e in ok for e in f.evidence_ids[:1]):
+        if not any(e in ok for e in f.evidence_ids[:1]):
             continue  # the model number itself is not verifiable
         keep.append(alt)
-        if f is not None:
-            keep_f.append(f)
+        keep_f.append(f)
     res.alternatives = keep
     final.findings = keep_f
     if not keep and final.status is None:

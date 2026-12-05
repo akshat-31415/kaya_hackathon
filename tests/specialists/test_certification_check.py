@@ -59,3 +59,10 @@ def test_no_documents(state_dir):
     env = run_specialist("certification_check", {"product": {"item_key": "x", "description": "d"},
                                                  "claimed": ["UL 1"], "docs": [{"path": "missing.pdf"}]})
     assert env.status == "needs_review" and env.usage.llm_calls == 0
+
+
+def test_identifier_matches_whole_tokens_only():
+    assert not identifier_in("UL 891", "The unit is listed to UL 8910.")
+    assert identifier_in("UL 891", "The unit is listed to UL 891.")
+    assert identifier_in("IEC 62040-1", "complies with IEC 62040-1: 2017")
+    assert not identifier_in("IEC 62040-1", "complies with IEC 62040-10")

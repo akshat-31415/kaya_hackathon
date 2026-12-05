@@ -214,11 +214,38 @@ def build_ups_case() -> None:
                "Three synthetic UPS sheets; minute spellings and one sheet in pounds (unit conversion).")
 
 
+def build_impossible_synthetic_cases() -> None:
+    """Traps: an impossible rating against one sheet, and against two sheets where one omits the rated value."""
+    seed = 4103
+    makers = names.pick("dev", 2, seed)
+    category = "dry-type distribution transformer"
+    reqs = [req(1, "rated capacity", "min", "30000", "kVA", "Transformer shall be rated at least 30000 kVA."),
+            req(2, "primary voltage", "eq", "480", "V", "Primary voltage shall be 480 volts.")]
+    prov = {"generator": "evals.dev.product_equivalents_finder.build_cases", "seed": seed, "sources": []}
+    trap_key = {"expected_status": ["needs_review", "not_found"], "alternatives": []}
+    rows_a = [("Rated capacity", "500 kVA"), ("Primary voltage", "480 V")]
+    rows_b = [("Primary voltage", "480 V"), ("Temperature rise", "115 \u00b0C")]
+    for case_id, sheets, note in [
+            ("epf_dev_007", [(makers[0], "DT-410A", rows_a)], "Trap: impossible rating, a single candidate sheet."),
+            ("epf_dev_008", [(makers[0], "DT-410A", rows_a), (makers[1], "KT-520B", rows_b)],
+             "Trap: impossible rating; one candidate sheet does not state the rated value (unknown).")]:
+        docs = []
+        for maker, code, rows in sheets:
+            rel = f"docs/{maker.split()[0].lower()}_{code.lower()}.pdf"
+            render_pdf(HERE / case_id / rel, f"{maker} {category} data sheet",
+                       sheet_paragraphs(maker, code, category, rows))
+            docs.append({"path": rel})
+        write_case(case_id, "trap", {"specified": {"manufacturer": None, "model": None, "category": category},
+                                     "requirements": reqs, "candidates": docs, "k": 5, "use_web": False},
+                   trap_key, prov, note)
+
+
 def main() -> None:
     config.repo_root()
     build_cummins_cases()
     build_transformer_case()
     build_ups_case()
+    build_impossible_synthetic_cases()
 
 
 if __name__ == "__main__":

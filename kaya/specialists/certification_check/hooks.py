@@ -53,15 +53,19 @@ def identifier_in(claim: str, quote: str, contradicted: bool = False) -> bool:
     contradicted: the quote may print a different number (a different tier, rating or edition), so at least half of
     the claim's words must be in it.
     """
-    qid = _id(normalize(quote))
+    q = normalize(quote).lower()
+
+    def has(token: str) -> bool:  # whole token only: "891" must not match inside "8910"
+        return re.search(r"(?<![a-z0-9])" + re.escape(token.lower().strip(".-/")) + r"(?![a-z0-9])", q) is not None
+
     tokens = re.findall(r"[A-Za-z0-9][A-Za-z0-9.\-/]*", claim)
     words = [t for t in tokens if not any(c.isdigit() for c in t) and len(t) >= 2 and t.lower() not in GENERIC]
     numbered = [t for t in tokens if any(c.isdigit() for c in t)]
     if contradicted:
-        return bool(words) and sum(_id(w) in qid for w in words) * 2 >= len(words) or \
-            (not words and all(_id(t) in qid for t in numbered) and bool(numbered))
+        return bool(words) and sum(has(w) for w in words) * 2 >= len(words) or \
+            (not words and all(has(t) for t in numbered) and bool(numbered))
     need = numbered or words
-    return bool(need) and all(_id(t) in qid for t in need)
+    return bool(need) and all(has(t) for t in need)
 
 
 def prepare(inp: Input, ctx: RunContext) -> Final | dict:

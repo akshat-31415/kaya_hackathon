@@ -104,6 +104,11 @@ def run(inp: Input, ctx: RunContext) -> Final:
             "no country of origin or domestic-content statement was found in the documents"
         return Final(result=result, status="needs_review" if ex.conflict else "not_found", reason=reason,
                      question="Documents conflict on origin; which applies?" if ex.conflict else None)
+    if origin is None:  # only a domestic-content statement: keep it, but the origin itself is not established
+        return Final(result=result, findings=findings, status="needs_review",
+                     reason="a domestic-content statement was found but no country of origin",
+                     question="The documents quote a domestic-content statement but not where the product is made. "
+                              "Which country of origin applies?")
     return Final(result=result, findings=findings)
 
 

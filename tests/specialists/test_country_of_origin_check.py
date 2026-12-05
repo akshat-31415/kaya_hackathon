@@ -53,3 +53,11 @@ def test_other_product_needs_review(tmp_path, state_dir, fake_llm):
                  result_model="OriginExtraction")
     env = run_specialist("country_of_origin_check", _case(tmp_path))
     assert env.status == "needs_review"
+
+
+def test_domestic_claim_alone_needs_review(tmp_path, state_dir, fake_llm):
+    fake_llm.add(_answer(domestic_quote="meets Buy American requirements with 62 percent domestic content"),
+                 specialist="country_of_origin_check", result_model="OriginExtraction")
+    env = run_specialist("country_of_origin_check", _case(tmp_path))
+    assert env.status == "needs_review" and env.result["origin"] is None
+    assert "62 percent" in env.result["domestic_content_claim"]

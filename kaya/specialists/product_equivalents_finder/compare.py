@@ -14,7 +14,7 @@ EPS = 1e-9
 
 
 def parse_number(s: object) -> float | None:
-    """First number in a string or number ("1,250" -> 1250.0, "+/- 0.5" -> 0.5); None when there is none."""
+    """First number in a string or number ("3,100" -> 3100.0, "+/- 0.5" -> 0.5); None when there is none."""
     if isinstance(s, bool):
         return None
     if isinstance(s, (int, float)):
@@ -91,7 +91,7 @@ _PAIR = re.compile(r"(?<![A-Za-z0-9.\-])(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d
 
 
 def number_unit_pairs(text: str) -> list[tuple[str, str | None]]:
-    """Numbers in free text with the unit word that follows them: [("400", "kW"), ("95.8", "%")]."""
+    """Numbers in free text with the unit word that follows them: [("7", "m"), ("12.5", "%")]."""
     return [(m.group(1).replace(",", ""), (m.group(2) or "").replace(" ", "") or None) for m in _PAIR.finditer(text or "")]
 
 
@@ -106,7 +106,7 @@ def _same_unit(a: str | None, b: str | None) -> bool:
 
 def resolve_found(req_unit: str | None, found_value: str | None, found_unit: str | None,
                   quote: str | None) -> tuple[str | None, str | None]:
-    """Clean up what the model returned: split "400 kW" into value and unit, and when the value is missing take the
+    """Clean up what the model returned: split "12 kg" into value and unit, and when the value is missing take the
     one number in the quote that carries the requirement's unit (None when it is not unique)."""
     val = (found_value or "").strip()
     unit = (found_unit or "").strip() or None

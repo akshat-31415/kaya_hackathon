@@ -171,3 +171,39 @@ def test_duplicate_models_collapse_and_model_quote_names_the_model(tmp_path, sta
     env = run_specialist("product_equivalents_finder", _case(tmp_path, reqs))
     assert len(env.result["alternatives"]) == 1
     assert env.status == "ok" and not any("removed" in w for w in env.warnings), env.warnings
+
+
+def test_impossible_single_candidate_and_unknown_ignored(tmp_path, state_dir, fake_llm):
+    reqs = [_req(1, "motor power", "min", "500", "kW")]
+    one = _prod("PX-100", [{"req_id": "R1", "found_value": "2", "found_unit": "kW", "quote": "Motor power: 2 kW"}])
+    unk = _prod("PX-200", [])  # no value stated: unknown, must not disable the rule
+    fake_llm.add(_extraction([one, unk]), specialist="product_equivalents_finder", result_model="DocExtraction")
+    assert run_specialist("product_equivalents_finder", _case(tmp_path, reqs)).status == "needs_review"
+    fake_llm.add(_extraction([_prod("PX-100", [{"req_id": "R1", "found_value": "2", "found_unit": "kW",
+                                                 "quote": "Motor power: 2 kW"}])]),
+                 specialist="product_equivalents_finder", result_model="DocExtraction")
+    assert run_specialist("product_equivalents_finder", _case(tmp_path, reqs)).status == "needs_review"
+
+
+def test_small_miss_stays_ok(tmp_path, state_dir, fake_llm):
+    reqs = [_req(1, "motor power", "min", "4", "kW")]
+    fake_llm.add(_extraction([_prod("PX-100", [{"req_id": "R1", "found_value": "2", "found_unit": "kW",
+                                                 "quote": "Motor power: 2 kW"}])]),
+                 specialist="product_equivalents_finder", result_model="DocExtraction")  # 2 vs 4 = exactly 2x
+    assert run_specialist("product_equivalents_finder", _case(tmp_path, reqs)).status == "needs_review"
+    reqs = [_req(1, "motor power", "min", "3", "kW")]  # 2 vs 3: small miss
+    assert run_specialist("product_equivalents_finder", _case(tmp_path, reqs)).status == "ok"
+
+
+def test_out_of_category_candidates_never_reach_the_web(tmp_path, state_dir, fake_llm, monkeypatch):
+    from kaya.specialists.product_equivalents_finder import hooks
+
+    def boom(*a, **k):
+        raise AssertionError("web must not be used")
+
+    monkeypatch.setattr(hooks.webtools, "web_search", boom)
+    fake_llm.add(_extraction([], matches=False), specialist="product_equivalents_finder", result_model="DocExtraction")
+    inp = _case(tmp_path, [_req(1, "x", "min", "1", "kW")], "lasers")
+    inp["use_web"] = True
+    env = run_specialist("product_equivalents_finder", inp)
+    assert env.status == "not_found"
