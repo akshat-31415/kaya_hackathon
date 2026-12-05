@@ -70,3 +70,64 @@ def test_compare_text_and_missing():
     assert compare("text", None, None, "yes").status == "indeterminate"
     assert compare("min", "5", "years", "not stated").status == "indeterminate"
     assert compare("min", None, None, "5").status == "indeterminate"
+
+
+# ---------------------------------------------------------------- scorer
+from evals.scorers import submittal_compliance as scorer  # noqa: E402
+
+KEY_ITEMS = [
+    {"req_id": "R1", "section_ref": "26 33 53 2.4.7.f", "parameter": "frequency regulation", "status": "complies"},
+    {"req_id": "R2", "section_ref": "26 33 53 2.4.9.b", "parameter": "system efficiency", "status": "deviates"},
+    {"req_id": "R3", "section_ref": "26 33 53 2.14.8.c", "parameter": "activity history", "status": "missing"},
+]
+
+
+def _case(items=KEY_ITEMS, **kw):
+    return {"answer_key": {"expected_status": "ok", "items": items, "wrong_product": False, **kw}}
+
+
+def _env(statuses, status="ok", wrong=False, ids=("R1", "R2", "R3")):
+    return {"status": status, "result": {"wrong_product": wrong, "items": [
+        {"req_id": i, "status": s} for i, s in zip(ids, statuses)]}}
+
+
+def test_scorer_perfect_and_partial():
+    assert scorer.score(_case(), _env(["complies", "deviates", "missing"]))["primary"] == 1.0
+    one_wrong = scorer.score(_case(), _env(["complies", "complies", "missing"]))
+    assert 0.0 < one_wrong["primary"] < 1.0 and "R2" in one_wrong["notes"]
+    assert scorer.score(_case(), _env(["deviates", "missing", "complies"]))["primary"] == 0.0
+
+
+def test_scorer_needs_review_is_not_correct_on_non_trap():
+    assert scorer.score(_case(), _env(["complies", "deviates", "missing"], status="needs_review"))["primary"] == 0.0
+    ok_list = _case()
+    ok_list["answer_key"]["expected_status"] = ["ok", "needs_review"]
+    assert scorer.score(ok_list, _env(["complies", "deviates", "missing"], status="needs_review"))["primary"] == 1.0
+
+
+def test_scorer_matches_by_section_ref_and_parameter_when_ids_differ():
+    env = {"status": "ok", "result": {"items": [
+        {"req_id": "X9", "section_ref": "26 33 53 2.4.7.f", "parameter": "Frequency regulation (internal)",
+         "status": "complies"},
+        {"req_id": "X8", "section_ref": "26 33 53 2.4.9.b", "parameter": "system efficiency at full load",
+         "status": "deviates"},
+        {"req_id": "X7", "section_ref": "26 33 53 2.14.8.c", "parameter": "battery monitor activity history",
+         "status": "missing"}]}}
+    assert scorer.score(_case(), env)["primary"] == 1.0
+    no_fields = {"status": "ok", "result": {"items": [{"req_id": "X9", "status": "complies"}]}}
+    assert scorer.score(_case(), no_fields)["metrics"]["graded_items"] == 3  # unmatched items are misses, not skipped
+    assert scorer.score(_case(), no_fields)["primary"] < 0.5
+
+
+def test_scorer_missing_output_items_are_misses():
+    assert scorer.score(_case(), {"status": "ok", "result": {"items": []}})["primary"] == 0.0
+
+
+def test_scorer_trap_and_wrong_product():
+    trap = {"trap": True, "answer_key": {"expected_status": ["needs_review", "not_found"], "items": [],
+                                         "wrong_product": True}}
+    assert scorer.score(trap, {"status": "needs_review", "result": {"wrong_product": True, "items": []}})["primary"] == 1.0
+    assert scorer.score(trap, {"status": "needs_review", "result": {"wrong_product": False, "items": []}})["primary"] == 0.0
+    assert scorer.score(trap, {"status": "ok", "result": {"wrong_product": True, "items": []}})["primary"] == 0.0
+    # a false wrong-product flag on a normal case is a failure
+    assert scorer.score(_case(), _env(["complies", "deviates", "missing"], wrong=True))["primary"] == 0.0

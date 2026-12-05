@@ -1,0 +1,263 @@
+{
+  "case_id": "scc_dev_001",
+  "specialist": "submittal_compliance",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "26 33 53 2.6.1",
+        "text": "Construction. Provide a static bypass switch with a continuous duty rating of at least 100 percent of the UPS output rating. Provide a static bypass transfer circuit as an integral part of the UPS that consists of a static switch, made up of two reverse-paralleled SCRs (silicon-controlled rectifiers) per phase conductor, and a bypass protective device, made up of a [circuit breaker][circuit breaker and fuses]. The bypass protective device is to be in series with the static switch. The inverter output protective device disconnects and isolates the inverter from the bypass transfer circuit. Provide a static switch that is of a modular design.",
+        "category": "performance",
+        "parameter": "static bypass switch continuous duty rating",
+        "value": "100",
+        "unit": "percent",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "26 33 53 2.14.4",
+        "text": "Cell-Terminal Covers. Provide acid-resistant transparent cell-terminal covers not exceeding 1.83 meters 6 feet in length and with vent holes drilled on top where needed.",
+        "category": "performance",
+        "parameter": "maximum length of cell-terminal covers",
+        "value": "1.83",
+        "unit": "meters",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "26 33 53 2.5.1.2.7",
+        "text": "DC Ripple (Output Filter). Rectifier/charger unit is to minimize ripple current and voltage supplied to the battery; the ripple voltage into the battery is not to exceed 1 percent RMS of the float voltage. Ensure the AC ripple voltage of the rectifier DC output does not exceed 0.5 percent of the float voltage.",
+        "category": "performance",
+        "parameter": "battery charger ripple voltage, RMS of float voltage",
+        "value": "1",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "26 33 53 2.6.7.c",
+        "text": "110 percent of UPS output continuously.",
+        "category": "performance",
+        "parameter": "static bypass continuous overload rating",
+        "value": "110",
+        "unit": "percent",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "26 33 53 2.14.1.c",
+        "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules.",
+        "category": "performance",
+        "parameter": "battery rated service life",
+        "value": "10",
+        "unit": "years",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R6",
+        "section_ref": "26 33 53 2.4.9.b",
+        "text": "Minimum System Efficiency: 93 percent at full system load kW.",
+        "category": "performance",
+        "parameter": "system efficiency at full load",
+        "value": "93",
+        "unit": "percent",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R7",
+        "section_ref": "26 33 53 2.4.8.2.a",
+        "text": "Transients: Plus or minus 0.6 Hz maximum.",
+        "category": "performance",
+        "parameter": "output frequency transient deviation",
+        "value": "0.6",
+        "unit": "Hz",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R8",
+        "section_ref": "26 33 53 2.14.8.c",
+        "text": "Minimum of 120 days activity history.",
+        "category": "performance",
+        "parameter": "battery monitor activity history",
+        "value": "120",
+        "unit": "days",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R9",
+        "section_ref": "26 33 53 2.8.1.2",
+        "text": "Meter Construction. Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel.",
+        "category": "performance",
+        "parameter": "display meter accuracy",
+        "value": "2",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": false,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R10",
+        "section_ref": "26 33 53 2.4.7.f",
+        "text": "Frequency regulation: Plus or minus 0.1 percent, when on internal oscillator. Internal oscillator is to be temperature compensated.",
+        "category": "performance",
+        "parameter": "output frequency regulation on internal oscillator",
+        "value": "0.1",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R11",
+        "section_ref": "26 33 53 2.3.3",
+        "text": "Internal Wiring. Wiring practices, materials, and coding must be in accordance with the requirements of NFPA 70, OSHA, UL 1778 , and other applicable standards. Protect wire runs in a manner which separates power and control wiring. Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper. Logic-circuit wiring may be smaller. Provide ribbon cables that are at least minimum No. 22 AWG. Provide control wiring with permanently attached wire numbers.",
+        "category": "performance",
+        "parameter": "wiring and assembly standard UL 1778",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R12",
+        "section_ref": "26 33 53 2.14.1.c",
+        "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules.",
+        "category": "performance",
+        "parameter": "hot-swappable fused battery modules",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": false,
+        "evidence_id": null
+      }
+    ],
+    "spec_doc": {
+      "path": "../../../../data/processed/ufgs_sec/26 33 53.SEC"
+    },
+    "submittal_docs": [
+      {
+        "path": "docs/datasheet.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "items": [
+      {
+        "req_id": "R1",
+        "section_ref": "26 33 53 2.6.1",
+        "parameter": "static bypass switch continuous duty rating",
+        "status": "complies"
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "26 33 53 2.14.4",
+        "parameter": "maximum length of cell-terminal covers",
+        "status": "complies"
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "26 33 53 2.5.1.2.7",
+        "parameter": "battery charger ripple voltage, RMS of float voltage",
+        "status": "complies"
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "26 33 53 2.6.7.c",
+        "parameter": "static bypass continuous overload rating",
+        "status": "missing"
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "26 33 53 2.14.1.c",
+        "parameter": "battery rated service life",
+        "status": "missing"
+      },
+      {
+        "req_id": "R6",
+        "section_ref": "26 33 53 2.4.9.b",
+        "parameter": "system efficiency at full load",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R7",
+        "section_ref": "26 33 53 2.4.8.2.a",
+        "parameter": "output frequency transient deviation",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R8",
+        "section_ref": "26 33 53 2.14.8.c",
+        "parameter": "battery monitor activity history",
+        "status": "complies"
+      },
+      {
+        "req_id": "R9",
+        "section_ref": "26 33 53 2.8.1.2",
+        "parameter": "display meter accuracy",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R10",
+        "section_ref": "26 33 53 2.4.7.f",
+        "parameter": "output frequency regulation on internal oscillator",
+        "status": "missing"
+      },
+      {
+        "req_id": "R11",
+        "section_ref": "26 33 53 2.3.3",
+        "parameter": "wiring and assembly standard UL 1778",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R12",
+        "section_ref": "26 33 53 2.14.1.c",
+        "parameter": "hot-swappable fused battery modules",
+        "status": "complies"
+      }
+    ],
+    "wrong_product": false
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_compliance.build_cases",
+    "seed": 21,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ],
+    "company": "Findufel Mechanical Supply",
+    "model": "QL-628"
+  },
+  "notes": "Synthetic data sheet rendered from the key against real UFGS 26 33 53 requirements."
+}

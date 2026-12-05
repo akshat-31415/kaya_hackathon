@@ -1,0 +1,225 @@
+{
+  "case_id": "scc_dev_003",
+  "specialist": "submittal_compliance",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "26 33 53 2.4.7.c.1",
+        "text": "Balanced load: Plus or minus 1.0 percent.",
+        "category": "performance",
+        "parameter": "output voltage regulation, balanced load",
+        "value": "1.0",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "26 33 53 2.4.7.f",
+        "text": "Frequency regulation: Plus or minus 0.1 percent, when on internal oscillator. Internal oscillator is to be temperature compensated.",
+        "category": "performance",
+        "parameter": "output frequency regulation on internal oscillator",
+        "value": "0.1",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "26 33 53 2.4.7.h",
+        "text": "Harmonic content (RMS voltage): Provide a system that meets the following voltage THD levels: maximum of 4 percent RMS total,2 percent total with 100 percent on any single harmonic (linear load) and 5 percent RMS total for up to 100 percent nonlinear load.",
+        "category": "performance",
+        "parameter": "output voltage THD, maximum total",
+        "value": "4",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "26 33 53 2.6.7.c",
+        "text": "110 percent of UPS output continuously.",
+        "category": "performance",
+        "parameter": "static bypass continuous overload rating",
+        "value": "110",
+        "unit": "percent",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "26 33 53 2.4.8.1.a",
+        "text": "100 percent load step: Plus or minus 5 percent.",
+        "category": "performance",
+        "parameter": "output voltage deviation on 100 percent load step",
+        "value": "5",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R6",
+        "section_ref": "26 33 53 2.14.1.c",
+        "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules.",
+        "category": "performance",
+        "parameter": "battery rated service life",
+        "value": "10",
+        "unit": "years",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R7",
+        "section_ref": "26 33 53 2.14.8.c",
+        "text": "Minimum of 120 days activity history.",
+        "category": "performance",
+        "parameter": "battery monitor activity history",
+        "value": "120",
+        "unit": "days",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R8",
+        "section_ref": "26 33 53 2.8.1.2",
+        "text": "Meter Construction. Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel.",
+        "category": "performance",
+        "parameter": "display meter accuracy",
+        "value": "2",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      }
+    ],
+    "spec_doc": {
+      "path": "../../../../data/processed/ufgs_sec/26 33 53.SEC"
+    },
+    "submittal_docs": [
+      {
+        "path": "docs/ups_datasheet_excerpt.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "ok",
+      "needs_review"
+    ],
+    "items": [
+      {
+        "req_id": "R1",
+        "section_ref": "26 33 53 2.4.7.c.1",
+        "parameter": "output voltage regulation, balanced load",
+        "status": "deviates",
+        "seeded": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "26 33 53 2.4.7.f",
+        "parameter": "output frequency regulation on internal oscillator",
+        "status": "complies",
+        "seeded": false
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "26 33 53 2.4.7.h",
+        "parameter": "output voltage THD, maximum total",
+        "status": "deviates",
+        "seeded": true
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "26 33 53 2.6.7.c",
+        "parameter": "static bypass continuous overload rating",
+        "status": "missing",
+        "seeded": true
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "26 33 53 2.4.8.1.a",
+        "parameter": "output voltage deviation on 100 percent load step",
+        "status": "complies",
+        "seeded": false
+      },
+      {
+        "req_id": "R6",
+        "section_ref": "26 33 53 2.14.1.c",
+        "parameter": "battery rated service life",
+        "status": "missing",
+        "seeded": false
+      },
+      {
+        "req_id": "R7",
+        "section_ref": "26 33 53 2.14.8.c",
+        "parameter": "battery monitor activity history",
+        "status": "missing",
+        "seeded": false
+      },
+      {
+        "req_id": "R8",
+        "section_ref": "26 33 53 2.8.1.2",
+        "parameter": "display meter accuracy",
+        "status": "missing",
+        "seeded": false
+      }
+    ],
+    "wrong_product": false
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_compliance.build_cases",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC",
+      "data/raw/datasheets/schneider_galaxy_vx_ups_tech_spec.pdf"
+    ],
+    "excerpt_pages_of_source": [
+      32,
+      33,
+      67
+    ],
+    "seeded_edits": [
+      {
+        "requirement_parameter": "output voltage regulation, balanced load",
+        "page": 2,
+        "old": "Balanced load: ±1%, Unbalanced load: ±3%",
+        "new": "Output voltage tolerance, balanced load: ±2%, unbalanced load: ±3%",
+        "status_after": "deviates"
+      },
+      {
+        "requirement_parameter": "output voltage THD, maximum total",
+        "page": 2,
+        "old": "<2% at 100% linear load, <3% at 100% non-linear load",
+        "new": "Total harmonic distortion (THDU): <6% at 100% linear load, <7% at 100% non-linear load",
+        "status_after": "deviates"
+      },
+      {
+        "requirement_parameter": "static bypass continuous overload rating",
+        "page": 2,
+        "old": "Bypass operation: 110%(11) continuous, 1000% for 60 milliseconds",
+        "new": "",
+        "status_after": "missing"
+      }
+    ]
+  },
+  "notes": "Real data sheet pages with recorded seeded edits. Items with seeded=false carry the original value (complies) or are absent from these pages (missing); both were checked by hand."
+}
