@@ -15,6 +15,6 @@ model_role: main
 effort: medium
 max_tokens: 16000
 max_turns: 8
-timeout_s: 420
+timeout_s: 600
 confidence_threshold: 0.70
 consumes: []

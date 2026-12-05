@@ -6,6 +6,7 @@ a `Final`. The runner then grounds the evidence, applies confidence rules and bu
 """
 from __future__ import annotations
 
+import threading
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -59,6 +60,7 @@ class RunContext:
         self.allowed_urls: set[str] = set()
         self.input_text = ""
         self._step = 0
+        self._lock = threading.Lock()
         self._finding_n = 0
 
     # ---------------------------------------------------------------- documents
@@ -121,8 +123,9 @@ class RunContext:
         resp = complete(role, messages, tools=tools, result_model=result_model, effort=effort,
                         max_tokens=max_tokens or getattr(self.spec, "max_tokens", 8000),
                         specialist=getattr(self.spec, "id", None), deadline=self.deadline)
-        self.calls.append(resp.usage)
-        self.warnings.extend(resp.warnings)
+        with self._lock:
+            self.calls.append(resp.usage)
+            self.warnings.extend(resp.warnings)
         self.log("llm_response", {"provider": resp.usage.provider, "model": resp.usage.model,
                                   "finish_reason": resp.finish_reason, "tool_calls": len(resp.tool_calls),
                                   "input_tokens": resp.usage.input_tokens, "output_tokens": resp.usage.output_tokens,
@@ -137,8 +140,10 @@ class RunContext:
     # ---------------------------------------------------------------- run log
     def log(self, kind: str, data: dict) -> None:
         """Append a step to the run store (never raises)."""
-        self._step += 1
+        with self._lock:
+            self._step += 1
+            step = self._step
         try:
-            runstore.add_step(self.run_id, self._step, kind, data)
+            runstore.add_step(self.run_id, step, kind, data)
         except Exception:  # logging must never break a run
             pass

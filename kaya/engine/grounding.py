@@ -50,7 +50,13 @@ def quote_matches(quote: str, text: str) -> tuple[bool, int | None]:
 def _units_for(doc: Document, loc: Locator) -> list[Unit]:
     if doc.kind in ("web", "html", "text") and not (loc.char_start is not None or loc.page or loc.row):
         return list(doc.units)
-    return doc.find_units(loc)
+    units = doc.find_units(loc)
+    if doc.kind == "pdf" and loc.section and doc.meta.get("spec_paragraphs"):
+        # a spec paragraph parsed from the PDF may run across a page break: check its parsed text too
+        ref = loc.section.strip()
+        units += [Unit(locator={"page": p.get("page"), "section": p["ref"]}, text=p["text"], label=p["ref"])
+                  for p in doc.meta["spec_paragraphs"] if p["ref"] == ref]
+    return units
 
 
 def verify_one(ev: Evidence, docs: dict[str, Document]) -> tuple[bool, Locator | None, str | None]:

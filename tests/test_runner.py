@@ -125,3 +125,13 @@ def test_scorer_matches_by_ref_parameter_and_converts_units():
     assert s["metrics"]["value_accuracy"] == 0.5  # 0.12 inch = 3.05 mm (within 3%); 240 V is wrong
     env["status"] = "needs_review"
     assert score(case, env)["primary"] == 0.0
+
+
+def test_pilot_value_hints_skip_bracketed_options():
+    from kaya.specialists.spec_requirements_extractor.hooks import _value_in_text, value_hints
+
+    assert value_hints("rated [15][_____] kV; 200 amperes rms; 10,000 amperes for 0.17 seconds") == [
+        "200 amperes", "10,000 amperes", "0.17 seconds"]
+    assert value_hints("IEEE C37.20.1 section 7.1.4.1") == []
+    assert _value_in_text("10,000", "Short time rating: 10,000 amperes")
+    assert not _value_in_text("1000", "Short time rating: 10,000 amperes")

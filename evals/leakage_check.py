@@ -9,9 +9,12 @@ never printed, so the output can be shared without spreading held-out content.
 Distinctive strings (from `input` and `answer_key`, recursively):
 - `name`: values of name-like keys (name, vendor, bidder, manufacturer, model, company, ...), at least 4 characters;
 - `model`: tokens that mix letters and digits, at least 4 characters (model-number-like);
-- `number`: numbers with 4 or more digits. Four-digit years 1950-2100 are excluded on purpose: they appear in
-  every standard citation and date and would drown real hits in noise;
+- `number`: numbers with 4 or more digits. Excluded on purpose, because they appear everywhere (configs, standard
+  citations, UFGS boilerplate) and would drown real hits in noise: four-digit years 1950-2100 and round numbers
+  (multiples of 100, e.g. 6000, 10,000);
 - `quote`: string values of 30 or more characters.
+Standard UFGS submittal designators (SD-01 ... SD-11), percentile names (P10/P50/P90) and snake_case schema field
+names are not model numbers and are skipped.
 Values under bookkeeping keys (case_id, specialist, split, kind, provenance, notes, path, source_id) are skipped.
 """
 from __future__ import annotations
@@ -60,6 +63,14 @@ def _is_year(digits: str) -> bool:
     return len(digits) == 4 and 1950 <= int(digits) <= 2100
 
 
+def _generic_number(digits: str) -> bool:
+    """Years and round numbers (multiples of 100) are too common to signal leakage."""
+    return _is_year(digits) or int(digits) % 100 == 0
+
+
+_GENERIC_TOKEN = re.compile(r"^(sd-\d{2}|p\d{2}|.*_.*)$")  # SD codes, P10/P50/P90, snake_case field names
+
+
 def _from_string(s: str, key: str | None, out: dict[str, str]) -> None:
     text = s.strip()
     low = text.lower()
@@ -71,11 +82,12 @@ def _from_string(s: str, key: str | None, out: dict[str, str]) -> None:
         out.setdefault(low, "quote")
     for tok in _TOKEN_RE.findall(text):
         t = tok.lower()
-        if len(t) >= 4 and t not in STOPLIST and re.search(r"[a-z]", t) and re.search(r"\d", t):
+        if (len(t) >= 4 and t not in STOPLIST and re.search(r"[a-z]", t) and re.search(r"\d", t)
+                and not _GENERIC_TOKEN.match(t)):
             out.setdefault(t, "model")
     for num in _NUM_RE.findall(text):
         digits = re.sub(r"\D", "", num.split(".")[0])
-        if len(digits) >= 4 and not _is_year(digits):
+        if len(digits) >= 4 and not _generic_number(digits):
             out.setdefault(num.lower(), "number")
 
 
@@ -92,7 +104,7 @@ def _walk(obj: Any, key: str | None, out: dict[str, str]) -> None:
         _from_string(obj, key, out)
     elif isinstance(obj, (int, float)) and not isinstance(obj, bool):
         digits = str(abs(int(obj)))
-        if len(digits) >= 4 and not _is_year(digits):
+        if len(digits) >= 4 and not _generic_number(digits):
             out.setdefault(digits, "number")
 
 

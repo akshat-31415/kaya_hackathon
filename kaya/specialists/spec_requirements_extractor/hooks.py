@@ -12,6 +12,7 @@ postprocess (Python): every value must occur in its paragraph text (else it is d
 from __future__ import annotations
 
 import re
+from concurrent.futures import ThreadPoolExecutor
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -28,6 +29,7 @@ SKIP_TITLES = re.compile(r"^(references|related requirements|definitions|submitt
 BATCH_TOKENS_CLOUD = 6000
 BATCH_TOKENS_PRIVATE = 2500
 MAX_BATCHES = 6
+PARALLEL_CALLS = 3
 
 
 _UNIT_WORDS = (r"mm|millimeters?|inch(?:es)?|in\.|feet|foot|ft|meters?|m|percent|%|volts?|V|VAC|VDC|kV|amperes?|amps?|A|"
@@ -164,9 +166,8 @@ def run(inp: Input, ctx: RunContext) -> Final:
         batches = [paras[i:i + per] for i in range(0, len(paras), per)]
     by_ref = {p["ref"]: p for p in paras}
     system = ctx.spec.prompt_text()
-    extracted: list[ExtractedRequirement] = []
-    failed_batches = 0
-    for batch in batches:
+
+    def extract(batch: list[dict]) -> tuple[list[ExtractedRequirement] | None, str | None]:
         body = "\n".join(_render_para(p) for p in batch)
         user = (f'<document source_id="{sid}" title="{doc.title}" section="{doc.meta.get("section_number")}">\n'
                 f"{body}\n</document>\n\n{TASK}")
@@ -174,11 +175,20 @@ def run(inp: Input, ctx: RunContext) -> Final:
             user += f"\nFocus on: {inp.focus}"
         resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
                        result_model=ExtractionBatch)
-        if resp.parsed is None:
+        return (resp.parsed.requirements if resp.parsed is not None else None), resp.finish_reason
+
+    # batches are independent: run them in parallel in the cloud (the limiter still applies), one by one locally
+    workers = 1 if ctx.profile == "private" else min(PARALLEL_CALLS, len(batches))
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        results = list(pool.map(extract, batches))
+    extracted: list[ExtractedRequirement] = []
+    failed_batches = 0
+    for batch, (items, finish) in zip(batches, results):
+        if items is None:
             failed_batches += 1
-            ctx.warn(f"one batch of {len(batch)} paragraphs returned no usable answer ({resp.finish_reason})")
+            ctx.warn(f"one batch of {len(batch)} paragraphs returned no usable answer ({finish})")
             continue
-        extracted += resp.parsed.requirements
+        extracted += items
     return _assemble(doc, by_ref, extracted, failed_batches, len(batches), ctx)
 
 

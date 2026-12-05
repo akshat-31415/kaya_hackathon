@@ -38,7 +38,7 @@ KEY_26_23_00 = [  # (paragraph ref, parameter, value, unit)
     ("2.4", "nameplate thickness", "3", "mm"),
     ("2.4", "nameplate lettering height", "6.35", "mm"),
     ("2.2.12", "indicator light mounting hole", "22.5", "mm"),
-    ("3.2.2", "ground cable depth below grade", "610", "mm"),
+    ("3.2.2", "equipment grounding conductor burial depth", "610", "mm"),
     ("3.4.1.a", "exterior slab thickness", "200", "mm"),
     ("3.4.1.b", "gravel base thickness", "150", "mm"),
     ("3.4.1.d", "slab edge chamfer", "15", "mm"),

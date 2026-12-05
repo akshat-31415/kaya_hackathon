@@ -134,7 +134,7 @@
       },
       {
         "section_ref": "26 23 00 3.2.2",
-        "parameter": "ground cable depth below grade",
+        "parameter": "equipment grounding conductor burial depth",
         "value": "610",
         "unit": "mm"
       },
