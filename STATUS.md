@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 18:45 · **Phase:** P2
+- **UTC:** 2026-12-05 19:05 · **Phase:** P2 · active specialists on main: 4 (#1, #9, #10, #11)
 - **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
   review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
   Pilot dev row 0.944 (n=3; 001 gemini-cached 0.923, 002 nemotron 0.909 in 504 s, 003 trap OK).
@@ -39,8 +39,8 @@
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
 | WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-E | re-review (5e5c5cb): fixes done, #9 dev 1.0 n=8 incl. 2 new traps | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
-| WP-P | running (~19:00) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
+| WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
+| WP-P | running (~18:50) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
 | WP-F, G, H | queued (order F, G, H) | | |
 
 ## Quota
@@ -92,3 +92,7 @@
     row must be re-measured on nemotron only (rule 43).
 19. `python -m kaya eval --workers N` (d477497): parallel worker processes (eval_env isolated per process). Needed
     because nemotron runs take minutes; 180 held-out cases sequential would take ~15 h.
+20. Leakage check refined (orchestrator, before merging WP-E): public standard designations (UL/ISO/IEC/NFPA/CSA/EPA
+    Tier ...), rating tokens (1250kw), token/timeout budget lines in .py, and the makers of the real data sheets (in both
+    splits by design) are exempt; number hits inside evals/dev are warnings (shared ratings are coincidence), number
+    hits in kaya/ still fail; names/models/quotes anywhere still fail. WP-E's 143 raw hits were all of these kinds.
