@@ -1,0 +1,161 @@
+{
+  "case_id": "epf_dev_001",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "diesel engine-generator set (emergency standby)"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "Generator set shall have an emergency standby rating of at least 800 kW.",
+        "category": "rating",
+        "parameter": "emergency standby power rating",
+        "value": "800",
+        "unit": "kW",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "99 99 99 2.2",
+        "text": "Generator set shall operate at 60 Hz.",
+        "category": "rating",
+        "parameter": "frequency",
+        "value": "60",
+        "unit": "Hz",
+        "comparator": "eq",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "99 99 99 2.3",
+        "text": "Voltage regulation shall not exceed 1.5 percent from no load to full load.",
+        "category": "rating",
+        "parameter": "voltage regulation, no load to full load",
+        "value": "1.5",
+        "unit": "%",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "99 99 99 2.4",
+        "text": "Engine starting system shall be 24 volts DC.",
+        "category": "rating",
+        "parameter": "engine starting voltage",
+        "value": "24",
+        "unit": "V",
+        "comparator": "eq",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "99 99 99 2.5",
+        "text": "Sound level shall not exceed 85 dB(A) at 7 meters.",
+        "category": "performance",
+        "parameter": "sound level at 7 m",
+        "value": "85",
+        "unit": "dB(A)",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "alternatives": [
+      {
+        "manufacturer": "Cummins",
+        "model": "C1000D6ED",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "unknown"
+        },
+        "overall": "partial"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C900D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "unknown"
+        },
+        "overall": "partial"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C800D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "unknown"
+        },
+        "overall": "partial"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C750D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "falls_short",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "unknown"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C600D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "falls_short",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "unknown"
+        },
+        "overall": "not_equivalent"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E) from the dev Cummins sheet",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Cummins model table: each model has its own rating; sound level is not in the sheet (unknown)."
+}

@@ -1,0 +1,18 @@
+{
+  "_note": "FakeLLM fixtures (synthetic, hand-written) for the WP-E specialists, used by tests/specialists/test_wp_e_mcp.py over MCP. Matched on a marker string in the document.",
+  "rules": [
+    {"specialist": "certification_check", "result_model": "CertExtraction", "match": "Quartz Fixture Co",
+     "response": {"parsed": {"docs_cover_product": true, "verdicts": [
+       {"cert": "UL 100", "status": "confirmed", "quote": "The QF-1 is listed to UL 100."},
+       {"cert": "FM Approved", "status": "not_found"}]}}},
+    {"specialist": "country_of_origin_check", "result_model": "OriginExtraction", "match": "Quartz Fixture Co",
+     "response": {"parsed": {"docs_cover_product": true, "origin_country": "Portugal",
+                             "origin_quote": "The QF-1 is made in Portugal."}}},
+    {"specialist": "product_equivalents_finder", "result_model": "DocExtraction", "match": "Quartz Fixture Co",
+     "response": {"parsed": {"matches_category": true, "product_type": "fixture",
+       "products": [{"manufacturer": "Quartz Fixture Co", "model": "QF-1", "model_page": null,
+                     "model_quote": "Model QF-1 weighs 12 kg."}],
+       "values": [{"req_id": "R1", "applies_to": [], "found_value": "12", "found_unit": "kg",
+                   "quote": "Model QF-1 weighs 12 kg."}]}}}
+  ]
+}

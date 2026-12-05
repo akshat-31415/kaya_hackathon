@@ -1,0 +1,45 @@
+{
+  "case_id": "cc_dev_002",
+  "specialist": "certification_check",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "product": {
+      "item_key": "ups-1250kw-dev2",
+      "description": "Galaxy VX UPS",
+      "manufacturer": "Schneider Electric",
+      "model": "Galaxy VX"
+    },
+    "claimed": [
+      "IEC 62040-1",
+      "IEC 62040-3",
+      "CE marking",
+      "UL 1778",
+      "ISO 9001"
+    ],
+    "docs": [
+      {
+        "path": "../../../../data/raw/datasheets/schneider_galaxy_vx_ups_tech_spec.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "certs": {
+      "IEC 62040-1": "confirmed",
+      "IEC 62040-3": "confirmed",
+      "CE marking": "confirmed",
+      "UL 1778": "not_found",
+      "ISO 9001": "not_found"
+    }
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E)",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/schneider_galaxy_vx_ups_tech_spec.pdf"
+    ]
+  },
+  "notes": "Schneider compliance page lists IEC 62040 parts and CE; UL 1778 and ISO 9001 are not stated."
+}

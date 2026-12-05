@@ -1,0 +1,161 @@
+{
+  "case_id": "epf_dev_002",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "diesel engine-generator set (emergency standby)"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "Generator set shall be rated at least 1000 kVA.",
+        "category": "rating",
+        "parameter": "apparent power rating",
+        "value": "1000",
+        "unit": "kVA",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "99 99 99 2.2",
+        "text": "Engine bore shall not exceed 6 inches.",
+        "category": "dimension",
+        "parameter": "engine bore",
+        "value": "6",
+        "unit": "in",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "99 99 99 2.3",
+        "text": "Battery charging alternator shall provide at least 120 A.",
+        "category": "performance",
+        "parameter": "battery charging alternator current",
+        "value": "120",
+        "unit": "A",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "99 99 99 2.4",
+        "text": "Alternator shall have Class H insulation.",
+        "category": "construction",
+        "parameter": "alternator insulation class H",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "99 99 99 2.5",
+        "text": "Alternator shall be brushless.",
+        "category": "construction",
+        "parameter": "brushless alternator",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "alternatives": [
+      {
+        "manufacturer": "Cummins",
+        "model": "C1000D6ED",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "falls_short",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C900D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "falls_short",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C800D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "falls_short",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C750D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "falls_short",
+          "R2": "meets",
+          "R3": "falls_short",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Cummins",
+        "model": "C600D6E",
+        "source_path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf",
+        "per_requirement": {
+          "R1": "falls_short",
+          "R2": "meets",
+          "R3": "falls_short",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E) from the dev Cummins sheet",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Unit conversion (mm to in), kVA from the model table, a requirement every model misses by a small margin (must not be treated as impossible), text requirements."
+}
