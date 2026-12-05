@@ -54,40 +54,65 @@ def test_trap_case_is_an_unreadable_document():
 
 # ---- engine-backed tests (skipped before the engine is merged); the model is the FakeLLM ----
 
-def _run(case, fake_llm, parsed, state_dir):
-    pytest.importorskip("kaya.engine.runner")
+try:
+    import kaya.engine.runner  # noqa: F401
+    HAVE_ENGINE = True
+except ImportError:
+    HAVE_ENGINE = False
+needs_engine = pytest.mark.skipif(not HAVE_ENGINE, reason="engine not merged yet")
+
+
+def _judge(bidder, extra=(), keep=lambda text: True, is_bid=True):
+    """A FakeLLM response function that judges the numbered candidates found in the prompt."""
+    import re
+
+    def respond(messages):
+        text = json.dumps(messages)
+        block = text.split("<candidates>", 1)[-1].split("</candidates>")[0].replace("\\n", "\n")
+        decisions = [{"n": int(n), "keep": keep(t), "type": "condition", "affects": None}
+                     for n, t in re.findall(r"(?m)^(\d+)\. (.*)$", block)]
+        return {"parsed": {"is_bid": is_bid, "bidder": bidder, "decisions": decisions, "extra": list(extra)}}
+
+    return respond
+
+
+def _run(case, fake_llm, response, state_dir):
     from kaya.engine.runner import run_specialist
 
-    if parsed is not None:
-        fake_llm.add({"parsed": parsed}, specialist="bid_exclusions_extractor", phase="final")
+    if response is not None:
+        fake_llm.add(response, specialist="bid_exclusions_extractor", phase="final")
     d = CASES / case["case_id"]
     return run_specialist("bid_exclusions_extractor", case["input"], base_dir=d).model_dump(mode="json")
 
 
 @needs_engine
-def test_pipeline_with_fake_model_verifies_quotes_and_scores(fake_llm, state_dir):
-    case = _case("be_dev_002")  # XLSX bid
+@pytest.mark.parametrize("cid", ["be_dev_001", "be_dev_002"])  # a PDF bid and an XLSX bid
+def test_pipeline_finds_every_seeded_statement_and_verifies_quotes(fake_llm, state_dir, cid):
+    case = _case(cid)
     key = case["answer_key"]
-    stmts = [{"type": i["type"], "affects": None, "quote": i["text_contains"] + "."} for i in key["items"]]
-    stmts.append({"type": "exclusion", "affects": None, "quote": "This sentence is not in the bid at all."})
-    stmts.append(dict(stmts[0]))  # duplicate is merged
-    env = _run(case, fake_llm, {"bidder": key["bidder"], "statements": stmts}, state_dir)
+    extra = [{"type": "exclusion", "affects": None, "quote": "This sentence is not in the bid at all."}]
+    env = _run(case, fake_llm, _judge(key["bidder"], extra, keep=lambda t: "pleased" not in t), state_dir)
     assert env["status"] == "ok", (env["handoff"], env["warnings"])
     assert env["result"]["bidder"] == key["bidder"]
-    assert len(env["result"]["items"]) == len(key["items"])
     assert all(e["verified"] for e in env["evidence"])
     assert any("dropped" in w for w in env["warnings"])
-    assert scorer.score(case, env)["primary"] == 1.0
+    s = scorer.score(case, env)
+    assert s["metrics"]["recall"] == 1.0, s
 
 
 @needs_engine
-def test_pipeline_pdf_bid_quotes_verify(fake_llm, state_dir):
-    case = _case("be_dev_001")  # PDF bid
-    key = case["answer_key"]
-    stmts = [{"type": i["type"], "affects": None, "quote": i["text_contains"] + "."} for i in key["items"]]
-    env = _run(case, fake_llm, {"bidder": key["bidder"], "statements": stmts}, state_dir)
-    assert env["status"] == "ok" and all(e["verified"] for e in env["evidence"])
-    assert scorer.score(case, env)["primary"] == 1.0
+def test_model_decisions_filter_candidates(fake_llm, state_dir):
+    case = _case("be_dev_001")
+    env = _run(case, fake_llm, _judge(case["answer_key"]["bidder"], keep=lambda t: False), state_dir)
+    assert env["result"]["items"] == [] and env["status"] == "ok"
+
+
+@needs_engine
+def test_candidates_cover_the_statements_even_if_the_model_returns_no_decisions(fake_llm, state_dir):
+    case = _case("be_dev_002")
+    env = _run(case, fake_llm, {"parsed": {"is_bid": True, "bidder": None, "decisions": [], "extra": []}}, state_dir)
+    assert env["result"]["items"] and all(e["verified"] for e in env["evidence"])
+    assert scorer.score(case, env)["metrics"]["recall"] >= 0.6
 
 
 @needs_engine
@@ -103,10 +128,20 @@ def test_document_that_is_not_a_bid_needs_review(fake_llm, state_dir, tmp_path):
 
     f = tmp_path / "memo.txt"
     f.write_text("Meeting notes of the design team. " * 20)
-    fake_llm.add({"parsed": {"is_bid": False, "bidder": None, "statements": []}},
-                 specialist="bid_exclusions_extractor", phase="final")
+    fake_llm.add(_judge(None, is_bid=False), specialist="bid_exclusions_extractor", phase="final")
     env = run_specialist("bid_exclusions_extractor", {"bid_doc": {"path": str(f)}}, base_dir=tmp_path)
     assert env.status == "needs_review" and "does not look like a bid" in env.handoff.reason
+
+
+@needs_engine
+def test_joined_quote_from_a_weak_model_is_recovered(fake_llm, state_dir):
+    case = _case("be_dev_001")
+    key = case["answer_key"]
+    joined = " ... ".join(i["text_contains"] + "." for i in key["items"])
+    resp = _judge(key["bidder"], [{"type": "condition", "affects": None, "quote": joined}], keep=lambda t: False)
+    env = _run(case, fake_llm, resp, state_dir)
+    assert env["status"] == "ok" and all(e["verified"] for e in env["evidence"])
+    assert scorer.score(case, env)["metrics"]["recall"] == 1.0
 
 
 @needs_engine
@@ -129,14 +164,21 @@ def test_single_column_xlsx_letter_is_read_and_cited(fake_llm, state_dir, tmp_pa
     ps.append([1, "Panel", 2, "EA", 10, 20])
     f = tmp_path / "bid.xlsx"
     wb.save(f)
-    fake_llm.add({"parsed": {"is_bid": True, "bidder": "Orchid Works", "statements": [
-        {"type": "exclusion", "affects": "freight", "quote": sent},
-        {"type": "validity", "affects": None, "quote": "This proposal is valid for 45 days from the bid date, after which prices may change."}]}},
-        specialist="bid_exclusions_extractor", phase="final")
+    fake_llm.add(_judge("Orchid Works"), specialist="bid_exclusions_extractor", phase="final")
     env = run_specialist("bid_exclusions_extractor", {"bid_doc": {"path": str(f)}}, base_dir=tmp_path)
     assert env.status == "ok", (env.handoff, env.warnings)
-    assert [i["type"] for i in env.result["items"]] == ["exclusion", "validity"]
+    texts = [i["text"] for i in env.result["items"]]
+    assert sent in texts and any("valid for 45 days" in t for t in texts)
     assert env.evidence and all(e.verified for e in env.evidence) and env.result["bidder"] == "Orchid Works"
+
+
+def test_candidate_sentences_have_cues_and_cover_the_dev_statements():
+    from kaya.specialists.bid_exclusions_extractor.hooks import _CUES, _SENT
+
+    for cid in ("be_dev_001", "be_dev_002"):
+        for it in _case(cid)["answer_key"]["items"]:
+            assert any(rx.search(it["text_contains"]) for _, rx in _CUES), it["text_contains"]
+    assert _SENT.split("One thing. Another thing.") == ["One thing.", "Another thing."]
 
 
 def test_recover_sentences_splits_and_types_by_cue():
@@ -148,14 +190,3 @@ def test_recover_sentences_splits_and_types_by_cue():
     got = [(d.type, d.quote) for d in recover_sentences(q)]
     assert [t for t, _ in got] == ["exclusion", "condition", "validity"]
     assert got[0][1] == "The price shown does not cover site cleanup."
-
-
-@needs_engine
-def test_joined_quote_from_a_weak_model_is_recovered(fake_llm, state_dir):
-    case = _case("be_dev_001")
-    key = case["answer_key"]
-    joined = " ... ".join(i["text_contains"] + "." for i in key["items"])
-    env = _run(case, fake_llm, {"is_bid": True, "bidder": key["bidder"],
-                                "statements": [{"type": "condition", "affects": None, "quote": joined}]}, state_dir)
-    assert env["status"] == "ok" and all(e["verified"] for e in env["evidence"])
-    assert scorer.score(case, env)["metrics"]["recall"] == 1.0

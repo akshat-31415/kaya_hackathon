@@ -145,21 +145,26 @@ def _fake_reader(plan):
     by_name = {b.name: b for b in plan.bidders}
 
     def respond(messages):
-        text = json.dumps(messages)
+        text = json.dumps(messages).replace("\\\\n", "\n")
         out = []
-        for name, sid in re.findall(r'<bidder_lines bidder=\\+"(.*?)\\+" source_id=\\+"(.*?)\\+">', text):
+        for m in re.finditer(r'<bidder_lines bidder=\\"(.*?)\\" source_id=\\"(.*?)\\">(.*?)</bidder_lines>', text, re.S):
+            name, sid, body = m.groups()
             bp = by_name.get(name)
             if bp is None:
                 continue
+            cands = re.findall(r"(?m)^(\d+)\. (.*)$", body.split("<candidates>")[-1]) if "<candidates>" in body else []
+            decisions = [{"n": int(n), "keep": any(s.contains.lower() in t.lower() for s in bp.stmts),
+                          "type": next((s.type for s in bp.stmts if s.contains.lower() in t.lower()), "condition"),
+                          "affects": None} for n, t in cands]
             cells = []
             for sc in plan.scope:
                 k = sc["item_key"]
                 st = bp.status[k]
-                idx = next((i for i, s in enumerate(bp.stmts) if s.item_key == k), None)
-                cells.append({"item_key": k, "status": st, "statement_idx": idx,
+                stm = next((s for s in bp.stmts if s.item_key == k), None)
+                ref = next((int(n) for n, t in cands if stm and stm.contains.lower() in t.lower()), None)
+                cells.append({"item_key": k, "status": st, "statement_idx": ref,
                               "line_nos": [bp.line_of[k]] if st in ("included", "qualified") and k in bp.line_of else []})
-            out.append({"source_id": sid, "bidder": name, "cells": cells,
-                        "statements": [{"type": s.type, "affects": None, "quote": s.contains + "."} for s in bp.stmts]})
+            out.append({"source_id": sid, "bidder": name, "cells": cells, "decisions": decisions, "extra": []})
         return {"parsed": {"bids": out}}
 
     return respond

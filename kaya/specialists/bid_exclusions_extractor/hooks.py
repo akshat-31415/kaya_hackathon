@@ -1,8 +1,10 @@
 """Bid exclusions and qualifications extractor (#16).
 
 prepare (Python): ingest the bid; stop with needs_review when it has no readable text (a scan or an image).
-run (LLM, one call, a few for very long bids): the model lists each statement that limits or qualifies the price, with a
-    type, what it affects and a verbatim quote of the sentence. It never writes the evidence or the locator.
+candidates (Python): sentences of the bid with a cue word (exclusion, condition, assumption, alternate, clarification,
+    validity), numbered in reading order, so that coverage does not depend on the model.
+run (LLM, one call, a few for very long bids): the model judges each numbered candidate (keep or not, type, what it
+    affects) and adds statements the cues missed. It never writes the evidence or the locator.
 assemble (Python, shared with bid_leveling): every quote must be found in the bid (else the statement is dropped with a
     warning); the item text is the verbatim quote; evidence = the quote at the unit (page, or sheet and row) that
     contains it; duplicates are merged; the bidder name must occur in the bid text.
@@ -11,6 +13,7 @@ from __future__ import annotations
 
 import dataclasses
 import re
+from dataclasses import dataclass
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -29,6 +32,28 @@ FOCUS_QUERY = ("excluded exclusion not included by others assumes assumption con
                "alternate optional valid validity clarification qualification price based on")
 
 
+_CUES = (
+    ("validity", re.compile(r"\bvalid(?:ity)?\b|\bexpir\w+|\bremains? (?:open|in effect|firm)\b|\b(?:good|firm|held) for\b",
+                            re.I)),
+    ("alternate", re.compile(r"\balternat(?:e|es|ive|ives)\b|\boption(?:al|s)?\b|\bin lieu of\b|\bdeduct\w*|"
+                             r"\badd-on\b", re.I)),
+    ("exclusion", re.compile(r"\bexclu\w*|\bnot (?:be )?(?:included|include|provided|supplied|furnished|priced|quoted|"
+                             r"covered|cover|part of|responsible)\b|\bby (?:others|owner|the owner|purchaser|the "
+                             r"purchaser|client|the client)\b|\bleft out\b|\bomit(?:ted)?\b|\bexcept(?:ing)?\b|"
+                             r"\bno allowance\b|\bdoes not (?:cover|include)\b|\bnot in (?:our|the) (?:price|scope|bid|"
+                             r"proposal)\b", re.I)),
+    ("condition", re.compile(r"\bconditional\b|\bsubject to\b|\bcontingent\b|\bprovided that\b|\bonly if\b|"
+                             r"\bunless\b|\bdepend(?:s|ent)? on\b|\bon condition\b", re.I)),
+    ("assumption", re.compile(r"\bassum\w+|\bbased (?:up)?on\b|\bpresum\w+|\bwe have allowed\b|\ballowance\b|"
+                              r"\bon the basis\b", re.I)),
+    ("clarification", re.compile(r"\bclarif\w+|\bfor clarity\b|\bplease note\b|\bnote that\b|\bunderstood that\b",
+                                 re.I)),
+)
+_SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+
+
+
+
 class StatementDraft(BaseModel):
     """One statement the model found in a bid."""
 
@@ -42,29 +67,96 @@ class StatementDraft(BaseModel):
     quote: str = Field(description="The sentence of the bid that states it, copied character for character")
 
 
-class Extraction(BaseModel):
-    """Statements found in one bid."""
+class Decision(BaseModel):
+    """The model's judgement of one numbered candidate sentence."""
+
+    n: int = Field(description="Candidate number, as given")
+    keep: bool = Field(description="True when the sentence really limits, qualifies or conditions the price or scope; "
+                       "false for greetings, promises and ordinary confirmations")
+    type: Literal["exclusion", "clarification", "condition", "assumption", "alternate", "validity"] = Field(
+        description="Type of statement (ignored when keep is false)")
+    affects: str | None = Field(default=None, description="Scope item or area affected, a few words; null if general")
+
+
+class Judgement(BaseModel):
+    """What the model says about one bid."""
 
     is_bid: bool = Field(default=True, description="False when the document is not a bid, quotation or proposal "
                          "submitted by a company (for example a specification, a drawing list or an unrelated letter)")
     bidder: str | None = Field(default=None, description="Name of the company submitting the bid, as written in it")
-    statements: list[StatementDraft] = Field(default_factory=list)
+    decisions: list[Decision] = Field(default_factory=list, description="One entry per numbered candidate")
+    extra: list[StatementDraft] = Field(default_factory=list, description="Statements of the bid that are not among "
+                                        "the candidates, each quoted as one sentence")
 
 
 TASK = (
-    "List every statement in the bid above that limits, qualifies or conditions the price or the scope offered.\n"
+    "Find every statement in the bid above that limits, qualifies or conditions the price or the scope offered.\n"
+    "A program pre-selected the numbered candidate sentences by keywords. For each candidate give `keep` (true only "
+    "when it really limits, qualifies or conditions the price or scope), its `type` and what it `affects`.\n"
     "- Types: exclusion (not included, excluded, by others, left out), clarification, condition (only if/subject to), "
     "assumption (price assumes or is based on), alternate (offered separately or instead of the base scope), "
     "validity (how long the price or offer stays valid).\n"
-    "- `quote` is the one sentence that states it, copied character for character from the bid. One entry per distinct "
-    "statement. When a price table marks an item as excluded and a sentence of the letter says the same, report only "
-    "the sentence.\n"
-    "- Never join sentences into one quote and never use '...' in a quote: one sentence per entry.\n"
-    "- Skip greetings, company descriptions, generic promises, and ordinary confirmations that the bid responds to the request documents; none of them changes what the price covers.\n"
-    "- Give the bidder's company name as written in the bid.\n"
-    "- Set `is_bid` to false if the document is not a bid, quotation or proposal from a company.\n"
-    "Return JSON: {\"is_bid\": true, \"bidder\": ..., \"statements\": [...]}."
+    "- Greetings, company descriptions, generic promises and ordinary confirmations that the bid responds to the "
+    "request documents are not statements: keep=false.\n"
+    "- If the bid holds a statement that is not a candidate, add it to `extra`: `quote` is one sentence copied "
+    "character for character (never join sentences, never use '...').\n"
+    "- Give the bidder's company name as written in the bid. Set `is_bid` to false if the document is not a bid, "
+    "quotation or proposal from a company.\n"
+    "Return JSON: {\"is_bid\": true, \"bidder\": ..., \"decisions\": [{\"n\": 1, \"keep\": true, \"type\": ..., "
+    "\"affects\": ...}], \"extra\": [...]}."
 )
+
+
+@dataclass
+class Cand:
+    """A sentence of the bid that carries a cue word (a candidate statement)."""
+
+    n: int
+    text: str
+    cue: str
+    unit: int  # index of the unit (page, row) it comes from
+
+
+def candidates(doc: ingest.Document) -> list[Cand]:
+    """Sentences of the bid with a cue word for exclusions, conditions, assumptions, alternates, clarifications or
+    validity, numbered from 1 in reading order. Deterministic; the model judges them."""
+    out: list[Cand] = []
+    for ui, u in enumerate(doc.units):
+        text = re.sub(r"\s+", " ", FOOTER_RE.sub("", u.text)).strip()
+        for sent in _SENT.split(text):
+            sent = sent.strip()
+            if len(sent) <= 15:
+                continue
+            for typ, rx in _CUES:
+                if rx.search(sent):
+                    out.append(Cand(len(out) + 1, sent[:500], typ, ui))
+                    break
+    return out
+
+
+def render_candidates(cands: list[Cand]) -> str:
+    """The candidate list for the prompt."""
+    return "<candidates>\n" + "\n".join(f"{c.n}. {c.text}" for c in cands) + "\n</candidates>"
+
+
+def drafts_from(cands: list[Cand], decisions: list[Decision], extra: list[StatementDraft],
+                ) -> tuple[list[StatementDraft], dict[int, int]]:
+    """Statement drafts from the model's decisions: kept candidates in reading order (typed by the model; a candidate the
+    model left out is kept with its cue type when the cue is strong), then the model's extra statements.
+    Also returns candidate number -> index in the draft list."""
+    by_n = {d.n: d for d in decisions}
+    out: list[StatementDraft] = []
+    pos: dict[int, int] = {}
+    for c in cands:
+        d = by_n.get(c.n)
+        if d is None:
+            if c.cue in ("exclusion", "alternate", "validity", "condition"):
+                pos[c.n] = len(out)
+                out.append(StatementDraft(type=c.cue, affects=None, quote=c.text))
+        elif d.keep:
+            pos[c.n] = len(out)
+            out.append(StatementDraft(type=d.type, affects=d.affects, quote=c.text))
+    return out + list(extra), pos
 
 
 def ingest_bid(ctx: RunContext, ref) -> ingest.Document:  # noqa: ANN001 (DocumentRef or dict)
@@ -119,18 +211,6 @@ def render_for_llm(doc: ingest.Document, budget_tokens: int) -> str:
 def input_budget() -> int:
     """Token budget for the document part of a prompt."""
     return max(1500, min(config.max_input_tokens() - 3500, 24000))
-
-
-_CUES = (
-    ("validity", re.compile(r"\bvalid(?:ity)?\b.{0,60}\b(?:days?|weeks?|months?)\b|\bvalid for\b|\bexpires?\b", re.I)),
-    ("alternate", re.compile(r"\balternates?\b|\boptional\b|\boffered (?:separately|as an option)\b", re.I)),
-    ("exclusion", re.compile(r"\bexclud\w*|\bnot (?:included|include|cover|covered|part of)\b|\bby others\b|\bleft out\b|"
-                             r"\bdoes not (?:cover|include)\b", re.I)),
-    ("condition", re.compile(r"\bconditional\b|\bsubject to\b|\bcontingent\b|\bprovided that\b|\bonly if\b", re.I)),
-    ("assumption", re.compile(r"\bassum\w+|\bbased on\b", re.I)),
-    ("clarification", re.compile(r"\bclarif\w+|\bfor clarity\b", re.I)),
-)
-_SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
 
 
 def recover_sentences(quote: str) -> list[StatementDraft]:
@@ -189,7 +269,7 @@ def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext
             index_of.append(None)
             continue
         key = id(unit)
-        dup = next((i for k, q, i in seen if k == key and fuzz.token_set_ratio(normalize(quote), normalize(q)) >= 90),
+        dup = next((i for k, q, i in seen if k == key and fuzz.ratio(normalize(quote), normalize(q)) >= 95),
                    None)
         if dup is not None:
             index_of.append(dup)
@@ -215,30 +295,37 @@ def prepare(inp: Input, ctx: RunContext) -> Final | dict:
 
 
 def run(inp: Input, ctx: RunContext) -> Final:
-    """One extraction call per slice of the bid (one slice for ordinary bids), then Python assembles the result."""
+    """One judgement call per slice of the bid (one slice for ordinary bids), then Python assembles the result."""
     doc = ctx.documents[ctx.facts.pop("doc_source_id")]
     system = ctx.spec.prompt_text()
-    drafts: list[StatementDraft] = []
+    cands = candidates(doc)
+    decisions: list[Decision] = []
+    extra: list[StatementDraft] = []
     claimed: str | None = None
     failed = 0
     not_bid = 0
     slices = _slices(doc, input_budget())
+    index = {id(u): i for i, u in enumerate(doc.units)}
     for part in slices:
-        user = f"{ingest.render_for_llm(doc, part)}\n\n{TASK}"
+        ids = {index[id(u)] for u in part}
+        part_c = [c for c in cands if c.unit in ids]
+        user = f"{ingest.render_for_llm(doc, part)}\n\n{render_candidates(part_c)}\n\n{TASK}"
         resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
-                       result_model=Extraction)
+                       result_model=Judgement)
         if resp.parsed is None:
             failed += 1
             ctx.warn(f"one slice of the bid returned no usable answer ({resp.finish_reason})")
             continue
         if not resp.parsed.is_bid:
             not_bid += 1
-        drafts += resp.parsed.statements
+        decisions += resp.parsed.decisions
+        extra += resp.parsed.extra
         claimed = claimed or resp.parsed.bidder
     if not_bid == len(slices):
         return Final(result=Result(bidder=None, items=[]), status="needs_review",
                      reason="the document does not look like a bid, quotation or proposal",
                      question=f"'{doc.title}' does not look like a bid. Which document holds the bid?")
+    drafts, _ = drafts_from(cands, decisions, extra)
     items, findings, _ = assemble(doc, drafts, ctx)
     bidder = resolve_bidder(doc, claimed)
     if bidder:
@@ -246,8 +333,9 @@ def run(inp: Input, ctx: RunContext) -> Final:
             next((e.quote for e in ctx.evidence if e.id in f.evidence_ids), "")) else f for f in findings]
     result = Result(bidder=bidder, items=items)
     if failed == len(slices):
-        return Final(result=result, status="needs_review", reason="the model returned no usable answer",
-                     question="The bid could not be processed; please review it manually.")
+        return Final(result=result, findings=findings, status="needs_review",
+                     reason="the model returned no usable answer; the statements listed are keyword matches only",
+                     question="The bid could not be judged by the model; please review the statements and the bid.")
     if failed:
         return Final(result=result, findings=findings, status="needs_review",
                      reason=f"{failed} of {len(slices)} slices of the bid returned no usable answer",

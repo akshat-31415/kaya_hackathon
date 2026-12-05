@@ -21,8 +21,9 @@ from kaya.engine import ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import normalize
 from kaya.specialists.award_memo_writer.numbers import allowed_numbers, unsupported_numbers
-from kaya.specialists.bid_exclusions_extractor.hooks import (StatementDraft, assemble, bidder_evidence, ingest_bid,
-                                                             input_budget, resolve_bidder)
+from kaya.specialists.bid_exclusions_extractor.hooks import (Cand, Decision, StatementDraft, assemble, bidder_evidence,
+                                                             candidates, drafts_from, ingest_bid, input_budget,
+                                                             render_candidates, resolve_bidder)
 from kaya.specialists.bid_exclusions_extractor.models import Result as ExclusionsResult
 from kaya.specialists.bid_leveling.leveling import PRICED_STATUSES, CellIn, level
 from kaya.specialists.bid_leveling.models import (Adjustment, BidderTotal, Cell, Input, MatrixRow, Recommendation,
@@ -43,8 +44,9 @@ class CellDraft(BaseModel):
                            "separate option; qualified: priced but with a condition on the price")
     line_nos: list[str] = Field(default_factory=list, description="Price line numbers that carry this item (as given "
                                 "in <price_lines>); empty if none")
-    statement_idx: int | None = Field(default=None, description="Index in this bid's `statements` list of the sentence "
-                                      "that makes the item excluded, alternate or qualified; null otherwise")
+    statement_idx: int | None = Field(default=None, description="Number of the candidate sentence (from this bid's "
+                                      "<candidates>) that makes the item excluded, alternate or qualified; null "
+                                      "otherwise")
 
 
 class BidDraft(BaseModel):
@@ -52,7 +54,10 @@ class BidDraft(BaseModel):
 
     source_id: str = Field(description="source_id of the bid document, copied from the <document> tag")
     bidder: str | None = Field(default=None, description="Company submitting the bid, as written in it")
-    statements: list[StatementDraft] = Field(default_factory=list)
+    decisions: list[Decision] = Field(default_factory=list, description="One entry per numbered candidate sentence of "
+                                      "this bid")
+    extra: list[StatementDraft] = Field(default_factory=list, description="Statements of the bid that are not among "
+                                        "its candidates, each quoted as one sentence")
     cells: list[CellDraft] = Field(default_factory=list, description="One entry per scope item")
 
 
@@ -77,20 +82,22 @@ class Narrative(BaseModel):
 
 
 MAP_TASK = (
-    "For every bid above, read the letter and the price schedule and return:\n"
-    "1. `statements`: each sentence that excludes, conditions, qualifies or offers as an alternate any part of the "
-    "scope or price, each assumption, clarification and the validity period (same rules as the statement list in "
-    "your instructions; quote each sentence character for character).\n"
+    "For every bid above (each <bidder_lines> block), return:\n"
+    "1. `decisions`: for each numbered candidate sentence of that bid (a program pre-selected them by keywords): "
+    "`keep` true only when it really excludes, conditions or qualifies the scope or price, or is an assumption, "
+    "clarification, alternate offer or the validity period; its `type` and what it `affects`. Greetings, promises and "
+    "confirmations that the bid responds to the request are keep=false. `extra`: statements of the bid that are not "
+    "candidates, each one sentence copied character for character.\n"
     "2. `cells`: exactly one entry for each scope item below, with its `item_key` copied exactly. Judge by meaning, "
     "not by wording: a line called 'Winding temperature relay panel' can carry the scope item 'Temperature "
     "monitoring'. Set `line_nos` to the price lines of that bid that carry the item (the numbers shown in "
-    "<price_lines>); a priced line can carry only one item. Status rules: included = a priced line carries it; "
-    "excluded = the bid says it is not included, left out or by others (or the schedule marks it excluded) "
-    "(give `statement_idx` when a sentence says so); not_mentioned = no priced line and no sentence about it; "
-    "alternate = offered only as an alternate or separate option (give `statement_idx`); qualified = priced, but "
-    "a sentence puts a condition on that price (give `statement_idx`).\n"
-    "Give one entry per <bidder_lines> block, copying its `source_id` and bidder name. Return JSON: {\"bids\": [{\"source_id\": ..., \"bidder\": ..., "
-    "\"statements\": [...], \"cells\": [...]}]}."
+    "<price_lines>; <suggested_matches> is only a guess); a priced line can carry only one item. Status rules: "
+    "included = a priced line carries it; excluded = the bid says it is not included, left out or by others (or the "
+    "schedule marks it excluded) (give `statement_idx`, the candidate number, when a sentence says so); not_mentioned "
+    "= no priced line and no sentence about it; alternate = offered only as an alternate or separate option (give "
+    "`statement_idx`); qualified = priced, but a sentence puts a condition on that price (give `statement_idx`).\n"
+    "Give one entry per <bidder_lines> block, copying its `source_id` and bidder name. Return JSON: {\"bids\": "
+    "[{\"source_id\": ..., \"bidder\": ..., \"decisions\": [...], \"extra\": [...], \"cells\": [...]}]}."
 )
 
 NARRATIVE_TASK = (
@@ -109,6 +116,7 @@ class BidState:
     doc: ingest.Document | None
     parsed: core.ParsedBid
     readable: bool = True
+    cands: list[Cand] = field(default_factory=list)      # candidate sentences of the bid
     statements: list = field(default_factory=list)       # ExclusionItem
     cells: dict[str, tuple[str, list[core.LineRec], int | None]] = field(default_factory=dict)  # item -> status, lines, item idx
 
@@ -174,8 +182,9 @@ def _bid_block(st: BidState, hints: dict[str, tuple[str, int]] | None = None) ->
         hint = ("\n<suggested_matches note=\"a program's guess from description similarity; may be wrong\">\n"
                 + "\n".join(f"{k} -> line {no} (similarity {sc})" for k, (no, sc) in hints.items())
                 + "\n</suggested_matches>")
-    return (f"{text}\n<bidder_lines bidder=\"{st.parsed.bidder}\" source_id=\"{doc.source_id}\">\n{lines}{hint}\n"
-            "</bidder_lines>")
+    cands = f"\n{render_candidates(st.cands)}" if st.cands else ""
+    return (f"{text}\n<bidder_lines bidder=\"{st.parsed.bidder}\" source_id=\"{doc.source_id}\">\n{lines}{hint}"
+            f"{cands}\n</bidder_lines>")
 
 
 def _groups(states: list[BidState], budget: int, inp: Input) -> list[list[BidState]]:
@@ -195,7 +204,8 @@ def _groups(states: list[BidState], budget: int, inp: Input) -> list[list[BidSta
 def _apply_draft(inp: Input, st: BidState, draft: BidDraft, scope_keys: list[str], ctx: RunContext) -> list:
     """Verify the statements, reconcile the cells with the price lines; returns findings."""
     assert st.doc is not None
-    items, findings, index_of = assemble(st.doc, draft.statements, ctx)
+    drafts, pos = drafts_from(st.cands, draft.decisions, draft.extra)
+    items, findings, index_of = assemble(st.doc, drafts, ctx)
     st.statements = items
     by_no: dict[str, core.LineRec] = {}
     for ln in st.parsed.lines:
@@ -220,7 +230,8 @@ def _apply_draft(inp: Input, st: BidState, draft: BidDraft, scope_keys: list[str
         seen_keys.add(c.item_key)
         lines = [by_no[str(no).strip()] for no in dict.fromkeys(str(n).strip() for n in c.line_nos)
                  if owner.get(str(no).strip()) == c.item_key]
-        idx = index_of[c.statement_idx] if c.statement_idx is not None and 0 <= c.statement_idx < len(index_of) else None
+        di = pos.get(c.statement_idx) if c.statement_idx is not None else None
+        idx = index_of[di] if di is not None and di < len(index_of) else None
         if not lines and c.status in PRICED_STATUSES:  # the model named no usable line: fall back to the program's guess
             guess = hints.get(c.item_key)
             if guess and guess[0] in by_no and guess[0] not in owner:
@@ -366,13 +377,13 @@ def run(inp: Input, ctx: RunContext) -> Final:
     blocked_titles: list[str] = list(unreadable)
     docs_seen: set[str] = set()
     for doc, pb in pairs:
-        states[pb.bidder] = BidState(doc, pb)
+        states[pb.bidder] = BidState(doc, pb, cands=candidates(doc) if doc else [])
         docs_seen.add(doc.source_id if doc else "")
     for ref in inp.bids:  # bids with no readable price table still get their letter read
         doc = ingest_bid(ctx, ref)
         if doc.source_id not in docs_seen:
             name = resolve_bidder(doc, None) or doc.title
-            states[name] = BidState(doc, core.ParsedBid(bidder=name), readable=False)
+            states[name] = BidState(doc, core.ParsedBid(bidder=name), readable=False, cands=candidates(doc))
     # ---- the model reads the prose and maps the lines (one call per group of bids)
     system = ctx.spec.prompt_text()
     drafts: list[BidDraft] = []
