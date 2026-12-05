@@ -20,7 +20,7 @@ BLS API v1 (no key) allows at most 10 years per query, so two queries were made 
 responses are `data/raw/indexes/bls_ppi_2015_2024.json` and `bls_ppi_2025_2026.json`. M13 (annual average) points are
 dropped. Titles come from the series labels in plan.md 11.2 and the NAICS names of the PCU codes, because the v1
 response carries no titles. Values for the last months are preliminary (BLS footnote P). WPU10260314 has 141 points
-because one month had no value ("-") and was dropped. Dev series: WPU1174, PCU335311335311; the rest are held-out
+because BLS returned no row for one month in 2015-2024 (119 monthly rows in that query); we did not fill it. Dev series: WPU1174, PCU335311335311; the rest are held-out
 (`data/splits.yaml`).
 
 ## lead_time_reference.csv
