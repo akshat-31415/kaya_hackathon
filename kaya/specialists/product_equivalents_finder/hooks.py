@@ -23,7 +23,7 @@ from kaya.engine.grounding import normalize, quote_matches
 from kaya.engine.profile import OfflineMode
 from kaya.schemas import DocumentRef, SpecRequirement
 from kaya.specialists.product_equivalents_finder.compare import (compare, is_numeric_requirement, margin,
-                                                                 parse_number)
+                                                                 parse_number, resolve_found)
 from kaya.specialists.product_equivalents_finder.models import Alternative, Input, RequirementCheck, Result
 
 MAX_PRODUCTS_PER_DOC = 8
@@ -147,10 +147,12 @@ def _check_requirement(req: SpecRequirement, fv: FoundValue | None, doc: ingest.
         return unknown
     shown = " ".join(x for x in (fv.found_value, fv.found_unit) if x) or None
     if is_numeric_requirement(req.comparator, req.value):
-        num = parse_number(fv.found_value)
+        value, found_unit = resolve_found(req.unit, fv.found_value, fv.found_unit, fv.quote)
+        num = parse_number(value)
         if num is None or not any(abs(num - float(n)) < 1e-9 for n in _numbers_in(fv.quote)):
             return unknown  # the reported number must be printed in the quote
-        status = compare(req.comparator, req.value, req.unit, req.value_max, fv.found_value, fv.found_unit)
+        shown = " ".join(x for x in (value, found_unit) if x)
+        status = compare(req.comparator, req.value, req.unit, req.value_max, value, found_unit)
     else:
         status = fv.verdict
     ev = ctx.add_evidence(doc.source_id, fv.quote, unit.locator, doc.title)

@@ -115,3 +115,48 @@ def test_no_candidates_no_web_is_not_found(state_dir):
                                                         "requirements": [_req(1, "x", "min", "1", "kW")],
                                                         "use_web": False})
     assert env.status == "not_found" and env.usage.llm_calls == 0
+
+
+def test_web_path_uses_fetched_text_only(tmp_path, state_dir, fake_llm, monkeypatch):
+    from kaya.engine import ingest, webtools
+    from kaya.specialists.product_equivalents_finder import hooks
+
+    page = "Acme Widgets PX-300 pump. Motor power: 5 kW. Model PX-300 delivers 90 L/min."
+    url = "https://example.invalid/px300.pdf"
+
+    def fake_search(query, k=5, ctx=None):
+        ctx.allowed_urls.add(url)
+        return [{"title": "PX-300 data sheet", "url": url, "snippet": "", "engine": "fake"}]
+
+    def fake_fetch(u, ctx=None):
+        doc = ingest.text_document(page, webtools.url_source_id(u), u, u, kind="web")
+        doc.meta.update({"url": u})
+        for unit in doc.units:
+            unit.locator["url"] = u
+        ctx.add_document(doc)
+        return doc
+
+    monkeypatch.setattr(hooks.webtools, "web_search", fake_search)
+    monkeypatch.setattr(hooks.webtools, "web_fetch", fake_fetch)
+    prod = _prod("PX-300", [{"req_id": "R1", "found_value": "5", "found_unit": "kW", "quote": "Motor power: 5 kW"}],
+                 quote="Model PX-300 delivers")
+    ghost = _prod("PX-777", [], quote="Model PX-777 delivers")  # not in the fetched text: must be dropped
+    fake_llm.add(_extraction([prod, ghost]), specialist="product_equivalents_finder", result_model="DocExtraction")
+    inp = {"specified": {"category": "pump"}, "requirements": [_req(1, "motor power", "min", "2", "kW")],
+           "candidates": None, "use_web": True}
+    env = run_specialist("product_equivalents_finder", inp)
+    assert [a["model"] for a in env.result["alternatives"]] == ["PX-300"]
+    assert env.result["alternatives"][0]["source"]["url"] == url
+    assert env.status == "ok", (env.handoff, env.warnings)
+    assert all(e.verified for e in env.evidence)
+
+
+def test_resolve_found_repairs_sloppy_model_output():
+    from kaya.specialists.product_equivalents_finder.compare import resolve_found
+
+    assert resolve_found("kW", "400 kW", "", "400 kW") == ("400", "kW")
+    assert resolve_found("kg", "", "", "Shipping weight\n990 kg") == ("990", "kg")
+    assert resolve_found("minutes", "", None, "Battery runtime\n8 min") == ("8", "min")
+    assert resolve_found("kW", "750", None, "C750D6E\n750 (938)") == ("750", None)
+    assert resolve_found("kW", "", None, "C750D6E\n750 (938)") == (None, None)  # ambiguous: no value
+    assert resolve_found("kg", "40", None, "Weight: 40 lb") == ("40", "lb")
