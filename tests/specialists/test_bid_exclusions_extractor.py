@@ -137,3 +137,25 @@ def test_single_column_xlsx_letter_is_read_and_cited(fake_llm, state_dir, tmp_pa
     assert env.status == "ok", (env.handoff, env.warnings)
     assert [i["type"] for i in env.result["items"]] == ["exclusion", "validity"]
     assert env.evidence and all(e.verified for e in env.evidence) and env.result["bidder"] == "Orchid Works"
+
+
+def test_recover_sentences_splits_and_types_by_cue():
+    from kaya.specialists.bid_exclusions_extractor.hooks import recover_sentences
+
+    q = ("We are pleased to submit this proposal for the package. The price shown does not cover site cleanup. ... "
+         "Prices are subject to adjustment if the order is delayed. This proposal is valid for 45 days from the bid date. "
+         "Please direct any questions to our estimating desk.")
+    got = [(d.type, d.quote) for d in recover_sentences(q)]
+    assert [t for t, _ in got] == ["exclusion", "condition", "validity"]
+    assert got[0][1] == "The price shown does not cover site cleanup."
+
+
+@needs_engine
+def test_joined_quote_from_a_weak_model_is_recovered(fake_llm, state_dir):
+    case = _case("be_dev_001")
+    key = case["answer_key"]
+    joined = " ... ".join(i["text_contains"] + "." for i in key["items"])
+    env = _run(case, fake_llm, {"is_bid": True, "bidder": key["bidder"],
+                                "statements": [{"type": "condition", "affects": None, "quote": joined}]}, state_dir)
+    assert env["status"] == "ok" and all(e["verified"] for e in env["evidence"])
+    assert scorer.score(case, env)["metrics"]["recall"] == 1.0

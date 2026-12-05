@@ -20,7 +20,28 @@
         "gemini:gemini-3.6-flash"
       ],
       "updated_at": "2026-12-05T18:03:45Z"
+    },
+    "dev|cloud|bid_exclusions_extractor": {
+      "specialist": "bid_exclusions_extractor",
+      "tier": 2,
+      "status": "active",
+      "split": "dev",
+      "profile": "cloud",
+      "n": 3,
+      "primary": 0.6667,
+      "schema_valid": 1.0,
+      "citation_validity": 1.0,
+      "invented_entities": 0,
+      "traps_handled": "1/1",
+      "median_tokens": 2121,
+      "median_cost_usd": 0.0,
+      "latency_p50_s": 4.97,
+      "latency_p95_s": 42.49,
+      "models": [
+        "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
+      "updated_at": "2026-12-05T18:24:26Z"
     }
   },
-  "updated_at": "2026-12-05T18:03:45Z"
+  "updated_at": "2026-12-05T18:24:26Z"
 }

@@ -59,6 +59,7 @@ TASK = (
     "- `quote` is the one sentence that states it, copied character for character from the bid. One entry per distinct "
     "statement. When a price table marks an item as excluded and a sentence of the letter says the same, report only "
     "the sentence.\n"
+    "- Never join sentences into one quote and never use '...' in a quote: one sentence per entry.\n"
     "- Skip greetings, company descriptions, generic promises, and ordinary confirmations that the bid responds to the request documents; none of them changes what the price covers.\n"
     "- Give the bidder's company name as written in the bid.\n"
     "- Set `is_bid` to false if the document is not a bid, quotation or proposal from a company.\n"
@@ -120,6 +121,31 @@ def input_budget() -> int:
     return max(1500, min(config.max_input_tokens() - 3500, 24000))
 
 
+_CUES = (
+    ("validity", re.compile(r"\bvalid(?:ity)?\b.{0,60}\b(?:days?|weeks?|months?)\b|\bvalid for\b|\bexpires?\b", re.I)),
+    ("alternate", re.compile(r"\balternates?\b|\boptional\b|\boffered (?:separately|as an option)\b", re.I)),
+    ("exclusion", re.compile(r"\bexclud\w*|\bnot (?:included|include|cover|covered|part of)\b|\bby others\b|\bleft out\b|"
+                             r"\bdoes not (?:cover|include)\b", re.I)),
+    ("condition", re.compile(r"\bconditional\b|\bsubject to\b|\bcontingent\b|\bprovided that\b|\bonly if\b", re.I)),
+    ("assumption", re.compile(r"\bassum\w+|\bbased on\b", re.I)),
+    ("clarification", re.compile(r"\bclarif\w+|\bfor clarity\b", re.I)),
+)
+_SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+
+
+def recover_sentences(quote: str) -> list[StatementDraft]:
+    """When a model joins several sentences into one quote, split it and type each sentence by cue words.
+    Sentences without a cue are not statements and are dropped."""
+    out = []
+    for sent in _SENT.split(re.sub(r"\s*\.\.\.\s*", " ", quote)):
+        sent = sent.strip()
+        for typ, rx in _CUES:
+            if len(sent) > 15 and rx.search(sent):
+                out.append(StatementDraft(type=typ, affects=None, quote=sent))
+                break
+    return out
+
+
 def locate(doc: ingest.Document, quote: str) -> ingest.Unit | None:
     """The unit (page or row) that contains the quote, or None when the quote is not in the document."""
     for u in doc.units:
@@ -145,7 +171,17 @@ def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext
     findings = []
     index_of: list[int | None] = []
     seen: list[tuple[int, str, int]] = []
-    for d in drafts:
+    expanded: list[StatementDraft] = []
+    for d in drafts:  # a quote that is not in the bid but holds several sentences is split and typed by cue words
+        q = re.sub(r"\s+", " ", d.quote or "").strip()
+        if q and len(q) > 160 and locate(doc, q) is None:
+            parts = recover_sentences(q)
+            if parts:
+                ctx.warn("a statement quote joined several sentences; it was split and typed by cue words")
+                expanded += parts
+                continue
+        expanded.append(d)
+    for d in expanded:
         quote = re.sub(r"\s+", " ", d.quote or "").strip()
         unit = locate(doc, quote) if quote else None
         if unit is None:
