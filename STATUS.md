@@ -1,12 +1,17 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:20 · **Phase:** P0 → P1
-- **Next action:** spawn WP-0 (opus, worktree wp-0) and WP-DATA (sonnet, worktree wp-data); wait; review; merge; G1.
+- **UTC:** 2026-12-05 17:30 · **Phase:** P1
+- **Next action:** wait for WP-0M (≈18:45) → start WP-HO1 in the free 4th slot (models exist; it re-validates at
+  G1). Then wait for WP-DATA (≈20:30) and WP-0 (G1 21:40) → review subagent → merge → G1 → P2 queue.
+- Worktrees: ../kaya-wp-0, ../kaya-wp-0m, ../kaya-wp-data.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
-- Fixed: P2 hard stop Sun 06:00 · quota reset 08:00 · freeze 09:30 · eval done 10:30 · HANDOFF 12:30.
+- **Updated by the team at 17:30 UTC (plan.md section 2 edited):** P2 hard stop Sun 08:00 · private held-out run
+  08:00–12:00 · Gemini quota reset 08:00 · feature freeze 11:30 · final held-out eval done 12:30 ·
+  **HANDOFF.md by 14:30 UTC (20:00 IST), hard deadline, never later**. Use the extra time for quality, not cuts; hand
+  off earlier if done. Cut rule times shifted with it (rule 4: 05:00, rule 5: 08:00, rule 6: 11:30).
 
 ## Gates
 - **G0 (17:20 UTC): PASSED.** Preflight READY (runs/preflight-20261205T163746Z.txt, 16:37 UTC).
@@ -18,8 +23,9 @@
 ## Work packages
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
-| WP-0 | queued | wp-0 | opus; cap 100 main requests |
-| WP-DATA | queued | wp-data | sonnet; cap 20 main (uses light) |
+| WP-0 | running (17:28) | wp-0 | opus; cap 100 main; engine, MCP, CLI, evals, pilot |
+| WP-0M | running (17:27) | wp-0m | sonnet; schemas + 30 models.py/spec.yaml (split out of WP-0, decision 4) |
+| WP-DATA | running (17:27) | wp-data | sonnet; cap 20 main (should need none) |
 | WP-HO1, A, B, C, P, HO2, F, D, E, G, H | queued (P2) | | |
 
 ## Quota
@@ -31,3 +37,13 @@
    P0 wrote `data/splits.yaml` and `config/pricing.yaml` (prices from the Gemini pricing page, 2026-12-05).
 2. Launch 2h late: G1 moved to 21:40 UTC; P2 shortens accordingly (plan section 2). P3/P4 unchanged.
 3. Python in .venv is 3.14.4 (preflight OK, requirements installed).
+4. WP-0's card is too large for one agent in 4.5 h: schemas + all 30 models.py/spec.yaml split into WP-0M (sonnet,
+   no LLM calls, written straight from plan 7.1/7.2 and the cards). WP-0 merges wp-0m into wp-0.
+5. WP-DATA skips the "units tables" item: units live in code in `kaya/lookups/units.py` (WP-0).
+6. File-format contract between WP-DATA and WP-0 loaders fixed in both briefs (bls_series.json, lead_time_reference.csv,
+   names files, ufgs_parsed JSON, bidtab CSVs, terms_checklist.yaml).
+7. New schedule (team, 17:30 UTC) applied to plan.md sections 2, 3, 4, 12.1, 13 (WP-P, WP-INT) and 15.
+   `scripts/keep_building.sh` default deadline moved 13:30 → 15:00 UTC by atomic replace. The watchdog process
+   already running (started before the change) keeps its old 13:30 cut-off: no auto-nudges 13:30–14:30 unless people
+   restart it. P2 dev work still draws on day-1 quota until 08:00.
+8. WP-0/WP-0M/WP-DATA briefs went out before the schedule change; their P1 deadlines are unchanged (G1 21:40).

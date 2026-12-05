@@ -47,19 +47,20 @@ Everything else is ours.
 ## 2. Clock
 
 The build machine's clock is UTC. The team is in India (IST = UTC+5:30). The organisers have published no cutoff
-time, so we hand over by 18:00 IST Sunday, leaving people 3 hours for the video and the form.
+time. **Schedule updated by the team on 2026-12-05 17:30 UTC:** we hand over by 14:30 UTC (20:00 IST) Sunday, a hard
+deadline. Use the extra time for quality, not cuts; if everything is done earlier, hand off earlier.
 
 | Milestone | UTC | IST |
 | --- | --- | --- |
 | Launch (expected) | Sat 2026-12-05 15:00 | Sat 20:30 |
 | G1: foundation + pilot + data ready | launch + 4h 30m | |
-| P2 fan-out ends (hard stop for new specialist work) | Sun 2026-12-06 06:00 | Sun 11:30 |
-| Private (local model) held-out run, in the background | Sun 2026-12-06 06:00–10:00 | Sun 11:30–15:30 |
+| P2 fan-out ends (hard stop for new specialist work) | Sun 2026-12-06 08:00 | Sun 13:30 |
+| Private (local model) held-out run, in the background | Sun 2026-12-06 08:00–12:00 | Sun 13:30–17:30 |
 | **Gemini free-tier daily quota resets** (midnight Pacific) | **Sun 2026-12-06 08:00** | Sun 13:30 |
-| **Feature freeze** (G3): no code changes except fixes the final eval demands | **Sun 2026-12-06 09:30** | **Sun 15:00** |
-| Final held-out evaluation finished | Sun 2026-12-06 10:30 | Sun 16:00 |
-| **HANDOFF.md written** (G4) | **Sun 2026-12-06 12:30** | **Sun 18:00** |
-| People: push, record video, submit | until Sun 15:30 | until Sun 21:00 |
+| **Feature freeze** (G3): no code changes except fixes the final eval demands | **Sun 2026-12-06 11:30** | **Sun 17:00** |
+| Final held-out evaluation finished | Sun 2026-12-06 12:30 | Sun 18:00 |
+| **HANDOFF.md written** (G4), hard deadline: never later | **Sun 2026-12-06 14:30** | **Sun 20:00** |
+| People: push, record video, submit | after 14:30 | after Sun 20:00 |
 
 Everything from launch until Sun 08:00 UTC draws on **one** daily cloud quota; the final cloud held-out evaluation runs
 on the fresh quota after 08:00 UTC (section 12). If the launch is late, shorten P2. Never shorten P3 (final evaluation)
@@ -111,7 +112,7 @@ the machine is in when they start.
    > HANDOFF.md is written. Do not ask me questions: when blocked, follow plan.md sections 14 and 15 and record the
    > decision in STATUS.md. Keep STATUS.md current at every gate.
 
-### After the build (Sunday from 18:00 IST, about 2–3 hours)
+### After the build (Sunday from 20:00 IST, about 2–3 hours)
 1. Read `HANDOFF.md`.
 2. Push to the existing GitHub repo (`git push origin main --tags`) and make it public, or share it with the judges.
    Agents never push; the build machine's clone already has `origin` set.
@@ -187,9 +188,9 @@ is shared with the build.
 How we keep it off the critical path:
 - All development and the scoreboard use the cloud profile, so the local model never blocks a WP.
 - In P2, WP-P tests its plumbing on `qwen3:4b` (about twice as fast) and runs only a few 9B smoke cases.
-- The 9B held-out run happens in P3, 06:00–10:00 UTC, in the background (`nice -n 10`). By then at most 2 subagents
+- The 9B held-out run happens in P3, 08:00–12:00 UTC, in the background (`nice -n 10`). By then at most 2 subagents
   are active, and the cloud eval running alongside it barely uses the CPU.
-- Results are written per case, so a run that hits the 10:00 UTC stop still reports what finished, with n stated.
+- Results are written per case, so a run that hits the 12:00 UTC stop still reports what finished, with n stated.
 - Speed rules for every private run:
   - Keep the model loaded (`keep_alive: "30m"`).
   - Order prompts system → document pages → task, so the second call of a run reuses the cached prompt prefix and
@@ -878,9 +879,9 @@ Rows without a quote are dropped. Never add a number from memory.
 | --- | --- | --- | --- |
 | P0 (≈45 min) | Preflight, check the git repo (it already holds the setup commits on `main`; only if `.git` is missing, `git init -b main` and commit everything), `KAYA_HOME` in `.env`, commit `config/capabilities.json`, pricing check, downloads, splits, STATUS.md | Orchestrator | G0: preflight READY or BLOCKED recorded; P0 commit |
 | P1 (≈3.5 h) | WP-0 foundation + pilot #1, in parallel with WP-DATA | 2 subagents | **G1**: section 12.2 |
-| P2 (until Sun 06:00 UTC) | WP-HO1 first, then WP-A, B, C, P, HO2, F, D, E, G, H; at most 4 in parallel | Subagents in worktrees | G2 per WP: section 10.5 + review |
-| P3 (06:00–10:30 UTC) | WP-INT: merge, leakage check, private held-out run (from 06:00), demo chain, fresh-clone test, cloud held-out eval on the fresh quota (08:00–10:30), calibration | Orchestrator + 1–2 subagents | **G3 feature freeze** at 09:30 for code; eval finishes by 10:30 |
-| P4 (09:30–12:30 UTC) | WP-DOCS: README, DATA.md, deck, video script, HANDOFF.md, tag v1.0 (start drafts at 09:30; fill in the final numbers after 10:30) | 2 subagents | **G4 hand-off** |
+| P2 (until Sun 08:00 UTC) | WP-HO1 first, then WP-A, B, C, P, HO2, F, D, E, G, H; at most 4 in parallel | Subagents in worktrees | G2 per WP: section 10.5 + review |
+| P3 (08:00–12:30 UTC) | WP-INT: merge, leakage check, private held-out run (08:00–12:00), demo chain, fresh-clone test, cloud held-out eval on the fresh quota (08:00–12:30), calibration | Orchestrator + 1–2 subagents | **G3 feature freeze** at 11:30 for code; eval finishes by 12:30 |
+| P4 (11:30–14:30 UTC) | WP-DOCS: README, DATA.md, deck, video script, HANDOFF.md, tag v1.0 (start drafts at 11:30; fill in the final numbers after 12:30) | 2 subagents | **G4 hand-off** |
 
 ### 12.2 G1 checklist
 - [ ] `kaya/schemas` complete and frozen; `models.py` (Input and Result) exists for **all 30** specialists, written from
@@ -1223,7 +1224,7 @@ network guard (section 8, item 14). WP-P makes it real:
 4. **Comparison tooling:** `python -m kaya eval --profile private --split <split> --tier 1 --per-specialist <n>`.
    - It writes results per case, can resume, and stops cleanly at `--deadline <UTC time>`.
    - In P2, test it on dev cases with `qwen3:4b` (faster), plus 2–3 smoke cases on the 9B.
-   - The held-out comparison runs in P3 (WP-INT step 3) with `--deadline 10:00Z`.
+   - The held-out comparison runs in P3 (WP-INT step 3) with `--deadline 12:00Z`.
    - **Thinking on or off.** On 4 dev cases (one each for #15, #21, #24 and #9), compare `think: false` with
      `think: true`. Keep thinking on only if it gets at least one more case right **and** the p50 latency stays under
      10 minutes; otherwise keep it off. Record the result in `docs/PRIVATE_DEPLOYMENT.md`.
@@ -1248,7 +1249,7 @@ network guard (section 8, item 14). WP-P makes it real:
 1. Merge every passing WP; re-run the offline tests, the leakage check and the MCP smoke test.
 2. Commit the held-out set (`git add -f evals/heldout`) **only after** the final held-out run.
 3. Held-out evaluation:
-   - **From 06:00 UTC:** start the private-profile held-out run (section 10.8) in the background. It needs no cloud
+   - **From 08:00 UTC:** start the private-profile held-out run (section 10.8) in the background. It needs no cloud
      quota.
    - **From 08:00 UTC, on the fresh daily quota:** run the cloud held-out eval in this order: Tier 1, Tier 2, then
      Tier 3 (Tier 3 on `light`).
@@ -1365,10 +1366,10 @@ network guard (section 8, item 14). WP-P makes it real:
 2. At 70% of the `main` model's day-1 quota: no more `main` calls for Tier 2 or Tier 3 dev work (use `light`). At 90%:
    `main` only for Tier 1 G2 gate runs.
 3. G1 more than 1 hour late: all Tier 3 specialists stay `beta` (models only); WPs build Tier 1 and Tier 2 only.
-4. At Sun 03:00 UTC, any Tier 1 specialist not past G2: spawn a fresh subagent dedicated to that one specialist, and
+4. At Sun 05:00 UTC, any Tier 1 specialist not past G2: spawn a fresh subagent dedicated to that one specialist, and
    drop the rest of its WP's unfinished Tier 3 work.
-5. At Sun 06:00 UTC (end of P2): no new specialist work. Anything not past G2 becomes `beta`.
-6. At feature freeze (Sun 09:30 UTC): only fixes that a failing test or a held-out regression demands.
+5. At Sun 08:00 UTC (end of P2): no new specialist work. Anything not past G2 becomes `beta`.
+6. At feature freeze (Sun 11:30 UTC): only fixes that a failing test or a held-out regression demands.
 7. If fewer than 20 specialists are active at freeze: promote Tier 3 specialists that pass smoke on held-out, until 20.
 8. **Never cut:** the MCP server, the evaluation scoreboard, README, DATA.md, the demo chain, HANDOFF.md, and the
    private deployment script with its documentation (even if the comparison is "not measured").
