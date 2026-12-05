@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-05T17:13:07Z",
+ "fetched_at": "2026-12-05T17:21:23Z",
  "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
  "series": {
   "WPU1174": {
-   "title": "WPU1174",
+   "title": "PPI: Transformers and power regulators",
    "points": [
     {
      "period": "2015-01",
@@ -576,7 +576,7 @@
    ]
   },
   "WPU1175": {
-   "title": "WPU1175",
+   "title": "PPI: Switchgear, switchboard, industrial controls equipment",
    "points": [
     {
      "period": "2015-01",
@@ -1149,7 +1149,7 @@
    ]
   },
   "PCU335313335313": {
-   "title": "PCU335313335313",
+   "title": "PPI: Switchgear and switchboard apparatus manufacturing (NAICS 335313)",
    "points": [
     {
      "period": "2015-01",
@@ -1722,7 +1722,7 @@
    ]
   },
   "PCU335311335311": {
-   "title": "PCU335311335311",
+   "title": "PPI: Power, distribution, and specialty transformer manufacturing (NAICS 335311)",
    "points": [
     {
      "period": "2015-01",
@@ -2295,7 +2295,7 @@
    ]
   },
   "PCU335312335312": {
-   "title": "PCU335312335312",
+   "title": "PPI: Motor and generator manufacturing (NAICS 335312)",
    "points": [
     {
      "period": "2015-01",
@@ -2868,7 +2868,7 @@
    ]
   },
   "WPU10260314": {
-   "title": "WPU10260314",
+   "title": "PPI: Copper wire and cable",
    "points": [
     {
      "period": "2015-01",
@@ -3437,7 +3437,7 @@
    ]
   },
   "WPU102502": {
-   "title": "WPU102502",
+   "title": "PPI: Copper and brass mill shapes",
    "points": [
     {
      "period": "2015-01",
@@ -4010,7 +4010,7 @@
    ]
   },
   "WPUIP2312301": {
-   "title": "WPUIP2312301",
+   "title": "PPI: Inputs to other nonresidential construction industries",
    "points": [
     {
      "period": "2015-01",
@@ -4583,7 +4583,7 @@
    ]
   },
   "PCU333618333618": {
-   "title": "PCU333618333618",
+   "title": "PPI: Other engine equipment manufacturing (NAICS 333618)",
    "points": [
     {
      "period": "2015-01",

@@ -22,6 +22,17 @@ UA = "kaya-procurement-agent/0.1 (research prototype)"
 BLS_URL = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
 BLS_SERIES = ["WPU1174", "WPU1175", "PCU335313335313", "PCU335311335311", "PCU335312335312",
               "WPU10260314", "WPU102502", "WPUIP2312301", "PCU333618333618"]
+BLS_TITLES = {  # labels from plan.md 11.2 (series ids) and the NAICS industry names of the PCU codes
+    "WPU1174": "PPI: Transformers and power regulators",
+    "WPU1175": "PPI: Switchgear, switchboard, industrial controls equipment",
+    "PCU335313335313": "PPI: Switchgear and switchboard apparatus manufacturing (NAICS 335313)",
+    "PCU335311335311": "PPI: Power, distribution, and specialty transformer manufacturing (NAICS 335311)",
+    "PCU335312335312": "PPI: Motor and generator manufacturing (NAICS 335312)",
+    "WPU10260314": "PPI: Copper wire and cable",
+    "WPU102502": "PPI: Copper and brass mill shapes",
+    "WPUIP2312301": "PPI: Inputs to other nonresidential construction industries",
+    "PCU333618333618": "PPI: Other engine equipment manufacturing (NAICS 333618)",
+}
 LEADTIME_PAGES = {
     "powermag_transformers_in_2026_2026-01-02.html":
         "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
@@ -72,7 +83,7 @@ def step_bls() -> None:
             raw.unlink()
             continue
         for s in d["Results"]["series"]:
-            ent = series.setdefault(s["seriesID"], {"title": s["seriesID"], "points": {}})
+            ent = series.setdefault(s["seriesID"], {"title": BLS_TITLES.get(s["seriesID"], s["seriesID"]), "points": {}})
             for p in s["data"]:
                 if p["period"].startswith("M") and p["period"] != "M13":
                     try:
@@ -82,7 +93,8 @@ def step_bls() -> None:
     for sid, ent in series.items():
         ent["points"] = [{"period": k, "value": v} for k, v in sorted(ent["points"].items())]
     if series:
-        out.write_text(json.dumps({"fetched_at": now(), "source_url": BLS_URL, "series": series}, indent=1))
+        prev = json.loads(out.read_text())["fetched_at"] if out.exists() else now()  # keep the original fetch time
+        out.write_text(json.dumps({"fetched_at": prev, "source_url": BLS_URL, "series": series}, indent=1))
         log(f"bls: wrote {len(series)} series, {sum(len(s['points']) for s in series.values())} points")
 
 
