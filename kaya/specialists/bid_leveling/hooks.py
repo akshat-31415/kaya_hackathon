@@ -336,7 +336,7 @@ def _narrative(inp: Input, facts: str, catalog: list[dict], ranking: list[str], 
     user = (f"<facts>\n{facts}\n</facts>\n<catalog>\n" + "\n".join(f"{c['id']} ({c['bidder']}): {c['quote']}"
                                                                    for c in catalog) + f"\n</catalog>\n\n{NARRATIVE_TASK}")
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=Narrative)
+                   result_model=Narrative, effort="low")
     if resp.parsed is None:
         ctx.warn("the model returned no narrative; plain reasons were written from the facts")
         return [], []
@@ -387,7 +387,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
             body = "\n\n".join(_bid_block(st, suggest_matches(inp, st.parsed)) for st in group if st.doc is not None)
             user = f"{_scope_view(inp)}\n\n{body}\n\n{MAP_TASK}"
             resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
-                           result_model=BatchDraft)
+                           result_model=BatchDraft, effort="medium")  # mechanical reading, aided by program hints
             if resp.parsed is None:
                 ctx.warn(f"a group of {len(group)} bids returned no usable reading ({resp.finish_reason})")
                 continue
