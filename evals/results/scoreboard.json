@@ -14,13 +14,13 @@
       "traps_handled": "1/1",
       "median_tokens": 11631,
       "median_cost_usd": 0.022346,
-      "latency_p50_s": 45.97,
-      "latency_p95_s": 599.57,
+      "latency_p50_s": 47.51,
+      "latency_p95_s": 98.29,
       "models": [
         "gemini:gemini-3.6-flash"
       ],
-      "updated_at": "2026-12-05T18:03:45Z"
+      "updated_at": "2026-12-05T18:28:43Z"
     }
   },
-  "updated_at": "2026-12-05T18:03:45Z"
+  "updated_at": "2026-12-05T18:28:43Z"
 }
