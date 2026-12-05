@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:48 · **Phase:** P1 → G1 review
+- **UTC:** 2026-12-05 17:52 · **Phase:** P1, G1 review FAIL #1 → WP-0 fixing (due 18:30)
 - **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
@@ -26,7 +26,7 @@
 ## Work packages
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
-| WP-0 | review (892f491) | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Opus review running |
+| WP-0 | review (892f491) | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Review 1 FAIL (4 blocking: leakage check misses names/money; case strings in prompts incl. held-out section id; tag cap bypass via failover; invented-entities metric ~always 0). Fixes sent 17:52 |
 | WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
 | WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
