@@ -12,7 +12,7 @@ result_model: kaya.specialists.submittal_review_drafter.models:Result
 prompt: prompt.md
 tools: []
 model_role: light
-effort: low
+effort: medium
 max_tokens: 16000
 max_turns: 8
 timeout_s: 420
