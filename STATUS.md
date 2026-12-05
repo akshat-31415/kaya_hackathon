@@ -1,8 +1,8 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:45 · **Phase:** P1
-- **Next action:** wait for WP-DATA (≈20:30) and WP-0 (G1 21:40) → review subagent → merge → G1 →
+- **UTC:** 2026-12-05 17:25 · **Phase:** P1
+- **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m, ../kaya-wp-data.
 
@@ -24,9 +24,9 @@
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
 | WP-0 | running (17:28) | wp-0 | opus; cap 100 main; engine, MCP, CLI, evals, pilot |
-| WP-0M | done 17:31 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
-| WP-HO1 | running (17:40) | main checkout, evals/heldout only | sonnet; 100 Tier 1 cases; no LLM calls; validates vs wp-0m models, re-validates vs main after G1; due Sun 00:30 |
-| WP-DATA | running (17:27) | wp-data | sonnet; cap 20 main (should need none) |
+| WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
+| WP-HO1 | running (~17:17) | main checkout, evals/heldout only | sonnet; 100 Tier 1 cases; no LLM calls; validates vs wp-0m models, re-validates vs main after G1; due Sun 00:30 |
+| WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
 | WP-A, B, C, P, HO2, F, D, E, G, H | queued (P2) | | |
 
 ## Quota
@@ -43,7 +43,7 @@
 5. WP-DATA skips the "units tables" item: units live in code in `kaya/lookups/units.py` (WP-0).
 6. File-format contract between WP-DATA and WP-0 loaders fixed in both briefs (bls_series.json, lead_time_reference.csv,
    names files, ufgs_parsed JSON, bidtab CSVs, terms_checklist.yaml).
-7. New schedule (team, 17:30 UTC) applied to plan.md sections 2, 3, 4, 12.1, 13 (WP-P, WP-INT) and 15.
+7. New schedule (team, ~17:12 UTC) applied to plan.md sections 2, 3, 4, 12.1, 13 (WP-P, WP-INT) and 15.
    `scripts/keep_building.sh` default deadline moved 13:30 → 15:00 UTC by atomic replace. The watchdog process
    already running (started before the change) keeps its old 13:30 cut-off: no auto-nudges 13:30–14:30 unless people
    restart it. P2 dev work still draws on day-1 quota until 08:00.
