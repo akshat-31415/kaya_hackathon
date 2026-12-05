@@ -3,6 +3,7 @@
   "specialist": "lead_time_predictor",
   "split": "dev",
   "kind": "trap",
+  "trap": true,
   "input": {
     "item": {
       "item_key": "generator-997407",

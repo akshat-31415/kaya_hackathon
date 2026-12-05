@@ -3,6 +3,7 @@
   "specialist": "procurement_log_builder",
   "split": "dev",
   "kind": "synthetic",
+  "trap": false,
   "input": {
     "items": [
       {

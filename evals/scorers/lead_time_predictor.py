@@ -14,7 +14,11 @@ def score(case: dict, envelope: dict) -> dict:
     key = case["answer_key"]
     status = envelope.get("status")
     allowed = _statuses(key)
-    if allowed != ["ok"]:
+    if "ok" in allowed and status != "ok" and status in allowed:
+        # honest-either-way case: content is graded only when the status is ok
+        return {"primary": 0.0, "metrics": {"status_ok": True}, "passed": False,
+                "notes": f"status {status} accepted, no content graded"}
+    if "ok" not in allowed:
         hit = status in allowed
         return {"primary": 1.0 if hit else 0.0, "metrics": {"status_ok": hit}, "passed": hit,
                 "notes": f"trap/expected {allowed}, got {status}"}

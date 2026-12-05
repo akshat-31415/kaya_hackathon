@@ -37,7 +37,7 @@ def _write(case: dict) -> None:
 
 
 def _case(cid: str, kind: str, inp: dict, key: dict, seed: int | None, notes: str) -> dict:
-    return {"case_id": cid, "specialist": "procurement_log_builder", "split": "dev", "kind": kind, "input": inp,
+    return {"case_id": cid, "specialist": "procurement_log_builder", "split": "dev", "kind": kind, "trap": kind == "trap", "input": inp,
             "answer_key": key, "provenance": {"generator": "kaya.specialists.procurement_log_builder.datagen",
                                               "seed": seed, "sources": ["data/processed/lead_time_reference.csv"]},
             "notes": notes}

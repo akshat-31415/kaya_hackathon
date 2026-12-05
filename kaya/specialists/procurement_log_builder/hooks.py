@@ -40,7 +40,7 @@ def _map_categories(inp: Input, ctx: RunContext, available: list[str]) -> dict[s
     user = (f"Listed categories: {', '.join(available)}, none\n\nItems:\n{lines}\n\nMap each item to one listed "
             "category, or 'none' unless it clearly is that kind of equipment.")
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=CategoryMap)
+                   result_model=CategoryMap, effort="low")
     if resp.parsed is None:
         ctx.warn("category mapping returned no usable answer")
         return {}

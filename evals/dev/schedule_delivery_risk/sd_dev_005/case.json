@@ -3,6 +3,7 @@
   "specialist": "schedule_delivery_risk",
   "split": "dev",
   "kind": "trap",
+  "trap": true,
   "input": {
     "schedule": {
       "path": "docs/schedule.csv"

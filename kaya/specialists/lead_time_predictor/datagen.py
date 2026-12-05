@@ -41,7 +41,7 @@ def _published(rows: list[dict], cat: str, needle: str) -> tuple[float, str]:
 
 def _case(cid: str, desc: str, cat: str | None, key: dict, kind: str, expected, env: dict | None, notes: str) -> dict:
     case = {
-        "case_id": cid, "specialist": "lead_time_predictor", "split": "dev", "kind": kind,
+        "case_id": cid, "specialist": "lead_time_predictor", "split": "dev", "kind": kind, "trap": kind == "trap",
         "input": {"item": {"item_key": make_item_key(cat or "item", None, desc), "description": desc},
                   "category": cat, "region": "US", "order_date": "2026-12-05"},
         "answer_key": {**key, "expected_status": expected},

@@ -25,7 +25,7 @@ def _ask_category(inp: Input, ctx: RunContext, available: list[str]) -> str | No
             f"Listed categories: {', '.join(available)}, none\n\nWhich listed category is this item? "
             "Answer 'none' unless the item clearly is that kind of equipment.")
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=CategoryChoice)
+                   result_model=CategoryChoice, effort="low")
     if resp.parsed is None:
         ctx.warn("category mapping returned no usable answer")
         return None

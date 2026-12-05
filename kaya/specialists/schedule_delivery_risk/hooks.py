@@ -65,7 +65,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
                   "(supplier notes) where it explains the delay. Do not include any number or date that is not "
                   "in the item's line.")
         resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                       result_model=ActionPlan)
+                       result_model=ActionPlan, effort="low")
         if resp.parsed is None:
             ctx.warn("action writing returned no usable answer; actions left empty")
         else:

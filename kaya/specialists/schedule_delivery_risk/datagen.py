@@ -167,7 +167,7 @@ def make_case(idx: int, seed: int, n_trains: int, n_fill: int, n_crit: int, trap
                                              "old": line_promised.isoformat(), "new": promised.isoformat(),
                                              "message_id": f"m{i}"}], "slips": [], "chase_emails": [], "state_version": 1})
     case = {
-        "case_id": cid, "specialist": "schedule_delivery_risk", "split": "dev", "kind": "trap" if trap else "synthetic",
+        "case_id": cid, "specialist": "schedule_delivery_risk", "split": "dev", "kind": "trap" if trap else "synthetic", "trap": trap,
         "input": {"schedule": {"path": "docs/schedule.csv"}, "project_start": start.isoformat(), "milestones": miles,
                   "pos": pos, "updates": updates or None, "lead_times": None},
         "answer_key": key,

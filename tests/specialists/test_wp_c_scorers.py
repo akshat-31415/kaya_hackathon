@@ -50,3 +50,13 @@ def test_log_scorer():
         res = {"log": [{"item_key": i, **v} for i, v in k["log"].items()]}
         assert sc.score(case, {"status": "ok", "result": res})["primary"] == 1.0
         assert sc.score(case, {"status": "needs_review", "result": None})["primary"] == 0.0
+
+
+def test_scorers_accept_ok_or_needs_review_keys():
+    case = {"answer_key": {"expected_status": ["ok", "needs_review"], "published_value_weeks": 50.0}}
+    lt = importlib.import_module("evals.scorers.lead_time_predictor")
+    assert lt.score(case, {"status": "needs_review", "result": None})["primary"] == 0.0
+    assert lt.score(case, {"status": "ok", "result": {"p10_weeks": 40, "p50_weeks": 50, "p90_weeks": 60}})["primary"] == 1.0
+    sd = importlib.import_module("evals.scorers.procurement_log_builder")
+    case2 = {"answer_key": {"expected_status": ["ok", "needs_review"], "log": {}}}
+    assert sd.score(case2, {"status": "needs_review"})["primary"] == 1.0

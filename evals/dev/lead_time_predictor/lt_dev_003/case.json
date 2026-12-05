@@ -3,6 +3,7 @@
   "specialist": "lead_time_predictor",
   "split": "dev",
   "kind": "real",
+  "trap": false,
   "input": {
     "item": {
       "item_key": "item-cc4c47",
