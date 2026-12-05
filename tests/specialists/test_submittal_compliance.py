@@ -259,3 +259,16 @@ def test_spec_only_route_uses_the_spec_extractor(tmp_path):
     assert len(items) == 1 and items[0]["status"] == "complies" and items[0]["section_ref"].startswith("26 33 53 2.4.7.c.1")
     assert items[0]["spec_evidence_id"] and items[0]["submittal_evidence_id"]
     assert any("extracted from the spec" in w for w in env.warnings)
+
+
+def test_indeterminate_numbers_never_use_the_model_judgement():
+    from kaya.schemas import SpecRequirement
+    from kaya.specialists.submittal_compliance.hooks import Submitted, decide
+
+    req = SpecRequirement(req_id="R1", section_ref="1.1", text="t", category="rating", parameter="p", value="5",
+                          unit="years", comparator="min")
+    ans = Submitted(req_id="R1", found=True, submitted_value="5", submitted_unit="kW", meets="yes", confidence=0.9)
+    status, note, conf = decide(req, ans, True)
+    assert status == "missing" and "person must check" in note and conf < 0.5
+    text_req = req.model_copy(update={"comparator": "text", "value": None})
+    assert decide(text_req, Submitted(req_id="R1", found=True, meets="yes"), True)[0] == "complies"

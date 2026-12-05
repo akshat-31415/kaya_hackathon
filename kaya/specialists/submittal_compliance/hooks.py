@@ -105,12 +105,13 @@ def _relevant(req: SpecRequirement) -> bool:
     return req.category not in SKIP_CATEGORIES and (req.value is not None or req.comparator == "text")
 
 
-def _extract_requirements(inp: Input, ctx: RunContext) -> list[SpecRequirement] | Final:
+def _extract_requirements(inp: Input, ctx: RunContext, subs: list[ingest.Document]) -> list[SpecRequirement] | Final:
     """Run #1's logic on the spec document and keep the product-relevant requirements."""
     from kaya.specialists.spec_requirements_extractor import hooks as h1
     from kaya.specialists.spec_requirements_extractor.models import Input as Input1
 
     inp1 = Input1(spec_doc=inp.spec_doc)
+    focus = " ".join(d.full_text()[:1500] for d in subs)
     child = RunContext(get_spec("spec_requirements_extractor"), ctx.run_id, ctx.base_dir, timeout_s=ctx.remaining_s())
     child.documents = ctx.documents
     child._step = 1000
@@ -118,6 +119,7 @@ def _extract_requirements(inp: Input, ctx: RunContext) -> list[SpecRequirement] 
     if isinstance(pre, Final):
         return Final(result=Result(), status="needs_review", reason=pre.reason, question=pre.question)
     child.facts.update(pre or {})
+    child.facts["paragraphs"] = _product_paragraphs(child.facts.get("paragraphs") or [], focus)
     out = h1.run(inp1, child)
     ctx.calls.extend(child.calls)
     ctx.warnings.extend(child.warnings)
@@ -129,6 +131,24 @@ def _extract_requirements(inp: Input, ctx: RunContext) -> list[SpecRequirement] 
         kept = kept[:MAX_REQS]
     ctx.warn(f"requirements were extracted from the spec ({len(reqs)} found, {len(kept)} product-relevant checked)")
     return kept
+
+
+def _product_paragraphs(paras: list[dict], focus: str) -> list[dict]:
+    """Keep the product part (PART 2) paragraphs that state values and relate most to the submittal, in document order, so that #1 needs at
+    most two batches. Falls back to all paragraphs when the section has no PART 2."""
+    part2 = [p for p in paras if p.get("part") == 2] or list(paras)
+    budget = 2 * 5500
+    order = [i for i, _ in ingest.bm25_rank([p["text"] for p in part2], focus)] if focus.strip() else []
+    order += [i for i in range(len(part2)) if i not in set(order)]
+    from kaya.specialists.spec_requirements_extractor.hooks import value_hints
+    order.sort(key=lambda i: not value_hints(part2[i]["text"]))  # paragraphs stating values first (stable)
+    chosen, used = set(), 0
+    for i in order:
+        cost = ingest.estimate_tokens(part2[i]["text"]) + 30
+        if used + cost <= budget:
+            chosen.add(i)
+            used += cost
+    return [p for i, p in enumerate(part2) if i in chosen]
 
 
 # ------------------------------------------------------------------ evidence helpers
@@ -152,6 +172,13 @@ class SpecCiter:
                     start = max(0, min(i - 150, len(text) - 420))
                     return text[start:start + 420]
         return text[:420]
+
+    def cite_title(self) -> str | None:
+        """Evidence for the spec section's first paragraph (used when no requirement is known yet)."""
+        if self.doc is None or not self.paras:
+            return None
+        para = next(iter(self.paras.values()))
+        return self.ctx.add_evidence(self.doc.source_id, para["text"][:300], para["locator"], self.doc.title)
 
     def cite(self, req: SpecRequirement) -> str | None:
         para = self.paras.get(_tail_ref(req.section_ref))
@@ -226,27 +253,38 @@ def run(inp: Input, ctx: RunContext) -> Final:
     if not readable:
         return Final(result=Result(), status="needs_review", reason="the submittal documents have no extractable text",
                      question="Please provide a text-based copy of the submittal (the pages are images or scans).")
-    reqs = list(inp.requirements) if inp.requirements else _extract_requirements(inp, ctx)
+    check = None
+    if not inp.requirements:  # spec-only route: confirm the product category from the section title first
+        check = _product_check(None, spec_doc, readable, ctx)
+        if check is not None and check.same_category == "no":
+            return _wrong_product(check, None, SpecCiter(ctx, spec_doc, []), readable, ctx)
+    reqs = list(inp.requirements) if inp.requirements else _extract_requirements(inp, ctx, readable)
     if isinstance(reqs, Final):
         return reqs
     if not reqs:
         return Final(result=Result(), status="needs_review", reason="no requirements to check",
                      question="No product requirements could be found in the spec; which requirements apply?")
     citer = SpecCiter(ctx, spec_doc, reqs)
-    check = _product_check(reqs, spec_doc, readable, ctx)
-    if check is not None and check.same_category == "no":
-        return _wrong_product(check, reqs, citer, readable, ctx)
+    if inp.requirements:
+        check = _product_check(reqs, spec_doc, readable, ctx)
+        if check is not None and check.same_category == "no":
+            return _wrong_product(check, reqs, citer, readable, ctx)
     if check is None or check.same_category == "unclear":
         ctx.warn("could not confirm that the submittal is for the specified kind of product")
     answers = _extract_all(reqs, readable, ctx)
     return _assemble(reqs, answers, citer, readable, ctx, unconfirmed=check is None or check.same_category == "unclear")
 
 
-def _product_check(reqs: list[SpecRequirement], spec_doc: ingest.Document | None, subs: list[ingest.Document],
+def _product_check(reqs: list[SpecRequirement] | None, spec_doc: ingest.Document | None, subs: list[ingest.Document],
                    ctx: RunContext) -> ProductCheck | None:
     title = (spec_doc.meta.get("section_title") if spec_doc else None) or ""
-    spec_part = (f"Specification section: {title}\n" if title else "") + "\n".join(
-        f"- {r.parameter or r.text[:80]}" for r in reqs[:15])
+    if reqs:
+        lines = [f"- {r.parameter or r.text[:80]}" for r in reqs[:15]]
+    else:  # no requirements yet: describe the section by the titles of its product paragraphs
+        titles = [p["title"] for p in ingest.spec_paragraphs(spec_doc) if p.get("part") == 2 and p.get("title")] \
+            if spec_doc else []
+        lines = [f"- {t}" for t in list(dict.fromkeys(titles))[:15]]
+    spec_part = (f"Specification section: {title}\n" if title else "") + "\n".join(lines)
     head = []
     for d in subs:
         head.append(ingest.render_for_llm(d, d.units[:2]))
@@ -322,10 +360,8 @@ def decide(req: SpecRequirement, ans: Submitted | None, quote_ok: bool) -> tuple
                        req.value_max, ans.submitted_value_max)
         if cmp_.status in ("complies", "deviates"):
             return cmp_.status, cmp_.note, min(base, 0.95)
-        if ans.meets in ("yes", "no"):
-            return ("complies" if ans.meets == "yes" else "deviates"), \
-                f"{cmp_.note}; judged by the model: {ans.note or ans.meets}", min(base, 0.6)
-        return "missing", f"{cmp_.note}; cannot confirm compliance", 0.4
+        return "missing", (f"{cmp_.note}; the numbers could not be compared in code, so a person must check the "
+                           f"submitted value and units"), 0.4
     if ans.meets == "yes":
         return "complies", ans.note or "the submittal states the required feature", min(base, 0.85)
     if ans.meets == "no":
@@ -382,14 +418,14 @@ def _assemble(reqs: list[SpecRequirement], answers: dict[str, Submitted], citer:
     return Final(result=result, findings=findings, blocking=blocking, reason=reason, question=question)
 
 
-def _wrong_product(check: ProductCheck, reqs: list[SpecRequirement], citer: SpecCiter, subs: list[ingest.Document],
+def _wrong_product(check: ProductCheck, reqs: list[SpecRequirement] | None, citer: SpecCiter, subs: list[ingest.Document],
                    ctx: RunContext) -> Final:
     evs = []
     if check.quote:
         hit = find_quote(check.quote, subs, check.source_id)
         if hit:
             evs.append(ctx.add_evidence(hit[0].source_id, check.quote, hit[1].locator, hit[0].title))
-    spec_ev = citer.cite(reqs[0])
+    spec_ev = citer.cite(reqs[0]) if reqs else citer.cite_title()
     if spec_ev:
         evs.append(spec_ev)
     msg = f"Submittal is for {check.submittal_product}; the specification requires {check.required_product}"

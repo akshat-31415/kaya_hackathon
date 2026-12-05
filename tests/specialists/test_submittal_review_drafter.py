@@ -84,3 +84,8 @@ def test_hook_with_fake_llm():
     assert by["R1"] == "Provide 480 V, not 208 V."          # safe model wording kept
     assert "999" not in by["R2"] and "60 Hz" in by["R2"]   # unsafe wording replaced by the template
     assert env.status == "ok" and all(e.verified for e in env.evidence)
+
+
+def test_non_mandatory_missing_item_is_minor():
+    assert rules.stamp_for([item("R1", "missing", False)], False) == "approved_as_noted"
+    assert rules.stamp_for([item("R1", "missing", False), item("R2", "deviates", True)], False) == "revise_and_resubmit"
