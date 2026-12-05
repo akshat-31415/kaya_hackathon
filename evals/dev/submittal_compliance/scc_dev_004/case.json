@@ -188,8 +188,8 @@
       {
         "requirement_parameter": "static bypass continuous overload rating",
         "page": 2,
-        "old": "Bypass operation: 110%(11) continuous, 1000% for 60 milliseconds",
-        "new": "Bypass operation: 100% continuous, 1000% for 60 milliseconds",
+        "old": "110%(11) continuous",
+        "new": "Bypass operation: 100% continuous",
         "status_after": "deviates"
       }
     ]

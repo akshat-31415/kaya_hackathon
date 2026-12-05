@@ -141,7 +141,7 @@ def _run_fake(tmp_path, product_check, results, requirements=None):
 
     (tmp_path / "sheet.csv").write_text(
         "Parameter,Value,Unit\nOutput voltage tolerance,1.5,%\nBattery design life,60,months\n"
-        "Safety listing,Listed to UL 1778,\nColour,white,\n")
+        "Safety listing,Listed to standard A-100,\nColour,white,\n")
     fake = FakeLLM()
     fake.add({"parsed": product_check}, specialist="submittal_compliance", result_model="ProductCheck")
     fake.add({"parsed": {"results": results}}, specialist="submittal_compliance", result_model="SubmittedBatch")
@@ -153,8 +153,8 @@ def _run_fake(tmp_path, product_check, results, requirements=None):
         {"req_id": "R2", "section_ref": "26 33 53 2.14.1.c", "text": "battery that is rated for 10 years.",
          "category": "performance", "parameter": "battery life", "value": "10", "unit": "years", "comparator": "min",
          "mandatory": True},
-        {"req_id": "R3", "section_ref": "26 33 53 2.3.3", "text": "in accordance with UL 1778.", "category": "standard",
-         "parameter": "UL 1778", "comparator": "text", "mandatory": False},
+        {"req_id": "R3", "section_ref": "26 33 53 2.3.3", "text": "in accordance with standard A-100.", "category": "standard",
+         "parameter": "listing standard", "comparator": "text", "mandatory": False},
         {"req_id": "R4", "section_ref": "26 33 53 2.14.8.c", "text": "Minimum of 120 days activity history.",
          "category": "performance", "parameter": "activity history", "value": "120", "unit": "days",
          "comparator": "min", "mandatory": True}]
@@ -172,7 +172,7 @@ def test_hook_decides_by_python_and_cites(tmp_path):
          "quote": "Output voltage tolerance | Value: 1.5 | Unit: %", "meets": "yes", "confidence": 0.9},   # model says yes; 1.5 > 1.0
         {"req_id": "R2", "found": True, "submitted_value": "60", "submitted_unit": "months",
          "quote": "Battery design life | Value: 60 | Unit: months", "meets": "yes", "confidence": 0.9},     # 5 years < 10
-        {"req_id": "R3", "found": True, "quote": "Listed to UL 1778", "meets": "yes", "confidence": 0.9},
+        {"req_id": "R3", "found": True, "quote": "Listed to standard A-100", "meets": "yes", "confidence": 0.9},
         {"req_id": "R4", "found": False, "confidence": 0.9}]
     env = _run_fake(tmp_path, same, results)
     by = {i["req_id"]: i for i in env.result["items"]}

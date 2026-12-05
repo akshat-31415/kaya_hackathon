@@ -138,10 +138,10 @@
       },
       {
         "req_id": "R11",
-        "section_ref": "26 33 53 2.3.3",
-        "text": "Internal Wiring. Wiring practices, materials, and coding must be in accordance with the requirements of NFPA 70, OSHA, UL 1778 , and other applicable standards. Protect wire runs in a manner which separates power and control wiring. Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper. Logic-circuit wiring may be smaller. Provide ribbon cables that are at least minimum No. 22 AWG. Provide control wiring with permanently attached wire numbers.",
+        "section_ref": "26 33 53 2.3.6.3",
+        "text": "Drawout Assemblies. Provide a means of lifting, either an overhead device or a hoisting device for drawout assemblies weighing 23 kg 50 lbs or more. Device can either be part of the UPS or a separate portable device that can be used to perform the lifting.",
         "category": "performance",
-        "parameter": "wiring and assembly standard UL 1778",
+        "parameter": "lifting means for heavy drawout assemblies",
         "value": null,
         "unit": null,
         "comparator": "text",
@@ -237,8 +237,8 @@
       },
       {
         "req_id": "R11",
-        "section_ref": "26 33 53 2.3.3",
-        "parameter": "wiring and assembly standard UL 1778",
+        "section_ref": "26 33 53 2.3.6.3",
+        "parameter": "lifting means for heavy drawout assemblies",
         "status": "deviates"
       },
       {

@@ -41,8 +41,8 @@ NUMERIC = [
 ]
 # key, ref, parameter, label, sentence meeting the requirement, sentence that does not
 TEXT = [
-    ("ul1778", "2.3.3", "wiring and assembly standard UL 1778", "Safety listing",
-     "Listed to UL 1778 for uninterruptible power systems", "Certified to IEC 62040-1 only; no UL listing"),
+    ("lift", "2.3.6.3", "lifting means for heavy drawout assemblies", "Drawout module handling",
+     "A lifting device is supplied for the drawout power modules", "No lifting device is supplied; modules are moved by hand"),
     ("hotswap", "2.14.1.c", "hot-swappable fused battery modules", "Battery module serviceability",
      "Battery modules are hot-swappable and individually fused",
      "Battery modules require a UPS shutdown to replace"),

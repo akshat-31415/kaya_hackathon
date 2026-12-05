@@ -80,8 +80,8 @@
       },
       {
         "req_id": "R11",
-        "section_ref": "26 33 53 2.3.3",
-        "parameter": "wiring and assembly standard UL 1778",
+        "section_ref": "26 33 53 2.3.6.3",
+        "parameter": "lifting means for heavy drawout assemblies",
         "status": "deviates"
       },
       {
@@ -102,5 +102,5 @@
     "company": "Findufel Mechanical Supply",
     "model": "QL-628"
   },
-  "notes": "Synthetic data sheet rendered from the key against real UFGS 26 33 53 requirements."
+  "notes": "Spec-only route: no requirements given, so the specialist extracts them from the spec first. Graded on the key items by section_ref + parameter; items the extraction does not produce count as misses."
 }
