@@ -11,6 +11,13 @@ from kaya.specialists.bid_math_checker import core
 
 CASES = Path(__file__).resolve().parents[2] / "evals" / "dev" / "bid_math_checker"
 
+try:
+    import kaya.engine.runner  # noqa: F401
+    HAVE_ENGINE = True
+except ImportError:
+    HAVE_ENGINE = False
+needs_engine = pytest.mark.skipif(not HAVE_ENGINE, reason="engine not merged yet")
+
 
 def line(bidder, no, desc, qty, unit, up, ext=None, **kw):
     return core.LineRec(bidder, no, desc, qty, unit, up, ext if ext is not None else round(qty * up, 2), **kw)
@@ -145,6 +152,7 @@ def _run(case_id, state_dir):
     return case, env
 
 
+@needs_engine
 def test_pipeline_synthetic_case_no_model_call(state_dir):
     case, env = _run("bm_dev_002", state_dir)
     assert env["status"] == "ok", (env["handoff"], env["warnings"])
@@ -155,6 +163,7 @@ def test_pipeline_synthetic_case_no_model_call(state_dir):
     assert all(f["evidence_ids"] for f in env["findings"])
 
 
+@needs_engine
 def test_pipeline_real_case_xlsx_bid_tab(state_dir):
     case, env = _run("bm_dev_001", state_dir)
     s = scorer.score(case, env)
@@ -162,6 +171,7 @@ def test_pipeline_real_case_xlsx_bid_tab(state_dir):
     assert all(e["verified"] for e in env["evidence"])
 
 
+@needs_engine
 def test_pipeline_trap_unreadable_price_page(state_dir):
     case, env = _run("bm_dev_003", state_dir)
     assert env["status"] == "needs_review" and env["handoff"]["question_for_human"]
@@ -169,6 +179,7 @@ def test_pipeline_trap_unreadable_price_page(state_dir):
     assert scorer.score(case, env)["primary"] == 1.0
 
 
+@needs_engine
 def test_text_bid_uses_model_copy_then_python_checks(tmp_path, fake_llm, state_dir):
     pytest.importorskip("kaya.engine.runner")
     from kaya.engine.runner import run_specialist

@@ -11,6 +11,13 @@ from evals.scorers import bid_exclusions_extractor as scorer
 
 CASES = Path(__file__).resolve().parents[2] / "evals" / "dev" / "bid_exclusions_extractor"
 
+try:
+    import kaya.engine.runner  # noqa: F401
+    HAVE_ENGINE = True
+except ImportError:
+    HAVE_ENGINE = False
+needs_engine = pytest.mark.skipif(not HAVE_ENGINE, reason="engine not merged yet")
+
 
 def _case(cid):
     return json.loads((CASES / cid / "case.json").read_text())
@@ -57,6 +64,7 @@ def _run(case, fake_llm, parsed, state_dir):
     return run_specialist("bid_exclusions_extractor", case["input"], base_dir=d).model_dump(mode="json")
 
 
+@needs_engine
 def test_pipeline_with_fake_model_verifies_quotes_and_scores(fake_llm, state_dir):
     case = _case("be_dev_002")  # XLSX bid
     key = case["answer_key"]
@@ -72,6 +80,7 @@ def test_pipeline_with_fake_model_verifies_quotes_and_scores(fake_llm, state_dir
     assert scorer.score(case, env)["primary"] == 1.0
 
 
+@needs_engine
 def test_pipeline_pdf_bid_quotes_verify(fake_llm, state_dir):
     case = _case("be_dev_001")  # PDF bid
     key = case["answer_key"]
@@ -81,6 +90,7 @@ def test_pipeline_pdf_bid_quotes_verify(fake_llm, state_dir):
     assert scorer.score(case, env)["primary"] == 1.0
 
 
+@needs_engine
 def test_unreadable_bid_is_needs_review_without_a_model_call(fake_llm, state_dir):
     env = _run(_case("be_dev_003"), fake_llm, None, state_dir)
     assert env["status"] == "needs_review" and env["handoff"]["question_for_human"]
