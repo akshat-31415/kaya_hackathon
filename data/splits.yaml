@@ -1,0 +1,41 @@
+# Which raw sources are dev and which are held-out (plan.md sections 10.2, 11). Written in P0, 2026-12-05.
+# Dev and held-out never share a raw source document, a seed range, or a fictional-name pool.
+seeds:
+  dev: [1, 9999]
+  heldout: [10000, 99999]
+names:
+  dev: data/processed/fictional_names_dev.txt
+  heldout: data/processed/fictional_names_heldout.txt
+
+# UFGS Division 26 sections (data/raw/specs/UFGS_DIVISION_26.zip), sorted; 26 23 00 -> dev, 26 32 15 -> held-out,
+# the remaining 43 alternate (even positions dev, odd positions held-out).
+ufgs_sections:
+  dev: ["26 23 00", "26 05 13", "26 05 33", "26 05 73", "26 11 13.00 20", "26 11 16", "26 12 21", "26 13 01",
+        "26 13 13", "26 13 32", "26 22 00.00 10", "26 27 13.10 30", "26 27 29", "26 29 01.00 10", "26 29 23",
+        "26 33 53", "26 35 44", "26 37 13", "26 42 13", "26 42 17", "26 51 00", "26 55 80", "26 56 20"]
+  heldout: ["26 32 15", "26 05 19.00 10", "26 05 48", "26 08 00", "26 11 14.00 10", "26 12 19", "26 13 00",
+            "26 13 02", "26 13 14", "26 20 00", "26 24 13", "26 27 14.00 20", "26 28 00.00 10", "26 29 02.00 10",
+            "26 31 00", "26 35 43", "26 36 23", "26 41 00", "26 42 15", "26 42 19.00 10", "26 55 53", "26 56 00"]
+
+spec_pdfs:
+  dev: [data/raw/specs/UFGS_26_23_00.pdf]
+  heldout: [data/raw/specs/UFGS_26_32_15.pdf]
+
+datasheets:
+  dev: [data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf, data/raw/datasheets/schneider_galaxy_vx_ups_tech_spec.pdf]
+  heldout: [data/raw/datasheets/schneider_galaxy_990-91399.pdf, data/raw/datasheets/generac_MD2000.pdf,
+            data/raw/datasheets/kohler_g5-589_KD3000.pdf, data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf]
+
+bidtabs:
+  dev: [data/raw/bidtabs/msdot_110038301000.pdf]
+  heldout: [data/raw/bidtabs/ctdot_0320-0017.pdf, data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf]
+
+bls_series:
+  dev: [WPU1174, PCU335311335311]
+  heldout: [WPU1175, PCU335313335313, PCU335312335312, WPU10260314, WPU102502, WPUIP2312301, PCU333618333618]
+
+# Lead-time reference rows are shared reference data; held-out lead-time cases use leave-one-source-out.
+leadtime: reference
+# Screening lists, filings: runtime data used by both splits (keys come from list membership / case design).
+lists: runtime
+filings: runtime
