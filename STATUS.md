@@ -39,7 +39,7 @@
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
 | WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-E | review (5030803) | wp-e | #9 dev 1.0 (n=6), #10 1.0, #11 1.0 (smoke); 22 main/18 light, 1 search; opus review running |
+| WP-E | fixing after review 1 FAIL (due 20:15) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
 | WP-P, F, G, H | queued (order P, F, G, H) | | |
 
 ## Quota
