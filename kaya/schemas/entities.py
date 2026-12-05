@@ -19,7 +19,7 @@ class SpecRequirement(BaseModel):
     """One requirement taken from a specification paragraph."""
 
     req_id: str = Field(description="Unique id within the extraction")
-    section_ref: str = Field(description="Spec section and paragraph, e.g. '26 32 15 2.1.3'")
+    section_ref: str = Field(description="Spec section and paragraph, e.g. '26 99 99 2.1.3'")
     text: str = Field(description="Requirement text")
     category: str = Field(description="Requirement category, e.g. rating, performance, submittal, testing")
     parameter: str | None = Field(default=None, description="Parameter name, e.g. 'output power'")

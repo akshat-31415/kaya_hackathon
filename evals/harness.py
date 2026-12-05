@@ -102,6 +102,42 @@ def _docs_text(case_dir: Path, case_input: Any) -> str:
     return "\n".join(texts)
 
 
+NAME_FIELDS = {"vendor", "manufacturer", "model", "bidder", "company", "matched_name", "recommended_bidder", "name"}
+
+
+def _name_values(obj: Any) -> list[str]:
+    """String values of name-like fields anywhere in a Result."""
+    out: list[str] = []
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in NAME_FIELDS and isinstance(v, str) and v.strip():
+                out.append(v)
+            elif k in NAME_FIELDS and isinstance(v, dict) and isinstance(v.get("name"), str):
+                out.append(v["name"])
+            else:
+                out += _name_values(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            out += _name_values(v)
+    return out
+
+
+def _supported(name: str, support: str) -> bool:
+    from rapidfuzz import fuzz
+
+    n = normalize(name)
+    return not n or n in support or (len(n) >= 4 and fuzz.partial_ratio(n, support) >= 90)
+
+
+def invented_entities(env: dict, support: str) -> list[str]:
+    """Entities not backed by the input, the input documents or the evidence: surviving finding entities and
+    name-like Result fields (fuzzy >= 90), plus findings grounding removed for unsupported entities."""
+    out = [ent for f in env.get("findings") or [] for ent in f.get("entities") or [] if not _supported(ent, support)]
+    out += [v for v in _name_values(env.get("result") or {}) if not _supported(v, support)]
+    out += [w for w in env.get("warnings") or [] if "removed: entities not found" in w]
+    return out
+
+
 def common_checks(spec: Any, case: dict, case_dir: Path, env: dict) -> dict:
     """Schema validity, citation validity, invented entities, trap handling, usage."""
     schema_ok = True
@@ -116,8 +152,7 @@ def common_checks(spec: Any, case: dict, case_dir: Path, env: dict) -> dict:
     verified = sum(1 for e in evidence if e.get("verified"))
     support = normalize(json.dumps(case.get("input", {})) + " " + _docs_text(case_dir, case.get("input", {})) + " "
                         + " ".join(e.get("quote", "") for e in evidence))
-    invented = [ent for f in env.get("findings") or [] for ent in f.get("entities") or []
-                if ent and normalize(ent) not in support]
+    invented = invented_entities(env, support)
     expected = case.get("answer_key", {}).get("expected_status", "ok")
     expected = [expected] if isinstance(expected, str) else list(expected)
     is_trap = case.get("kind") == "trap" or "ok" not in expected

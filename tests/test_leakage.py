@@ -55,3 +55,22 @@ def test_numbers_and_model_tokens(heldout, tmp_path):
 def test_empty_heldout(tmp_path, capsys):
     assert lc.main(["--heldout", str(tmp_path / "missing"), "--search", str(tmp_path)]) == 0
     assert "0 held-out cases" in capsys.readouterr().out
+
+
+def test_dict_keys_and_round_totals_are_collected(tmp_path):
+    import json as _json
+
+    from evals.leakage_check import check, collect
+
+    ho = tmp_path / "ho" / "x" / "c1"
+    ho.mkdir(parents=True)
+    (ho / "case.json").write_text(_json.dumps({"input": {}, "answer_key": {
+        "base_totals": {"Quellmark Builders": 1250000}, "award": "Quellmark Builders", "items": [{"value": 650}]}}))
+    _, needles = collect(tmp_path / "ho")
+    assert "quellmark builders" in needles and "1250000" in needles and "650" not in needles
+    assert "base_totals" not in needles
+    root = tmp_path / "src"
+    root.mkdir()
+    (root / "a.md").write_text("winner Quellmark Builders\n")
+    (root / "b.yaml").write_text("max_tokens: 16000\n")
+    assert len(check(tmp_path / "ho", [root])) == 1

@@ -68,6 +68,11 @@ mean of the findings (or of `main_finding_ids`).
   ```
   For a number you computed (a sum, a CPM float), cite the inputs it came from and say "computed" in the claim; the
   number itself must come from Python, never from the model.
+- **Check your own quotes in postprocess.** Grounding runs after postprocess and only lowers confidence or removes
+  findings; it does not edit your Result. So a Result item must not rest on a quote that fails: either check
+  quotes yourself as the pilot does (`grounding.quote_matches(quote, paragraph_text)`, falling back to the source
+  text), or call `ids = ctx.verified_evidence_ids()` in `postprocess` and drop or null the items whose
+  `evidence_id` is not in `ids`.
 - Grounding: quote must appear at the locator (normalised; fuzzy >= 90 with all numbers exact). A finding without
   verified evidence is capped at 0.3; a finding whose `entities` (vendor/product/model names) are not in its evidence
   or the input is **removed**. So put every vendor, product and model number you name into `entities`.

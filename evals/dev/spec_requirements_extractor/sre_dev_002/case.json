@@ -19,12 +19,6 @@
         "unit": "years"
       },
       {
-        "section_ref": "26 12 21 1.5.3.1",
-        "parameter": "certified record of satisfactory field operation",
-        "value": "6000",
-        "unit": "hours"
-      },
-      {
         "section_ref": "26 12 21 1.5.3.2",
         "parameter": "maximum age of products at delivery",
         "value": "4",
@@ -34,12 +28,6 @@
         "section_ref": "26 12 21 2.2.1.1.a",
         "parameter": "load-break connector continuous current rating",
         "value": "200",
-        "unit": "amperes"
-      },
-      {
-        "section_ref": "26 12 21 2.2.1.1.a",
-        "parameter": "load-break connector short time rating",
-        "value": "10,000",
         "unit": "amperes"
       },
       {

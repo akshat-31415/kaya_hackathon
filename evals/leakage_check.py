@@ -9,9 +9,8 @@ never printed, so the output can be shared without spreading held-out content.
 Distinctive strings (from `input` and `answer_key`, recursively):
 - `name`: values of name-like keys (name, vendor, bidder, manufacturer, model, company, ...), at least 4 characters;
 - `model`: tokens that mix letters and digits, at least 4 characters (model-number-like);
-- `number`: numbers with 4 or more digits. Excluded on purpose, because they appear everywhere (configs, standard
-  citations, UFGS boilerplate) and would drown real hits in noise: four-digit years 1950-2100 and round numbers
-  (multiples of 100, e.g. 6000, 10,000);
+- `number`: numbers of 1000 or more, except plausible four-digit years 1900-2100 (they appear in every citation);
+- dict keys of 4+ characters that are not snake_case field names (answer keys keyed by bidder/vendor/item names);
 - `quote`: string values of 30 or more characters.
 Standard UFGS submittal designators (SD-01 ... SD-11), percentile names (P10/P50/P90) and snake_case schema field
 names are not model numbers and are skipped.
@@ -30,7 +29,8 @@ from pathlib import Path
 from typing import Any
 
 NAME_KEYS = {"name", "names", "vendor", "vendors", "vendor_name", "bidder", "bidders", "manufacturer", "model",
-             "company", "supplier", "matched_name", "recommended_bidder"}
+             "model_aliases", "company", "supplier", "matched_name", "recommended_bidder", "award", "query", "clear",
+             "no_alerts_for", "origin", "item_key", "po_number"}
 SKIP_KEYS = {"case_id", "specialist", "split", "kind", "provenance", "notes", "path", "source_id"}
 STOPLIST = {"utf-8", "utf8", "sha1", "sha256", "iso-8601", "x86_64", "none", "null", "true", "false", "n/a",
             "unknown", "usd", "test", "sample"}
@@ -64,8 +64,10 @@ def _is_year(digits: str) -> bool:
 
 
 def _generic_number(digits: str) -> bool:
-    """Years and round numbers (multiples of 100) are too common to signal leakage."""
-    return _is_year(digits) or int(digits) % 100 == 0
+    """Plausible years (1900-2100) and numbers below 1000 are too common to signal leakage; round large numbers
+    (bid totals such as 1,250,000) still count."""
+    n = int(digits)
+    return n < 1000 or (len(digits) == 4 and 1900 <= n <= 2100)
 
 
 _GENERIC_TOKEN = re.compile(r"^(sd-\d{2}|p\d{2}|.*_.*)$")  # SD codes, P10/P50/P90, snake_case field names
@@ -96,7 +98,14 @@ def _walk(obj: Any, key: str | None, out: dict[str, str]) -> None:
         return
     if isinstance(obj, dict):
         for k, v in obj.items():
-            _walk(v, str(k).lower(), out)
+            ks = str(k).strip()
+            # answer keys are often keyed by bidder, vendor or item names (base_totals, per_bid, log, ...)
+            # schema field names are plain lower-case words or snake_case; names and keys have capitals, digits,
+            # spaces, hyphens or separators
+            if (len(ks) >= 4 and "_" not in ks and not re.fullmatch(r"[a-z]+", ks)
+                    and ks.lower() not in STOPLIST and key not in SKIP_KEYS):
+                out.setdefault(ks.lower(), "name")
+            _walk(v, ks.lower(), out)
     elif isinstance(obj, list):
         for v in obj:
             _walk(v, key, out)
@@ -148,6 +157,17 @@ def _bounded(needle: str, line: str) -> bool:
     return False
 
 
+def _engine_constant(needle: str) -> bool:
+    """Round hundreds below 100,000 (token budgets, limits, timeouts) are ignored in .py code and in `key: number`
+    config lines (spec.yaml); they are still flagged in prompts, descriptions, docs and dev cases, and larger round
+    numbers (bid totals) are always flagged."""
+    digits = re.sub(r"\D", "", needle.split(".")[0])
+    return bool(digits) and int(digits) % 100 == 0 and int(digits) < 100000
+
+
+_CONFIG_LINE = re.compile(r"^\s*[A-Za-z_]+\s*:\s*[\d.]+\s*(#.*)?$")
+
+
 def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
     """Search the roots for distinctive held-out strings and return every hit (strings are reported as hashes)."""
     _, needles = collect(Path(heldout_dir))
@@ -166,6 +186,9 @@ def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
             for i, line in enumerate(lines, 1):
                 low = line.lower()
                 for needle, kind in needles.items():
+                    if kind == "number" and _engine_constant(needle) and (
+                            path.suffix == ".py" or _CONFIG_LINE.match(line)):
+                        continue
                     if needle in low and (kind == "quote" or _bounded(needle, low)):
                         hits.append(Hit(str(path), i, kind, _digest(needle)))
     return hits

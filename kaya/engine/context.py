@@ -105,6 +105,13 @@ class RunContext:
         return Finding(id=f"F{self._finding_n}", claim=claim, label=label, confidence=float(confidence),
                        evidence_ids=list(evidence_ids), entities=list(entities or []))
 
+    def verified_evidence_ids(self) -> set[str]:
+        """Ids of the evidence registered so far that grounding verifies now (for postprocess: drop or null Result
+        items that cite unverified evidence before the engine builds the envelope)."""
+        from kaya.engine import grounding
+
+        return {e.id for e in self.evidence if grounding.verify_one(e, self.documents)[0]}
+
     def warn(self, msg: str) -> None:
         """Add a warning to the envelope."""
         self.warnings.append(msg)

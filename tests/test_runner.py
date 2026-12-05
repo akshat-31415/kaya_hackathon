@@ -156,3 +156,14 @@ def test_timeout_gives_failed_envelope(state_dir, fake_llm):
     llm.set_fake(slow)
     env = run_specialist("spec_requirements_extractor", {"spec_doc": {"path": str(MINI_SPEC)}})
     assert env.status == "failed" and "timed out" in env.handoff.reason
+
+
+def test_harness_counts_invented_entities():
+    from evals.harness import invented_entities
+
+    support = "acme widget co sells the zx-100 breaker"
+    env = {"findings": [{"entities": ["ZX-100", "Phantom Corp"]}],
+           "result": {"vendors": [{"name": "Acme Widget Co"}, {"name": "Ghost Industries"}], "model": "ZX-100"},
+           "warnings": ["F3 removed: entities not found in its evidence or the input: ['Nope Inc']"]}
+    out = invented_entities(env, support)
+    assert sorted(out[:2]) == ["Ghost Industries", "Phantom Corp"] and len(out) == 3

@@ -37,12 +37,6 @@
         "unit": "years"
       },
       {
-        "section_ref": "26 23 00 1.5.6.1",
-        "parameter": "certified record of satisfactory field operation",
-        "value": "6000",
-        "unit": "hours"
-      },
-      {
         "section_ref": "26 23 00 2.2.2.e",
         "parameter": "insulating barrier thickness",
         "value": "6.35",

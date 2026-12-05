@@ -265,14 +265,16 @@ def _call_entry(e: dict, role: str, messages: list, tools: list | None, result_m
     """Call one provider with retries. Returns (response, cache record) or raises _Failover / RunTimeout."""
     s = config.settings().get("llm", {})
     backoff = list(s.get("retry_backoff_s", [5, 15]))
-    rate_waited = False
+    rate_waits = 0
     length_retried = False
     attempt = 0
     while True:
         if _remaining(deadline) < 2:
             raise RunTimeout("run deadline reached before the model answered")
         try:
-            ledger.acquire(e, role if e.get("_primary") else "backup", deadline)
+            ledger.acquire(e, role, deadline)
+        except ledger.TagCapExceeded:
+            raise  # the work package's share is used up: never fail over around it
         except ledger.QuotaExceeded as q:
             raise _Failover(str(q), count_failure=False)
         except ledger.LimiterTimeout as lt:
@@ -294,9 +296,9 @@ def _call_entry(e: dict, role: str, messages: list, tools: list | None, result_m
                     ledger.learn_daily_limit(e, str(r))
                     ledger.open_circuit(e["provider"], e["model"], 1800, str(r))
                     raise _Failover(f"daily quota exhausted: {r}", count_failure=False)
-                if rate_waited:
+                if rate_waits >= 2:  # plan 8.3: wait the server delay and retry twice, then fail over
                     raise _Failover(f"rate limited: {r}")
-                rate_waited = True
+                rate_waits += 1
                 ledger.penalize(e)
                 wait = min(r.retry_after or 20.0, float(s.get("max_rate_limit_wait_s", 90)))
                 if _remaining(deadline) < wait + 5:

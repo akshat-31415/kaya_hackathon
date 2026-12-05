@@ -27,6 +27,10 @@ class QuotaExceeded(RuntimeError):
     """A daily limit or the work package's request cap is used up."""
 
 
+class TagCapExceeded(QuotaExceeded):
+    """This work package used its share of main-role requests (KAYA_TAG_MAX_REQUESTS); never failed over."""
+
+
 class LimiterTimeout(RuntimeError):
     """No rate-limit slot became free within the allowed wait."""
 
@@ -146,7 +150,8 @@ def tag_cap() -> int | None:
 def acquire(entry: dict, role: str, deadline: float | None = None) -> None:
     """Wait for a rate-limit slot for this model and record the attempt (failed attempts count too).
 
-    Raises QuotaExceeded when the model's daily limit or the tag's cap (main role only) is used up, and
+    Every attempt of a main-role request counts against the tag's cap, whatever the provider (failover included).
+    Raises TagCapExceeded when the tag's cap is used up, QuotaExceeded when the model's daily limit is, and
     LimiterTimeout when no slot frees within the wait limit or the run deadline.
     """
     key = model_key(entry["provider"], entry["model"])
@@ -172,7 +177,7 @@ def acquire(entry: dict, role: str, deadline: float | None = None) -> None:
                 raise QuotaExceeded(f"daily limit reached for {key} ({m['today']} calls this quota day)")
             tags = st.setdefault("tags", {})
             if cap is not None and tags.get(tag, 0) >= cap:
-                raise QuotaExceeded(f"request cap reached for tag {tag} ({cap} main calls this quota day)")
+                raise TagCapExceeded(f"request cap reached for tag {tag} ({cap} main calls this quota day)")
             if len(m["recent"]) < rpm:
                 m["recent"].append(now)
                 m["today"] += 1
@@ -212,9 +217,23 @@ def limiter_state() -> dict:
 # ------------------------------------------------------------------ circuit breaker
 
 def circuit_allows(provider: str, model: str) -> bool:
-    """False while this model's circuit is open (cooling down)."""
-    st = _read_json("health.json").get(model_key(provider, model))
-    return not st or st.get("open_until", 0) <= time.time()
+    """False while this model's circuit is open. After the cool-down exactly one caller gets a probe request
+    (the circuit stays closed to others for 60 s while it runs); its success closes the circuit, its failure
+    re-opens it with a doubled cool-down."""
+    key = model_key(provider, model)
+    st = _read_json("health.json").get(key)
+    if not st or (st.get("failures", 0) < int(_settings("circuit").get("failures_to_open", 3))
+                  and st.get("open_until", 0) <= time.time()):
+        return True
+    if st.get("open_until", 0) > time.time():
+        return False
+    with _locked_json("health.json") as hs:
+        s = hs.get(key, {})
+        if s.get("open_until", 0) > time.time():
+            return False
+        s["open_until"] = time.time() + 60  # probe window: only this caller tries
+        hs[key] = s
+    return True
 
 
 def record_success(provider: str, model: str) -> None:

@@ -19,6 +19,6 @@ class Input(BaseModel):
 class Result(BaseModel):
     """Requirements extracted from one specification section."""
 
-    section_number: str | None = Field(default=None, description="Section number, e.g. '26 32 15'")
+    section_number: str | None = Field(default=None, description="Section number, e.g. '26 99 99'")
     section_title: str | None = Field(default=None, description="Section title")
     requirements: list[SpecRequirement] = Field(default_factory=list, description="Extracted requirements")

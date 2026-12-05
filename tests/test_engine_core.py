@@ -169,3 +169,55 @@ def test_ollama_message_conversion():
     out = llm._to_ollama_messages(msgs)
     assert out[0]["tool_calls"][0]["function"]["arguments"] == {"x": 1}
     assert out[1]["tool_name"] == "f"
+
+
+def test_tag_cap_counts_backups_and_never_fails_over(state_dir, monkeypatch):
+    """Main-role attempts count against the tag on every provider; a tag-cap hit propagates (no failover)."""
+    llm.set_fake(None)
+    monkeypatch.setenv("KAYA_OFFLINE", "0")
+    monkeypatch.setenv("KAYA_TAG_MAX_REQUESTS", "1")
+    chain = [{"provider": "gemini", "model": "a", "base_url": "x", "key_env": "K", "rpm": 100, "_primary": True},
+             {"provider": "nvidia", "model": "b", "base_url": "y", "key_env": "K", "rpm": 100, "_primary": False}]
+    monkeypatch.setattr(llm, "provider_chain", lambda role, est=0, profile=None: [dict(e) for e in chain])
+    tried = []
+
+    def req(e, *a, **k):
+        tried.append(e["provider"])
+        raise llm._Failover("AuthenticationError")
+
+    monkeypatch.setattr(llm, "_openai_request", req)
+    with pytest.raises(ledger.TagCapExceeded):
+        llm.complete("main", [{"role": "user", "content": "x"}])
+    assert tried == ["gemini"]  # the backup attempt was refused by the cap, not sent
+    with pytest.raises(ledger.TagCapExceeded):
+        llm.complete("main", [{"role": "user", "content": "y"}])
+    assert tried == ["gemini"]
+
+
+def test_rate_limit_waits_twice_then_fails_over(state_dir, monkeypatch):
+    llm.set_fake(None)
+    monkeypatch.setenv("KAYA_OFFLINE", "0")
+    monkeypatch.setattr(llm, "_sleep", lambda s, d: None)
+    monkeypatch.setattr(ledger, "penalize", lambda e, minutes=10: None)
+    chain = [{"provider": "gemini", "model": "a", "base_url": "x", "key_env": "K", "rpm": 100, "_primary": True}]
+    monkeypatch.setattr(llm, "provider_chain", lambda role, est=0, profile=None: [dict(e) for e in chain])
+    n = {"c": 0}
+
+    def r429(*a, **k):
+        n["c"] += 1
+        raise llm._Retryable("429 retryDelay: 1s", "rate", 1.0)
+
+    monkeypatch.setattr(llm, "_openai_request", r429)
+    with pytest.raises(llm.NoProviderAvailable):
+        llm.complete("light", [{"role": "user", "content": "x"}])
+    assert n["c"] == 3
+
+
+def test_circuit_half_open_single_probe(state_dir, monkeypatch):
+    for _ in range(3):
+        ledger.record_failure("gemini", "p", "503")
+    st = json.loads((state_dir / "runs" / "health.json").read_text())
+    st["gemini:p"]["open_until"] = time.time() - 1
+    (state_dir / "runs" / "health.json").write_text(json.dumps(st))
+    assert ledger.circuit_allows("gemini", "p") is True   # the probe
+    assert ledger.circuit_allows("gemini", "p") is False  # others wait while it runs
