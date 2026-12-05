@@ -1,0 +1,27 @@
+{
+  "case_id": "sre_dev_003",
+  "specialist": "spec_requirements_extractor",
+  "split": "dev",
+  "kind": "trap",
+  "input": {
+    "spec_doc": {
+      "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "section_number": null,
+    "requirements": []
+  },
+  "provenance": {
+    "generator": "hand-written (WP-0)",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Trap: a product data sheet passed as the spec document; must not be treated as a spec section."
+}

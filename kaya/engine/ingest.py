@@ -94,11 +94,11 @@ def _norm_ref(ref: str) -> str:
 
 # ------------------------------------------------------------------ entry points
 
-def resolve_path(ref: DocumentRef | dict | str, base_dir: str | Path | None = None) -> Path:
+def resolve_path(ref: DocumentRef | dict | str | Path, base_dir: str | Path | None = None) -> Path:
     """Find the file a DocumentRef points at: relative to base_dir, then the cwd, then the repo root."""
     if isinstance(ref, dict):
         ref = DocumentRef(**ref)
-    p = ref if isinstance(ref, str) else ref.path
+    p = str(ref) if isinstance(ref, (str, Path)) else ref.path
     if not p:
         raise FileNotFoundError("document reference has no path")
     cand = Path(p).expanduser()
@@ -114,7 +114,7 @@ def source_id_for(data: bytes) -> str:
     return "doc_" + hashlib.sha1(data).hexdigest()[:12]
 
 
-def ingest(ref: DocumentRef | dict | str, base_dir: str | Path | None = None) -> Document:
+def ingest(ref: DocumentRef | dict | str | Path, base_dir: str | Path | None = None) -> Document:
     """Ingest a document (cached by content hash). URL refs are fetched by webtools, not here."""
     if isinstance(ref, dict):
         ref = DocumentRef(**ref)

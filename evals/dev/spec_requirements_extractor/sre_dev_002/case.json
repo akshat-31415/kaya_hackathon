@@ -1,0 +1,198 @@
+{
+  "case_id": "sre_dev_002",
+  "specialist": "spec_requirements_extractor",
+  "split": "dev",
+  "kind": "seeded",
+  "input": {
+    "spec_doc": {
+      "path": "docs/26_12_21_edited.SEC"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "section_number": "26 12 21",
+    "requirements": [
+      {
+        "section_ref": "26 12 21 1.5.3.a",
+        "parameter": "satisfactory commercial or industrial use before bid opening",
+        "value": "2",
+        "unit": "years"
+      },
+      {
+        "section_ref": "26 12 21 1.5.3.1",
+        "parameter": "certified record of satisfactory field operation",
+        "value": "6000",
+        "unit": "hours"
+      },
+      {
+        "section_ref": "26 12 21 1.5.3.2",
+        "parameter": "maximum age of products at delivery",
+        "value": "4",
+        "unit": "years"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.1.a",
+        "parameter": "load-break connector continuous current rating",
+        "value": "200",
+        "unit": "amperes"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.1.a",
+        "parameter": "load-break connector short time rating",
+        "value": "10,000",
+        "unit": "amperes"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.1.b",
+        "parameter": "dead-break connector continuous current rating",
+        "value": "600",
+        "unit": "amperes"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.1.b",
+        "parameter": "dead-break connector short time rating",
+        "value": "25,000",
+        "unit": "amperes"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.1.d",
+        "parameter": "one-piece bushing current rating",
+        "value": "600",
+        "unit": "amperes"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.1.e",
+        "parameter": "load-break switch make-and-latch rating",
+        "value": "12,000",
+        "unit": "amperes"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.2.b.1.c",
+        "parameter": "watthour meter accuracy",
+        "value": "1.0",
+        "unit": "percent"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.2.b.2",
+        "parameter": "current transformer insulation voltage",
+        "value": "600",
+        "unit": "volts"
+      },
+      {
+        "section_ref": "26 12 21 2.2.1.2.b.2",
+        "parameter": "current transformer BIL",
+        "value": "10",
+        "unit": "kV"
+      },
+      {
+        "section_ref": "26 12 21 2.2.2.a",
+        "parameter": "temperature rise",
+        "value": "65",
+        "unit": "degrees C"
+      },
+      {
+        "section_ref": "26 12 21 2.2.2.d",
+        "parameter": "tap size",
+        "value": "2.5",
+        "unit": "percent"
+      },
+      {
+        "section_ref": "26 12 21 2.3.a",
+        "parameter": "less-flammable liquid fire point",
+        "value": "300",
+        "unit": "degrees C"
+      },
+      {
+        "section_ref": "26 12 21 2.3.a",
+        "parameter": "less-flammable liquid dielectric strength",
+        "value": "33",
+        "unit": "kV"
+      },
+      {
+        "section_ref": "26 12 21 2.6.a",
+        "parameter": "warning label letter height",
+        "value": "50",
+        "unit": "mm"
+      },
+      {
+        "section_ref": "26 12 21 2.6.b",
+        "parameter": "fence sign letter height",
+        "value": "75",
+        "unit": "mm"
+      },
+      {
+        "section_ref": "26 12 21 2.10.1",
+        "parameter": "test schedule notice before test date",
+        "value": "45",
+        "unit": "calendar days"
+      },
+      {
+        "section_ref": "26 12 21 2.10.2.c",
+        "parameter": "instrument calibration frequency",
+        "value": "12",
+        "unit": "months"
+      },
+      {
+        "section_ref": "26 12 21 3.5",
+        "parameter": "warning sign spacing",
+        "value": "12",
+        "unit": "meters"
+      },
+      {
+        "section_ref": "26 12 21 3.6",
+        "parameter": "conduit stub-up into cable wells",
+        "value": "50",
+        "unit": "mm"
+      },
+      {
+        "section_ref": "26 12 21 3.6.a",
+        "parameter": "slab thickness",
+        "value": "200",
+        "unit": "mm"
+      },
+      {
+        "section_ref": "26 12 21 3.6.b",
+        "parameter": "gravel base thickness",
+        "value": "150",
+        "unit": "mm"
+      },
+      {
+        "section_ref": "26 12 21 3.6.e",
+        "parameter": "slab projection beyond equipment",
+        "value": "200",
+        "unit": "mm"
+      },
+      {
+        "section_ref": "26 12 21 3.7.2",
+        "parameter": "advance notice of checking and testing",
+        "value": "5",
+        "unit": "working days"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals/dev/spec_requirements_extractor/build_cases.py",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 12 21.SEC"
+    ],
+    "seeded_edits": [
+      {
+        "ref": "1.5.3.2",
+        "from": "more than 3 years prior",
+        "to": "more than 4 years prior"
+      },
+      {
+        "ref": "2.10.1",
+        "from": "Officer 30 calendar days before",
+        "to": "Officer 45 calendar days before"
+      },
+      {
+        "ref": "3.5",
+        "from": "<MET> 9 meters</MET><ENG> 30 feet</ENG>",
+        "to": "<MET> 12 meters</MET><ENG> 40 feet</ENG>"
+      }
+    ]
+  },
+  "notes": "UFGS 26 12 21 SpecsIntact XML with three seeded value edits; the key expects the edited values."
+}

@@ -370,7 +370,7 @@ def _client(e: dict):
 
 def assistant_message(m: Any) -> dict:
     """Keep role, content, tool_calls and extra_content (Gemini thought signatures) exactly as returned."""
-    d = m.model_dump(exclude_none=True)
+    d = m.model_dump(exclude_none=True, exclude={"parsed"}, warnings=False)
     out = {k: v for k, v in d.items() if k in ("role", "content", "tool_calls", "extra_content")}
     out.setdefault("content", "")
     out["role"] = "assistant"
