@@ -132,3 +132,64 @@ def test_scorer_rules():
     trap = {"trap": True, "answer_key": {"expected_status": ["needs_review"]}}
     assert scorer.score(trap, _env([], status="needs_review"))["primary"] == 1.0
     assert scorer.score(trap, _env([], status="ok"))["primary"] == 0.0
+
+
+# ---- engine-backed tests (skipped before the engine is merged); no model is called except the FakeLLM ----
+
+def _run(case_id, state_dir):
+    pytest.importorskip("kaya.engine.runner")
+    from kaya.engine.runner import run_specialist
+
+    case = json.loads((CASES / case_id / "case.json").read_text())
+    env = run_specialist("bid_math_checker", case["input"], base_dir=CASES / case_id).model_dump(mode="json")
+    return case, env
+
+
+def test_pipeline_synthetic_case_no_model_call(state_dir):
+    case, env = _run("bm_dev_002", state_dir)
+    assert env["status"] == "ok", (env["handoff"], env["warnings"])
+    assert env["usage"]["llm_calls"] == 0
+    assert all(e["verified"] for e in env["evidence"]), [e for e in env["evidence"] if not e["verified"]]
+    assert all(e["evidence_id"] for e in env["result"]["errors"])
+    assert scorer.score(case, env)["primary"] == 1.0
+    assert all(f["evidence_ids"] for f in env["findings"])
+
+
+def test_pipeline_real_case_xlsx_bid_tab(state_dir):
+    case, env = _run("bm_dev_001", state_dir)
+    s = scorer.score(case, env)
+    assert env["status"] == "ok" and s["metrics"]["fn"] == 0 and s["metrics"]["fp"] == 0, s
+    assert all(e["verified"] for e in env["evidence"])
+
+
+def test_pipeline_trap_unreadable_price_page(state_dir):
+    case, env = _run("bm_dev_003", state_dir)
+    assert env["status"] == "needs_review" and env["handoff"]["question_for_human"]
+    assert env["usage"]["llm_calls"] == 0
+    assert scorer.score(case, env)["primary"] == 1.0
+
+
+def test_text_bid_uses_model_copy_then_python_checks(tmp_path, fake_llm, state_dir):
+    pytest.importorskip("kaya.engine.runner")
+    from kaya.engine.runner import run_specialist
+
+    text = ("Bid from Orchid Supply Works. We offer the following prices for the package under our standard terms "
+            "and confirm the quantities shown.\n"
+            "Line 1: Panel board, qty 2, unit EA, unit price 100.00, extended 250.00\n"
+            "Line 2: Cable, qty 10, unit LF, unit price 5.00, extended 50.00\n"
+            "Total bid: 300.00\nThanks for the opportunity to bid.\n")
+    f = tmp_path / "bid.txt"
+    f.write_text(text)
+    rows = [{"line_no": "1", "description": "Panel board", "qty": "2", "unit": "EA", "unit_price": "100.00",
+             "extended": "250.00", "quote": "Line 1: Panel board, qty 2, unit EA, unit price 100.00, extended 250.00"},
+            {"line_no": "2", "description": "Cable", "qty": "10", "unit": "LF", "unit_price": "5.00",
+             "extended": "50.00", "quote": "Line 2: Cable, qty 10, unit LF, unit price 5.00, extended 50.00"},
+            {"line_no": "3", "description": "Invented", "qty": "1", "unit": "EA", "unit_price": "9.00",
+             "extended": "9.00", "quote": "Line 3: not in the document"}]
+    fake_llm.add({"parsed": {"bidder": "Orchid Supply Works", "lines": rows, "stated_total": "300.00",
+                             "total_quote": "Total bid: 300.00"}}, specialist="bid_math_checker", phase="final")
+    env = run_specialist("bid_math_checker", {"bids": [{"path": str(f)}]}, base_dir=tmp_path).model_dump(mode="json")
+    kinds = sorted((e["line_no"], e["kind"]) for e in env["result"]["errors"])
+    assert kinds == [("1", "extension")]  # the stated total equals the sum of the stated extensions: no sum error
+    assert any("dropped a price line" in w for w in env["warnings"])
+    assert env["usage"]["llm_calls"] == 1

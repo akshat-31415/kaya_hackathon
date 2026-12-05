@@ -1,0 +1,212 @@
+"""Bid exclusions and qualifications extractor (#16).
+
+prepare (Python): ingest the bid; stop with needs_review when it has no readable text (a scan or an image).
+run (LLM, one call, a few for very long bids): the model lists each statement that limits or qualifies the price, with a
+    type, what it affects and a verbatim quote of the sentence. It never writes the evidence or the locator.
+assemble (Python, shared with bid_leveling): every quote must be found in the bid (else the statement is dropped with a
+    warning); the item text is the verbatim quote; evidence = the quote at the unit (page, or sheet and row) that
+    contains it; duplicates are merged; the bidder name must occur in the bid text.
+"""
+from __future__ import annotations
+
+import re
+from typing import Literal
+
+from pydantic import BaseModel, Field
+from rapidfuzz import fuzz
+
+from kaya.engine import config, ingest
+from kaya.engine.context import Final, RunContext
+from kaya.engine.grounding import normalize, quote_matches
+from kaya.specialists.bid_exclusions_extractor.models import ExclusionItem, Input, Result
+from kaya.specialists.bid_math_checker.core import find_bidder
+
+STATEMENT_TYPES = ("exclusion", "clarification", "condition", "assumption", "alternate", "validity")
+MIN_TEXT_CHARS = 150
+FOOTER_RE = re.compile(r"synthetic test document, kaya hackathon[^\n]*", re.I)
+FOCUS_QUERY = ("excluded exclusion not included by others assumes assumption condition conditional subject to "
+               "alternate optional valid validity clarification qualification price based on")
+
+
+class StatementDraft(BaseModel):
+    """One statement the model found in a bid."""
+
+    type: Literal["exclusion", "clarification", "condition", "assumption", "alternate", "validity"] = Field(
+        description="exclusion: something not included in the price; clarification: a point the bidder clarifies; "
+                    "condition: the price or offer holds only if something happens; assumption: the price is based on "
+                    "a stated assumption; alternate: an item offered separately or instead of the base scope; "
+                    "validity: how long the price or offer stays valid")
+    affects: str | None = Field(default=None, description="Scope item or area the statement affects, in a few words; "
+                                "null for a general statement")
+    quote: str = Field(description="The sentence of the bid that states it, copied character for character")
+
+
+class Extraction(BaseModel):
+    """Statements found in one bid."""
+
+    bidder: str | None = Field(default=None, description="Name of the company submitting the bid, as written in it")
+    statements: list[StatementDraft] = Field(default_factory=list)
+
+
+TASK = (
+    "List every statement in the bid above that limits, qualifies or conditions the price or the scope offered.\n"
+    "- Types: exclusion (not included, excluded, by others, left out), clarification, condition (only if/subject to), "
+    "assumption (price assumes or is based on), alternate (offered separately or instead of the base scope), "
+    "validity (how long the price or offer stays valid).\n"
+    "- `quote` is the one sentence that states it, copied character for character from the bid. One entry per distinct "
+    "statement. When a price table marks an item as excluded and a sentence of the letter says the same, report only "
+    "the sentence.\n"
+    "- Skip greetings, company descriptions and generic promises that do not change what the price covers.\n"
+    "- Give the bidder's company name as written in the bid.\n"
+    "Return JSON: {\"bidder\": ..., \"statements\": [...]}."
+)
+
+
+def body_text(doc: ingest.Document) -> str:
+    """The bid's text without the synthetic-document footer."""
+    return FOOTER_RE.sub("", doc.full_text())
+
+
+def is_readable(doc: ingest.Document) -> bool:
+    """True when the document has enough text to read (a scanned or image-only bid does not)."""
+    return len(re.sub(r"\W", "", body_text(doc))) >= MIN_TEXT_CHARS
+
+
+def render_for_llm(doc: ingest.Document, budget_tokens: int) -> str:
+    """The whole bid when it fits the budget, else its best-matching units for the extraction task."""
+    if ingest.estimate_tokens(doc.full_text()) <= budget_tokens:
+        return ingest.render_for_llm(doc)
+    return ingest.render_for_llm(doc, ingest.select_units(doc, FOCUS_QUERY, budget_tokens), toc=True)
+
+
+def input_budget() -> int:
+    """Token budget for the document part of a prompt."""
+    return max(1500, min(config.max_input_tokens() - 3500, 24000))
+
+
+def locate(doc: ingest.Document, quote: str) -> ingest.Unit | None:
+    """The unit (page or row) that contains the quote, or None when the quote is not in the document."""
+    for u in doc.units:
+        if quote_matches(quote, u.text)[0]:
+            return u
+    return None
+
+
+def _exact(quote: str, unit_text: str) -> str:
+    """The quote as it appears in the unit text when only whitespace or case differ, else the quote itself."""
+    q = normalize(quote)
+    if q in normalize(unit_text):
+        m = re.search(r"\s+".join(re.escape(w) for w in quote.split()), unit_text, re.I)
+        if m:
+            return m.group(0)
+    return quote
+
+
+def resolve_bidder(doc: ingest.Document, claimed: str | None) -> str | None:
+    """The bidder name: the model's when it occurs in the bid text, else a labelled name found by a rule."""
+    text = normalize(doc.full_text())
+    if claimed and (normalize(claimed) in text or fuzz.partial_ratio(normalize(claimed), text) >= 95):
+        return claimed.strip()
+    return find_bidder(doc.full_text())
+
+
+def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext,
+             ) -> tuple[list[ExclusionItem], list]:
+    """Verified items and findings from the model's drafts (unverifiable quotes are dropped, duplicates merged)."""
+    items: list[ExclusionItem] = []
+    findings = []
+    seen: list[tuple[int, str]] = []
+    for d in drafts:
+        quote = re.sub(r"\s+", " ", d.quote or "").strip()
+        unit = locate(doc, quote) if quote else None
+        if unit is None:
+            ctx.warn(f"dropped a {d.type} statement whose quote was not found in {doc.title}")
+            continue
+        quote = _exact(quote, unit.text)
+        key = id(unit)
+        if any(k == key and fuzz.token_set_ratio(normalize(quote), normalize(q)) >= 90 for k, q in seen):
+            continue
+        seen.append((key, quote))
+        ev = ctx.add_evidence(doc.source_id, quote, unit.locator, doc.title)
+        items.append(ExclusionItem(type=d.type, text=quote, affects=(d.affects or None), evidence_id=ev))
+        findings.append(ctx.finding(f"{d.type}: {quote}"[:300], [ev], 0.9, label=d.type))
+    return items, findings
+
+
+def prepare(inp: Input, ctx: RunContext) -> Final | dict:
+    """Ingest the bid; short-circuit with needs_review when it has no readable text."""
+    doc = ctx.ingest(inp.bid_doc)
+    if not is_readable(doc):
+        return Final(result=Result(bidder=None, items=[]), status="needs_review",
+                     reason="the bid has no readable text (it may be a scan or an image)",
+                     question=f"'{doc.title}' could not be read as text. Please supply a text version or the "
+                              "exclusions and qualifications by hand.")
+    ctx.facts["doc_source_id"] = doc.source_id
+    return {}
+
+
+def run(inp: Input, ctx: RunContext) -> Final:
+    """One extraction call per slice of the bid (one slice for ordinary bids), then Python assembles the result."""
+    doc = ctx.documents[ctx.facts.pop("doc_source_id")]
+    system = ctx.spec.prompt_text()
+    drafts: list[StatementDraft] = []
+    claimed: str | None = None
+    failed = 0
+    slices = _slices(doc, input_budget())
+    for part in slices:
+        user = f"{ingest.render_for_llm(doc, part)}\n\n{TASK}"
+        resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                       result_model=Extraction)
+        if resp.parsed is None:
+            failed += 1
+            ctx.warn(f"one slice of the bid returned no usable answer ({resp.finish_reason})")
+            continue
+        drafts += resp.parsed.statements
+        claimed = claimed or resp.parsed.bidder
+    items, findings = assemble(doc, drafts, ctx)
+    bidder = resolve_bidder(doc, claimed)
+    if bidder:
+        findings = [f.model_copy(update={"entities": [bidder]}) if normalize(bidder) in normalize(
+            next((e.quote for e in ctx.evidence if e.id in f.evidence_ids), "")) else f for f in findings]
+    result = Result(bidder=bidder, items=items)
+    if failed == len(slices):
+        return Final(result=result, status="needs_review", reason="the model returned no usable answer",
+                     question="The bid could not be processed; please review it manually.")
+    if failed:
+        return Final(result=result, findings=findings, status="needs_review",
+                     reason=f"{failed} of {len(slices)} slices of the bid returned no usable answer",
+                     question="Part of the bid could not be processed; please review the rest manually.")
+    if bidder is None:
+        ctx.warn("the bidder name could not be confirmed in the bid text")
+    if not items:
+        return Final(result=result, findings=findings, confidence=0.75)
+    return Final(result=result, findings=findings)
+
+
+def _slices(doc: ingest.Document, budget: int) -> list[list[ingest.Unit]]:
+    """Units grouped into slices that each fit the token budget (usually a single slice)."""
+    out, cur, used = [], [], 0
+    for u in doc.units:
+        cost = ingest.estimate_tokens(u.text) + 12
+        if cur and used + cost > budget:
+            out.append(cur)
+            cur, used = [], 0
+        cur.append(u)
+        used += cost
+    if cur:
+        out.append(cur)
+    return out or [[]]
+
+
+def bidder_evidence(ctx: RunContext, doc: ingest.Document, bidder: str) -> str | None:
+    """Evidence id of a short quote that shows the bidder's name in the bid (so findings can name the bidder)."""
+    nb = normalize(bidder)
+    for u in doc.units:
+        if nb and nb in normalize(u.text):
+            m = re.search(re.escape(bidder), u.text, re.I)
+            if not m:
+                continue
+            start = max(0, m.start() - 20)
+            quote = u.text[start:m.end() + 20].strip()
+            return ctx.add_evidence(doc.source_id, quote, u.locator, doc.title)
+    return None

@@ -43,3 +43,45 @@ def test_trap_case_is_an_unreadable_document():
     assert len(rendered_text(CASES / "be_dev_003" / case["input"]["bid_doc"]["path"]).strip()) < 40
     assert scorer.score(case, {"status": "needs_review"})["primary"] == 1.0
     assert scorer.score(case, {"status": "ok", "result": {"items": []}})["primary"] == 0.0
+
+
+# ---- engine-backed tests (skipped before the engine is merged); the model is the FakeLLM ----
+
+def _run(case, fake_llm, parsed, state_dir):
+    pytest.importorskip("kaya.engine.runner")
+    from kaya.engine.runner import run_specialist
+
+    if parsed is not None:
+        fake_llm.add({"parsed": parsed}, specialist="bid_exclusions_extractor", phase="final")
+    d = CASES / case["case_id"]
+    return run_specialist("bid_exclusions_extractor", case["input"], base_dir=d).model_dump(mode="json")
+
+
+def test_pipeline_with_fake_model_verifies_quotes_and_scores(fake_llm, state_dir):
+    case = _case("be_dev_002")  # XLSX bid
+    key = case["answer_key"]
+    stmts = [{"type": i["type"], "affects": None, "quote": i["text_contains"] + "."} for i in key["items"]]
+    stmts.append({"type": "exclusion", "affects": None, "quote": "This sentence is not in the bid at all."})
+    stmts.append(dict(stmts[0]))  # duplicate is merged
+    env = _run(case, fake_llm, {"bidder": key["bidder"], "statements": stmts}, state_dir)
+    assert env["status"] == "ok", (env["handoff"], env["warnings"])
+    assert env["result"]["bidder"] == key["bidder"]
+    assert len(env["result"]["items"]) == len(key["items"])
+    assert all(e["verified"] for e in env["evidence"])
+    assert any("dropped" in w for w in env["warnings"])
+    assert scorer.score(case, env)["primary"] == 1.0
+
+
+def test_pipeline_pdf_bid_quotes_verify(fake_llm, state_dir):
+    case = _case("be_dev_001")  # PDF bid
+    key = case["answer_key"]
+    stmts = [{"type": i["type"], "affects": None, "quote": i["text_contains"] + "."} for i in key["items"]]
+    env = _run(case, fake_llm, {"bidder": key["bidder"], "statements": stmts}, state_dir)
+    assert env["status"] == "ok" and all(e["verified"] for e in env["evidence"])
+    assert scorer.score(case, env)["primary"] == 1.0
+
+
+def test_unreadable_bid_is_needs_review_without_a_model_call(fake_llm, state_dir):
+    env = _run(_case("be_dev_003"), fake_llm, None, state_dir)
+    assert env["status"] == "needs_review" and env["handoff"]["question_for_human"]
+    assert env["usage"]["llm_calls"] == 0

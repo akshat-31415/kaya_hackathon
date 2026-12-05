@@ -10,9 +10,9 @@ description: >
 input_model: kaya.specialists.bid_math_checker.models:Input
 result_model: kaya.specialists.bid_math_checker.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
+tools: []
 model_role: main
-effort: medium
+effort: low
 max_tokens: 16000
 max_turns: 8
 timeout_s: 420
