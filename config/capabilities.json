@@ -3,40 +3,8 @@
   "openai_sdk": "3.65.0",
   "profiles": {
     "cloud": {
-      "primary": "gemini",
+      "primary": "nvidia",
       "chain": [
-        {
-          "provider": "gemini",
-          "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-          "key_env": "GEMINI_API_KEY",
-          "model": "gemini-3.6-flash",
-          "rpm": 8,
-          "rpd": null,
-          "max_prompt_tokens": null,
-          "features": {
-            "structured_output": "parse",
-            "structured_output_after_tools": "parse",
-            "reasoning_effort": true,
-            "max_tokens_param": "max_tokens"
-          },
-          "checks": {
-            "structured_output": {
-              "ok": true,
-              "detail": "Paris via parse; tokens 15 in / 11 out",
-              "seconds": 1.0
-            },
-            "tool_call": {
-              "ok": true,
-              "detail": "called lookup_part({\"part_number\":\"ABC-123\"})",
-              "seconds": 1.7
-            },
-            "tool_loop_then_structured": {
-              "ok": true,
-              "detail": "tool result used; final answer via parse",
-              "seconds": 150.6
-            }
-          }
-        },
         {
           "provider": "nvidia",
           "base_url": "https://integrate.api.nvidia.com/v1",
@@ -67,7 +35,41 @@
               "detail": "tool result used; final answer via parse",
               "seconds": 3.0
             }
-          }
+          },
+          "note": "Primary main since 2026-12-05 18:25 UTC because Gemini Flash's free tier allows only 20 requests/day."
+        },
+        {
+          "provider": "gemini",
+          "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+          "key_env": "GEMINI_API_KEY",
+          "model": "gemini-3.6-flash",
+          "rpm": 8,
+          "rpd": 20,
+          "max_prompt_tokens": null,
+          "features": {
+            "structured_output": "parse",
+            "structured_output_after_tools": "parse",
+            "reasoning_effort": true,
+            "max_tokens_param": "max_tokens"
+          },
+          "checks": {
+            "structured_output": {
+              "ok": true,
+              "detail": "Paris via parse; tokens 15 in / 11 out",
+              "seconds": 1.0
+            },
+            "tool_call": {
+              "ok": true,
+              "detail": "called lookup_part({\"part_number\":\"ABC-123\"})",
+              "seconds": 1.7
+            },
+            "tool_loop_then_structured": {
+              "ok": true,
+              "detail": "tool result used; final answer via parse",
+              "seconds": 150.6
+            }
+          },
+          "note": "Free tier: 20 generate requests/day/model on this project (429 body, quotaId GenerateRequestsPerDayPerProjectPerModel-FreeTier, 2026-12-05 18:22 UTC). Demoted to second in the chain."
         }
       ],
       "light": {
@@ -113,5 +115,6 @@
         }
       }
     }
-  }
+  },
+  "orchestrator_change": "2026-12-05T18:25Z: chain reordered (nvidia primary, gemini main rpd=20); see STATUS.md decision 15"
 }
