@@ -88,3 +88,35 @@ def test_hook_builds_register_and_not_found(tmp_path):
     datasheet = ROOT / "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
     ctx2 = RunContext(spec, "t-2", ROOT)
     assert hooks.prepare(Input(spec_docs=[{"path": str(datasheet)}]), ctx2).status == "not_found"
+
+
+def test_mcp_call_returns_a_valid_envelope(tmp_path):
+    """An MCP stdio call of the register builder (no model needed) returns a valid envelope."""
+    import asyncio
+    import os
+    import sys
+
+    from kaya.schemas import Envelope
+
+    async def go() -> dict:
+        from mcp import ClientSession
+        from mcp.client.stdio import StdioServerParameters, stdio_client
+
+        env = {k: v for k, v in os.environ.items() if not k.startswith("KAYA_")}
+        env.update({"KAYA_OFFLINE": "1", "KAYA_NO_DOTENV": "1", "KAYA_PROFILE": "cloud",
+                    "KAYA_RUNS_DIR": str(tmp_path / "runs"), "KAYA_CACHE_DIR": str(tmp_path / "cache"),
+                    "KAYA_LEDGER_TAG": "tests", "PYTHONPATH": str(ROOT)})
+        params = StdioServerParameters(command=sys.executable, args=["-m", "kaya", "serve"], cwd=str(ROOT), env=env)
+        async with stdio_client(params) as (read, write):
+            async with ClientSession(read, write) as session:
+                await session.initialize()
+                names = {t.name for t in (await session.list_tools()).tools}
+                assert "submittal_register_builder" in names
+                sec = str(ROOT / "data/processed/ufgs_sec/26 33 53.SEC")
+                res = await session.call_tool("submittal_register_builder", {"request": {"spec_docs": [{"path": sec}]}})
+                assert not res.is_error, res.content
+                return res.structured_content
+
+    env = Envelope.model_validate(asyncio.run(asyncio.wait_for(go(), timeout=120)))
+    assert env.status == "ok" and len(env.result["submittals"]) >= 10
+    assert all(e.verified for e in env.evidence)

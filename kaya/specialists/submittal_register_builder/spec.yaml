@@ -3,7 +3,7 @@ number: 2
 name: Submittal register builder
 tier: 2
 wp: WP-B
-status: beta
+status: active
 version: 0.1.0
 description: >
   Builds a submittal register from specification sections (UFGS SpecsIntact XML or spec PDF). Call it with the spec documents. Returns every required submittal found in each SUBMITTALS paragraph with section, paragraph reference, description, SD type (SD-01 to SD-11), whether Government approval (a G classification) is required, and a citation. Deterministic parse, no model guessing; a document with no SUBMITTALS paragraph returns not_found.

@@ -3,7 +3,7 @@ number: 22
 name: Submittal review drafter
 tier: 2
 wp: WP-B
-status: beta
+status: active
 version: 0.1.0
 description: >
   Drafts the review stamp and comments for a submittal from a submittal_compliance result. Call it after submittal_compliance, passing its result. The stamp (approved, approved_as_noted, revise_and_resubmit or rejected) is set by a fixed rule: wrong product rejects, any mandatory deviation or missing item means revise and resubmit, only minor ones means approved as noted. Returns one comment per deviating or missing item, written for the submitting contractor.
