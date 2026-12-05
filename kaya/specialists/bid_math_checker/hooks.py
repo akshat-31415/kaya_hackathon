@@ -17,7 +17,7 @@ from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import quote_matches
 from kaya.specialists.award_memo_writer.facts import FactBook
 from kaya.specialists.bid_exclusions_extractor.hooks import (bid_path, bidder_evidence, ingest_bid, input_budget,
-                                                             is_readable)
+                                                             is_readable, ocr_readable_pages)
 from kaya.specialists.bid_math_checker import core
 from kaya.specialists.bid_math_checker.models import Input, MathError, Result
 
@@ -107,7 +107,7 @@ def collect(inp: Input, ctx: RunContext) -> tuple[list[tuple[ingest.Document | N
         pairs += [(doc, pb) for pb in good]
         if len(good) == len(parsed):
             continue
-        blank = parsed[0].unreadable_pages
+        blank = [p for p in parsed[0].unreadable_pages if p not in ocr_readable_pages(doc)]  # OCR can read some
         many_rows = sum(1 for ln in doc.full_text().splitlines() if re.search(r"\d", ln)) > MAX_COPY_ROWS
         if many_rows and not good:
             ctx.warn(f"{doc.title}: a long price table with a layout the reader does not support (for example several "

@@ -190,3 +190,23 @@ def test_recover_sentences_splits_and_types_by_cue():
     got = [(d.type, d.quote) for d in recover_sentences(q)]
     assert [t for t, _ in got] == ["exclusion", "condition", "validity"]
     assert got[0][1] == "The price shown does not cover site cleanup."
+
+
+@needs_engine
+def test_scanned_bid_is_read_through_ocr(fake_llm, state_dir, tmp_path):
+    """A bid that arrives as an image: the engine OCRs it, the candidates come from the OCR text, quotes verify."""
+    import pymupdf
+
+    from kaya.engine.runner import run_specialist
+
+    case = _case("be_dev_001")
+    png = tmp_path / "scan.png"
+    pymupdf.open(CASES / "be_dev_001" / case["input"]["bid_doc"]["path"])[0].get_pixmap(dpi=150).save(png)
+    fake_llm.add(_judge(None, keep=lambda t: "pleased" not in t and "confirm" not in t),
+                 specialist="bid_exclusions_extractor", phase="final")
+    env = run_specialist("bid_exclusions_extractor", {"bid_doc": {"path": str(png)}}, base_dir=tmp_path)
+    if env.status == "failed" and "tesseract" in (env.handoff.reason or "").lower():
+        pytest.skip("OCR model not available")
+    assert env.status == "ok", (env.handoff, env.warnings)
+    assert len(env.result["items"]) >= 4 and all(e.verified for e in env.evidence)
+    assert any(f.confidence <= 0.8 for f in env.findings)  # OCR'd evidence is trusted a little less

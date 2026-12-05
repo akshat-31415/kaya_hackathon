@@ -196,6 +196,17 @@ def ingest_bid(ctx: RunContext, ref) -> ingest.Document:  # noqa: ANN001 (Docume
     return merged
 
 
+def word_count(text: str) -> int:
+    """Number of word-like tokens (3+ letters): separates real OCR text from the noise OCR makes of a blurred page."""
+    return len(re.findall(r"[A-Za-z]{3,}", text or ""))
+
+
+def ocr_readable_pages(doc: ingest.Document) -> set[int]:
+    """Pages whose text came from OCR and holds enough words to be read (a blurred page gives noise instead)."""
+    return {u.locator["page"] for u in doc.units if u.extra.get("ocr") and "page" in u.locator
+            and word_count(u.text) >= 20}
+
+
 def body_text(doc: ingest.Document) -> str:
     """The bid's text without the synthetic-document footer."""
     return FOOTER_RE.sub("", doc.full_text())
@@ -283,7 +294,8 @@ def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext
         index_of.append(len(items))
         ev = ctx.add_evidence(doc.source_id, quote, unit.locator, doc.title)
         items.append(ExclusionItem(type=d.type, text=quote, affects=(d.affects or None), evidence_id=ev))
-        findings.append(ctx.finding(f"{d.type}: {quote}"[:300], [ev], 0.9, label=d.type))
+        findings.append(ctx.finding(f"{d.type}: {quote}"[:300], [ev], 0.8 if unit.extra.get("ocr") else 0.9,
+                                    label=d.type))
     return items, findings, index_of
 
 
