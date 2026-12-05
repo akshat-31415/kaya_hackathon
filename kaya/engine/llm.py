@@ -496,7 +496,7 @@ def _reraise_guard(err: Exception) -> None:
 def _wrap(e: dict, r: Any, parsed: BaseModel | None) -> LLMResponse:
     choice = r.choices[0]
     u = getattr(r, "usage", None)
-    usage = CallUsage(profile="cloud", provider=e["provider"], model=getattr(r, "model", None) and e["model"] or e["model"],
+    usage = CallUsage(profile="cloud", provider=e["provider"], model=e["model"],
                       effort="none", input_tokens=getattr(u, "prompt_tokens", 0) or 0,
                       output_tokens=getattr(u, "completion_tokens", 0) or 0)
     return LLMResponse(message=assistant_message(choice.message), parsed=parsed,

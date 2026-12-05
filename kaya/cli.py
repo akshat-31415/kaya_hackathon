@@ -122,6 +122,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--include-beta", action="store_true", default=True, dest="include_beta")
     s.add_argument("--no-scoreboard", action="store_true", help="do not write evals/results/scoreboard.*")
     s.add_argument("--case", help="run only this case id")
+    s.add_argument("--profile", dest="eval_profile", choices=["cloud", "private"], help="same as the global --profile")
     s = sub.add_parser("demo", help="run the demo chain")
     s.add_argument("--replay", action="store_true", help="replay from demo/cache with no key")
     sub.add_parser("quota", help="show model usage, caps and circuit states")
@@ -131,8 +132,9 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     """Entry point for python -m kaya."""
     args = build_parser().parse_args(argv)
-    if args.profile:
-        os.environ["KAYA_PROFILE"] = args.profile
+    profile = args.profile or getattr(args, "eval_profile", None)
+    if profile:
+        os.environ["KAYA_PROFILE"] = profile
     from kaya.engine.fake import install_from_env
     from kaya.engine.profile import apply_profile
 
