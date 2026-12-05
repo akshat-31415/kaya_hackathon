@@ -453,7 +453,10 @@ def _openai_request(e: dict, messages: list, tools: list | None, result_model: t
                 raise _Failover(f"no free quota (limit: 0): {msg[:200]}", count_failure=False)
             daily = bool(re.search(r"per ?day|PerDay|daily", msg, flags=re.I))
             raise _Retryable(msg, "rate", _retry_after(msg), daily=daily)
-        except (openai.InternalServerError, openai.APITimeoutError) as err:
+        except openai.APITimeoutError as err:
+            # a timed-out call already used up to call_timeout_s: fail over instead of repeating it
+            raise _Failover(f"{type(err).__name__}: {err}")
+        except openai.InternalServerError as err:
             raise _Retryable(f"{type(err).__name__}: {err}", "server")
         except openai.APIConnectionError as err:
             _reraise_guard(err)

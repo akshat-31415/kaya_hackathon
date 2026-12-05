@@ -3,24 +3,24 @@
     "dev|cloud|spec_requirements_extractor": {
       "specialist": "spec_requirements_extractor",
       "tier": 2,
-      "status": "beta",
+      "status": "active",
       "split": "dev",
       "profile": "cloud",
       "n": 3,
-      "primary": 0.9748,
+      "primary": 0.641,
       "schema_valid": 1.0,
       "citation_validity": 1.0,
       "invented_entities": 0,
       "traps_handled": "1/1",
-      "median_tokens": 19873,
-      "median_cost_usd": 0.036613,
-      "latency_p50_s": 200.49,
-      "latency_p95_s": 205.71,
+      "median_tokens": 11631,
+      "median_cost_usd": 0.022346,
+      "latency_p50_s": 45.97,
+      "latency_p95_s": 599.57,
       "models": [
         "gemini:gemini-3.6-flash"
       ],
-      "updated_at": "2026-12-05T17:45:12Z"
+      "updated_at": "2026-12-05T18:03:45Z"
     }
   },
-  "updated_at": "2026-12-05T17:45:12Z"
+  "updated_at": "2026-12-05T18:03:45Z"
 }
