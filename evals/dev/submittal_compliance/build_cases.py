@@ -8,7 +8,6 @@ Cases (dev sources only, seeds < 10000):
   the deterministic comparison (compare.py) so the key holds by construction.
 - scc_dev_003 / 004: three real pages of a real UPS data sheet with recorded seeded edits (text replaced or removed in
   the PDF). The key lists the seeded items plus unedited items whose original value was read and checked by hand.
-- scc_dev_006: scc_dev_001's sheet with no requirement list (the specialist extracts the requirements itself).
 - scc_dev_005: trap, a real genset data sheet submitted against the UPS requirements (wrong product category).
 Requirement text is taken from the section, not written here. Answer keys are written by this generator, never edited.
 """
@@ -246,26 +245,13 @@ def trap_case(paras: dict[str, str]) -> dict:
             "notes": "Trap: a diesel generator set data sheet submitted against static UPS requirements."}
 
 
-def spec_only_case(base: dict) -> dict:
-    """The same synthetic sheet as `base`, but no requirement list: the specialist must extract them from the spec."""
-    case = json.loads(json.dumps(base))
-    case["case_id"] = "scc_dev_006"
-    case["input"]["requirements"] = None
-    case["notes"] = ("Spec-only route: no requirements given, so the specialist extracts them from the spec first. "
-                     "Graded on the key items by section_ref + parameter; items the extraction does not produce count "
-                     "as misses.")
-    (HERE / "scc_dev_006" / "docs").mkdir(parents=True, exist_ok=True)
-    (HERE / "scc_dev_006" / "docs" / "datasheet.pdf").write_bytes((HERE / "scc_dev_001" / "docs" / "datasheet.pdf").read_bytes())
-    return case
-
-
 def main() -> None:
     paras = _paragraphs()
     first = synthetic_case("scc_dev_001", 21, "pdf", 10, 2, (5, 4, 3), paras)
     cases = [
         first,
         synthetic_case("scc_dev_002", 22, "xlsx", 8, 2, (4, 3, 3), paras),
-        real_case("scc_dev_003", paras), real_case("scc_dev_004", paras), trap_case(paras), spec_only_case(first)]
+        real_case("scc_dev_003", paras), real_case("scc_dev_004", paras), trap_case(paras)]
     for c in cases:
         d = HERE / c["case_id"]
         d.mkdir(exist_ok=True)

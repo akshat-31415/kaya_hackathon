@@ -27,8 +27,8 @@ from kaya.schemas import SpecRequirement
 from kaya.specialists.submittal_compliance.compare import compare, parse_number
 from kaya.specialists.submittal_compliance.models import ComplianceItem, Counts, Input, Result
 
-BATCH = 12
-MAX_REQS = 40
+BATCH = 15
+MAX_REQS = 30
 SKIP_CATEGORIES = {"installation", "testing", "submittal", "documentation"}
 SYMBOL = {"eq": "=", "min": ">=", "max": "<=", "range": "range"}
 CTX_TOKENS = 14000

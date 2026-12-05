@@ -227,3 +227,35 @@ def test_postprocess_downgrades_unverified_verdicts(tmp_path):
     assert r.items[1].submittal_evidence_id is None and r.items[1].submitted_value is None
     assert r.counts.missing == 1 and r.counts.deviates == 0
     assert out.findings[1].confidence <= 0.3 and out.findings[0].confidence == 0.9
+
+
+def test_spec_only_route_uses_the_spec_extractor(tmp_path):
+    """No requirements given: #1's extraction runs on the spec document, then the usual check."""
+    from kaya.engine import config, llm
+    from kaya.engine.fake import FakeLLM
+    from kaya.engine.runner import run_specialist
+
+    (tmp_path / "sheet.csv").write_text("Parameter,Value,Unit\nOutput voltage tolerance,0.8,%\n")
+    spec = config.repo_root() / "data/processed/ufgs_sec/26 33 53.SEC"
+    fake = FakeLLM()
+    fake.add({"parsed": {"requirements": [
+        {"ref": "2.4.7.c.1", "parameter": "voltage regulation", "value": "1.0", "unit": "percent",
+         "comparator": "max", "category": "performance", "mandatory": True,
+         "quote": "Plus or minus 1.0 percent", "confidence": 0.9}]}},
+        specialist="spec_requirements_extractor", result_model="ExtractionBatch")
+    fake.add({"parsed": {"submittal_product": "UPS", "required_product": "UPS", "same_category": "yes"}},
+             specialist="submittal_compliance", result_model="ProductCheck")
+    fake.add({"parsed": {"results": [{"req_id": "R1", "found": True, "submitted_value": "0.8", "submitted_unit": "%",
+                                      "quote": "Output voltage tolerance | Value: 0.8 | Unit: %", "meets": "yes",
+                                      "confidence": 0.9}]}},
+             specialist="submittal_compliance", result_model="SubmittedBatch")
+    llm.set_fake(fake)
+    try:
+        env = run_specialist("submittal_compliance", {"spec_doc": {"path": str(spec)},
+                                                      "submittal_docs": [{"path": "sheet.csv"}]}, base_dir=tmp_path)
+    finally:
+        llm.set_fake(None)
+    items = env.result["items"]
+    assert len(items) == 1 and items[0]["status"] == "complies" and items[0]["section_ref"].startswith("26 33 53 2.4.7.c.1")
+    assert items[0]["spec_evidence_id"] and items[0]["submittal_evidence_id"]
+    assert any("extracted from the spec" in w for w in env.warnings)
