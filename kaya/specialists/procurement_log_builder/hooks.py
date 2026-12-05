@@ -67,8 +67,9 @@ def run(inp: Input, ctx: RunContext) -> Final:
             ids.append(ctx.add_evidence(ref.source_id, e.quote, {"row": e.row, "url": e.url}, ref.title))
         else:
             ids.append(None)
+    # A finding must cite evidence, so rows built only from caller-supplied lead times get no finding.
     findings = [ctx.finding(f["claim"], [ids[i] for i in f["evidence"] if ids[i]], f["confidence"], label=f["label"])
-                for f in out.findings]
+                for f in out.findings if any(ids[i] for i in f["evidence"])]
     if out.status == "ok":
         # Every number is computed in Python; rows built from caller-supplied lead times have no document quote,
         # so the confidence is set here from the rows' own confidences rather than from verified evidence.
