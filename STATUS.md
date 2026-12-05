@@ -39,7 +39,7 @@
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
 | WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-E | running (~18:25) | wp-e | sonnet; cap 80; ≤40 searches |
+| WP-E | review (5030803) | wp-e | #9 dev 1.0 (n=6), #10 1.0, #11 1.0 (smoke); 22 main/18 light, 1 search; opus review running |
 | WP-P, F, G, H | queued (order P, F, G, H) | | |
 
 ## Quota
