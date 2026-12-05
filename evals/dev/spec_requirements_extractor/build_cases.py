@@ -51,9 +51,7 @@ KEY_26_12_21 = [
     ("1.5.3.2", "maximum age of products at delivery", "4", "years"),  # seeded: 3 -> 4
     ("2.2.1.1.a", "load-break connector continuous current rating", "200", "amperes"),
     ("2.2.1.1.b", "dead-break connector continuous current rating", "600", "amperes"),
-    ("2.2.1.1.b", "dead-break connector short time rating", "25,000", "amperes"),
     ("2.2.1.1.d", "one-piece bushing current rating", "600", "amperes"),
-    ("2.2.1.1.e", "load-break switch make-and-latch rating", "12,000", "amperes"),
     ("2.2.1.2.b.1.c", "watthour meter accuracy", "1.0", "percent"),
     ("2.2.1.2.b.2", "current transformer insulation voltage", "600", "volts"),
     ("2.2.1.2.b.2", "current transformer BIL", "10", "kV"),

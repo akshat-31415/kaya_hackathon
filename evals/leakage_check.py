@@ -10,6 +10,8 @@ Distinctive strings (from `input` and `answer_key`, recursively):
 - `name`: values of name-like keys (name, vendor, bidder, manufacturer, model, company, ...), at least 4 characters;
 - `model`: tokens that mix letters and digits, at least 4 characters (model-number-like);
 - `number`: numbers of 1000 or more, except plausible four-digit years 1900-2100 (they appear in every citation);
+  numbers are compared with thousands separators and currency signs removed on both sides. Exempt only: known
+  settings in YAML `key: number` lines, and allowlisted constants in kaya/engine/ and kaya/lookups/ code;
 - dict keys of 4+ characters that are not snake_case field names (answer keys keyed by bidder/vendor/item names);
 - `quote`: string values of 30 or more characters.
 Standard UFGS submittal designators (SD-01 ... SD-11), percentile names (P10/P50/P90) and snake_case schema field
@@ -87,10 +89,10 @@ def _from_string(s: str, key: str | None, out: dict[str, str]) -> None:
         if (len(t) >= 4 and t not in STOPLIST and re.search(r"[a-z]", t) and re.search(r"\d", t)
                 and not _GENERIC_TOKEN.match(t)):
             out.setdefault(t, "model")
-    for num in _NUM_RE.findall(text):
+    for num in _NUM_RE.findall(norm_numbers(text)):
         digits = re.sub(r"\D", "", num.split(".")[0])
         if len(digits) >= 4 and not _generic_number(digits):
-            out.setdefault(num.lower(), "number")
+            out.setdefault(num, "number")
 
 
 def _walk(obj: Any, key: str | None, out: dict[str, str]) -> None:
@@ -157,15 +159,36 @@ def _bounded(needle: str, line: str) -> bool:
     return False
 
 
-def _engine_constant(needle: str) -> bool:
-    """Round hundreds below 100,000 (token budgets, limits, timeouts) are ignored in .py code and in `key: number`
-    config lines (spec.yaml); they are still flagged in prompts, descriptions, docs and dev cases, and larger round
-    numbers (bid totals) are always flagged."""
-    digits = re.sub(r"\D", "", needle.split(".")[0])
-    return bool(digits) and int(digits) % 100 == 0 and int(digits) < 100000
+def norm_numbers(text: str) -> str:
+    """Drop thousands separators and currency signs so "$125,000", "125,000" and 125000 all read "125000"."""
+    text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
+    return re.sub(r"[$\u20ac\u00a3](?=\s?\d)", "", text)
 
 
-_CONFIG_LINE = re.compile(r"^\s*[A-Za-z_]+\s*:\s*[\d.]+\s*(#.*)?$")
+# Settings whose `key: number` lines in YAML (spec.yaml, config/*.yaml) are configuration, not case data.
+SETTING_KEYS = {"number", "tier", "max_tokens", "max_turns", "timeout_s", "confidence_threshold", "rpm", "rpd",
+                "num_ctx", "call_timeout_s", "private_call_timeout_s", "max_rate_limit_wait_s", "limiter_wait_s",
+                "rpd_default", "quota_day_start_utc_hour", "failures_to_open", "cooldown_s", "max_cooldown_s",
+                "max_searches", "search_cache_days", "batch_tokens", "batch_tokens_private", "min_batch_tokens",
+                "reserve_tokens"}
+_SETTING_LINE = re.compile(r"^\s*([a-z_]+)\s*:\s*[\d.]+\s*(#.*)?$")
+# Constants used by the shared engine and lookups code (token budgets, limits, timeouts, ports). Only exempt in
+# kaya/engine/ and kaya/lookups/; specialist hooks and prompts are always checked.
+ENGINE_CONSTANTS = {"1000", "1200", "1500", "1800", "2000", "2048", "3000", "4000", "6000", "8000", "11434", "16000",
+                    "16384", "20000", "24000", "60000", "86400"}
+ENGINE_DIRS = (("kaya", "engine"), ("kaya", "lookups"))
+
+
+def _exempt(needle: str, path: Path, line: str) -> bool:
+    """True for a configuration number: a known setting in a YAML `key: number` line, or an allowlisted engine
+    constant in shared engine code."""
+    if path.suffix in (".yaml", ".yml"):
+        m = _SETTING_LINE.match(line)
+        return bool(m and m.group(1) in SETTING_KEYS)
+    if path.suffix == ".py" and needle in ENGINE_CONSTANTS:
+        parts = path.resolve().parts
+        return any(parts[k:k + 2] == d for d in ENGINE_DIRS for k in range(len(parts) - 1))
+    return False
 
 
 def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
@@ -185,9 +208,11 @@ def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
                 continue
             for i, line in enumerate(lines, 1):
                 low = line.lower()
+                low_num = norm_numbers(low)
                 for needle, kind in needles.items():
-                    if kind == "number" and _engine_constant(needle) and (
-                            path.suffix == ".py" or _CONFIG_LINE.match(line)):
+                    if kind == "number":
+                        if needle in low_num and _bounded(needle, low_num) and not _exempt(needle, path, line):
+                            hits.append(Hit(str(path), i, kind, _digest(needle)))
                         continue
                     if needle in low and (kind == "quote" or _bounded(needle, low)):
                         hits.append(Hit(str(path), i, kind, _digest(needle)))
