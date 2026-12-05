@@ -127,9 +127,13 @@ def _lines_view(pb: core.ParsedBid) -> str:
 
 
 def _scope_view(inp: Input) -> str:
-    items = "\n".join(f"- item_key={s.item_key} | {s.description}" + (f" | qty {s.qty:g}" if s.qty is not None else "")
-                      for s in inp.package.scope_items)
-    return f"<scope package=\"{inp.package.name}\">\n{items}\n</scope>"
+    rows = []
+    for x in inp.package.scope_items:
+        extra = [f"qty {x.qty:g}" if x.qty is not None else "", f"rating {x.rating_value:g} {x.rating_unit or ''}".strip()
+                 if x.rating_value is not None else "", f"tag {x.tag}" if x.tag else "",
+                 f"model {x.model}" if x.model else ""]
+        rows.append(f"- item_key={x.item_key} | {x.description}" + "".join(f" | {e}" for e in extra if e))
+    return f"<scope package=\"{inp.package.name}\">\n" + "\n".join(rows) + "\n</scope>"
 
 
 SUGGEST_MIN = 55

@@ -9,7 +9,6 @@ carry verified evidence (verbatim lines of the input).
 """
 from __future__ import annotations
 
-import re
 
 from pydantic import BaseModel, Field
 
