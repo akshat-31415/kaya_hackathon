@@ -1,12 +1,12 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:37 · **Phase:** P1 (+ early P2 work)
+- **UTC:** 2026-12-05 17:40 · **Phase:** P1 (+ early P2 work)
 - **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
 - At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a.
+- Worktrees also: ../kaya-wp-a, ../kaya-wp-b.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
@@ -30,9 +30,10 @@
 | WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
 | WP-HO2 | running (~17:27) | main checkout, evals/heldout only (_build_ho2) | sonnet; 80 Tier 2/3 cases; seeds 30000+; due Sun 02:00 |
-| WP-C | running (~17:30), pre-engine phase | wp-c | sonnet; cap 80; dev cases, scorers, CPM/date cores now; hooks/prompts after G1 (message it when G1 merges) |
+| WP-C | paused, awaiting G1 (b214d1c) | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
-| WP-B, P, F, D, E, G, H | queued (P2, after G1) | | |
+| WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
+| WP-P, F, D, E, G, H | queued (P2) | | |
 
 ## Quota
 - Gemini main RPD unknown (api_check rpd null) → assume 1,000 per plan 12.3 until a 429 tells us otherwise.
@@ -57,3 +58,5 @@
    (HO) builders so scorers work on both; `eval_env` per case for lead-time leave-one-source-out. Sent to WP-0 and HO1.
 10. Slots used before G1 for engine-independent work: WP-HO2 and WP-C (pre-engine phase) start at ~17:30 so P2 has
     a head start; WP-C integrates hooks/prompts after G1.
+11. procurement_log_builder policy (long_lead = P50 ≥ 26 weeks; late/at_risk/on_track by P50/P90 order-by vs `today`)
+    adopted from WP-C into evals/ANSWER_KEYS.md and sent to HO2.
