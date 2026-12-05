@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:45 · **Phase:** P1 (+ early P2 work)
+- **UTC:** 2026-12-05 17:48 · **Phase:** P1 → G1 review
 - **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
@@ -26,7 +26,7 @@
 ## Work packages
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
-| WP-0 | running (17:28) | wp-0 | opus; cap 100 main; engine, MCP, CLI, evals, pilot |
+| WP-0 | review (892f491) | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Opus review running |
 | WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
 | WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
@@ -38,6 +38,7 @@
 | WP-P, E, F, G, H | queued (P2; order E, P, F, G, H by plan 9 priority) | | |
 
 ## Quota
+- 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
 - Gemini main RPD unknown (api_check rpd null) → assume 1,000 per plan 12.3 until a 429 tells us otherwise.
 - Caps: WP-0 100, each specialist WP 80, HO1/HO2/P 20 each, WP-DATA 20.
 
@@ -65,3 +66,6 @@
 12. Contract additions: #18 risk levels (high/medium/low vs terms_checklist), optional `mandatory` on #21 items (WP-B adds;
     HO2 regenerates #22 cases with it), clean-result statuses for #8/#30.
 13. Queue order after A/B/C/D: WP-E (named T1 #9) before WP-P, F, G, H (plan 9 priority).
+14. WP-0 ran the leakage check itself (allowed as a script) and renamed one dev-key parameter that collided with
+    UFGS boilerplate in a held-out case; it loosened the check (round numbers, SD codes, P10/50/90, snake_case).
+    The G1 review judges whether that loosening is safe.
