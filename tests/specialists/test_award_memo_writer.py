@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import json
+
+import pytest
 from pathlib import Path
 
 from evals.scorers import award_memo_writer as scorer
@@ -46,3 +48,48 @@ def test_scorer_match_numbers_and_trap():
     assert trap["trap"] and trap["input"]["bid_leveling"]["recommendation"]["bidder"] is None
     assert scorer.score(trap, {"status": "needs_review"})["primary"] == 1.0
     assert scorer.score(trap, ok)["primary"] == 0.0
+
+
+# ---- engine-backed tests (skipped before the engine is merged); the model is the FakeLLM ----
+
+try:
+    import kaya.engine.runner  # noqa: F401
+    HAVE_ENGINE = True
+except ImportError:
+    HAVE_ENGINE = False
+needs_engine = pytest.mark.skipif(not HAVE_ENGINE, reason="engine not merged yet")
+
+
+def _run(case, state_dir):
+    from kaya.engine.runner import run_specialist
+
+    return run_specialist("award_memo_writer", case["input"], base_dir=CASES).model_dump(mode="json")
+
+
+@needs_engine
+def test_pipeline_filters_invented_numbers_and_cites_input_lines(fake_llm, state_dir):
+    case = _case("aw_dev_001")
+    best = case["answer_key"]["recommended_bidder"]
+    total = next(t["total"] for t in case["input"]["bid_leveling"]["leveled_totals"] if t["bidder"] == best)
+    good = f"{best} has the lowest leveled total of {total:,.2f}."
+    fake_llm.add({"parsed": {
+        "memo_markdown": f"# Award memo\n\n{good}\n\nThis saves $999,999.99 over the next bid.\n\nNext step: confirm scope.",
+        "reasons": [{"text": good, "fact_ids": ["K1", "K2", "K3", "K4"]},
+                    {"text": "It saves $999,999.99 against the others.", "fact_ids": ["K1"]},
+                    {"text": "Cites nothing known.", "fact_ids": ["K999"]}]}},
+        specialist="award_memo_writer", result_model="MemoDraft")
+    env = _run(case, state_dir)
+    assert env["status"] == "ok", (env["handoff"], env["warnings"])
+    res = env["result"]
+    assert res["recommended_bidder"] == best and "999,999.99" not in res["memo_markdown"]
+    assert len(res["reasons"]) == 1 and res["reasons"][0]["source_finding_ids"] == [env["findings"][0]["id"]]
+    assert env["evidence"] and all(e["verified"] for e in env["evidence"]), env["evidence"]
+    assert scorer.score(case, env)["primary"] == 1.0
+
+
+@needs_engine
+def test_pipeline_trap_no_recommendation(fake_llm, state_dir):
+    case = _case("aw_dev_002")
+    env = _run(case, state_dir)
+    assert env["status"] == "needs_review" and env["usage"]["llm_calls"] == 0
+    assert scorer.score(case, env)["primary"] == 1.0

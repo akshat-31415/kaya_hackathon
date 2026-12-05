@@ -443,14 +443,17 @@ def check_group(group: list[LineRec]) -> tuple[list[MathErr], list[MathErr]]:
     return mism, outl
 
 
-def check_bid_lines(bids: list[ParsedBid]) -> list[MathErr]:
-    """All checks over the bids: extension, sum, unit_mismatch, outlier and unbalanced."""
+def check_bid_lines(bids: list[ParsedBid], groups: list[list[LineRec]] | None = None) -> list[MathErr]:
+    """All checks over the bids: extension, sum, unit_mismatch, outlier and unbalanced.
+
+    `groups` (lines that stand for the same item) default to `group_lines(bids)`; bid_leveling passes the groups it
+    got from mapping lines to scope items."""
     errors: list[MathErr] = []
     for b in bids:
         errors += check_extensions(b.lines)
         errors += check_sum(b)
     outliers: list[MathErr] = []
-    for g in group_lines(bids):
+    for g in (group_lines(bids) if groups is None else groups):
         mism, outl = check_group(g)
         errors += mism
         outliers += outl

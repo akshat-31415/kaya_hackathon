@@ -118,3 +118,108 @@ def test_generator_is_deterministic_and_uses_dev_seeds():
     dev = set(gen_bids.NAMES_DEV.read_text().split("\n"))
     assert all(x.name in dev for x in a.bidders)
     assert random.Random(1).random() == random.Random(1).random()
+
+
+# ---- engine-backed tests (skipped before the engine is merged); the model is the FakeLLM ----
+
+try:
+    import kaya.engine.runner  # noqa: F401
+    HAVE_ENGINE = True
+except ImportError:
+    HAVE_ENGINE = False
+needs_engine = pytest.mark.skipif(not HAVE_ENGINE, reason="engine not merged yet")
+
+
+def _plan_for_case(case_id):
+    prov = json.loads((CASES / case_id / "case.json").read_text())["provenance"]
+    case = json.loads((CASES / case_id / "case.json").read_text())
+    kind = case["input"]["package"]["scope_items"][0]["item_key"].split("-")[0]
+    n = len(case["input"]["bids"])
+    return gen_bids.make_plan(prov["seed"], kind, n, trap_unreadable=case["trap"]), case
+
+
+def _fake_reader(plan):
+    """A FakeLLM response function that reads the bids the way a perfect model would (from the generator's plan)."""
+    import re
+
+    by_name = {b.name: b for b in plan.bidders}
+
+    def respond(messages):
+        text = json.dumps(messages)
+        out = []
+        for name, sid in re.findall(r'<bidder_lines bidder=\\+"(.*?)\\+" source_id=\\+"(.*?)\\+">', text):
+            bp = by_name.get(name)
+            if bp is None:
+                continue
+            cells = []
+            for sc in plan.scope:
+                k = sc["item_key"]
+                st = bp.status[k]
+                idx = next((i for i, s in enumerate(bp.stmts) if s.item_key == k), None)
+                cells.append({"item_key": k, "status": st, "statement_idx": idx,
+                              "line_nos": [bp.line_of[k]] if st in ("included", "qualified") and k in bp.line_of else []})
+            out.append({"source_id": sid, "bidder": name, "cells": cells,
+                        "statements": [{"type": s.type, "affects": None, "quote": s.contains + "."} for s in bp.stmts]})
+        return {"parsed": {"bids": out}}
+
+    return respond
+
+
+def _run(case_id, fake_llm, state_dir):
+    from kaya.engine.runner import run_specialist
+
+    plan, case = _plan_for_case(case_id)
+    for b in plan.bidders:
+        gen_bids.rows_for(plan, b)  # fills line_of
+    fake_llm.add({"parsed": {"reasons": [], "risks": []}}, specialist="bid_leveling", result_model="Narrative")
+    fake_llm.add(_fake_reader(plan), specialist="bid_leveling", result_model="BatchDraft")
+    env = run_specialist("bid_leveling", case["input"], base_dir=CASES / case_id).model_dump(mode="json")
+    return case, env
+
+
+@needs_engine
+def test_pipeline_matches_key_with_a_perfect_reader(fake_llm, state_dir):
+    from kaya.engine import llm  # noqa: F401
+
+    case, env = _run("bl_dev_002", fake_llm, state_dir)
+    assert env["status"] == "ok", (env["handoff"], env["warnings"])
+    s = scorer.score(case, env)
+    assert s["metrics"]["leveled_within_2pct"] == 1.0 and s["metrics"]["award"] == 1.0, s
+    assert s["metrics"]["exclusion_recall"] == 1.0, s
+    assert all(e["verified"] for e in env["evidence"]), [e for e in env["evidence"] if not e["verified"]][:3]
+    assert env["usage"]["llm_calls"] == 2  # one reading of all bids, one narrative
+    res = env["result"]
+    assert res["recommendation"]["bidder"] == case["answer_key"]["award"] and res["recommendation"]["reasons"]
+    assert all(a["basis"].startswith("median of") for a in res["adjustments"])
+
+
+@needs_engine
+def test_pipeline_trap_unreadable_price_page(fake_llm, state_dir):
+    case, env = _run("bl_dev_005", fake_llm, state_dir)
+    assert env["status"] == "needs_review" and env["handoff"]["question_for_human"]
+    assert env["result"]["recommendation"]["bidder"] is None
+    assert scorer.score(case, env)["primary"] == 1.0
+
+
+@needs_engine
+def test_model_cannot_set_prices_or_statuses_that_python_contradicts(fake_llm, state_dir):
+    """A model that says 'included' for an item with no priced line is overridden to not_mentioned."""
+    from kaya.engine.runner import run_specialist
+
+    plan, case = _plan_for_case("bl_dev_001")
+    for b in plan.bidders:
+        gen_bids.rows_for(plan, b)
+
+    def liar(messages):
+        resp = _fake_reader(plan)(messages)
+        for bid in resp["parsed"]["bids"]:
+            for c in bid["cells"]:
+                if not c["line_nos"]:
+                    c["status"] = "included"
+        return resp
+
+    fake_llm.add({"parsed": {"reasons": [], "risks": []}}, specialist="bid_leveling", result_model="Narrative")
+    fake_llm.add(liar, specialist="bid_leveling", result_model="BatchDraft")
+    env = run_specialist("bid_leveling", case["input"], base_dir=CASES / "bl_dev_001").model_dump(mode="json")
+    assert any("no priced line" in w for w in env["warnings"])
+    assert scorer.score(case, env)["metrics"]["leveled_within_2pct"] == 1.0

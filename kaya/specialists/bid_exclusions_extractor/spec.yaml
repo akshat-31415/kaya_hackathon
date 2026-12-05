@@ -10,7 +10,7 @@ description: >
 input_model: kaya.specialists.bid_exclusions_extractor.models:Input
 result_model: kaya.specialists.bid_exclusions_extractor.models:Result
 prompt: prompt.md
-tools: [read_document, search_documents]
+tools: []
 model_role: main
 effort: medium
 max_tokens: 16000

@@ -111,26 +111,34 @@ def resolve_bidder(doc: ingest.Document, claimed: str | None) -> str | None:
 
 
 def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext,
-             ) -> tuple[list[ExclusionItem], list]:
-    """Verified items and findings from the model's drafts (unverifiable quotes are dropped, duplicates merged)."""
+             ) -> tuple[list[ExclusionItem], list, list[int | None]]:
+    """Verified items, findings, and for each draft the index of the item it became (None when dropped).
+
+    Unverifiable quotes are dropped with a warning; duplicates (same unit, near-identical quote) are merged."""
     items: list[ExclusionItem] = []
     findings = []
-    seen: list[tuple[int, str]] = []
+    index_of: list[int | None] = []
+    seen: list[tuple[int, str, int]] = []
     for d in drafts:
         quote = re.sub(r"\s+", " ", d.quote or "").strip()
         unit = locate(doc, quote) if quote else None
         if unit is None:
             ctx.warn(f"dropped a {d.type} statement whose quote was not found in {doc.title}")
+            index_of.append(None)
             continue
         quote = _exact(quote, unit.text)
         key = id(unit)
-        if any(k == key and fuzz.token_set_ratio(normalize(quote), normalize(q)) >= 90 for k, q in seen):
+        dup = next((i for k, q, i in seen if k == key and fuzz.token_set_ratio(normalize(quote), normalize(q)) >= 90),
+                   None)
+        if dup is not None:
+            index_of.append(dup)
             continue
-        seen.append((key, quote))
+        seen.append((key, quote, len(items)))
+        index_of.append(len(items))
         ev = ctx.add_evidence(doc.source_id, quote, unit.locator, doc.title)
         items.append(ExclusionItem(type=d.type, text=quote, affects=(d.affects or None), evidence_id=ev))
         findings.append(ctx.finding(f"{d.type}: {quote}"[:300], [ev], 0.9, label=d.type))
-    return items, findings
+    return items, findings, index_of
 
 
 def prepare(inp: Input, ctx: RunContext) -> Final | dict:
@@ -163,7 +171,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
             continue
         drafts += resp.parsed.statements
         claimed = claimed or resp.parsed.bidder
-    items, findings = assemble(doc, drafts, ctx)
+    items, findings, _ = assemble(doc, drafts, ctx)
     bidder = resolve_bidder(doc, claimed)
     if bidder:
         findings = [f.model_copy(update={"entities": [bidder]}) if normalize(bidder) in normalize(
