@@ -257,22 +257,43 @@ def _product_check(reqs: list[SpecRequirement], spec_doc: ingest.Document | None
     return resp.parsed
 
 
+def _ask(batch: list[SpecRequirement], subs: list[ingest.Document], ctx: RunContext, budget: int,
+         system: str, again: bool = False) -> dict[str, Submitted]:
+    """One extraction call for a batch; returns the answers keyed by req_id (empty when the call gave nothing)."""
+    query = " ".join(f"{r.parameter or ''} {r.value or ''} {r.unit or ''} {r.text[:120]}" for r in batch)
+    user = ("<requirements>\n" + "\n".join(_req_xml(r) for r in batch) + "\n</requirements>\n"
+            f"<submittal>\n{_context(subs, query, budget)}\n</submittal>\n\n{EXTRACT_TASK}")
+    if again:
+        user += ("\nYour previous answer left out these requirements. Return one result for each of the "
+                 f"{len(batch)} requirements above; use found=false where the submittal is silent.")
+    resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                   result_model=SubmittedBatch)
+    if resp.parsed is None:
+        ctx.warn(f"one batch of {len(batch)} requirements returned no usable answer ({resp.finish_reason})")
+        return {}
+    out: dict[str, Submitted] = {}
+    wanted = {r.req_id for r in batch}
+    for r in resp.parsed.results:
+        if r.req_id.strip() in wanted:
+            out.setdefault(r.req_id.strip(), r)
+    return out
+
+
 def _extract_all(reqs: list[SpecRequirement], subs: list[ingest.Document], ctx: RunContext) -> dict[str, Submitted]:
+    """Answers for every requirement; requirements the model skipped are asked once more, then left unanswered."""
     out: dict[str, Submitted] = {}
     budget = min(CTX_TOKENS, max(3000, config.max_input_tokens() - 6000))
     system = ctx.spec.prompt_text()
     for i in range(0, len(reqs), BATCH):
         batch = reqs[i:i + BATCH]
-        query = " ".join(f"{r.parameter or ''} {r.value or ''} {r.unit or ''} {r.text[:120]}" for r in batch)
-        user = ("<requirements>\n" + "\n".join(_req_xml(r) for r in batch) + "\n</requirements>\n"
-                f"<submittal>\n{_context(subs, query, budget)}\n</submittal>\n\n{EXTRACT_TASK}")
-        resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
-                       result_model=SubmittedBatch)
-        if resp.parsed is None:
-            ctx.warn(f"one batch of {len(batch)} requirements returned no usable answer ({resp.finish_reason})")
-            continue
-        for r in resp.parsed.results:
-            out.setdefault(r.req_id.strip(), r)
+        got = _ask(batch, subs, ctx, budget, system)
+        rest = [r for r in batch if r.req_id not in got]
+        if rest and ctx.remaining_s() > 60:
+            got.update(_ask(rest, subs, ctx, budget, system, again=True))
+        out.update(got)
+    skipped = [r.req_id for r in reqs if r.req_id not in out]
+    if skipped:
+        ctx.warn(f"no answer from the model for {len(skipped)} requirement(s): {', '.join(skipped[:10])}")
     return out
 
 
@@ -288,7 +309,7 @@ def _spec_value(r: SpecRequirement) -> str | None:
 def decide(req: SpecRequirement, ans: Submitted | None, quote_ok: bool) -> tuple[str, str, float]:
     """(status, note, confidence) for one requirement. Numbers are compared by Python; see compare.py."""
     if ans is None:
-        return "missing", "the model gave no answer for this requirement", 0.5
+        return "missing", "the model gave no answer for this requirement; check it manually", 0.2
     if ans.not_applicable:
         return "not_applicable", ans.note or "a product submittal cannot address this requirement", 0.7
     base = max(0.0, min(1.0, ans.confidence))

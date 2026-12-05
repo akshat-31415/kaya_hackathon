@@ -6,7 +6,7 @@ wp: WP-B
 status: beta
 version: 0.1.0
 description: >
-  Checks a submittal against specification requirements. Call it with requirements (or a spec document to extract them from) and the submittal documents. Returns per-requirement status complies, deviates, missing or not_applicable with spec and submitted values and citations, counts and a recommended action.
+  Checks a contractor submittal (manufacturer data sheet as PDF or XLSX) against specification requirements. Call it with the submittal documents and either a list of requirements or a spec document to extract them from. Returns, per requirement, complies, deviates, missing or not_applicable with the spec value, the submitted value and verbatim citations to both documents (missing cites the spec only), numeric limits compared in code with unit conversion, counts, a recommended action, and a wrong_product flag when the submittal is for a different kind of equipment.
 input_model: kaya.specialists.submittal_compliance.models:Input
 result_model: kaya.specialists.submittal_compliance.models:Result
 prompt: prompt.md
@@ -15,6 +15,6 @@ model_role: main
 effort: high
 max_tokens: 16000
 max_turns: 12
-timeout_s: 420
+timeout_s: 900
 confidence_threshold: 0.70
 consumes: [spec_requirements_extractor]
