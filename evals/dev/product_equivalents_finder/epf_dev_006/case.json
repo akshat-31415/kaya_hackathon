@@ -1,0 +1,62 @@
+{
+  "case_id": "epf_dev_006",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "diesel engine-generator set (emergency standby)"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "Generator set shall be rated at least 20000 kW.",
+        "category": "rating",
+        "parameter": "emergency standby power rating",
+        "value": "20000",
+        "unit": "kW",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "99 99 99 2.2",
+        "text": "Generator set shall operate at 60 Hz.",
+        "category": "rating",
+        "parameter": "frequency",
+        "value": "60",
+        "unit": "Hz",
+        "comparator": "eq",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "alternatives": []
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E) from the dev Cummins sheet",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Trap: an impossible rating; every candidate falls far short."
+}

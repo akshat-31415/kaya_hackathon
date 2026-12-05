@@ -1,13 +1,14 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 18:27 · **Phase:** P2
+- **UTC:** 2026-12-05 19:20 · **Phase:** P2 · active on main: 4 (#1, #9, #10, #11)
 - **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
   review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
-  Pilot dev re-gate on nemotron running in background (runs/orch_pilot_eval.log, tag ORCH).
+  Pilot dev row 0.944 (n=3; 001 gemini-cached 0.923, 002 nemotron 0.909 in 504 s, 003 trap OK).
+  Final held-out eval must use `--workers 6` (nemotron ~1.5–8 min per case; 180 cases).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
 - At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e.
+- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e, ../kaya-wp-p, ../kaya-wp-f.
 - At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
 
 ## Clock
@@ -36,10 +37,12 @@
 | WP-HO2 | built 17:43 (+ #22 mandatory-flag regen) | main checkout, evals/heldout only (_build_ho2) | 80 cases, check_all OK vs wp-0m. TODO after G1: re-run `evals/heldout/_build_ho2/check_all.py <main root>` |
 | WP-C | paused, awaiting G1 (b214d1c) | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
-| WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
+| WP-B | review (0052ecd) | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-E | running (~18:25) | wp-e | sonnet; cap 80; ≤40 searches |
-| WP-P, F, G, H | queued (order P, F, G, H) | | |
+| WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
+| WP-P | running (~18:50) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
+| WP-F | running (~19:18) | wp-f | sonnet; cap 80 |
+| WP-G, H | queued (order G, H) | | |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
@@ -83,3 +86,17 @@
     keep 08:00–12:30 as the window but start Tier 1 earlier if all Tier 1 are merged.
 17. Only the orchestrator runs evals/leakage_check.py (hit reports name held-out strings). WP-0 dropped 4 dev key items
     that collided with common UFGS numbers in held-out cases; accepted (dev-side change only).
+18. 18:35 UTC: nemotron at effort high: 11/62 calls hit `length`, 3 timed out (180 s). Engine now applies per-provider
+    `features.effort_map` (nemotron high→medium, medium→low) and `max_tokens_multiplier` (2) from capabilities.json;
+    cloud call timeout 300 s (6b6b9bd). Pilot dev re-run: 001 answered from Gemini cache (0.923), 002 failed (nemotron
+    timeout → Gemini 429), 003 trap OK → row 0.641 (models: gemini). Re-running 002 on nemotron; the pilot's headline
+    row must be re-measured on nemotron only (rule 43).
+19. `python -m kaya eval --workers N` (d477497): parallel worker processes (eval_env isolated per process). Needed
+    because nemotron runs take minutes; 180 held-out cases sequential would take ~15 h.
+20. Leakage check refined (orchestrator, before merging WP-E): public standard designations (UL/ISO/IEC/NFPA/CSA/EPA
+    Tier ...), rating tokens (1250kw), token/timeout budget lines in .py, and the makers of the real data sheets (in both
+    splits by design) are exempt; number hits inside evals/dev are warnings (shared ratings are coincidence), number
+    hits in kaya/ still fail; names/models/quotes anywhere still fail. WP-E's 143 raw hits were all of these kinds.
+21. OCR added to ingest (61c6b08): PyMuPDF built-in Tesseract + public eng.traineddata (tessdata_fast, Apache-2.0,
+    data/raw/ocr, sha256 in SOURCES.md). PNG scans → Document kind "scan" with page text; text-less PDF pages OCRed. Held-out
+    sets contain PNG scans for #16, #21, #23, #27, #28, #29; without OCR those would all end needs_review. Works offline.

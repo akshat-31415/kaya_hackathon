@@ -1,0 +1,31 @@
+{
+  "case_id": "coo_dev_002",
+  "specialist": "country_of_origin_check",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "product": {
+      "item_key": "motor-dev2",
+      "description": "Induction motor",
+      "manufacturer": "Dreabrairom Mechanical Supply",
+      "model": "MX-210"
+    },
+    "docs": [
+      {
+        "path": "docs/origin_sheet.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "origin": "Germany",
+    "domestic_content_claim_present": true
+  },
+  "provenance": {
+    "generator": "evals.dev.country_of_origin_check.build_cases",
+    "seed": 4301,
+    "sources": []
+  },
+  "notes": "Explicit origin and domestic-content statements."
+}

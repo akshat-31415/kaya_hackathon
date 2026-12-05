@@ -29,7 +29,7 @@ from kaya.engine import config
 from kaya.engine.cache import write_json_atomic
 from kaya.schemas import DocumentRef, Locator
 
-INGEST_VERSION = 4
+INGEST_VERSION = 5
 CHUNK_CHARS = 3000
 _REGISTRY: dict[str, "Document"] = {}
 
@@ -189,6 +189,11 @@ def _parse(path: Path, data: bytes, sid: str) -> Document:
         return _parse_xlsx(path, sid)
     if ext in (".png", ".jpg", ".jpeg", ".webp"):
         mime = "image/png" if ext == ".png" else ("image/webp" if ext == ".webp" else "image/jpeg")
+        text = ocr_image(data, ext)
+        if len(text.strip()) >= MIN_PAGE_CHARS:  # a scanned document: quotable OCR text, the image kept alongside
+            u = Unit(locator={"page": 1}, text=text, label="page 1 (OCR)",
+                     extra={"ocr": True, "image_b64": base64.b64encode(data).decode(), "mime": mime})
+            return Document(sid, path.name, str(path), "scan", [u], meta={"pages": 1, "ocr": True})
         u = Unit(locator={"page": 1}, text="", label="image",
                  extra={"image_b64": base64.b64encode(data).decode(), "mime": mime})
         return Document(sid, path.name, str(path), "image", [u])
@@ -267,11 +272,55 @@ def _parse_xlsx(path: Path, sid: str) -> Document:
     return Document(sid, path.name, str(path), "xlsx", units, meta={"headers": headers})
 
 
+# ------------------------------------------------------------------ OCR (scanned pages and images)
+
+MIN_PAGE_CHARS = 25  # a PDF page with less extractable text than this is treated as scanned
+
+
+def _tessdata() -> str | None:
+    """Folder holding eng.traineddata (data/raw/ocr, a public Tesseract model; see data/raw/SOURCES.md)."""
+    d = config.home() / "data" / "raw" / "ocr"
+    return str(d) if (d / "eng.traineddata").is_file() else None
+
+
+def _ocr_pdf_page(page) -> str:
+    """Text of one PyMuPDF page via its built-in Tesseract OCR; '' when OCR is unavailable or fails."""
+    td = _tessdata()
+    if not td:
+        return ""
+    try:
+        tp = page.get_textpage_ocr(tessdata=td, language="eng", dpi=300, full=True)
+        return page.get_text("text", textpage=tp)
+    except Exception:  # OCR is best effort: the page then stays text-less and specialists route it to review
+        return ""
+
+
+def ocr_image(data: bytes, ext: str = ".png") -> str:
+    """OCR text of a PNG/JPG image ('' when OCR is unavailable)."""
+    import pymupdf
+
+    try:
+        img = pymupdf.open(stream=data, filetype=ext.lstrip(".") or "png")
+        page = pymupdf.open("pdf", img.convert_to_pdf())[0]
+    except Exception:
+        return ""
+    return _ocr_pdf_page(page)
+
+
 def _parse_pdf(path: Path, data: bytes, sid: str) -> Document:
     import pymupdf
 
     pdf = pymupdf.open(stream=data, filetype="pdf")
-    units = [Unit(locator={"page": i + 1}, text=p.get_text("text"), label=f"page {i + 1}") for i, p in enumerate(pdf)]
+    units = []
+    for i, p in enumerate(pdf):
+        text = p.get_text("text")
+        extra = {}
+        if len(text.strip()) < MIN_PAGE_CHARS:
+            ocr = _ocr_pdf_page(p)
+            if len(ocr.strip()) >= MIN_PAGE_CHARS:
+                text, extra = ocr, {"ocr": True}
+        units.append(Unit(locator={"page": i + 1}, text=text, label=f"page {i + 1}" + (" (OCR)" if extra else ""),
+                          extra=extra))
     doc = Document(sid, path.name, str(path), "pdf", units, meta={"pages": len(units)})
     paras = spec_paragraphs_from_pages([u.text for u in units])
     if paras["paragraphs"] and paras["section_number"]:

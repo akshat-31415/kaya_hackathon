@@ -1,0 +1,41 @@
+{
+  "case_id": "cc_dev_004",
+  "specialist": "certification_check",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "product": {
+      "item_key": "switchboard-dev4",
+      "description": "Low-voltage switchboard",
+      "manufacturer": "Zarer Fabrication",
+      "model": "SB-3300"
+    },
+    "claimed": [
+      "UL 891",
+      "CSA C22.2 No. 31",
+      "ISO 9001",
+      "FM Approved"
+    ],
+    "docs": [
+      {
+        "path": "docs/switchgear_sheet.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "certs": {
+      "UL 891": "confirmed",
+      "CSA C22.2 No. 31": "contradicted",
+      "ISO 9001": "confirmed",
+      "FM Approved": "not_found"
+    }
+  },
+  "provenance": {
+    "generator": "evals.dev.certification_check.build_cases",
+    "seed": 4202,
+    "sources": []
+  },
+  "notes": "Synthetic sheet with a listed, a pending (contradicted) and a plant-level certification."
+}
