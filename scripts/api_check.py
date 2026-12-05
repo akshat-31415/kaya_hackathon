@@ -53,7 +53,10 @@ PRESETS = {
 BACKUP_ORDER = ["gemini", "nvidia", "openrouter", "groq"]
 # Model-id substrings preferred when picking automatically (each candidate is then tested live; first full pass wins).
 AUTO_PREFS = {
-    "nvidia": {"main": ["gpt-oss-120b", "nemotron-3-super", "nemotron-super", "llama-3.3-70b", "qwen3"], "light": []},
+    # Substrings matched against the live catalogue, best first; the checks then decide. NVIDIA renamed its catalogue
+    # by 2026-12-05 (no gpt-oss-120b, no nemotron-super), so the newer names come first and the old ones stay as fallbacks.
+    "nvidia": {"main": ["nemotron-3.5-super", "mistral-large", "kimi-k", "glm-5", "nemotron-3-ultra",
+                        "gpt-oss-120b", "nemotron-3-super", "nemotron-super", "llama-3.3-70b", "qwen3"], "light": []},
     "openrouter": {"main": ["gpt-oss-120b", "nemotron", "gemma-4", "qwen3", "llama-3.3-70b", "deepseek"], "light": []},
     "groq": {"main": ["gpt-oss-120b"], "light": []},
 }
