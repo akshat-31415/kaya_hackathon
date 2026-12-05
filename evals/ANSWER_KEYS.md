@@ -74,3 +74,11 @@ are allowed; these are required unless marked optional.
   days − submittal_review_days − shipping_days, for P50 and P90 lead times; `long_lead` = P50 lead time ≥ 26 weeks;
   `status` = `late` if order_by_p50 < today, else `at_risk` if order_by_p90 < today, else `on_track`; `today` comes
   from the Input's `today` field; days_of_float_today = order_by_p50 − today in days.
+- commercial_terms_reviewer risk levels against `data/processed/terms_checklist.yaml`: `high` = the clause matches a
+  `high_risk_if` sentence; `medium` = it departs from the `acceptable` rule values without matching a `high_risk_if`
+  sentence; `low` = within the acceptable values.
+- submittal_compliance items carry an optional `mandatory` (bool or null), copied from the SpecRequirement, so
+  submittal_review_drafter can apply its stamp rule; when it is null, the drafter treats the item as mandatory
+  unless the item's note says it is advisory/optional.
+- sanctions_debarment_screen and supplier_risk_monitor: a clean "nothing found" result may be `ok` or `not_found`;
+  keys list the acceptable statuses explicitly.
