@@ -23,7 +23,7 @@ from kaya.engine import config, ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import normalize, quote_matches
 from kaya.engine.registry import get_spec
-from kaya.schemas import Locator, SpecRequirement
+from kaya.schemas import SpecRequirement
 from kaya.specialists.submittal_compliance.compare import compare, parse_number
 from kaya.specialists.submittal_compliance.models import ComplianceItem, Counts, Input, Result
 
