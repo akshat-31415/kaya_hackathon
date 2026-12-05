@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.certification_check.models:Input
 result_model: kaya.specialists.certification_check.models:Result
 prompt: prompt.md
-tools: [read_document, search_documents]
+tools: []
 model_role: light
 effort: low
-max_tokens: 16000
-max_turns: 6
-timeout_s: 420
+max_tokens: 4000
+max_turns: 0
+timeout_s: 300
 confidence_threshold: 0.70
 consumes: []

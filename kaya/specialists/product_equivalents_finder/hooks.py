@@ -35,11 +35,12 @@ NOT_A_PRODUCT_TEXT = {"submittal", "documentation", "warranty", "installation", 
 
 
 class FoundValue(BaseModel):
-    """What the sheet states for one requirement of one model."""
+    """What the sheet states for one requirement, for one model or for several."""
 
     req_id: str = Field(description="Requirement id exactly as given")
-    found_value: str | None = Field(default=None, description="Number or short word value as printed, no unit; null if "
-                                    "the sheet does not state it for this model")
+    applies_to: list[str] = Field(default_factory=list, description="Model numbers (as listed in products) this "
+                                  "value holds for; empty or ['all'] when it holds for every listed model")
+    found_value: str | None = Field(default=None, description="Number or short word value as printed, no unit")
     found_unit: str | None = Field(default=None, description="Unit as printed")
     verdict: Literal["meets", "falls_short", "unknown"] = Field(default="unknown", description="Only for text "
                                                                "requirements; leave unknown for numeric ones")
@@ -54,7 +55,6 @@ class FoundProduct(BaseModel):
     model: str = Field(description="Model number exactly as printed")
     model_page: int | None = Field(default=None, description="Page where the model is printed")
     model_quote: str = Field(description="Verbatim fragment (at most 200 characters) that contains the model number")
-    checks: list[FoundValue] = Field(default_factory=list)
 
 
 class DocExtraction(BaseModel):
@@ -63,6 +63,8 @@ class DocExtraction(BaseModel):
     matches_category: bool = Field(description="True when the sheet describes the specified kind of product")
     product_type: str | None = Field(default=None, description="What kind of product the sheet describes")
     products: list[FoundProduct] = Field(default_factory=list)
+    values: list[FoundValue] = Field(default_factory=list, description="One entry per requirement and distinct "
+                                     "value; a value shared by several models is given once")
 
 
 def _req_brief(r: SpecRequirement) -> dict:
@@ -103,9 +105,11 @@ def _prompt(inp: Input, doc: ingest.Document, ctx: RunContext) -> list[dict]:
     body = ingest.render_for_llm(doc, ingest.select_units(doc, query, budget), toc=True)
     user = (f"Specified product category: {inp.specified.category}\n"
             f"Requirements (JSON):\n{json.dumps(reqs, ensure_ascii=False)}\n\n{body}\n\n"
-            "Read the document above. For every model it describes (at most "
-            f"{MAX_PRODUCTS_PER_DOC}) report the value stated for each requirement id, with page and verbatim quote. "
-            "Return JSON for DocExtraction.")
+            "Read the document above. List every model it describes (at most "
+            f"{MAX_PRODUCTS_PER_DOC}) in `products`. In `values` give, for each requirement id, the value the "
+            "document states, with page and verbatim quote; one entry when the value is the same for several "
+            "models (applies_to empty), separate entries when it differs per model. Keep the answer compact: no "
+            "entry for a requirement the document does not address. Return JSON for DocExtraction.")
     return [{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}]
 
 
@@ -164,6 +168,20 @@ def overall(checks: list[RequirementCheck], reqs: list[SpecRequirement]) -> str:
     return "partial"
 
 
+def _values_for(model: str, ex: DocExtraction) -> dict[str, FoundValue]:
+    """The value entries that apply to one model (an entry naming the model beats a shared one)."""
+    out: dict[str, FoundValue] = {}
+    for fv in ex.values:
+        names = [_norm_id(m) for m in fv.applies_to]
+        shared = not names or "all" in names
+        if shared and fv.req_id not in out:
+            out[fv.req_id] = fv
+    for fv in ex.values:
+        if _norm_id(model) in [_norm_id(m) for m in fv.applies_to]:
+            out[fv.req_id] = fv
+    return out
+
+
 def _assemble_doc(inp: Input, doc: ingest.Document, ex: DocExtraction, ref: DocumentRef, ctx: RunContext,
                   ) -> list[tuple[Alternative, list[str], str]]:
     """Alternatives (with model evidence id and claim) from one extraction; unverifiable models are dropped."""
@@ -178,7 +196,7 @@ def _assemble_doc(inp: Input, doc: ingest.Document, ex: DocExtraction, ref: Docu
         if inp.specified.model and (_norm_id(p.manufacturer), _norm_id(p.model)) == spec_id:
             continue  # the specified product itself is not an alternative
         mid = ctx.add_evidence(doc.source_id, p.model_quote, unit.locator, doc.title)
-        by_req = {c.req_id: c for c in p.checks}
+        by_req = _values_for(p.model, ex)
         checks = [_check_requirement(r, by_req.get(r.req_id), doc, ctx) for r in inp.requirements]
         maker = p.manufacturer if p.manufacturer and normalize(p.manufacturer) in text_norm else None
         alt = Alternative(manufacturer=maker or "not stated in source", model=p.model.strip(), source=ref,

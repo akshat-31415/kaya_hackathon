@@ -10,11 +10,12 @@ the values it states for a list of requirements. Python compares the numbers; yo
 - **Category.** `matches_category` is true only when the sheet describes the same kind of product as the specified
   category (wording may differ). If the sheet is something else (a different product type, a spec, an invoice, a
   brochure with no technical data), set it false and list no products.
-- **Values.** For each requirement id give, per model, the value that the sheet states for that model: `found_value`
-  is the number (or short word value) as printed, without the unit and without a plus-minus sign; `found_unit` is
-  the unit as printed. When the sheet gives a different value per model (a rating table), give each model its own
-  value. Use the standard configuration, not an option. If the sheet does not state the value for that model, set
-  `found_value` null; never infer, estimate, convert or compute.
+- **Values.** In `values`, one entry per requirement id and distinct value: `found_value` is the number (or short
+  word value) as printed, without the unit and without a plus-minus sign; `found_unit` is the unit as printed.
+  When the value is the same for every listed model (a sheet-wide specification), give one entry with
+  `applies_to` empty. When the sheet gives a different value per model (a rating table), give one entry per model,
+  naming the model number in `applies_to`. Use the standard configuration, not an option. If the sheet does not
+  state the value, give no entry; never infer, estimate, convert or compute.
 - **Quote.** `quote` is a short fragment (at most 200 characters) copied character for character from the page named
   in `page`, and it must contain the value you report. For a rating table, quote the row that holds that model.
 - **Text requirements** (no number to compare): set `verdict` to `meets` only when a quote shows the product has the

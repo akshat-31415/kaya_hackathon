@@ -28,10 +28,14 @@ def _case(tmp_path, reqs, category="pump"):
 
 
 def _extraction(products, matches=True):
-    return {"parsed": {"matches_category": matches, "product_type": "pump", "products": products}}
+    values = [c for p in products for c in p.pop("checks")]
+    return {"parsed": {"matches_category": matches, "product_type": "pump", "products": products,
+                       "values": values}}
 
 
 def _prod(model, checks, quote=None):
+    for c in checks:
+        c.setdefault("applies_to", [model])
     return {"manufacturer": "Acme Widgets", "model": model, "model_quote": quote or f"Model {model} delivers",
             "checks": checks}
 
