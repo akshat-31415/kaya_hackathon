@@ -3,7 +3,7 @@ number: 21
 name: Spec and submittal compliance
 tier: 1
 wp: WP-B
-status: beta
+status: active
 version: 0.1.0
 description: >
   Checks a contractor submittal (manufacturer data sheet as PDF or XLSX) against specification requirements. Call it with the submittal documents and either a list of requirements or a spec document to extract them from. Returns, per requirement, complies, deviates, missing or not_applicable with the spec value, the submitted value and verbatim citations to both documents (missing cites the spec only), numeric limits compared in code with unit conversion, counts, a recommended action, and a wrong_product flag when the submittal is for a different kind of equipment.
