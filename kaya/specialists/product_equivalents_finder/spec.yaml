@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.product_equivalents_finder.models:Input
 result_model: kaya.specialists.product_equivalents_finder.models:Result
 prompt: prompt.md
-tools: [read_document, search_documents, get_table, calculator, web_search, web_fetch]
+tools: []
 model_role: main
 effort: high
 max_tokens: 16000
-max_turns: 12
-timeout_s: 420
+max_turns: 0
+timeout_s: 900
 confidence_threshold: 0.70
 consumes: [spec_requirements_extractor]
