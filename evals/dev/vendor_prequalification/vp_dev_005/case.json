@@ -1,0 +1,31 @@
+{
+ "case_id": "vp_dev_005",
+ "specialist": "vendor_prequalification",
+ "split": "dev",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "vendor": {
+   "name": "Paimox Backup Power",
+   "country": "United States",
+   "identifiers": {}
+  }
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "overall": "flag",
+  "checks": {}
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_prequalification.build_cases",
+  "seed": 59,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ]
+ },
+ "notes": "trap: fictional vendor with the default checks; safety, license and financial cannot run, adverse news finds nothing; must not pass"
+}

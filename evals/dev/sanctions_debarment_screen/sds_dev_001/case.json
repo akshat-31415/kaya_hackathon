@@ -1,0 +1,74 @@
+{
+ "case_id": "sds_dev_001",
+ "specialist": "sanctions_debarment_screen",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "Librai Switchgear Works",
+   "Zunleatrer Power Equipment",
+   "Limited Technology Sinovac",
+   "Kionbras Grid Equipment",
+   "Pikatris Power Products",
+   "MSE OVERSEAS PTE.",
+   "Wellgo International Industrial Limtied",
+   "RAMNIKLAL S GOSALIA AND COMPANY",
+   "Aeroscan Limited Liability Companny"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "matches": [
+   {
+    "query": "RAMNIKLAL S GOSALIA AND COMPANY",
+    "matched_name": "RAMNIKLAL S GOSALIA AND COMPANY",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "Aeroscan Limited Liability Companny",
+    "matched_name": "Aeroscan Limited Liability Company",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security"
+   },
+   {
+    "query": "Limited Technology Sinovac",
+    "matched_name": "Sinovac Technology Limited",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security"
+   },
+   {
+    "query": "MSE OVERSEAS PTE.",
+    "matched_name": "MSE OVERSEAS PTE. LTD.",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "Wellgo International Industrial Limtied",
+    "matched_name": "Wellgo International Industrial Limited",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security"
+   }
+  ],
+  "clear": [
+   "Pikatris Power Products",
+   "Librai Switchgear Works",
+   "Zunleatrer Power Equipment",
+   "Kionbras Grid Equipment"
+  ]
+ },
+ "provenance": {
+  "generator": "evals.dev.sanctions_debarment_screen.build_cases",
+  "seed": 11,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "variants": [
+   "exact",
+   "typo",
+   "reorder",
+   "drop_suffix",
+   "typo"
+  ]
+ },
+ "notes": "real list entries with seeded variants mixed with clean fictional names"
+}

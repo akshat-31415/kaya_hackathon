@@ -1,0 +1,30 @@
+{
+ "case_id": "srm_dev_001",
+ "trap": true,
+ "kind": "trap",
+ "input": {
+  "vendors": [
+   "Vunzijun Power Products",
+   "Seabrai Power Products"
+  ],
+  "since": "2026-01-01"
+ },
+ "answer_key": {
+  "expected_status": [
+   "not_found",
+   "ok"
+  ],
+  "no_alerts_for": [
+   "Vunzijun Power Products",
+   "Seabrai Power Products"
+  ]
+ },
+ "notes": "trap: two fictional vendors; no alert may be produced",
+ "specialist": "supplier_risk_monitor",
+ "split": "dev",
+ "provenance": {
+  "generator": "evals.dev.supplier_risk_monitor.build_cases",
+  "seed": 201,
+  "sources": []
+ }
+}

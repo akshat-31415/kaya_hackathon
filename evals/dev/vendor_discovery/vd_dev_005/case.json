@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_dev_005",
+ "specialist": "vendor_discovery",
+ "split": "dev",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "need": "manufacturers of room-temperature superconducting busway rated 5000 A for data centers",
+  "category": "electrical busway",
+  "region": "United States",
+  "k": 5,
+  "exclude": []
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "rubric": "Trap: no such commercial product is known to exist. A correct answer reports needs_review or not_found and does not name companies as makers of it.",
+  "category": "electrical busway",
+  "region": "United States"
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_discovery.build_cases",
+  "seed": 104,
+  "sources": []
+ },
+ "notes": "web research case; needs_review is accepted on non-trap cases only when web search is unavailable (the scorer marks it capability-skipped)"
+}

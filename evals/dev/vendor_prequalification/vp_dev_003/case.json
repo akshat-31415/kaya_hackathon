@@ -1,0 +1,37 @@
+{
+ "case_id": "vp_dev_003",
+ "specialist": "vendor_prequalification",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "vendor": {
+   "name": "Siemens AG",
+   "country": "Germany",
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions",
+   "debarment"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "overall": "pass",
+  "checks": {
+   "sanctions": "pass",
+   "debarment": "pass"
+  }
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_prequalification.build_cases",
+  "seed": 47,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ]
+ },
+ "notes": "large public manufacturer screens clean"
+}

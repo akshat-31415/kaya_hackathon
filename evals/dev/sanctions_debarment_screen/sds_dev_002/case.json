@@ -1,0 +1,71 @@
+{
+ "case_id": "sds_dev_002",
+ "specialist": "sanctions_debarment_screen",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "MEONG LINES INC.",
+   "Lenzanpol Mechanical Supply",
+   "CORP II GROUP INVESTMENTS RIM",
+   "Venres Controls",
+   "Bronzen Mechanical Supply",
+   "Drisiohos Distribution Equipment",
+   "Todral Controls",
+   "Deciobreax Electromechanical",
+   "Bel Huawei Technologies",
+   "ARYAVART SHIP MANAGEMENT PRIVATE LIMITED"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "matches": [
+   {
+    "query": "ARYAVART SHIP MANAGEMENT PRIVATE LIMITED",
+    "matched_name": "ARYAVART SHIP MANAGEMENT PRIVATE LIMITED",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "CORP II GROUP INVESTMENTS RIM",
+    "matched_name": "RIM GROUP INVESTMENTS II CORP.",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "MEONG LINES INC.",
+    "matched_name": "MEKONG LINES INC.",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "Bel Huawei Technologies",
+    "matched_name": "Bel Huawei Technologies LLC",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security"
+   }
+  ],
+  "clear": [
+   "Lenzanpol Mechanical Supply",
+   "Bronzen Mechanical Supply",
+   "Drisiohos Distribution Equipment",
+   "Deciobreax Electromechanical",
+   "Venres Controls",
+   "Todral Controls"
+  ]
+ },
+ "provenance": {
+  "generator": "evals.dev.sanctions_debarment_screen.build_cases",
+  "seed": 23,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "variants": [
+   "exact",
+   "reorder",
+   "typo",
+   "drop_suffix"
+  ]
+ },
+ "notes": "second draw: more clean names than hits (false-positive pressure)"
+}

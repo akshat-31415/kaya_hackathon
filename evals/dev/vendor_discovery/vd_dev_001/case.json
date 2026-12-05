@@ -1,0 +1,28 @@
+{
+ "case_id": "vd_dev_001",
+ "specialist": "vendor_discovery",
+ "split": "dev",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "need": "padmount distribution transformer manufacturers with a plant in the United States",
+  "category": "distribution transformers",
+  "region": "United States, Southeast",
+  "k": 5,
+  "exclude": []
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "rubric": "A manufacturer of pad-mounted distribution transformers that operates a plant in the US Southeast, or in the US with a stated plant location. Resellers, brokers and pure software or consulting firms are not relevant.",
+  "category": "distribution transformers",
+  "region": "United States, Southeast"
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_discovery.build_cases",
+  "seed": 100,
+  "sources": []
+ },
+ "notes": "web research case; needs_review is accepted on non-trap cases only when web search is unavailable (the scorer marks it capability-skipped)"
+}
