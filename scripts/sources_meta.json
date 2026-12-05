@@ -1,0 +1,132 @@
+{
+ "specs/UFGS_DIVISION_26.zip": {
+  "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%20DIVISION%2026.zip",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "specs/UFGS_26_23_00.pdf": {
+  "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2023%2000.pdf",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "specs/UFGS_26_32_15.pdf": {
+  "url": "https://legacy.wbdg.org/FFC/DOD/UFGS/ (section 26 32 15)",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "datasheets/cummins_s-6786_C600-C1000_D6E.pdf": {
+  "url": "https://www.cummins.com/sites/default/files/2025-06/s-6786-spec-sheet.pdf",
+  "licence": "Vendor data sheet: publicly downloadable, used for research evaluation only, not redistributed beyond this repo.",
+  "fetched": "2026-12-05"
+ },
+ "datasheets/schneider_galaxy_vx_ups_tech_spec.pdf": {
+  "url": "Schneider Electric download (Galaxy VX technical spec; exact URL not recorded at P0)",
+  "licence": "Vendor data sheet: publicly downloadable, used for research evaluation only, not redistributed beyond this repo.",
+  "fetched": "2026-12-05"
+ },
+ "datasheets/schneider_galaxy_990-91399.pdf": {
+  "url": "https://download.se.com/files?p_Doc_Ref=990-91399_EN",
+  "licence": "Vendor data sheet: publicly downloadable, used for research evaluation only, not redistributed beyond this repo.",
+  "fetched": "2026-12-05"
+ },
+ "datasheets/generac_MD2000.pdf": {
+  "url": "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/md2000-spec-sheet.pdf",
+  "licence": "Vendor data sheet: publicly downloadable, used for research evaluation only, not redistributed beyond this repo.",
+  "fetched": "2026-12-05"
+ },
+ "datasheets/kohler_g5-589_KD3000.pdf": {
+  "url": "https://resources.kohler.com/power/kohler/industrial/pdf/g5589.pdf",
+  "licence": "Vendor data sheet: publicly downloadable, used for research evaluation only, not redistributed beyond this repo.",
+  "fetched": "2026-12-05"
+ },
+ "datasheets/caterpillar_C175-16_LEHE23589-00.pdf": {
+  "url": "https://www.tractors.com.sg/images/product/Engine/brochures/C175-16_Electric_Power_3100kVa_-_LEHE23589-00.pdf (dealer copy)",
+  "licence": "Vendor data sheet: publicly downloadable, used for research evaluation only, not redistributed beyond this repo. Dealer copy of a Caterpillar brochure.",
+  "fetched": "2026-12-05"
+ },
+ "bidtabs/msdot_110038301000.pdf": {
+  "url": "https://mdot.ms.gov/bidsystem_data/20260728/TABULATIONS/110038301000.pdf",
+  "licence": "US government work, public domain. State agency publication.",
+  "fetched": "2026-12-05"
+ },
+ "bidtabs/ctdot_0320-0017.pdf": {
+  "url": "https://portal.ct.gov/dot/-/media/dot/contracts/0000---2026-3-low-bids/0320-0017.pdf",
+  "licence": "US government work, public domain. State agency publication.",
+  "fetched": "2026-12-05"
+ },
+ "bidtabs/tdot_20260814_SummaryOfBids.pdf": {
+  "url": "https://www.tn.gov/content/dam/tn/tdot/construction/2026_bid_lettings/august-14%2C-2026-letting/20260814_SummaryOfBids.pdf",
+  "licence": "US government work, public domain. State agency publication.",
+  "fetched": "2026-12-05"
+ },
+ "leadtime/woodmac_acp_making_the_connection_exec_summary_2025-09.pdf": {
+  "url": "https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf",
+  "licence": "Publisher copyright (Wood Mackenzie / ACP); short quotes kept for citation in a research prototype.",
+  "fetched": "2026-12-05"
+ },
+ "leadtime/niac_power_transformers_draft_2024-06.txt": {
+  "url": "https://cisa.gov/sites/default/files/2024-06/DRAFT_NIAC_Addressing%20the%20Critical%20Shortage%20of%20Power%20Transformers%20to%20Ensure%20Reliability%20of%20the%20U.S.%20Grid_Report_06052024_508c.pdf (text extract)",
+  "licence": "US government work, public domain. NIAC draft report.",
+  "fetched": "2026-12-05"
+ },
+ "leadtime/powermag_transformers_in_2026_2026-01-02.txt": {
+  "url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+  "licence": "Publisher copyright (POWER magazine); page text saved for quote checking only.",
+  "fetched": "2026-12-05"
+ },
+ "leadtime/woodmac_transformer_shortage_2024-04-02.txt": {
+  "url": "https://www.woodmac.com/link/0b3844ecff9f4be986bafa4a487c060a.aspx",
+  "licence": "Publisher copyright (Wood Mackenzie); page text saved for quote checking only.",
+  "fetched": "2026-12-05"
+ },
+ "leadtime/datacenterfrontier_generac_2025-04-10.txt": {
+  "url": "https://www.datacenterfrontier.com/energy/article/55281190/generac-sharpens-focus-on-data-center-power-with-scalable-diesel-and-natural-gas-generators",
+  "licence": "Publisher copyright (Data Center Frontier); page text saved for quote checking only.",
+  "fetched": "2026-12-05"
+ },
+ "leadtime/capacity_two_year_generator_waits_2026-10-15.txt": {
+  "url": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/",
+  "licence": "Publisher copyright (Capacity); page text saved for quote checking only.",
+  "fetched": "2026-12-05"
+ },
+ "lists/ofac_sdn.csv": {
+  "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "lists/trade_gov_consolidated_screening_list.csv": {
+  "url": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "lists/cslb_status.txt": {
+  "url": "https://www.cslb.ca.gov/OnlineServices/DataPortal/ContractorList",
+  "licence": "Our own note: CSLB download not run (form, no direct link).",
+  "fetched": "2026-12-05"
+ },
+ "indexes/bls_ppi_sample.json": {
+  "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "indexes/bls_ppi_2015_2024.json": {
+  "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST, 9 series, 2015-2024)",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "indexes/bls_ppi_2025_2026.json": {
+  "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST, 9 series, 2025-2026)",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "filings/sec_companyfacts_vertiv_CIK1674101.json": {
+  "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674101.json",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ },
+ "filings/sec_submissions_vertiv_CIK1674101.json": {
+  "url": "https://data.sec.gov/submissions/CIK0001674101.json",
+  "licence": "US government work, public domain.",
+  "fetched": "2026-12-05"
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "section_number": "26 27 14.00 20",
+ "title": "ELECTRICITY METERING",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nAMERICAN SOCIETY OF HEATING, REFRIGERATING AND AIR-CONDITIONING ENGINEERS (ASHRAE)\nASHRAE 90.1 - IP (2019) Energy Standard for Buildings Except Low-Rise Residential Buildings\nASHRAE 90.1 - SI (2019) Energy Standard for Buildings Except Low-Rise Residential Buildings\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE C37.90.1 (2023; ERTA) Standard for Surge Withstand Capability (SWC) Tests for Relays and Relay Systems Associated with Electric Power Apparatus\nIEEE C57.13 (2016) Standard Requirements for Instrument Transformers\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nINTERNATIONAL ELECTROTECHNICAL COMMISSION (IEC)\nIEC 62053-22 (2020) Electricity Metering Equipment (A.C.) - Particular Requirements - Part 22: Static Meters for Active Energy (Classes 0,2 S and 0,5 S)\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C12.7 (2022) Requirements for Watthour Meter Sockets\nANSI C12.18 (2006; R 2023) Protocol Specification for ANSI Type 2 Optical Port\nANSI C12.20 (2015; E 2018) Electricity Meters - 0.1, 0.2, and 0.5 Accuracy Classes\nNEMA C12.19 (2021) Utility Industry End Device Data Tables\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES[, the CONTRACT CLAUSES and DD Form 1423]:\nTechnical data packages consisting of technical data and computer software (meaning technical data which relates to computer software) which are specifically identified in this project and which may be defined/required in other specifications must be delivered strictly in accordance with the CONTRACT CLAUSES and in accordance with the Contract Data Requirements List, DD Form 1423. Data delivered must be identified by reference to the particular specification paragraph against which it is furnished. All submittals not specified as technical data packages are considered 'shop drawings' under the Federal Acquisition Regulation Supplement (FARS) and must contain no proprietary information and be delivered with unrestricted rights.\nSD-02 Shop Drawings\nInstallation Drawings; G, [_____]\nSD-03 Product Data\nElectricity Meters; G, [_____]\nThe most recent meter product data must be submitted as a Technical Data Package and must be licensed to the project site. Any software must be submitted on CD-ROM and [_____] hard copies of the software user manual must be submitted for each piece of software provided.\nCurrent Transformer; G, [_____]\nPotential Transformer; G, [_____]\nExternal Communications Devices; G, [_____]\nConfiguration Software; G, [_____]\nThe most recent version of the configuration software for each type (manufacturer and model) must be submitted as a Technical Data Package and must be licensed to the project site. Software must be submitted on CD-ROM and [_____] hard copies of the software user manual must be submitted for each piece of software provided.\nSD-06 Test Reports\nAcceptance Checks and Tests; G, [_____]\nSystem Functional Verification; G, [_____]\nBuilding Meter Installation Sheet, per Building; G, [_____]\nCompleted Meter Installation Schedule; G, [_____]\nCompleted Meter Data Schedule; G, [_____]\nMeter Configuration Template; G, [_____]\nContractor must fill in the meter configuration template and submit to the Activity for concurrence.\nMeter Configuration Report; G, [_____]\nThe meter configuration report must be submitted as a Technical Data Package.\nSD-10 Operation and Maintenance Data\nElectricity Meters and Accessories, Data Package 5; G, [_____]\nSubmit operation and maintenance data in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA and as specified herein.\nSD-11 Closeout Submittals\nSystem Functional Verification; G, [_____]"
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.3.1",
+   "part": 1,
+   "title": "Installation Drawings",
+   "text": "Drawings must be provided in hard-copy and [_____] electronic format, and must include but not be limited to the following:\na. Wiring diagrams with terminals identified of [kilowatt] [advanced] meter, [current transformers, ] [potential transformers, ][protocol modules, ][communications interfaces, ][Ethernet connections, ][telephone lines].[ For each typical meter installation, provide a diagram.]\nb. One-line diagram, including meters, [switch(es), ][current transformers, ][potential transformers, ] [protocol modules, ][communications interfaces, ][Ethernet connections, ][telephone outlets, ][ and fuses].[ For each typical meter installation, provide a diagram.] Provide one-line diagram to the local Public Works department."
+  },
+  {
+   "ref": "1.3.2",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship. Products must have been in satisfactory commercial or industrial use for one year prior to bid opening. The one-year period must include applications of equipment and materials under similar circumstances and of similar size. The product, or an earlier release of the product, must have been on sale on the commercial market through advertisements, manufacturers catalogs, or brochures during the prior one-year period. Where two or more items of the same class of equipment are required, these items must be products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section."
+  },
+  {
+   "ref": "1.3.3",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Data",
+   "text": "Products manufactured more than 1 year prior to date of delivery to site must not be used, unless specified otherwise."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Additions to Operation and Maintenance Data",
+   "text": "In addition to requirements of Data Package 5, include the following on the actual electricity meters and accessories provided:\na. A condensed description of how the system operates\nb. Block diagram indicating major assemblies\nc. Troubleshooting information\nd. Preventive maintenance\ne. Prices for spare parts and supply list"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "The equipment items and software must be supported by service organizations which are reasonably convenient to the equipment installation in order to render satisfactory service to the equipment and software on a regular and emergency basis during the warranty period of the contract."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "SYSTEM DESCRIPTION",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "System Requirements",
+   "text": "Electricity metering, consisting of meters and associated equipment, will be used to record the electricity consumption and other values as described in the requirements that follow and as shown on the drawings. Communication system requirements are contained in a separate specification section as identified in paragraph COMMUNICATIONS INTERFACES."
+  },
+  {
+   "ref": "1.6.2",
+   "part": 1,
+   "title": "Selection Criteria",
+   "text": "Metering components and software are part of a system that includes the physical meter, data recorder function and communications method. Every building site identified must include sufficient metering components to measure the electrical parameters identified and to store and communicate the values as required.\nContractor must verify that the electricity meter installed on any building site is compatible with the base-wide metering system with respect to the types of meters selected and the method used to program the meters for initial use. Software and meter programming tools are necessary to set up the meters described by this specification. New software tools different from the meter programming methods currently used by base personnel will require an Authority to Operate (ATO) by Command Information Office at the Enterprise level..\nContractor must verify that the metering system installed on any building site is compatible with the facility-wide or base-wide communication and meter reading protocol system."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "ELECTRICITY METERS AND ACCESSORIES",
+   "text": "Provide meter(s) and connect the meter(s) to the existing AMI DAS. The contractor must use the existing government laptop computers to configure the meter using existing software loaded on the computer. The contractor will not be allowed to modify any software or add any additional software to the computer. Alternatively, the government will configure the meter(s), which must be compatible with the existing system, using existing software. Contractor must insure that the meter(s) will transmit the specified data to the DAS. The current meters being used by [_____] are: [ION 8600C] [ION 8650C] [PM 8000] [SHARK 270] [NEXUS 1272] [_____]."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Physical and Common Requirements",
+   "text": "a. Provide metering system components in accordance with the Metering System Schedule shown [in this specification][on the drawings]. Provide Meter configuration template.\nb. [Replace all existing meter bases. For socket arrangements, use meter and base form of 9S unless installation-specific limitations require the use of a different form type. For panelboards, switchboards, and switchgear, match the existing installation with the new meter base. ][Existing meter bases can be re-used if they are electrically functional, in physically good condition, and show no signs of corrosion on the electrical contacts. If the existing meter base is usable, the meter base determines meter form factor. If a new meter is being installed, use meter and base form factor of 9S unless installation-specific limitations require the use of a different form type. ][If use of a socket adaptor arrangement has been approved by the activity, contractor must verify that all clearances are met and doors are able to be properly closed.]\nc. Meter must have NEMA [3R] [3R stainless steel] enclosure for surface mounting with bottom or rear penetrations.\nd. Surge withstand capability must conform to IEEE C37.90.1.\ne. Use #12 SIS (XHHW, or equivalent) wiring with ring lugs for all meter connections. Color code and mark the conductors[ as follows:\nf. Red - Phase A CT - C1\ng. Orange - Phase B CT - C2\nh. Brown - Phase C CT - C3\ni. Gray with white stripe - neutral current return - C0\nj. Black - Phase A voltage - V1\nk. Yellow - Phase B voltage - V2\nl. Blue - Phase C voltage - V3\nm. White - Neutral voltage"
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Potential Transformer Requirements",
+   "text": "a. Meter must be capable of connection to the service voltage phases and magnitude being monitored. If the meter is not rated for the service voltage, provide suitable potential transformers to send an acceptable voltage to the meter.\nb. Voltage input must be optically isolated to 2500 volts DC from signal and communications outputs. Components must meet or exceed IEEE C37.90.1.\nc. Provide [a pull-out type fuse block containing] one fuse per phase, Class RK type, to protect the voltage input to the meter. Size fuses as recommended by the meter manufacturer. Fusing must either be inside the secondary compartment of the transformer or inside the same enclosure as the CT shorting device.\nd. Potential transformers will be used to convert 480 volt inputs to 120 volts for the locations shown on the metering schedule. Potential transformers must be rated indoor or outdoor, as required for the specific application. Voltage rating must provide 120 volts, wye-connected, 3 phase, 4 wire, [60 Hz][50 Hz], insulation class, 600 volts. Potential transformers BIL must be 10 kV and must have an accuracy class of 0.3 at burdens w, x, and y. Thermal rating must be 500 VA.\ne. The Contractor must be responsible for determining the actual voltage ratio of each potential transformer for medium voltage applications. Transformer must conform to IEEE C57.13 and the following requirements.\nf. Type: Dry type, of two-winding construction.\ng. Weather: Outdoor or indoor rated for the application.\nh. Frequency: Nominal [60 Hz][50 Hz].\ni. Accuracy: Plus or minus 0.3 percent at [60 Hz][50 Hz].\nj. Potential transformers installed inside switchgear and panels must be rated for interior use. Voltage rating must provide 120 volts, wye-connected, 3 phase, 4 wire, [60 Hz][50 Hz], insulation class, 600 volts. Potential transformers BIL must be a minimum of 10 kV, and have an insulation class and BIL rating that equals or exceeds the ratings of the associated switchgear. Potential transformers must have an accuracy class of 0.15 at burdens w, x, and y. Thermal rating must be 500 VA. Potential transformers must be accessed from the front and mounted in a metering section."
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Current Transformer Requirements",
+   "text": "a. Current transformer must be installed with a rating as shown in the schedule.\nb. Current transformers must have an Accuracy Class of 0.15 (with a maximum error of plus/minus 0.3 percent at 5.0 amperes) when operating within the specified rating factor.\nc. Current transformers must be solid-core, bracket-mounted for new installations using ring-tongue lugs for electrical connections. Current transformers must be accessible and the associated wiring must be installed in an organized and neat workmanship arrangement. Current transformers that are retrofitted onto existing switchgear busbar can be a busbar split-core design.\nd. Current transformers must have:\ne. Insulation Class: All 600 volt and below current transformers must be rated 10 KV BIL.[ Current transformers for 2400 and 4160 volt service must be rated 25 KV BIL.]\nf. Frequency: Nominal [60 Hz][50 Hz].\ng. Burden: Burden class must be selected for the load.\nh. Phase Angle Range: 0 to 60 degrees.\ni. Meter must accept current input from standard instrument transformers (5A secondary current transformers).\nj. Current inputs must have a continuous rating in accordance with IEEE C57.13.\nk. Provide one single-ratio current transformer for each phase per power transformer with characteristics listed in the following table."
+  },
+  {
+   "ref": "2.1.4",
+   "part": 2,
+   "title": "Meter Requirements",
+   "text": "Notwithstanding any other provision of this contract, meters must be [_____]; no other product will be acceptable. All meters must meet NAVFAC Cyber Security Requirements.\nElectricity meters must include the following features:\na. Meter must comply with ANSI C12.1, NEMA C12.19, and ANSI C12.20 and must match existing AMI meter system at the installation and be the newest version with ATO.\nb. Meter sockets must comply with ANSI C12.7.\nc. Meter must comply with IEC 62053-22, certified by a qualified third party test laboratory.\nd. Meter must be certified by a qualified 3rd party test laboratory.\ne. Provide socket-mounted or panel mounted meters as indicated on the meter schedule.\nf. Panel-mounted meters must be semi-flush, back-connected, dustproof, draw-out switchboard type. Cases must have window removable covers capable of being sealed against tampering. Meters must be of a type that can be withdrawn through approved sliding contacts from fronts of panels or doors without opening current-transformer secondary circuits, disturbing external circuits, or requiring disconnection of any meter leads. Necessary test devices must be incorporated within each meter and must provide means for testing either from an external source of electric power or from associated instrument transformers or bus voltage.\ng. Meter must be a Class 20, transformer rated design.\nh. Use Class 200 meters for direct current reading without current transformers for applications with an expected load less than 200 amperes, where indicated.\ni. Meter must be rated for use at temperature from minus 40 [_____] degrees Centigrade to plus 70 [_____] degrees Centigrade.\nj. The meters must have an electronic demand recording register and must be secondary reading as indicated. The register must be used to indicate maximum kilowatt demand as well as cumulative or continuously cumulative demand. Demand must be measured on a block-interval basis and must be capable of a 5 to 60 minute interval and initially set to a 15-minute interval. It must have provisions to be programmed to calculate demand on a rolling interval basis. Meter readings must be true RMS.\nk. The meter electronic register must be of modular design with non-volatile data storage. Downloading meter stored data must be capable via an [optical][USB] port. Recording capability of data storage with a minimum capability of 89 days of 15 minute, 2 channel interval data. The meter must be capable of providing at least 2 KYZ pulse outputs (dry contacts). Default initial configuration (unless identified otherwise by base personnel) must meet NAVFAC CIRCUITS Call for Consistency document located on the NAVFAC CIRCUITS Portal and must be:\nl. First channel - kWh\nm. Second channel - kVARh\nn. KYZ output #1 - kWh\no. KYZ output #2 - kVARh\np. All meters must have identical features available in accordance with this specification. The meter schedule identifies which features must be activated at each meter location.\nq. Enable switches for Time of Use (TOU), pulse and load profile measurement module at the factory.\nr. Meter must have an optical port on front of meter. Optical device must be compatible with ANSI C12.18 .\ns. Meters must be 120-480 volts auto ranging.\nt. Provide blank tag fixed to the meter faceplate for the addition of the meter multiplier, which will be the product of the current transformer [and potential transformer ]ratio and will be filled in by base personnel on the job site. The meter's nameplate must include:\nu. Meter ID number.\nv. Rated voltage.\nw. Current class.\nx. Metering form.\ny. Test amperes.\nz. Frequency.\n{. Catalog number.\n|. Manufacturing date.\n}. On switchboard style installations, provide switchboard case with disconnect means for meter removal incorporating short-circuiting of current transformer circuits.\n~. Meter covers must be polycarbonate resins with an optical port and reset. Backup battery must be easily accessible for change-out after removing the meter cover.\n. The normal billing data scroll must be fully programmable. The normal billing data scroll requirements provided in the CIRCUITS Call for Consistency Document located on the NAVFAC CIRCUITS Portal. Data scroll display must include the following.\n. Number of demand resets.\n. End-of-interval indication.\n. Maximum demand.\n. New maximum demand indication.\n. Cumulative or continuously cumulative.\n. Time remaining in interval.\n. Kilowatt hours.\n. The register must incorporate a built-in test mode that allows it to be tested without the loss of any data or parameters. The following quantities must be available for display in the test mode:\n. Present interval's accumulating demand.\n. Maximum demand.\n. Number of impulses being received by the register.\n. Pulse module simple I/O board with programmable ratio selection.\n. Meters must be programmed after installation via an [optical][USB] port. Optical display must show TOU data, peak kWh, semi-peak kWh, off peak kWh, and phase angles.\n. Self-monitoring to provide for:\n. Unprogrammed register.\n. RAM checksum error.\n. ROM checksum error.\n. Hardware failure.\n. Memory failure.\n. EPROM error.\n. Battery status (fault, condition, or time in service).\n. Liquid crystal alphanumeric displays, 9 digits, blinking squares confirm register operation. Six Large digits for data and smaller digits for display identifier.\n. Display operations, programmable sequence with display identifiers. Display identifiers must be selectable for each item. Continually sequence with time selectable for each item.\n. The meters must support three modes of registers: Normal Mode, Alternate Mode, and Test Mode. The meter also must support a \"Toolbox\" or \"Service Information\" (accessible in the field) through an optocom port to a separate computer using the supplied software to allow access to instantaneous service information such as voltage, current, power factor, load demand, and the phase angle for individual phases.\n. Meter must have a standard [4] [_____]-year warranty."
+  },
+  {
+   "ref": "2.1.5",
+   "part": 2,
+   "title": "Disconnect Method",
+   "text": "a. Provide a 10-pole safety disconnect complete with isolation devices for the voltage and current transformer inputs, including a shorting means for the current transformers.\nb. Disconnecting wiring blocks must be provided between the current transformer and the meter. A shorting mechanism must be built into the wiring block to allow the current transformer wiring to be changed without removing power to the transformer. The wiring blocks must be located where they are accessible without the necessity of disconnecting power to the transformer.\nc. Voltage monitoring circuits must be equipped with disconnect switches to isolate the meter base or socket from the voltage source."
+  },
+  {
+   "ref": "2.1.6",
+   "part": 2,
+   "title": "Installation Methods",
+   "text": "a. Transformer Mounted (\"XFMR\" in Metering Systems Schedule). Meter base must be located outside on the secondary side of the pad-mounted transformer.\nb. Stand Mounted Adjacent to Transformer (\"STAND\" in Metering Systems Schedule). Meter base must be mounted on a structural steel pole approximately 1.2 meters(4 feet) from the transformer pad. This can be used for multiple meters associated with a single transformers.\nc. Building Mounted (\"BLDG\" in Metering Systems Schedule). Meter base must be mounted on the side of the existing building near the service entrance.\nd. Panel Mounted. (\"PNL\" in Metering Systems Schedule). Meter must be mounted where directed.\ne. Commercial meter pedestal (\"PED\" in Metering Systems Schedule)."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "COMMUNICATIONS INTERFACES",
+   "text": "Meter must have two-way communication with the existing data acquisition system (DAS). Provide a communications interface utilizing [_____].[ Refer to Section [_____] for the communication interface requirements for these meters.]\nProvide interfacing software if a meter is used that is different than the existing meters at the Activity to ensure compatibility within the metering system.\nConnect to the AMI network utilizing [_____].\nProvide [_____]."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "SPARE PARTS",
+   "text": "Provide the following spare parts:\na. Power Meter - two for each type used with batteries.\nb. Communications interface - one for each type used."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "METERING SYSTEM SCHEDULE",
+   "text": "[_____]"
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Electrical installations must conform to ASHRAE 90.1 - IP, ASHRAE 90.1 - SIIEEE C2, NFPA 70 (National Electrical Code), and to the requirements specified herein. Provide new equipment and materials unless indicated or specified otherwise."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Existing Condition Survey",
+   "text": "The Contractor must perform a field survey, including inspection of all existing equipment, resulting clearances, and new equipment locations intended to be incorporated into the system and furnish an existing conditions report to the Government. The report must identify those items that are non-workable as defined in the contract documents. The Contractor must be held responsible for repairs and modifications necessary to make the system perform as required."
+  },
+  {
+   "ref": "3.1.1.1",
+   "part": 3,
+   "title": "Existing Meter Sockets",
+   "text": "In some cases, the existing meter sockets will have to be replaced to accommodate the new electrical meters. An existing socket is considered unacceptable for any of the following conditions:\na. It is a non-ANSI form factor meter socket.\nb. It is weathered beyond the point of being safe to reuse.\nc. It is installed incorrectly, such as a non-weather resistant enclosure installed outdoors.\nd. It is not the correct form factor for the existing electrical service."
+  },
+  {
+   "ref": "3.1.1.2",
+   "part": 3,
+   "title": "Existing Installations",
+   "text": "As part of the existing condition survey, the following applies for installations with existing meters:\na. Replace any meters that do not comply with this section.\nb. If CTs are installed, verify that they comply with this section. If they do not comply, replace them with CTs that comply with this section. One CT per phase is required for wye-connected systems.\nc. If potential transformers are installed on low-voltage systems, remove the PTs as part of the installation.\nd. Install disconnect switches as specified in this section."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Scheduling of Work and Outages",
+   "text": "The Contract Clauses must govern regarding permission for power outages, scheduling of work, coordination with Government personnel, and special working conditions.[_____]"
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Configuration Software",
+   "text": "The standard meter must include the latest available version of firmware and software. Meter must either be programmed at the factory or must be programmed in the field. Meters must have a password that must be provided to the contracting officer upon project completion. When field programming is performed, turn field programming device over to the Contracting Officer at completion of project. When interfacing software is used for a meter that is different than the existing meters in use at the Activity, turn the software over to the Contracting Officer at completion of the project."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Perform the following acceptance checks and tests on all installed meters."
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Performance of Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS.\na. Meter Assembly\nb. Visual and mechanical inspection.\nc. Compare equipment nameplate data with specifications and approved shop drawings.\nd. Inspect physical and mechanical condition. Confirm the meter is firmly seated in the socket, the socket is not abnormally heated, the display is visible, and the ring and seal on the cover are intact.\ne. Inspect all electrical connections to ensure they are tight. For Class 200 services, verify tightness of the service conductor terminations for high resistance using low-resistance ohmmeter, or by verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method.\nf. Record model number, serial number, firmware revision, software revision, and rated control voltage.\ng. Verify operation of display and indicating devices.\nh. Record password and user log-in for each meter.\ni. Verify grounding of metering enclosure.\nj. Set all required parameters including instrument transformer ratios, system type, frequency, power demand methods/intervals, and communications requirements. Verify that the CT ratio and the PT ratio are properly included in the meter multiplier or the programming of the meter. Confirm that the multiplier is provided on the meter face or on the meter.\nk. Provide building meter installation sheet, per building for each facility. See example Graphic E-S1.\nl. Provide the completed meter installation schedule for the installation if multiple meters are to be used. See example Graphic E-S2\nm. Provide the completed meter data schedule for the installation if multiple meters are to be used. See example Graphic E-S3.\nn. Electrical tests.\no. Apply voltage or current as appropriate to each analog input and verify correct measurement and indication.\np. Confirm correct operation and setting of each auxiliary input/output feature including mechanical relay, digital, and analog.\nq. After initial system energization, confirm measurements and indications are consistent with loads present.\nr. Make note of, and report, any \"Error-Code\" or \"Caution-Code\" on the meter's display.\ns. Provide meter configuration report.\nt. Current Transformers\nu. Visual and mechanical inspection.\nv. Compare equipment nameplate data with specification and approved shop drawings.\nw. Inspect physical and mechanical condition.\nx. Verify correct connection, including polarity.\ny. Inspect all electrical connections to ensure they are tight.\nz. Verify that required grounding and shorting connections provide good contact.\n{. Electrical Tests.\n|. Potential Transformers\n}. Visual and mechanical inspection.\n~. Verify potential transformers are rigidly mounted.\n. Verify potential transformers are the correct voltage.\n. Verify that adequate clearances exist between the primary and secondary circuit.\n. Electrical Tests.\n. Verify by the meter configuration report that the polarity and phasing are correct."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "System Functional Verification",
+   "text": "Verify that the installed meters are working correctly in accordance with the meter configuration report:\na. The correct meter form is installed.\nb. All voltage phases are present.\nc. Phase rotation is correct.\nd. Phase angles are correct.\ne. The new meter accurately measures power magnitude and direction, and can communicate as required by paragraph COMMUNICATIONS INTERFACES."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Installation Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Electricity Meters",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Current Transformer",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Potential Transformer",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Communications Devices",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Configuration Software",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "System Functional Verification",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Building Meter Installation Sheet, per Building",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Completed Meter Installation Schedule",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Completed Meter Data Schedule",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Meter Configuration Template",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Meter Configuration Report",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Electricity Meters and Accessories, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "System Functional Verification",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  }
+ ]
+}

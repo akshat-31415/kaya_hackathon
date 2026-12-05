@@ -1,0 +1,996 @@
+{
+ "section_number": "26 31 00",
+ "title": "FACILITY-SCALE SOLAR PHOTOVOLTAIC (PV) SYSTEMS",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN CONCRETE INSTITUTE (ACI)\nACI 318 (2019; R 2022) Building Code Requirements for Structural Concrete (ACI 318-19) and Commentary (ACI 318R-19)\nACI 318M (2019; Errata 2022) Building Code Requirements for Structural Concrete & Commentary\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nAMERICAN SOCIETY OF CIVIL ENGINEERS (ASCE)\nASCE 7-16 (2022) Minimum Design Loads and Associated Criteria for Buildings and Other Structures\nASTM INTERNATIONAL (ASTM)\nASTM C260/C260M (2024) Standard Specification for Air-Entraining Admixtures for Concrete\nASTM D149 (2025) Standard Test Method for Dielectric Breakdown Voltage and Dielectric Strength of Solid Electrical Insulating Materials at Commercial Power Frequencies\nASTM D257 (2014) Standard Test Methods for D-C Resistance or Conductance of Insulating Materials\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nASTM D882 (2012) Tensile Properties of Thin Plastic Sheeting\nASTM D903 (1998; R 2017) Standard Test Method for Peel or Stripping Strength of Adhesive Bonds\nASTM D1876 (2008; R 2023) Standard Test Method for Peel Resistance of Adhesives (T-Peel Test)\nASTM D2244 (2025) Standard Practice for Calculation of Color Tolerances and Color Differences from Instrumentally Measured Color Coordinates\nASTM D2765 (2016) Standard Test Methods for Determination of Gel Content and Swell Ratio of Crosslinked Ethylene Plastics\nASTM D5870 (2016) Standard Practice for Calculating Property Retention Index of Plastics\nASTM D7567 (2009) Standard Test Method for Determining Gel Content in Crosslinked Ethylene Plastics Using Pressurized Liquid Extraction\nASTM E308 (2022) Standard Practice for Computing the Colors of Objects by Using the CIE System\nASTM E424 (1971; R 2023) Standard Test Methods for Solar Energy Transmittance and Reflectance (Terrestrial) of Sheet Materials\nASTM E772 (2015; R 2021) Standard Terminology of Solar Energy Conversion\nASTM E1171 (2015; R 2025) Standard Test Methods for Photovoltaic Modules in Cyclic Temperature and Humidity Environments\nASTM F1249 (2025) Standard Test Method for Water Vapor Transmission Rate Through Plastic Film and Sheeting Using a Modulated Infrared Sensor\nASTM G155 (2025) Standard Practice for Operating Xenon Arc Lamp Apparatus for Exposure of Materials\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 1547 (2018) Interconnection and Interoperability of Distributed Energy Resources with Associated Electric Power Systems Interfaces\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE Stds Dictionary (2009) IEEE Standards Dictionary: Glossary of Terms & Definitions\nINTERNATIONAL CODE COUNCIL (ICC)\nICC IBC (2024) International Building Code\nICC IgCC (2018) International Green Construction Code\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nINTERNATIONAL ELECTROTECHNICAL COMMISSION (IEC)\nANSI IEC 60529 (2020) Degrees of Protection Provided by Enclosures\nIEC 61215 (2005; ED 2.0) Crystalline Silicon Terrestrial Photovoltaic (PV) Modules - Design Qualification and Type Approval\nIEC 61646 (2008; ED 2.0) Thin-Film Terrestrial Photovoltaic (PV) Modules – Design Qualification and Type Approval\nIEC 61730-1 (2023) Photovoltaic (PV) Module Safety Qualification – Part 1: Requirements for Construction\nIEC 61853-1 (2011; ED 1.0) Photovoltaic (Pv) Module Performance Testing and Energy Rating – Part 1: Irradiance and Temperature Performance Measurements and Power Rating\nIEC 62446 (2018) Photovoltaic (PV) Systems - Requirements for Testing, Documentation, and Maintenance - Part 1: Grid Connected Systems - Documentation, Commissioning Tests and Inspection\nIEC TS 62727 (2012; ED 1.0) Photovoltaic Systems – Specifications for Solar Trackers\nINTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO)\nISO 9001 (2015) Quality Management Systems- Requirements\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA 250 (2020) Enclosures for Electrical Equipment (1000 Volts Maximum)\nNEMA IEC 60529 (2004) Degrees of Protection Provided by Enclosures (IP Code)\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 1 (2024) Fire Code\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 70E (2024) Standard for Electrical Safety in the Workplace\nNFPA 780 (2026) Standard for the Installation of Lightning Protection Systems\nNATIONAL ROOFING CONTRACTORS ASSOCIATION (NRCA)\nNRCA 3767 (2012) NRCA Guidelines for Roof Systems With Rooftop Photovoltaic Components\nPILE DRIVING CONTRACTORS ASSOCIATION (PDCA)\nPDCA Specification 103 (2007) Installation Specification for Driven Piles\nSANDIA NATIONAL LABORATORIES (SAND)\nSAND2007-5036 (2007) Performance Model for Grid-Connected. Photovoltaic Inverters\nU.S. NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (NARA)\n29 CFR 1910 Occupational Safety and Health Standards\nUL SOLUTIONS (UL)\nUL 969 (2025) UL Standard for Safety Marking and Labeling Systems\nUL 1449 (2021; Reprint Oct 2025) UL Standard for Safety Surge Protective Devices\nUL 1703 (2002; Reprint Jun 2016) UL Standard for Safety Flat-Plate Photovoltaic Modules and Panels\nUL 1741 (2010; Reprint Jan 2015) UL Standard for Safety Inverters, Converters, Controllers and Interconnection System Equipment for Use With Distributed Energy Resources\nUL 2703 (2015; Reprint Jul 2023) UL Standard for Safety Mounting Systems, Mounting Devices, Clamping/Retention Devices, And Ground Lugs For Use With Flat-Plate Photovoltaic Modules And Panels\nUL 6703 (2014, Reprint Jun 2024) Standard for Connectors for Use in Photovoltaic Systems\nUL 61730-1 (2022) Photovoltaic (PV) Module Safety Qualification - Part 1: Requirements for Construction\nUL 61730-2 Photovoltaic (PV) Module Safety Qualification - Part 2: Requirements for Testing UL Standard\nUL Electrical Construction (2026) Electrical Construction Equipment Directory(Product IQ)"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Sections 26 20 00 INTERIOR DISTRIBUTION SYSTEM[, 26 08 00 APPARATUS INSPECTION AND TESTING][, 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS][ and 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION] apply to this section with additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "a. Unless otherwise specified or indicated, electrical and electronics terms used in these specifications, and on the drawings, are as defined in the IEEE Stds Dictionary.\nb. Unless otherwise specified or indicated, solar energy conversion terms used in these specifications, and on the drawings, are as defined in ASTM E772."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-01 Preconstruction Submittals\nCommissioning Plan; G, [_____]\nCommissioning Schedule; G, [_____]\nSD-02 Shop Drawings\nSchematic Diagrams; G, [_____]\nInterconnection Diagrams; G, [_____]\nInstallation Drawings; G, [_____]\nSite Plan Drawings; G, [_____]\nRiser Diagram and General Notes; G, [_____]\nInstallation and Assembly Details; G, [_____]\nShop Drawings; G, [_____]\nComplete Solar PV System Components and Interconnection Wiring Diagrams; G, [_____]\nSD-03 Product Data\nCombiner Boxes; G, [_____]\nDisconnects; G, [_____]\nInverters; G, [_____]; S\nString Inverter Efficiency; G, [_____]; S\nMicroinverter CEC Efficiency; G, [_____]; S\nRoof Mounting Structure for Modules (Racking); G, [_____]\nGround Mounting Structure for Modules; G, [_____]\nPhotovoltaic Module Backsheet; G, [_____]\nPhotovoltaic Module Encapsulent; G, [_____]\nPhotovoltaic Modules; G, [_____]; S\nPhotovoltaic Wire; G, [_____]\nSystem Monitoring; G, [_____]\nSystem Wiring; G, [_____]\nSD-05 Design Data\nSystem Operation; G, [_____]\nCalculations; G, [_____]; S\nSystem Performance Calculations; G, [_____]; S\nSD-06 Test Reports\nNABCEP Acceptance Checks and Tests; G, [_____]\nNETA Acceptance Checks and Tests; G, [_____]\nInverter Startup Tests; G, [_____]\nFunctional Performance Testing; G, [_____]\nSD-07 Certificates\nInstaller; G, [_____]\nMaterials; G, [_____]\nWarranty; G, [_____]\nCybersecurity Equipment Certification; G, [_____]\nCommissioning Agent Qualification; G, [_____]\nSeismic Certification; G, [_____]\nWind Certification; G, [_____]\nSD-08 Manufacturer's Instructions\nInstallation Instructions; G, [_____]\nManufacturer's Installation Instructions; G, [_____]\nSD-10 Operation and Maintenance Data\nElectrical Systems, Data Package 5; G, [_____]\nTraining Course; G, [_____]\nSD-11 Closeout Submittals\nSolar Posted Operating Instructions; G, [_____]\nSolar Training Documentation; G, [_____]\nFinal Commissioning Report; G, [_____]\nWarranty; G, [_____]\nAs-Built Drawings; G, [_____]"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "MAINTENANCE MATERIAL SUBMITTALS",
+   "text": "Comply with requirements specified in Section 01 78 00 CLOSEOUT SUBMITTALS."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officers. Provide equipment, materials, installation, and workmanship in accordance with the mandatory and advisory provisions of NFPA 70 unless more stringent requirements are specified or indicated."
+  },
+  {
+   "ref": "1.6.2",
+   "part": 1,
+   "title": "Installation Drawings",
+   "text": "Submit a minimum of three hard copies of drawings for government approval prior to manufacturing and equipment construction or integration. Submit site plan drawings and riser diagram and general notes at a minimum of 610 mm by 915 mm(24 by 36 inches). Submit installation and assembly details at a minimum of 610 mm by 915 mm(24 by 36 inches). Submit at minimum scale of 13 mm(1/2 inch per foot) for overview and 51 mm(2 inches per foot) for detail.\nIn addition to requirements in Section 01 33 00 SUBMITTAL PROCEDURES, include the following:\na. All details legible and all text no smaller than 2.54 mm(0.1 inches) in height on any drawing. As needed, provide enlargements to ensure clarity of intent.\nb. Submit shop drawings at a minimum of 280 mm by 432 mm(11 by 17 inches) in size using a minimum scale of 7 mm(1/4 inch per foot), for the exception of drawings not required scale. Shop drawings must include [one][three]-wire diagrams and installation details of photovoltaic (PV) system equipment indicating location as proposed in design drawings, layout and arrangement of PV modules, support and mounting mechanism, inverters, combiner boxes, AC and DC disconnects, equipment enclosures, conduits, monitors, meters, security systems, and all other accessories associated with the installation of the PV system. Wiring diagrams must identify circuit terminals and indicate the internal wiring for each item of equipment and the interconnection between each equipment item.\nc. Shop drawings may include legible copies of manufacturer's product literature, with selected items and specifications highlighted thereon.\nd. Modifications to original drawings made during installation must be immediately recorded for inclusion into the as-built drawings. When items have changed relative to the approved design, the designer must provide certification indicating that the changes will not negatively affect the system's operation or the structure supporting the system."
+  },
+  {
+   "ref": "1.6.2.1",
+   "part": 1,
+   "title": "Installation and Assembly Drawings and Details",
+   "text": "Submit site plan drawings, components and interconnection wiring and general notes, and installation and assembly details drawings prior to start of construction. Drawings must include sufficient detail for all parts of the work to enable the Government to check conformity with the requirements of the contract documents. Include in the site plan drawings: topographic and utility survey; bore logs; soils report; site plan(s); site construction details; structural drawings; structural construction details; site electrical plan; and site electrical construction details. Include in the installation and assembly drawings and details: parts lists; assembly drawings; interconnection wiring diagrams; wire and cable schedules; wire and cable termination schedules; instrument plan; instrument and control wire, conduit and cable schedules; instrument wire and cable termination schedule; control diagrams; control sequence of operation; seismic restraint details; and wind restraint details."
+  },
+  {
+   "ref": "1.6.2.2",
+   "part": 1,
+   "title": "\"As-Built\" and Record Drawings",
+   "text": "After completion of construction, submit As-built drawings prepared and certified by the construction contractor, showing in red ink, on-site changes to the original construction details and all underground utilities measured from field benchmarks, accurate to within 1\" of centerline of the utility. Immediately record for inclusion into the as-built drawings all modifications to original drawings made during installation. Indicate adequate clearance for operation, maintenance, and replacement of operating equipment devices.\nAfter submittal and approval of \"As-built\" drawings, submit Record Drawings, prepared and by the project engineer(s) and architect(s), of the original design drawings reflecting all design changes and contractor noted changes in the \"As-built\" drawings."
+  },
+  {
+   "ref": "1.6.3",
+   "part": 1,
+   "title": "System Operation",
+   "text": "Provide a complete description of the function of each component including PV modules, DC wiring, combiner boxes, inverters, AC wiring, AC and DC disconnect switches, and monitoring system. Provide a discussion of the overall system operation."
+  },
+  {
+   "ref": "1.6.4",
+   "part": 1,
+   "title": "Installer",
+   "text": "Submit NABCEP (North American Board of Certified Energy Practitioners) PV Installation Professional certification, and a resume with references that detail at least [four][_____] successful projects that, in aggregate, equal or exceed the size of the proposed project. Provide references for each of these referenced projects."
+  },
+  {
+   "ref": "1.6.5",
+   "part": 1,
+   "title": "Standard Materials and Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship. Provide products with satisfactory commercial or industrial use for [2][_____] years prior to bid opening, and past performance documentation with consistent design and bill of materials. Include applications of equipment and materials under similar circumstances and of similar size. Where [two][_____] or more items of the same class of equipment are required, products will be from a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in the technical section. Submit proof of compliance with requirements of UL, where material or equipment is specified to comply. The label of or listing in UL Electrical Construction Directory will be acceptable evidence. In lieu of the label or listing, a written certificate from an approved nationally recognized testing laboratory (NRTL) equipped to perform such services, stating that the items have been tested and conform to the requirements and testing methods of Underwriters Laboratories may be submitted."
+  },
+  {
+   "ref": "1.6.5.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a 2-year field service record will be acceptable if the manufacturer has been regularly engaged in the design and production of solar photovoltaic products for a minimum of 5-years. Similar photovoltaic products must have been in satisfactory commercial or industrial use for 5-years prior to bid opening and must have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 5-year period."
+  },
+  {
+   "ref": "1.6.5.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Products manufactured more than [3][_____] years prior to date of delivery to site must not be used, unless specified otherwise."
+  },
+  {
+   "ref": "1.6.6",
+   "part": 1,
+   "title": "Cybersecurity Equipment Certification",
+   "text": "Furnish a certification that control systems are designed and tested in accordance with DoD Instruction 8500.01, DoD Instruction 8510.01, and as required by individual Service Implementation Policy."
+  },
+  {
+   "ref": "1.6.7",
+   "part": 1,
+   "title": "Operation and Maintenance Data",
+   "text": "Submit Solar Photovoltaic Systems data package for the following items in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA.\na. Troubleshooting guide[ with as-built plans displaying modules identified according groups or zones, coordinated with activity to organize as required].\nb. Warranty.\nc. Operation instructions.\nd. Preventive maintenance and inspection data, including a schedule for system operators."
+  },
+  {
+   "ref": "1.6.7.1",
+   "part": 1,
+   "title": "Electrical Systems",
+   "text": "Submit operation and maintenance data in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA. In addition to requirements of Data Package 5, include the following for the actual solar photovoltaic (PV) system provided:\na. Service and maintenance information including preventive maintenance, assembly, and disassembly procedures.\nb. Complete operation, repair, and maintenance information, detailed to the smallest replaceable unit.\nc. Adjustment, trouble-shooting, configuration, tuning, and system calibration instructions.\nd. Programming information for the communications and monitoring interface.\ne. An instruction manual with pertinent items and information highlighted.\nf. A layout drawing showing locations as well as views of equipment; front, top, and side views.\ng. A one-line drawing showing all components and interfaces to the electrical system.\nh. Prices for spare parts and supply list[ including spare modules and inverters].\ni. Inverter efficiency report and field acceptance test reports.\nj. Actual nameplate diagram.\nk. Date of purchase."
+  },
+  {
+   "ref": "1.6.7.2",
+   "part": 1,
+   "title": "Training Course",
+   "text": "Provide training by a factory trained instructor to provide full instructions to designated Government personnel in the operation, maintenance and programming of the specified systems and equipment. Include safety training for first responders including fire department[,_____][,_____][ and ][_____] representatives. The proposed Training Course Curriculum (including topics and dates of discussion) indicating that all of the items contained in the operating and maintenance instructions, as well as demonstrations of safety and routine maintenance operations, including testing procedures included in the maintenance instructions, are to be covered. The proposed Training Course must be video-recorded and provided with any PowerPoint slides as part of the final documentation for those that cannot attend. Submit training documentation along with the proposed training date[s], at least [14][_____] days prior to date[s] of proposed training course. Provide training session for [six][_____] personnel specifically oriented to installed equipment, system layout, and user operations."
+  },
+  {
+   "ref": "1.6.8",
+   "part": 1,
+   "title": "Bill of Materials",
+   "text": "Submit a Bill of Materials listing each product being incorporated into the system. Bill of Materials includes a general description of the product, quantity, and exact manufacturer's model number. Where the manufacturer's model number does not fully identify the product, list options, accessories, or custom features by additional descriptions."
+  },
+  {
+   "ref": "1.6.9",
+   "part": 1,
+   "title": "Qualified Testing Organization",
+   "text": "Comply with requirements specified in Section 26 08 00 APPARATUS INSPECTION AND TESTING. Engage the services of a qualified testing organization, NABCEP-certified professional, or licensed electrician to provide inspection, testing, calibration, and adjustment of the solar photovoltaic electrical distribution system and equipment listed herein. Organization must be independent of the supplier, manufacturer, and installer of the equipment. The organization must be a first tier contractor.\nSubmit name and qualifications of organization. Organization must have been regularly engaged in the testing of electrical materials, devices, installations, and regularly engaged in solar PV systems for a minimum of five years.\nOrganization calibration program requirements:\na. Provide a calibration program which assures that all applicable test instruments are maintained within rated accuracy.\nb. Accuracy: Traceable to the National Institute of Standards and Technology.\nc. Instrument calibration frequency schedule: Less than or equal to 12 months for both test floor instruments and leased specialty equipment.\nd. Dated calibration tables: Visible on all test equipment.\ne. Calibrating standard: Higher accuracy than that of the instrument tested.\nf. Keep up-to-date records that indicate dates and test results of instruments calibrated or tested. For instruments calibrated by the manufacturer on a routine basis, in lieu of third party calibration, include the following:\ng. Maintain up-to-date instrument calibration instructions and procedures for each test instrument.\nh. Identify the third party laboratory calibrated instrument to verify that calibrating standard is met."
+  },
+  {
+   "ref": "1.6.10",
+   "part": 1,
+   "title": "Commissioning Agents",
+   "text": "Commissioning Agents Qualifications: Engage commissioning service personnel, that specialize in the types of inspections and tests to be performed."
+  },
+  {
+   "ref": "1.6.11",
+   "part": 1,
+   "title": "System Performance Calculations",
+   "text": "Submit system performance calculations to show that the components provided will produce the minimum required production of power in accordance with PERFORMANCE REQUIREMENTS paragraph."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING",
+   "text": "a. Store solar PV modules in their original packaging according to the manufacturer's guidance, and do not remove from packaging until day of installation.\nb. If a solar PV module is removed from its packaging, store it according to the manufacturer's guidance.\nc. Do not store solar PV modules on-site for more than [12][_____] months."
+  },
+  {
+   "ref": "1.8",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "Provide a list of all applicable warranties for all equipment and components. Include warranty information, names, addresses, telephone numbers, and procedures for filing a claim and obtaining warranty services. The equipment items must be supported by service organizations which are reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract.\nWarrant the overall system for both parts and labor for a minimum period of [5][_____] years. Provide specific warranties for solar photovoltaic modules, inverters, combiner boxes, [and ]mounting system[, and cybersecurity]."
+  },
+  {
+   "ref": "1.8.1",
+   "part": 1,
+   "title": "Solar Photovoltaic Modules",
+   "text": "Furnish the solar photovoltaic module manufacturer's written warranty. The warranty must be a 25-year linear 80 percent (minimum) power warranty (at the end of the 25th year after purchase an actual minimum power output of 80 percent based on the nameplate rating must be achieved) and not less than 10-years for workmanship material and manufacturing defects from the date of manufacture.\nThe warranty must state that the malfunctioning solar photovoltaic module must be exchanged by the manufacturer and promptly shipped to the using Government facility. The replacement solar module must be identical to, or an improvement upon, the original design of the malfunctioning solar module.[ Provide an extra [_____] percent of spare modules in the event of necessary replacement of malfunctioning installed module.]"
+  },
+  {
+   "ref": "1.8.2",
+   "part": 1,
+   "title": "Inverters",
+   "text": "Furnish the inverter manufacturer's warranty. Inverter to be free from defects in material and workmanship for a minimum of [20][_____] years from the date of manufacture. Inverter device installation, transportation, and on-site storage must not exceed 12 months, thereby permitting [19][_____] years of the [20][_____] year warranty to be in service and energized.\nThe warranty must state that the malfunctioning inverter must be exchanged by the manufacturer and promptly shipped to the using Government facility, and arrive in no more than ten days. The replacement inverter must be identical to, or an improvement upon, the original design of the malfunctioning inverter.[ Provide an extra [_____] percent of spare inverters in the event of necessary replacement of malfunctioning installed inverter.]"
+  },
+  {
+   "ref": "1.8.2.1",
+   "part": 1,
+   "title": "Inverter Software Updates Title",
+   "text": "Provide, at no cost or charge, any inverter software upgrades that become available during the warranty period"
+  },
+  {
+   "ref": "1.8.3",
+   "part": 1,
+   "title": "Combiner Boxes",
+   "text": "Combiner boxes to be free from defects in material and workmanship for a period of [5][_____] years."
+  },
+  {
+   "ref": "1.8.4",
+   "part": 1,
+   "title": "Mounting System",
+   "text": "Provide PV mounting system warranty of minimum 15 years."
+  },
+  {
+   "ref": "1.8.5",
+   "part": 1,
+   "title": "Warranty Exclusion",
+   "text": "The warranty must cover all system malfunctions and failures except those resulting from misuse, abuse, neglect, fire, vandalism, acts of nature, or other causes beyond the control of the Contractor or manufacturer."
+  },
+  {
+   "ref": "1.8.6",
+   "part": 1,
+   "title": "Cybersecurity During Warranty Period",
+   "text": "All work performed on the control system after acceptance must be performed using Government Furnished Equipment or equipment specifically and individually approved by the Government."
+  },
+  {
+   "ref": "1.9",
+   "part": 1,
+   "title": "CALCULATIONS",
+   "text": "If construction deviates from design, provide relevant calculations to demonstrate that new design is satisfactory and approved by a licensed professional engineer."
+  },
+  {
+   "ref": "1.10",
+   "part": 1,
+   "title": "CERTIFICATIONS",
+   "text": "Provide seismic certification and wind certification, prepared by a licensed professional engineer or National Recognized Testing Laboratory, (NRTL) for all components and assembled systems in accordance with ICC IBC, ASCE 7-16 state and local building codes. Seismic and wind certifications must demonstrate system must withstand wind and seismic requirements as installed and remain online and functional after a seismic or wind event."
+  },
+  {
+   "ref": "1.11",
+   "part": 1,
+   "title": "HEALTH AND SAFETY RECOMMENDATIONS",
+   "text": "Section 01 35 26 GOVERNMENTAL SAFETY REQUIREMENTS, applies to this section with additions and modifications specified herein."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "SYSTEM DESCRIPTION",
+   "text": "a. The PV system described in this document is a facility-scale less than 1 megawatt with system voltage not exceeding 1,000 VDC, [single][multiple] PV systems with a single service, and is of the grid-connected type which provides a direct interconnection of PV system and grid power service supplying building [that do not utilize engine generators][have backup power systems that would never operate in parallel with the grid power and PV system because backup power generator is supplying power via an automatic transfer switch]. The PV system does not include battery/backup storage or secondary electrical generation devices. PV system feeds AC power into the local services when solar energy is available and immediately disconnects from the grid upon loss of grid power to the service in accordance with IEEE 1547and local utility regulations.\nb. PV system must comply with these specifications, all applicable construction document drawings, all applicable codes, and all local authorities having jurisdiction. System must comply with all policies and standards required by the electrical utility having jurisdiction and all applicable incentive program guidelines. PV system equipment includes, but is not limited to, PV modules and electrical insulating components such as encapsulants and backsheets, raceways, inverters, combiner boxes, disconnect switches, wire, conduit, junction boxes, mounting hardware, mounting structure for modules (racking), monitoring and communication equipment.\nc. Coordinate with roofing to provide certificate of roof warranty not invalidated by solar PV installation. For rigid solar cell PV systems on metal roofing panels, integrate with the roofing system, Section 07 60 00 FLASHING AND SHEET METAL.\nd. Provide surge protective device (SPD) complying with NFPA 780 requirements and listed to UL 1449."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "System Requirements",
+   "text": "Conform electrical installations to IEEE C2, NFPA 70, and requirements specified herein.\na. Solar photovoltaic system characteristics provided includes:\nb. [_____] minimum rated kW DC output\nc. [_____] minimum rated kW AC output\nd. [_____] minimum kWh AC per year for year one\ne. [_____] system voltage\nf. [Ground][Roof][_____] mounted.\ng. All equipment must be listed and labeled in accordance with NFPA 70 and OSHA-listed nationally recognized testing laboratories (NRTL) and installed in accordance with the listing requirements and the manufacturer's instructions.\nh. Provide all accessories needed for a complete, secure, operational grid-tied PV system.\ni. Wiring and connections of inverters, PV source circuits, AC branch circuits, and all interconnections must be rated at a minimum for IP65 in accordance with NEMA IEC 60529."
+  },
+  {
+   "ref": "2.1.1.1",
+   "part": 2,
+   "title": "System Wiring",
+   "text": "System wiring must conform to Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM and must be in accordance with Section 690 of NFPA 70. Cabling exposed to sunlight must be UV resistant.[ All wiring must be copper conductor.]\nProvide conduits in accordance with Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM. Use galvanized rigid steel conduit above grade and mount on UV resistant high-density polyethylene (HDPE) supports. Conduit below grade must be [Schedule 40 PVC, 25.4 mm(1-inches) minimum][Schedule 80 PVC, 25.4 mm(1-inches) minimum][as required by Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION]."
+  },
+  {
+   "ref": "2.1.1.2",
+   "part": 2,
+   "title": "Site Design",
+   "text": "Provide adequate space for personnel, vehicles and equipment throughout the PV array to facilitate installation, inspection and maintenance access to all modules."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Performance Requirements",
+   "text": "System components provided must be selected to achieve a minimum calculated energy production of [_____] kWh per year as required by ICC IgCC."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "PHOTOVOLTAIC MODULES",
+   "text": "a. PV modules must be[ IEC 61215][ IEC 61646] compliant and[ IEC 61730-1 compliant][ listed to[ UL 1703][ UL 61730-1][ UL 61730-2]], and manufactured in an ISO 9001 certified facility.\nb. PV modules must be of [monocrystalline ][polycrystalline ]technology and\nc. [for rack-mounting.]\nd. [BIPV.]\ne. PV modules must be of thin-film technology and\nf. [for rack-mounting.]\ng. [amorphous.]\nh. [BIPV.]\ni. PV module efficiency must be greater than [15 percent for crystalline] [13 percent for thin film] [10 percent for amorphous and BIPV] [_____] technology.\nj. PV modules must be of the same manufacturer and model number and consistent sub-components.\nk. Submit on cutsheets PV module performance data from the manufacturer that must include a flash test data in accordance with IEC 61853-1, and temperature coefficients at: STC, nominal operating cell temperature (NOCT), low irradiance conditions (LIC), high temperature conditions (HTC), and low temperature conditions (LTC).\nl. PV module bypass diodes must be inside the solar PV module's[ conduit-ready][ single conductor cable] junction box.\nm. Photovoltaic wire, wiring methods, and utilization of locking-type connectors must comply with the requirements of NFPA 70 and UL 6703. Provide USE-2 or RHH or RHW-2 wire, and sunlight-resistant wire when exposed to sunlight."
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Crystalline Photovoltaic Module Backsheet",
+   "text": "a. Backsheet component must consist of a tri-layer construction (minimum thickness of 250 microns(9.8 mils) ) with outer layers of polyvinyl fluoride (PVF) and an inner layer of polyester for crystalline-silicon modules[ with a maximum system voltage of 1000 VDC].\nb. Alternate polymeric backsheets consisting of different chemical composition, thickness, or construction must fulfill the safety and performance specifications and acceptance criteria in Table 1. The required component properties in Table 1 must be verified by a test report provided by an OSHA-listed nationally recognized testing laboratory (NRTL) and a cutsheet submitted."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Crystalline Photovoltaic Module Encapsulent",
+   "text": "a. Encapsulant component must consist of ethyl vinyl acetate (EVA) with a total nominal (prelamination) thickness of 900 microns(35 mils) or greater in the completed module. The EVA must have a minimum of 28 percent VA content. Through statistical process control, the module manufacturer must ensure that the cured EVA has a minimum of 70 percent gel content in accordance with ASTM D7567 or ASTM D2765. The EVA must have a UV cutoff wavelength of 360 nm as measured according to ASTM E424. The EVA must have a minimum volume resistivity of 1X10^15 ohm-cm in accordance with ASTM D257.\nb. Thermoplastic encapsulants consisting of different chemical composition, thickness, or construction must fulfill the safety and performance specifications and acceptance criteria described in Table 2. The required component properties described in Table 2 must be verified by a test report provided by an OSHA-listed nationally recognized testing laboratory (NRTL) and a cutsheet submitted."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Electrical Characteristics",
+   "text": "Provide high-power type PV module(s), with typical peak power of not less than [315][_____] watts, plus or minus [3][_____] percent power tolerance, under Standard Test Conditions (STC). The AC output must not be less than [80][_____] percent of the DC kWp rating. The individual current harmonics and TRD must not exceed the limits specified in IEEE 1547.\nThe operating voltage corresponding to the power output mentioned above must be at least [54][_____] volts. The open circuit voltage of the PV modules under STC should be at least [64][_____] volts. Operate PV module at an ambient temperature range of [minus 40][_____] degrees C([minus 40][_____] degrees F) to [plus 85][_____] degrees C([plus 185][_____] degrees F) with [100][_____] percent relative humidity."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Terminal Box",
+   "text": "Include a terminal box on the module having a provision for opening for replacing the cable, if required."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Nameplate",
+   "text": "Include the following on the module nameplate so as to be clearly visible:\na. Name of the Manufacturer or distinctive logo;\nb. Model or Type Number;\nc. Serial Number;\nd. Year of make;\ne. Peak wattage rating;\nf. Peak voltage; and\ng. Peak current."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "INVERTERS",
+   "text": "a. Array-to-inverter kW ratio must not exceed manufacturer recommendations. Inverter must be IEEE 1547 compliant, listed to UL 1741, comply with the latest applicable ANSI and FCC standards and addenda, and inspected before commissioning, testing, and operation of the system. Submit documentation validating system performance requirements.\nb. Inverter must be approved by FCC Part 15, Class A as an unintentional radiator.\nc. All same-sized inverters supplied must be of the same manufacturer and model number.\nd. Provide inverter utilizing a [floor-mount][wall-mount][support structure mount][module attached] system.\ne. Provide inverter utilizing a [NEMA 6/6P outdoor for coastal environments][NEMA 3R outdoor][NEMA 1 indoor] enclosure in accordance with NEMA 250. Provide enclosure made of [steel][aluminum][stainless steel][polymeric].\nf. Provide inverter with anti-islanding protection to prevent back-feeding inverter generated power to the grid in the event of a utility outage. Anti-islanding protection must be listed to UL 1741 and IEEE 1547 .\ng. Overcurrent protection, ground fault protection, arc fault circuit interrupter (AFCI), and rapid shutdown must comply with the requirements of NFPA 70.\nh. Provide inverter with self-diagnostics routines, and remote and local display of operating status and remote monitoring capabilities. Provide inverter compatible with monitoring system and metering system. If capability for remote monitoring and control does not exist, then it must be added.\ni. Provide inverter with integrated monitoring system. Data monitoring equipment must be able to sustain an overload across its output terminals up the [150][_____] percent load, while supplying any load within its rating and without reducing its output voltage. Fuse power semiconductors in the inverter with fast acting fuses to prevent cascading failures. Provide each fuse with a blown fuse excluding String and Micro inverters and alarm indicating diodes on the control panel.\nj. Rate inverter[s] output as [_____] AC kW at unity (1), [_____] phase, [_____] volts, [_____] maximum power point tracking (MPPT) voltage range. The peak inverter[s] power conversion efficiency must be [96][97][_____] percent or greater.\nk. Match inverter DC input to the design of the PV module array outputs and account for the following:\nl. The inverter low voltage is 50 percent of the maximum system voltage, to account for 25 year degradation.\nm. Voltage decrease due to high temperatures at project site. Operate inverter at an ambient temperature range of [minus 20][_____] degrees C([minus 4][_____] degrees F) to [plus 50][_____] degrees C([plus 122][_____] degrees F) with [95][_____] percent humidity (non-condensing).\nn. Provide isolation transformer via [built into each inverter][system central transformer for multiple inverters] to provide safe galvanic separation between the AC side of the inverter and the grid.\no. [Inverter must include AC and DC disconnecting means. DC and AC disconnecting means must be listed with ratings suitable for the intended use and purpose. ]System disconnecting means must meet the requirements of NFPA 70."
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "String Inverters",
+   "text": "a. Submit String Inverter Efficiency of having a weighted average inverter power conversion efficiency of [98 percent][96 percent][93 percent with external isolation transformer] or greater.\nb. Allow the use of DC optimizers provided that a design which coordinates the DC optimizers and the inverter(s) is approved by the Contracting Officer.\nc. Inverter must feature maximum power point tracking (MPPT)."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "Micro Inverters",
+   "text": "a. Provide microinverters [mounted on racking or mounting system by the installer][preinstalled on each solar PV module], and comply with applicable requirements in article INVERTERS.\nb. Submit Microinverter CEC Efficiency as verified by CEC SAND2007-5036 of having a weighted average inverter power conversion efficiency of 96 percent or greater.\nc. Inverter must feature maximum power point tracking (MPPT)."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "COMBINER BOXES",
+   "text": "a. All combiner boxes must be listed to UL 1741, and inspected before commissioning, testing, and operation of the system.\nb. Provide combiner boxes [in wall-mount][support structure mount], [NEMA 6/6P outdoor for coastal environments][NEMA 4/4X outdoor][NEMA 3R outdoor] [steel][aluminum][stainless steel][polymeric] enclosures in accordance with NEMA 250.\nc. Supply combiner boxes designed for use with the inverter provided, and coordinated to the specific PV source circuit design.\nd. Include in the combiner box[es] fuses and a bus to combine the outputs of the strings. Each combiner box must be UL 1741 listed and operate at an ambient temperature range of [minus 25][_____] degrees C([minus 13][_____] degrees F) to [plus 57][_____] degrees C([plus 135][_____] degrees F). Provide combiner box capable of at least [12][_____] inputs and an input fuse rating of [15][_____] amps.\ne. Provide combiner box output terminals for paralleling two conductors for the PV positive and negative, as well as the equipment ground conductors. Run set of wires from the combiner box to the inverter. Provide overcurrent protection and output disconnecting means listed for intended use and purpose that comply with the requirements of NFPA 70."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "ROOF MOUNTING STRUCTURE FOR MODULES (RACKING)",
+   "text": "a. Provide racking [with [single-axis][dual-axis] tracking ]for array as indicated on the drawings, including the module azimuth and tilt[ for each inverter's separate array].[ See paragraph entitled PV TRACKING SYSTEM for tracking requirements.] Provide racking compliant with UL 2703.\nb. Racking and PV array, including modules, hardware, and attachments, must withstand seismic loads, [snow loads], and wind loads as required by ASCE 7-16 and ICC IBC. Coordinate with structural engineer to insure roof will withstand the racking and PV array loads.\nc. Racking must be suitable for Seismic Design Category [_____] as defined by ASCE 7-16 and ICC IBC.\nd. Submit seismic and wind[ and snow] load design calculations for the array mounting system and its attachment to the structure showing compliance with seismic and wind[ and snow] requirements while supporting the PV modules.\ne. Provide the mechanical hardware for mounting the PV arrays and all other hardware required for assembling the PV modules, and the attachments to the building structure.\nf. Use array mounting hardware compatible with the site considerations and environment. [Select mechanical hardware for corrosion resistance and durability. ]Use a stainless steel, galvanized steel, or aluminum support structure. Do not use wood or plastic components for support.\ng. Use cathodic protection compatible with the site considerations and environment. Utilize galvanized anchor[ encased in concrete] driven into ground."
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "Mounting System Base Supports",
+   "text": "Fabricate with fastening points integral to the mounting structure. Mounting system supports must be permanently affixed stanchions that are anchored to the building structure. Coordinate height with thickness of roof insulation."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Flashing Boot",
+   "text": "Fabricate for precision fit over base support. Coordinate height with base supports."
+  },
+  {
+   "ref": "2.5.3",
+   "part": 2,
+   "title": "Base Cap",
+   "text": "Fabricate to overlap base support and flashing boot a minimum of 51 mm(2 inches)."
+  },
+  {
+   "ref": "2.5.4",
+   "part": 2,
+   "title": "Base Cap Gasket",
+   "text": "EPDM with self-adhesive closed cell foam or other gasketing material compatible with the roofing material."
+  },
+  {
+   "ref": "2.5.5",
+   "part": 2,
+   "title": "Framing",
+   "text": "Provide with wall thickness as determined by structural calculations."
+  },
+  {
+   "ref": "2.5.6",
+   "part": 2,
+   "title": "Hardware",
+   "text": "Bolts, nuts, washers, and screws must be 18-8 stainless steel."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "GROUND MOUNTING STRUCTURE FOR MODULES",
+   "text": "a. Provide racking[ with [single-axis][dual-axis] tracking] for array as indicated on the drawings, including the module azimuth and tilt[ for each inverter's separate array].[ See paragraph entitled PV TRACKING SYSTEM for tracking requirements.] Design all structural components in a manner commensurate with attaining a minimum [50][_____] year design life. Provide racking compliant with UL 2703.\nb. Racking and PV array, including modules, hardware, and attachments, must withstand [snow loads, ]seismic and wind loads as required by ASCE 7-16 and ICC IBC.\nc. Racking must be suitable for Seismic Design Category [_____] as defined by ASCE 7-16 and ICC IBC.\nd. Submit seismic and wind [and snow] load design calculations for the array mounting system and its attachment to the structure showing compliance with seismic and wind [and snow] requirements while supporting the PV modules.\ne. Provide the mechanical hardware for mounting the PV arrays and all other hardware required for assembling the PV modules, and the attachments to the mounting structure.\nf. Use array mounting hardware compatible with the site considerations and environment. [Select mechanical hardware for corrosion resistance and durability. ]Use a stainless steel, galvanized steel, or aluminum support structure. Do not use wood or plastic components for support.\ng. Use cathodic protection compatible with the site considerations and environment. Utilize galvanized anchor [encased in concrete] driven into ground."
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "Driven Pile",
+   "text": "Provide driven pile as indicated in accordance with PDCA Specification 103."
+  },
+  {
+   "ref": "2.6.2",
+   "part": 2,
+   "title": "Helical Pile",
+   "text": "Provide helical pile as indicated in accordance with ICC IBC. Coordinate helical pile requirements with Section 31 63 26.60 [GROUTED] HELICAL PILES."
+  },
+  {
+   "ref": "2.6.3",
+   "part": 2,
+   "title": "Wind and Seismic Ratings",
+   "text": "The mounting system and overall installation must be capable to withstand winds of Category [1][2][3][4] or [5] as defined by the Saffir-Simpson Hurricane Wind Scale for all attachment points and consistent with the manufacturer's installation instructions. Provide wind certifications for all components and assemblies.\nAll structures and structural elements must be suitable for Seismic Design Category [_____] in accordance with ICC IBC, ASCE 7-16, and all other applicable building codes and standards pertaining to the erection of such structures. Submit seismic and wind [and snow] load design calculations for the array mounting system and its attachment to the structure showing compliance with seismic and wind [and snow] requirements while supporting the PV modules."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "CAST-IN-PLACE CONCRETE",
+   "text": "Provide concrete associated with electrical work for other than encasement of underground ducts rated for 30 MPa(4000 psi) minimum 28-day compressive strength unless specified otherwise. Conform to the requirements of Section 03 30 00 CAST-IN-PLACE CONCRETE.\nProvide concrete associated with electrical work as follows:\na. Composed of fine aggregate, coarse aggregate, Portland cement, and water so proportioned and mixed as to produce a plastic, workable mixture. Provide fine and course aggregates in compliance with requirements of ASTM C33, and Portland cement in accordance with requirements of ASTM C150.\nb. Fine aggregate: hard, dense, durable, clean, and uncoated sand.\nc. Coarse aggregate: reasonably well graded from 4.75 mm to 25 mm(3/16 inch to 1 inch).\nd. Fine and coarse aggregates: free from injurious amounts of dirt, vegetable matter, soft fragments or other deleterious substances.\ne. Water: fresh, clean, and free from salts, alkali, organic matter, and other impurities.\nf. Concrete associated with electrical work for other than encasement of underground ducts: 30 MPa(4000 psi) minimum 28-day compressive strength unless specified otherwise.\ng. Slump: Less than 100 mm(4 inches). Retempering of concrete will not be permitted.\nh. Exposed, unformed concrete surfaces: smooth, wood float finish.\ni. Concrete must be cured for a period of not less than 7 days, and concrete made with high early strength Portland cement must be repaired by patching honeycombed or otherwise defective areas with cement mortar as directed by the Contracting Officer.\nj. Air entrain concrete exposed to weather using an air-entraining admixture conforming to ASTM C260/C260M .\nk. Air content: between 4 and 6 percent.\nl. Welded wire fabric reinforcement must be in accordance with ASTM C185. Deformed bar reinforcement must be in accordance with ASTM 615, Grade 60.\nm. Coordinate reinforced concrete design with environmental severity classification requirements."
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "Foundation Anchorage",
+   "text": "Anchor mounting structure to concrete pad in accordance with Sections 03 30 00 CAST-IN-PLACE CONCRETE, 05 12 00 STRUCTURAL STEEL, and 05 05 20 POST-INSTALLED CONCRETE AND MASONRY ANCHORS, as required."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "PV TRACKING SYSTEM",
+   "text": "Provide PV tracking system in accordance with IEC TS 62727."
+  },
+  {
+   "ref": "2.9",
+   "part": 2,
+   "title": "PV SYSTEM MONITORING",
+   "text": "a. Provide a PV system monitoring panel mounted as indicated.\nb. The following quantities must be viewable [from a [remote][local] [touch ]screen display mounted at location as indicated]:\nc. DC Input Voltage from PV [array][modules]\nd. DC Input Power from PV [system][module]\ne. DC Input Current from PV [system][module]\nf. AC Phase Current from [inverter][PV system] (average)\ng. AC Voltage from [inverter][PV system] (average)\nh. AC Real Power from [inverter][PV system]\ni. Daily, Weekly, Monthly, Yearly, and Cumulative Energy Production\nj. Fault Status Report\nk. DC Ground Current Report\nl. AC Neutral Current from [inverter][PV system]\nm. AC Reactive Power from [inverter][PV system]\nn. AC Apparent Power from [inverter]\no. AC Power Factor\np. AC Phase Current from inverter (A, B, C)\nq. AC Voltage from inverter (A, B, C)\nr. AC Voltage and Current Balance.\ns. Provide additional data acquisition sensors to measure [irradiance] [wind speed] [ambient temperature] [PV module temperature]. Any additional data acquisition sensors require a conduit separate from the current conductor conduit."
+  },
+  {
+   "ref": "2.10",
+   "part": 2,
+   "title": "PV SYSTEM METERING",
+   "text": "a. Comply with metering requirements in [Section 26 27 14.00 20 ELECTRICITY METERING] [Section 26 27 13.10 30 ELECTRIC METERS] [Section 26 12 21 SINGLE-PHASE PAD-MOUNTED TRANSFORMERS].\nb. Provide a [revenue-grade][non-revenue-grade] Interval Data Recording (IDR) meter complete with industry standard telemetry for communications with Ethernet, cellular, or other common output capabilities. Conform to CSI requirements and electrical utility requirements.\nc. Connect to a monitoring/data collection recording solar production through time increments applicable to installation and utility standards, with a minimum of 15-minute intervals and 30-day memory.\nd. UL listed and conform to ANSI C12.1.\ne. Measure kWh, demand, instantaneous power, volts, amps, and watts.\nf. Provide UL listed communication and annunciator panel."
+  },
+  {
+   "ref": "2.11",
+   "part": 2,
+   "title": "POSTED OPERATING INSTRUCTIONS",
+   "text": "Provide for each system and principal item of equipment as specified in the technical sections for use by the operation and maintenance personnel. The operating instructions include the following:\na. Wiring diagrams, schematic diagrams, interconnection diagrams, control diagrams, and control sequence for each principal system and item of equipment.\nb. Array layout showing the locations of all DC and AC disconnects.\nc. Start up, proper adjustment, operating, and shutdown procedures.\nd. Safety precautions.\ne. The procedure in the event of equipment failure.\nf. Other items of instruction as recommended by the manufacturer of each system or item of equipment.\nPrint operating instructions and frame under glass or in approved laminated plastic. Post instructions where directed. For operating instructions exposed to the weather, provide weather-resistant materials or weatherproof enclosures. Operating instructions do not fade when exposed to sunlight and secure to prevent easy removal or peeling."
+  },
+  {
+   "ref": "2.12",
+   "part": 2,
+   "title": "MANUFACTURER'S NAMEPLATE",
+   "text": "Each item of equipment must have a nameplate bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable. For PV modules, a label on the back of the module is acceptable."
+  },
+  {
+   "ref": "2.13",
+   "part": 2,
+   "title": "FIELD FABRICATED NAMEPLATES",
+   "text": "ASTM D709. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified. Each nameplate inscription identifies the function and, when applicable, the position. Nameplates are of melamine plastic, 3.175 mm(0.125 inch) thick, white with black center core. Surface is of matte finish. Square corners. Accurately align lettering and engrave into the core. Minimum size of nameplates is 25.4 mm by 63.5 mm(1 inch by 2.5 inches). Lettering is a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.14",
+   "part": 2,
+   "title": "PV EQUIPMENT MARKING AND WARNING LABELS",
+   "text": "Provide PV equipment listed or be evaluated for the application and have a field label applied in compliance with NFPA 70.\nProvide warning signs for the enclosures of electrical equipment having a nominal rating exceeding 600 volts.\na. Provide PV equipment with UL 969 weather-resistant marking and warning labels in compliance with NFPA 1 and NFPA 70.\nb. When such equipment is guarded by a fence, mount signs on the fence. Provide metal signs having nominal dimensions of 355 mm by 255 mm(14 inches by 10 inches) with the legend \"DANGER HIGH VOLTAGE KEEP OUT\" printed in three lines of nominal 75 mm(3 inches) high white letters on a red and black field.\nc. Provide warning signs for arc flash protection in accordance with [NFPA 70E] [as indicated] for all electrical equipment and components that are requiring examination, adjustment, servicing, or maintenance while energized. Provide field installed signs to warn qualified persons of potential electrical arc flash hazards when warning signs are not provided by the manufacturer. Provide marking that is clearly visible and readable from each accessible side to qualified persons before examination, adjustment, servicing, or maintenance of the equipment."
+  },
+  {
+   "ref": "2.15",
+   "part": 2,
+   "title": "CABLE TAGS IN MANHOLES, HANDHOLES, AND VAULTS",
+   "text": "Provide tags for each power cable or wire located in manholes, handholes, and vaults. The tags must be polyethylene[ or sheet lead]. Do not provide handwritten letters.[ The first position on the power cable tag denotes the voltage. The second through [sixth] [_____] positions on the tag identify the circuit.[ The next to last position denotes the phase of the circuit and must include the Greek \"phi\" symbol.] The last position denotes the cable size.][ Tag legend must be as indicated.]"
+  },
+  {
+   "ref": "2.16",
+   "part": 2,
+   "title": "GROUNDING AND BONDING",
+   "text": "a. Provide properly sized equipment grounding conductors. Equipment grounding conductors must be insulated stranded copper, except that sizes 10 AWG and smaller must be solid copper. Insulation color must be continuous green for all equipment grounding conductors, except that wire sizes 4 AWG and larger must be identified in accordance with NFPA 70.\nb. Provide grounding lugs for aluminum PV solar module frames of either stainless steel or tin-coated copper.\nc. Bonding conductors must be bare stranded copper, except that sizes 10 AWG and smaller must be bare solid copper. Bonding conductors must be stranded for final connection to motors, transformers, and vibrating equipment.\nd. Provide bonding fittings on concentric/eccentric knockouts with metal conduits for circuits over 250 volts in accordance with NFPA 70.\ne. Provide bonding fittings for ferrous metal conduits enclosing grounding electrode conductors in accordance with NFPA 70."
+  },
+  {
+   "ref": "2.17",
+   "part": 2,
+   "title": "PV LIGHTNING PROTECTION SYSTEM",
+   "text": "Provide PV Lightning Protection for electrical and mechanical systems in accordance with Section 26 41 00 LIGHTING PROTECTION SYSTEM and NFPA 780."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "MANUFACTURER'S INSTALLATION INSTRUCTIONS AND INSTALLATION DRAWINGS",
+   "text": "a. Complete all electrical work in accordance with NFPA 70.\nb. Provide all permanent and temporary shoring, anchoring, and bracing required by the nature of this work in order to make all parts absolutely stable and rigid, even when such shoring, anchoring, and bracing are not explicitly called for.\nc. Install the solar PV system in accordance with this section, installation drawings, and the printed installation instructions of the manufacturer.\nd. Follow the manufacturer's installation recommendations to ensure no electricity is being fed to the grid and that all available disconnects are in the open position and fuses are not installed during wiring operations. Utilize on-site measurements in conjunction with engineering designs to accurately cut wires and layout before making permanent connections. Locate wires out of the way of windows, doors, openings, and other hazards. Ensure wires are free of snags and sharp edges that have the potential to compromise the wire insulation. If the system is roof-mounted, it must have direct current ground fault protection in accordance with NFPA 70. Ensure breakers in combiner box are in the off position (or fuses removed) during combiner box wiring. Ensure wires and conduit are not installed as a trip hazard.\ne. Attach solar PV modules to the mounting structure according to the manufacturer's instructions and approved plans.\nf. Install instrumentation according to the manufacturer's instructions, with control panels located as indicated."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Wiring Methods",
+   "text": "Furnish and install conductors required to connect incoming and outgoing circuits. Install conductors with conduits, boxes, and terminal cabinets in a totally enclosed installation. Install wiring in accordance with NFPA 70 and Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Electrical Connections",
+   "text": "a. Use twist on wire connectors listed for the environment (i.e. wet, damp, direct burial) and installed in accordance with manufacturer's instructions.\nb. Use listed power distribution blocks.\nc. Use terminals containing more than one conductor listed for multiple conductors.\nd. Use connectors and terminals used for fine strand conductors that are listed for use with such conductors.\ne. Utilize appropriate tools for connector type as recommended by the manufacturer.\nf. Tighten and secure module connectors.\ng. Provide corrosion protection in accordance with Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM, and by adding a stainless steel isolating washer between components of incompatible metals on the racking structure.\nh. Rate all enclosures for electrical connections and interconnections for [NEMA 6 in accordance with NEMA 250 ][ or ][IP67 in accordance with ANSI IEC 60529]."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Disconnects",
+   "text": "Provide disconnecting means in accordance with NFPA 70 requirements.\na. Install disconnects for all current carrying conductors of the PV source.\nb. Install disconnects for the PV equipment. For inverters and other equipment that are energized from more than one source, group and identify the disconnecting means. Equipment disconnecting means or its remote operating device or the enclosure providing access to the disconnecting means must be capable of being locked in the open position when not within sight or not within 3 m(10 ft) of the equipment.\nc. Install disconnects and overcurrent protection for all ungrounded conductors in ungrounded (transformerless) PV power systems.\nd. Install disconnecting means with a rapid shutdown function using the rapid shutdown initiation devices as specified in NFPA 70. Each device's \"off\" position must indicate that the rapid shutdown function has been initiated for all PV systems connected to that rapid shutdown initiation device.\ne. Disconnecting means equipment that performs the rapid shutdown function, other than initiating devices, must be listed for providing rapid shutdown protection.\nf. Buildings with rapid shutdown disconnecting means must have a permanent label as specified in NFPA 70 ."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "Overcurrent and Overvoltage Protection",
+   "text": "a. Install the PV interconnect overcurrent protective device as indicated in accordance with NFPA 70. Overcurrent devices used in PV system dc circuits must be listed for use in PV systems.\nb. Install overvoltage surge protective device (SPD) as indicated and in accordance with NFPA 780 and NFPA 70 . PV surge protective devices must be listed for use in PV system and marked \"DC\" or \"PV SPD.\" If the system inverter is more than 30 m(100 ft) from the closest combiner or recombiner box, provide additional PV SPDs at the PV output circuit adjacent to the inverter."
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Fire Safety",
+   "text": "Firestop conduit that penetrates fire-rated walls, fire-rated partitions, or fire-rated floors in accordance with Section 07 84 00 FIRESTOPPING. For all buildings other than one and two-family dwellings and townhouses provide access to roof mounted PV systems by providing a minimum 1.8 m(6 ft) wide clear perimeter around the edges of the roof.[ Follow OSA safety requirements for roof mounted PV system equipment that requires access for periodic maintenance.]"
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "GROUNDING",
+   "text": ""
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "PV System Grounding",
+   "text": "NFPA 70 and IEEE C2, except provide grounding systems with a resistance to solid earth ground not exceeding [25] [_____] ohms.[ Ground according to racking manufacturer's recommendations.]\nInstall grounding lugs in locations on the solar PV module as designated by the module manufacturer, using stainless steel machine screws of the thread size provided in the pre-tapped holes, along with a stainless steel star washer placed between the grounding lug and the solar module frame."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Grounding Electrodes",
+   "text": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION. Connect ground conductors to the upper end of ground rods by exothermic weld or compression connector. Provide compression connectors at equipment end of ground conductors.\nProvide ground ring electrode in accordance with NFPA 780 encompassing the perimeter of each ground-mounted PV array. Interconnect all building grounding electrode systems, including lighting protection."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "INSTALLATION OF EQUIPMENT AND ASSEMBLIES",
+   "text": ""
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Roof Mounted Structures",
+   "text": "a. Ensure roof access points, paths, and clearances are as indicated.\nb. The solar photovoltaic system details must be accepted by warranty roofing system manufacturer prior to installation. Upon completion of a rooftop system installation, obtain written certification that the rooftop warranty is still valid.\nc. For installation on a new roof, coordinate with roof manufacturer of new roof and obtain certificate.\nd. For installation on existing roof, coordinate with activity to provide certificate of continued validity of warranty from manufacturer.\ne. Flash and counter-flash all roof penetrations in accordance with ICC IBC.\nf. Provide a minimum 115 mm(4.5 inches) air gap between the solar PV module frame and the roof surface.\ng. Comply with requirements in NRCA 3767 for working with different roof types."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Ground Mounted Structures",
+   "text": "a. For concrete ballast or pad, install in accordance with Section 05 12 00 STRUCTURAL STEEL.\nb. For driven pile, install in accordance with PDCA Specification 103.\nc. For helical pile, install in accordance with ICC IBC."
+  },
+  {
+   "ref": "3.3.2.1",
+   "part": 3,
+   "title": "Installation",
+   "text": "In order to maximize potential energy output from each PV system, the system must be sited to maximize the amount of sunlight it receives daily, without shading from adjacent structures or trees. Existing and proposed land uses adjacent to the PV system must not be taller than the PV location.\na. Site Preparation:\nb. Prepare the site for system installation by removing vegetation, grading for adequate drainage and avoid standing water on site[, and excavating and compacting foundations for individual module installation].[ Provide access roads, pathways, fencing and other improvements as necessary for site access and security.][ Provide vegetation barrier to keep surrounding area free from array-shading vegetation as required.]\nc. [Provide walking and vehicle space throughout the PV array to facilitate installation, inspection, and maintenance access to all modules in accordance with NFPA 70 and IEEE C2.][ Maintain a minimum ground clearance of [3][_____] m([10][_____] ft) around arrays. Maintain a minimum ground clearance of [1][_____] m([3][_____] ft) below arrays for all site-specific conditions including possible array-shading vegetation, ground/vegetation maintenance, and/or array-shading snowfall.][ Account for snow depths and known snowdrift patterns to determine locations and mounting heights in Snowbelt locations.]\nd. Airspace Coordination:\ne. When PV system to be sited near an airfield or related facilities and equipment used to sustain flight operations submit plans to the airfield manager and safety officer (among other stakeholders) for approval. Contact the DoD Siting Clearinghouse and provide applicable data items required for the DoD Siting coordination. Avoid glare from solar panels following FAA interim policy. Provide Glare and Glint calculation using Sandia Labs software which is maintained by ForgeSolar now. Use link https:/share-ng.sandia.gov/glare-tools ."
+  },
+  {
+   "ref": "3.3.3",
+   "part": 3,
+   "title": "Tracking Equipment",
+   "text": "Install solar tracking equipment in accordance with IEC TS 62727."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "Paint electrical equipment as required to match finish of adjacent surfaces or to meet the indicated or specified safety criteria. Painting must be as specified in Section 09 90 00 ARCHITECTURAL PAINTS AND COATINGS."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD FABRICATED NAMEPLATE MOUNTING",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "WARNING SIGN MOUNTING",
+   "text": "a. Display calculated maximum and minimum voltages and their respective amperages on engraved warning labels.\nb. Display information on the arc flash warning labels [in accordance with NFPA 70E][as indicated].\nc. Provide the number of signs required to be clearly visible and readable from each accessible side. Space the signs in accordance with NFPA 70E."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "CABLE TAG INSTALLATION",
+   "text": "Install cable tags in each manhole, handhole, and vault as specified, including each splice.[ Tag only new wire and cable provided and existing wire and cable which are indicated to have splices and terminations provided.] Install cable tags over the fireproofing, if any, and locate the tags so that they are clearly visible without disturbing any cabling or wiring in the manholes, handholes, and vaults."
+  },
+  {
+   "ref": "3.8",
+   "part": 3,
+   "title": "FOUNDATION FOR EQUIPMENT AND ASSEMBLIES",
+   "text": "Provide cast-in-place concrete work in accordance with the requirements of [Section 03 30 00 CAST-IN-PLACE CONCRETE][ ACI 318M][ ACI 318]."
+  },
+  {
+   "ref": "3.9",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Perform in accordance with Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM [and 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION]."
+  },
+  {
+   "ref": "3.9.1",
+   "part": 3,
+   "title": "Performance of NABCEP Acceptance Checks and Tests",
+   "text": "Perform all inspections using a NABCEP-certified professional and in accordance with NABCEP inspection procedures, and in accordance with the manufacturer's recommendations, and include the following visual and mechanical inspections and electrical tests."
+  },
+  {
+   "ref": "3.9.1.1",
+   "part": 3,
+   "title": "PV Modules",
+   "text": "a. Visual and Mechanical Inspection\nb. Solar PV module manufacturer, model, and number of modules must match the approved plans.\nc. Solar PV modules must be in good conditions (including but not limited to no broken glass or cells, no discoloration, frames not damaged).\nd. Electrical Tests\ne. Verify output of PV modules according to manufacturer's recommendations and NABCEP practices."
+  },
+  {
+   "ref": "3.9.1.2",
+   "part": 3,
+   "title": "Inverters",
+   "text": "a. Visual and Mechanical Inspection\nb. Inverter manufacturer, model, and number of inverters must match the approved plans.\nc. Inverters must be in good condition.\nd. Electrical Tests\ne. Verify output of inverters according to manufacturer's recommendations and NABCEP practices."
+  },
+  {
+   "ref": "3.9.2",
+   "part": 3,
+   "title": "Performance of NETA Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations, and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS."
+  },
+  {
+   "ref": "3.9.2.1",
+   "part": 3,
+   "title": "Grounding System",
+   "text": "a. Visual and Mechanical Inspection\nb. Inspect ground system for compliance with contract plans and specifications.\nc. Electrical Tests\nd. Perform ground-impedance measurements utilizing the fall-of-potential method. On systems consisting of interconnected ground rods, perform tests after interconnections are complete. On systems consisting of a single ground rod, perform tests before any wire is connected. Take measurements in normally dry weather, not less than 48 hours after rainfall. Use a portable ground resistance tester in accordance with manufacturer's instructions to test each ground or group of grounds. Use an instrument equipped with a meter reading directly in ohms or fractions thereof to indicate the ground value of the ground rod or grounding systems under test.\ne. Submit the measured ground resistance of each ground rod and grounding system, indicating the location of the rod and grounding system. Include the test method and test setup (i.e. pin location) used to determine ground resistance and soil conditions at the time the measurements were made."
+  },
+  {
+   "ref": "3.9.3",
+   "part": 3,
+   "title": "Functional Acceptance Tests",
+   "text": "a. Provide final and complete commissioning of the solar PV system in accordance with IEEE 1547.\nb. Verify that all electrical components are installed and connected according to the requirements of the PV electrical drawings, specifications, and manufacturer's written instructions.\nc. Before starting or operating the system, check continuity of all conductors and grounding conductors to verify that there are no faults and that all equipment has been properly installed according to the manufacturer's recommendations. Check factory instructions to see that installations have been made accordingly. Check equipment for any damage that may have occurred during shipment, after delivery, or during installation. Replace damaged equipment.\nd. Before starting or operating the system, obtain a final inspection approval and final inspection from the Contracting Officer. Be present on site for both of these inspections.\ne. Make final adjustments to all inverters and monitoring equipment so that they will be placed in an acceptable operating condition. Adjustable parameters must be set so that the PV system will produce the maximum possible amount of energy on an annual basis."
+  },
+  {
+   "ref": "3.10",
+   "part": 3,
+   "title": "COMMISSIONING",
+   "text": "Conduct Commissioning, after the system is installed and is ready for operation, in accordance with Section 01 91 00.15 BUILDING COMMISSIONING, item (6) renewable energy generation, to verify that the completed and installed system meets the requirements of IEEE 1547. Tailor for non-building systems."
+  },
+  {
+   "ref": "3.10.1",
+   "part": 3,
+   "title": "Commissioning Agent Qualification",
+   "text": "Individual qualified in testing protective equipment (e.g., professional engineer, factory-certified technician, licensed electrician with experience in testing protective equipment) must perform or directly supervise commissioning tests."
+  },
+  {
+   "ref": "3.10.2",
+   "part": 3,
+   "title": "Commissioning Plan and Schedule",
+   "text": "Develop and implement a commissioning plan and commissioning schedule in accordance with Section 01 91 00.15 BUILDING COMMISSIONING."
+  },
+  {
+   "ref": "3.10.3",
+   "part": 3,
+   "title": "Start-up Pre-functional Checklists",
+   "text": "Carry out a checklist of startup requirements and conduct a series of safety tests to ensure proper installation, safe operation, and performance conforming to specification."
+  },
+  {
+   "ref": "3.10.4",
+   "part": 3,
+   "title": "Functional Performance Testing",
+   "text": "Prepare test procedures and conduct functional performance testing of the installed system. Include the following test requirements:\na. All inverter startup tests as specified by the inverter manufacturer in the inverter operation manual;\nb. Actual power;\nc. Loss of grid;\nd. Grid resume;\ne. Data monitoring check out;\nf. Voc measurement of every source circuit and log it;\ng. Verify tightness of all wiring terminations;\nh. Verify proper markings and labeling of all wire terminations and enclosures;\ni. Verify startup/shut down procedures;\nj. Verify system [5][_____] minutes delay upon restart;\nk. Verify PV array quick connectors are fully mated and wires are neatly secured;\nl. Verify no debris on the modules, no damaged or broken modules;\nm. Verification and inspections (see IEEE 1547.1 7.2)\nn. Field-conducted type and production tests (see IEEE 1547 7.3)\no. Unintentional islanding functionality test (see IEEE 1547.1)\np. Cease-to-energize functionality test (see IEEE 1547.1)\nq. Unintentional islanding functionality test (see IEEE 1547.1)\nr. Cease-to-energize functionality test (see IEEE 1547.1 7.5)\ns. Revised settings (see IEEE 1547.1 7.6)"
+  },
+  {
+   "ref": "3.10.5",
+   "part": 3,
+   "title": "Functional Performance Testing Results",
+   "text": "Coordinate, observe and record the results of the functional performance testing. Coordinate retesting as necessary until satisfactory performance is verified. Verify the intended operation of individual components and system interactions under various conditions and modes of operation.\nDocument items of non-compliance in materials, installation or operation. Immediately address observed non-conformance and deficiencies in terms of notification to responsible parties, and provide recommended actions to correct deficiencies."
+  },
+  {
+   "ref": "3.10.6",
+   "part": 3,
+   "title": "Final Commissioning Report",
+   "text": "Prepare and submit final commissioning report. Summarize all tasks, findings, conclusions, and recommendations of the commissioning process in accordance with IEC 62446. Include the results of all tests and a listing of the final settings."
+  },
+  {
+   "ref": "3.11",
+   "part": 3,
+   "title": "FINAL ACCEPTANCE",
+   "text": "The acceptance of the solar PV system occurs only after all deficiencies identified by the functional acceptance tests and commissioning report are corrected[, and the system operates successfully during a [30][_____] day initial testing period].\nThe Contracting Officer must sign appropriate certificates, if equipment and systems are operating satisfactorily in accordance with the specifications, stating the system's operation has been tested and accepted at the end of the final start-up and testing."
+  },
+  {
+   "ref": "3.12",
+   "part": 3,
+   "title": "CLOSEOUT ACTIVITIES",
+   "text": ""
+  },
+  {
+   "ref": "3.12.1",
+   "part": 3,
+   "title": "Demonstration",
+   "text": "Upon completion of the work and at a time approved by the Contracting Officer, provide instructions by a qualified instructor to the Government personnel in the proper adjustment, system operation, and maintenance of the specified systems and equipment, including pertinent safety requirements as required. Government personnel must receive training comparable to the equipment manufacturer's factory training. Instructor must provide a separate training course for the monitoring system."
+  },
+  {
+   "ref": "3.12.2",
+   "part": 3,
+   "title": "Instructor's Qualification Resume",
+   "text": "Instructor(s) must be employee(s) of [installer] [manufacturer] [certified solar photovoltaic system training program]. Instructors must be thoroughly familiar with all parts of the installation and trained in operating theory as well as practical operation and maintenance work. Submit the name(s) and qualification resume(s) of instructor(s) to the Contracting Officer for approval."
+  },
+  {
+   "ref": "3.12.3",
+   "part": 3,
+   "title": "Training",
+   "text": "Furnish training service by a factory-trained representative. Document that each qualified employee has received the required training in accordance with 29 CFR 1910. Maintain all training documentation in a central location for the entire employee's employment duration. Minimum documentation data includes employee's name, training name, and date(s) of training.\nThe training period must consist of a total of [2] [_____] hours of normal working time and begin after the system is functionally completed but prior to final acceptance tests. Submit the training course curriculum for approval, along with the proposed training date, at least 14 days prior to the date of proposed conduction of the training course. Instruction must be [video-recorded and ]given during the first regular work week after the equipment or system has been accepted and turned over to the Government for regular operation. Provide [video recording and ]any PowerPoint slides as part of the final documentation for those that cannot attend. Extend safety training to fire department representatives. Coordinate with Contracting Officer for Fire Department first responder training."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "Commissioning Plan",
+   "government_approval": true,
+   "paragraph_ref": "3.10"
+  },
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "Commissioning Schedule",
+   "government_approval": true,
+   "paragraph_ref": "3.10"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Schematic Diagrams",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Interconnection Diagrams",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Installation Drawings",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Site Plan Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Riser Diagram and General Notes",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Installation and Assembly Details",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Shop Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Components and Interconnection Wiring Diagrams",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Combiner Boxes",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Disconnects",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Inverters",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "String Inverter Efficiency",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Microinverter CEC Efficiency",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Roof Mounting Structure for Modules (Racking)",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Ground Mounting Structure for Modules",
+   "government_approval": true,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Photovoltaic Module Backsheet",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Photovoltaic Module Encapsulent",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Photovoltaic Modules",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Photovoltaic Wire",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "System Monitoring",
+   "government_approval": true,
+   "paragraph_ref": "2.9"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "System Wiring",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "System Operation",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Calculations",
+   "government_approval": true,
+   "paragraph_ref": "1.9"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "System Performance Calculations",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "NABCEP Acceptance Checks and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.9"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "NETA Acceptance Checks and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.9"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Inverter Startup Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.10"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Functional Performance Testing",
+   "government_approval": true,
+   "paragraph_ref": "3.10"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Installer",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Materials",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Warranty",
+   "government_approval": true,
+   "paragraph_ref": "1.8"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Cybersecurity Equipment Certification",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Commissioning Agent Qualification",
+   "government_approval": true,
+   "paragraph_ref": "3.10"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Seismic Certification",
+   "government_approval": true,
+   "paragraph_ref": "1.10"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Wind Certification",
+   "government_approval": true,
+   "paragraph_ref": "1.10"
+  },
+  {
+   "sd_type": "SD-08",
+   "sd_title": "Manufacturer's Instructions",
+   "description": "Installation Instructions",
+   "government_approval": true,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-08",
+   "sd_title": "Manufacturer's Instructions",
+   "description": "Manufacturer's Installation Instructions",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Electrical Systems, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Training Course",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Posted Operating Instructions",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Training Documentation",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Final Commissioning Report",
+   "government_approval": true,
+   "paragraph_ref": "3.10"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Warranty",
+   "government_approval": true,
+   "paragraph_ref": "1.8"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "As-Built Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  }
+ ]
+}

@@ -1,0 +1,984 @@
+{
+ "section_number": "26 33 53",
+ "title": "STATIC UNINTERRUPTIBLE POWER SUPPLY (UPS)",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nACOUSTICAL SOCIETY OF AMERICA (ASA)\nASA S1.4 (1983; Amendment 1985; R 2006) Specification for Sound Level Meters (ASA 47)\nASTM INTERNATIONAL (ASTM)\nASTM B173 (2017; R 2024) Standard Specification for Rope-Lay-Stranded Copper Conductors Having Concentric-Stranded Members, for Electrical Conductors\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 100 (2000; Archived) The Authoritative Dictionary of IEEE Standards Terms\nIEEE 450 (2020) Recommended Practice for Maintenance, Testing, and Replacement of Vented Lead-Acid Batteries for Stationary Applications\nIEEE 485 (2020) Recommended Practice for Sizing Lead-Acid Batteries for Stationary Applications\nIEEE 1115 (2015) Recommended Practice for Sizing Nickel-Cadmium Batteries for Stationary Applications\nIEEE C57.110 (2008) Recommended Practice for Establishing Liquid-Filled and Dry-Type Power and Distribution Transformer Capability When Supplying Nonsinusoidal Load Currents\nIEEE C62.41 (1991; R 1995) Recommended Practice on Surge Voltages in Low-Voltage AC Power Circuits\nIEEE C62.41.1 (2002; R 2008) Guide on the Surges Environment in Low-Voltage (1000 V and Less) AC Power Circuits\nIEEE C62.41.2 (2002) Recommended Practice on Characterization of Surges in Low-Voltage (1000 V and Less) AC Power Circuits\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nINTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO)\nISO 9001 (2015) Quality Management Systems- Requirements\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA 250 (2020) Enclosures for Electrical Equipment (1000 Volts Maximum)\nNEMA PE 1 (2012; R 2017) Uninterruptible Power Systems (UPS) - Specification and Performance Verification\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 70E (2024) Standard for Electrical Safety in the Workplace\nU.S. DEPARTMENT OF DEFENSE (DOD)\nUFC 3-301-01 (Digital Version) Structural Engineering\nU.S. DEPARTMENT OF ENERGY (DOE)\nEnergy Star Energy Star Energy Efficiency Labeling System (FEMP)\nU.S. FEDERAL COMMUNICATIONS COMMISSION (FCC)\nFCC Part 15 Radio Frequency Devices (47 CFR 15)\nUL SOLUTIONS (UL)\nUL 1778 (2014; Reprint Apr 2023) UL Standard for Safety Uninterruptible Power Systems"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "Unless otherwise specified or indicated, electrical and electronics terms used in these specifications, and on the drawings, are as defined in IEEE 100."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nUPS Drawings; G, [_____]\nUPS Installation; G, [_____]\nSD-03 Product Data\nUPS Module; G, [_____]\nTechnical Requirements UPS System\nEnergy Star Label for Battery Charging Systems and AC-DC/AC-AC Power Supply Products; S\nSpare Parts; G, [_____]\nSD-06 Test Reports\nWork Plan; G, [_____]\nFactory Test Plan; G, [_____]\nFactory Test Report; G, [_____]\nSD-09 Manufacturer's Field Reports\nInitial Inspection and Tests; G, [_____]\nPerformance Tests; G, [_____]\nPerformance Test Plan; G, [_____]\nPerformance Test Report; G, [_____]\nSD-10 Operation and Maintenance Data\nUPS Operation and Maintenance, Data Package 5; G, [_____]\nData And Operation Manuals; G, [_____]\nSD-11 Closeout Submittals\nInstallation"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "OPERATION AND MAINTENANCE MANUALS",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Additions to UPS Operation and Maintenance Manuals",
+   "text": "In addition to requirements of SD-10 Data Package 5, include the following on the actual UPS system provided:\na. An outline drawing, front, top, and side views.\nb. Prices for spare parts and supply list.\nc. Routine and field acceptance test reports.\nd. Date of Purchase.\ne. Corrective maintenance procedures."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": "The manufacturer must have a documented quality assurance program including:\na. Inspections of incoming parts, modular assemblies and final product.\nb. Final test procedure for the product including proof of performance specifications.\nc. The on-site test procedure includes an inspection of controls and indicators after installation of the equipment.\nd. ISO 9001 quality certification."
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "UPS Drawings",
+   "text": "Drawings are to include the following: Detail drawings consisting of a complete list of equipment and materials, manufacturer's descriptive and technical literature, battery sizing calculations per IEEE 485, installation instructions, single-line diagrams, elevations, layout drawings, and details required to demonstrate that the system has been coordinated and will function properly as a unit.\na. One-line diagram.\nb. Outline drawings including front elevation, section views, footprints, and overall dimensions.\nc. Manufacturer's descriptive and technical literature.\nd. Markings and NEMA nameplate data.\ne. Wiring and control diagrams with terminals identified, and indicating prewired interconnections between items of equipment and interconnection between the items.\nf. Complete list of materials and equipment covering major components. Ensure the bill of material and the schematic have a direct correlation between items in order to easily identify the various components.\ng. Details required to demonstrate that the system has been coordinated and will function properly as a unit."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "UPS Sizing Calculations",
+   "text": "Battery sizing calculations per [IEEE 485 for Lead Acid batteries][IEEE 1115 for Nickel-Cadmium batteries]."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "UPS Installation",
+   "text": "Include wiring diagrams and installation details of equipment indicating proposed location, layout and arrangement, control panels, accessories, piping, ductwork, and other items that must be shown to ensure a coordinated installation. Wiring diagrams are to identify circuit terminals and indicate the internal wiring for each item of equipment and the interconnection between each item of equipment. Drawings are to indicate adequate clearance for operation, maintenance, and replacement of operating equipment devices. Submittals include the nameplate data, size, and capacity. Submittals also include applicable federal, military, industry, and technical society publication references."
+  },
+  {
+   "ref": "1.5.4",
+   "part": 1,
+   "title": "Work Plan",
+   "text": "Submit schedules of dates for factory tests, installation, field tests, and operator training for the UPS system. Furnish a list of instrumentation equipment for factory and field test reports."
+  },
+  {
+   "ref": "1.5.5",
+   "part": 1,
+   "title": "Factory Test Plan",
+   "text": "Submit factory test plans and procedures at least [21][_____] calendar days prior to the tests being conducted. Provide detailed description of test procedures, including test equipment and setups, to be used to ensure the UPS meets the performance specification and explain the test methods to be used. Provide test procedures that include the test required under the paragraph FACTORY TESTING."
+  },
+  {
+   "ref": "1.5.6",
+   "part": 1,
+   "title": "Factory Test Report",
+   "text": "Submit a factory test report within [21][_____] calendar days after completion of tests. Receive approval of test prior to shipping unit. Factory test reports are to be signed by an official authorized to certify on behalf of the UPS manufacturer that the system complies with the requirements outlined in the paragraph FACTORY TESTING. Provide test reports in booklet form tabulating factory tests and measurements performed, upon completion and testing of the installed system. Reports are to state the Contractor's name and address, the name of the project and location, and list the specific requirements which are being certified."
+  },
+  {
+   "ref": "1.5.7",
+   "part": 1,
+   "title": "Performance Test Plan",
+   "text": "Submit test plans and procedures at least [15][_____] calendar days prior to the start of field tests. Provide detailed description of the tests, including the scheduled dates and times. Also provide a detailed description of test procedures, including a list of test equipment (make and model) and a functional description of the test instruments and accessories. Describe the test setups to be conducted to ensure the UPS meets the performance specification. Explain the test methods to be used. Provide test procedures that include the tests required under the paragraph PERFORMANCE TESTS."
+  },
+  {
+   "ref": "1.5.8",
+   "part": 1,
+   "title": "Performance Test Report",
+   "text": "Submit a report of test results, as specified by paragraph PERFORMANCE TESTS, within [15][_____] calendar days after completion of tests. Field test reports must be signed by an official authorized to certify on behalf of the UPS manufacturer that the system meets specified requirements as outlined in the paragraph PERFORMANCE TESTS. Provide test reports in booklet form tabulating factory tests and measurements performed, upon completion and testing of the installed system. Reports are to state the Contractor's name and address, the name of the project and location, and list the specific requirements which are being certified."
+  },
+  {
+   "ref": "1.5.9",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "In each of the publications referred to herein, consider the advisory provisions to be mandatory, as though the word, \"must\" had been substituted for \"should\" wherever it appears. Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officer. Provide equipment, materials, installation, and workmanship in accordance with the mandatory and advisory provisions of NFPA 70 unless more stringent requirements are specified or indicated."
+  },
+  {
+   "ref": "1.5.9.1",
+   "part": 1,
+   "title": "Reference Standard Compliance",
+   "text": "Where equipment or materials are specified to meet industry and technical society reference standards from organizations such as American National Standards Institute (ANSI), American Society for Testing and Materials (ASTM), National Electrical Manufacturers Association (NEMA), Underwriters Laboratories (UL), and Association of Edison Illuminating Companies (AEIC), submit proof of compliance. The label or listing by the specified organization will serve as acceptable evidence of compliance."
+  },
+  {
+   "ref": "1.5.9.2",
+   "part": 1,
+   "title": "Independent Testing Organization Certificate",
+   "text": "In lieu of the label or listing, submit a certificate from an independent testing organization that is competent to perform testing and approved by the Contracting Officer. The certificate is to state that the item has been tested in accordance with the specified organization's test methods and that the item complies with the specified organization's reference standard."
+  },
+  {
+   "ref": "1.5.10",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship and:\na. Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.\nb. Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.\nc. Where two or more items of the same class of equipment are required, provide products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section.\nd. The service organization is to be, in the opinion of the Contracting Officer, reasonably convenient to the site.\ne. Provide new parts and materials comprising the UPS system from the current manufacture, of a high grade and free of defects and imperfections, and has not been in prior service except as required during aging and factory testing."
+  },
+  {
+   "ref": "1.5.10.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a 2-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished."
+  },
+  {
+   "ref": "1.5.10.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Products manufactured more than 6 months prior to date of delivery to site are not acceptable."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "INSPECTION",
+   "text": "Inspection before shipment is required. The manufacturer must notify the Government at least 2 weeks before shipping date so that an inspection can be made."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "DELIVERY AND STORAGE",
+   "text": "Protect equipment placed in storage from humidity and temperature variations, moisture, water intrusion, dirt, airborne corrosives, or other contaminants. In harsh environments where temperatures exceed non-operational parameters established within this specification, provide an environmentally controlled equipment storage facility to ensure temperature parameters are within equipment specification. Provide documentation of same to the Government when storage is implemented."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "SYSTEM DESCRIPTION",
+   "text": "Provide continuous duty, three-phase, solid state, on-line double conversion reverse transfer static UPS(s). The UPSmust provide continuous, regulated AC power to its output terminals using solid state conversion techniques, and be capable of operating from an input power source, cabinet or rack-mounted direct current (DC) storage battery or other approved means. The performance of the UPS must not be degraded when operating without a system battery, provided the input AC source is within tolerance. Provide a UPS system that conforms to UL 1778 and consists of UPS module, battery system, battery protective device, [system cabinet, ]static bypass transfer switch, controls and monitoring, system protective devices, means of isolating the UPS system from the critical load, and remote monitoring interfaces. Connect input ac power the normal source ac input of the UPS module. [Connect alternate power source bypass/maintenance bypass. ]Connect battery to the dc input of the UPS module through the battery protective device. The following configuration is used:\na. Non-Redundant."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "MODES OF OPERATION",
+   "text": ""
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Normal",
+   "text": "The UPS module [rectifier][charger] must convert the incoming ac input power to dc power for the inverter and for float charging the battery. The inverter continuously coverts the dc power to ac power to supply the critical load. The inverter output must synchronize with the bypass ac power source, provided that the bypass ac power source is within the specified voltage and frequency range."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Battery - Emergency Operation (Loss or deviation of AC Input Power)",
+   "text": "Whenever the ac input power source deviates from the specified tolerances including complete failure, the inverter must draw power from the battery system and supply AC power to the critical load without any interruption or switching transient. The battery system must supply power to the inverter for the specified protection time or until return of ac input source. Provide an audible alarm to indicate the UPS is on battery and provide provisions for a remote alarm signal to be sent via the communication network and a relay output, allowing startup of a secondary power source or orderly shutdown of the critical load."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Failure of AC Input Power to Return",
+   "text": "If the ac input power fails to return before the battery voltage reaches the discharge limit, then the UPS system must disconnect from the critical load to safeguard the battery."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Recharge",
+   "text": "Upon restoration of normal power to the UPS unit, the input converter and output inverter must simultaneously recharge the batteries and provide regulated power to the critical load."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Transfer to Static Bypass AC Power Source",
+   "text": "[When the UPS controller senses an overload, two or more inverter shutdown signals or degradation of the inverter output, the static bypass switch automatically transfers the critical load from the inverter output to the bypass ac power source without an interruption of power. If the static bypass ac power source is outside of specified tolerance limits, the UPS and the critical load shut down. Transfer to static bypass can also be done manually (requested bypass). Transfer to bypass does not take place under these conditions: 100 percent stepload; and, loss or return of input power, momentary sags, surges or spikes on the input to the UPS."
+  },
+  {
+   "ref": "2.2.6",
+   "part": 2,
+   "title": "Transfer to Inverter",
+   "text": "Provide a static bypass switch that is capable of automatically transferring the load back to the inverter output after the inverter overload condition has returned to normal conditions. Transfer only occurs once the two sources are synchronized. UPS system logic is to monitor the number of retransfer's within any one-hour period and is to allow 1 to 3 transfers in order to prevent cyclical transfers caused by overloads."
+  },
+  {
+   "ref": "2.2.7",
+   "part": 2,
+   "title": "Maintenance Bypass",
+   "text": "Provide the system with an external make-before-break maintenance bypass cabinet/panel to electrically isolate the UPS during routine maintenance and service. Manual transfer to the maintenance bypass circuit transfers the critical load from the inverter output to the bypass ac power source without disturbing the critical load bus."
+  },
+  {
+   "ref": "2.2.8",
+   "part": 2,
+   "title": "Off-Battery (Battery Maintenance)",
+   "text": "Provide a battery protective device which disconnects the battery from the rectifier/charger and inverter for maintenance. The device may be located external to the UPS cabinet. The UPS module continues to function and meet the performance criteria specified except for the battery back-up time function."
+  },
+  {
+   "ref": "2.2.9",
+   "part": 2,
+   "title": "Component Performance",
+   "text": "Do not exceed 75 percent of the working voltage and current ratings as established by the manufacturer on solid-state power components and electronic devices. Do not exceed 75 percent of the operating temperature of solid-state component sub-assemblies. Use computer grade electrolytic capacitors and operate at no more than 95 percent of the voltage rating at the rectifier charging voltage."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "GENERAL UPS SYSTEM COMPONENTS AND FABRICATION",
+   "text": ""
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Semiconductor Fusing",
+   "text": "Protect power semiconductors with fast-acting fuses to prevent cascaded or sequential semiconductor failures. Bolt fuses at both ends to bus bars to ensure mechanical and electrical integrity. Indicator lamp or display panel denoting blown fuse conditions must be readily observable by the operator without removing panels or opening cabinet doors."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "EMI/RFI Protection",
+   "text": "Provide a UPS that complies with and is labeled compliant, with FCC Part 15, Subclass B, Class A."
+  },
+  {
+   "ref": "2.3.3",
+   "part": 2,
+   "title": "Internal Wiring",
+   "text": "Wiring practices, materials, and coding must be in accordance with the requirements of NFPA 70, OSHA, UL 1778 , and other applicable standards. Protect wire runs in a manner which separates power and control wiring. Provide control cabling that is at least No. 16 AWG extra-flexible stranded copper. Logic-circuit wiring may be smaller. Provide ribbon cables that are at least minimum No. 22 AWG. Provide control wiring with permanently attached wire numbers."
+  },
+  {
+   "ref": "2.3.4",
+   "part": 2,
+   "title": "Internal Assembly",
+   "text": "The printed circuit board (PCB) subassemblies are to be mounted in pull-out swing-out trays where feasible. Provide cable connections to the trays that are sufficiently long to allow easy access to all components. Where not feasible to mount PCB subassemblies in pull-out or swing-out trays, then mount them firmly inside the enclosure. Monitor every PCB subassembly. Include self-test and diagnostic circuitry in the logic circuits such that a fault can be isolated down to the PCB subassembly level. When used, control logic cards are to have test points or logic indicators on the front edge of the control logic card and be labeled."
+  },
+  {
+   "ref": "2.3.5",
+   "part": 2,
+   "title": "Cable Lugs and Terminations",
+   "text": ""
+  },
+  {
+   "ref": "2.3.5.1",
+   "part": 2,
+   "title": "Cable Lugs",
+   "text": "Provide appropriate compression type lugs or pre-drilled bus bars on all ac and dc power connections to the UPS system and battery as required. Aluminum or bare copper cable lugs are not suitable."
+  },
+  {
+   "ref": "2.3.5.2",
+   "part": 2,
+   "title": "Terminations",
+   "text": "Supply terminals for making power and control connections. Provide terminal blocks for field wiring terminals. Provide terminal blocks that are the heavy-duty, strap-screw type or screw terminals that are integrated into removable plugs. Locate terminal blocks for field wiring in one place in each module. Extend control wiring to the terminal block location. Any terminal point is limited to land a maximum of two wires. Where control wiring is attached to the same point as power wiring, provide a separate terminal. If a bus duct is used, provide bus stubs where the bus duct enters cabinets."
+  },
+  {
+   "ref": "2.3.6",
+   "part": 2,
+   "title": "Cabinets",
+   "text": "Install the UPS system in cabinets of heavy-duty structure meeting the NEMA PE 1 standards for floor mounting. Provide a structurally adequate UPS module that can be forklift handled and lifted.[ Provide removable lifting eyes on top of each cabinet.] Provide the UPS module cabinet with hinged and key lockable doors on the front only and with assemblies and components accessible from the front. Provide dead-front construction behind the door for those UPS module cabinets that are not lockable. Operating controls are to be located outside the locked doors. Install input, output, and battery cables through the top or bottom of the cabinet."
+  },
+  {
+   "ref": "2.3.6.1",
+   "part": 2,
+   "title": "Factory Applied Finish",
+   "text": "Provide electrical equipment with a factory-applied painting systems which, as a minimum, meets the requirements of NEMA 250 corrosion-resistance test."
+  },
+  {
+   "ref": "2.3.6.2",
+   "part": 2,
+   "title": "Drawout Assemblies",
+   "text": "Provide a means of lifting, either an overhead device or a hoisting device for drawout assemblies weighing 23 kg(50 lbs) or more. Device can either be part of the UPS or a separate portable device that can be used to perform the lifting."
+  },
+  {
+   "ref": "2.3.7",
+   "part": 2,
+   "title": "Manufacturer's Nameplates",
+   "text": "Provide a nameplate for each item of equipment bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+  },
+  {
+   "ref": "2.3.8",
+   "part": 2,
+   "title": "Field Fabricated Nameplates",
+   "text": "ASTM D709. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings. Provide an inscription on each nameplate that identifies the name of the item, calculated short circuit rating with date, and source of power e.g. 'Panel A in Electrical Room 103'. Provide nameplates that are made of melamine plastic, 3 mm(0.125 inch) thick, white with [black][_____] center core. Provide the nameplate with a surface that is matte finished and that has square corners. Accurately align lettering and engrave into the core. Provide nameplates that are at least 25 by 65 mm(1.0 by 2.5 inches) with a minimum lettering size of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.3.9",
+   "part": 2,
+   "title": "Safety",
+   "text": "Provide UPS with instruction plates including warnings and cautions, suitably located, and describing any special or important procedures to be followed in operating and servicing the equipment. Provide control panel displays, which also provide warning messages prior to performing a critical function."
+  },
+  {
+   "ref": "2.3.9.1",
+   "part": 2,
+   "title": "Maintenance Isolation",
+   "text": "All energized terminals, both AC and DC, and control voltage exposed points are to be insulated or enclosed to ensure the safety of maintenance personnel. Provide the system with the ability to isolate the static switch to enable repair when the UPS is bypassed."
+  },
+  {
+   "ref": "2.3.9.2",
+   "part": 2,
+   "title": "Remote Emergency Power Off (REPO) Switch",
+   "text": "Provide a remote emergency power off switch that is separate from the UPS. Provide a red, pushbutton with a cover with a label indicating \"UPS Emergency Power Off\". The switch disconnects all breakers or contactors including battery, input, output, and bypass breakers when activated."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "TECHNICAL REQUIREMENTS UPS SYSTEM RATINGS",
+   "text": "Unless stated otherwise, the parameters listed are under full output load over the range of 0.9 lagging power factor to 0.9 leading power factor, with batteries fully charged and floating on the dc bus and with nominal input voltage."
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "UPS SYSTEM LOAD PROFILE",
+   "text": "Provide a UPS system that is compatible with the load characteristics defined in the LOAD PROFILE below and load configuration. The UPS system is to provide compensation for UPS/load interaction problems resulting from nonlinear loads or transformer and motor inrush.\nLOAD PROFILE\nType of load:\nData processing equipment. Size of load: [_____][kVA][kW], [_____]voltage, [[_____]power factor].\nMotors - type [_____]. Size of load: [_____]horsepower, [_____]voltage[, [_____] full load amps, [_____] locked rotor code letter].\nElectric Discharge Lighting. Size of load: [_____][kVA][kW], [_____]voltage, [[_____]power factor].\nVariable Frequency Drive(s). Size of load: [_____]horsepower, [_____]voltage\nLoad switching pattern: [unswitched][cycled daily][cycled hourly][operated by thermostat][building management system control][_____].\nSteady-state characteristics: [0.9 lagging][_____] power factor.\nSpecial factors: [harmonic characteristics - Total Harmonic Distortion [_____] percent][high elevation][nonstandard input and output voltages][_____]."
+  },
+  {
+   "ref": "2.4.2",
+   "part": 2,
+   "title": "System Requirements",
+   "text": "The UPS is to support and maintain full battery charging under the following conditions: indicated environmental conditions, a.c input voltage range, air filters blocked up to 50 percent and a single failed fan. The UPS size and configuration is indicated below."
+  },
+  {
+   "ref": "2.4.3",
+   "part": 2,
+   "title": "Battery Capacity",
+   "text": "Discharge time to end voltage: [10][15][30][_____] minutes, at 25 degrees C(77 degrees F). Provide a battery that is capable of delivering [125][_____] percent of full rated UPS kW load at 0.9 power factor at initial start-up."
+  },
+  {
+   "ref": "2.4.4",
+   "part": 2,
+   "title": "Static Switch",
+   "text": "[_____] amperes (continuous duty)"
+  },
+  {
+   "ref": "2.4.5",
+   "part": 2,
+   "title": "Short Circuit Withstand Rating",
+   "text": "Braced for at least [_____] amperes symmetrical interrupting capacity."
+  },
+  {
+   "ref": "2.4.6",
+   "part": 2,
+   "title": "AC Input",
+   "text": "a. Voltage [208][240][480][_____] volts line-to-line.\nb. Number of phases: Three-phase[ + neutral] + ground configuration..\nc. Voltage Range: Plus 10 percent, minus 15 percent nominal (no battery discharge), without affecting battery float voltage or output voltage.\nd. Frequency: [60][50] Hz, plus or minus 5 percent.\ne. Power walk-in: 20 percent to 100 percent input current over 10 to 15 seconds. 0 percent to 100 percent input current over 10 to 15 seconds with an adjustable setting that can be set from 5 seconds to 30 seconds.\nf. Total harmonic current distortion (THD) reflected into the primary line: [5][10] percent maximum at full load.\ng. Sub-cycle magnetizing inrush: [2 to 3][_____] times full load current for modules without an isolation transformer.\nh. Input surge protection: per IEEE C62.41.1 and IEEE C62.41.2, meeting IEEE C62.41 requirement of Category B3 6kV, 100k Hz ring wave and 6kV, combined wave.\ni. Input power factor: Lagging from 1-100 percent load.\nj. Transformer sub-cycle magnetizing inrush: [5 to 8][_____] times full load current with optional isolation transformer and optional input filter."
+  },
+  {
+   "ref": "2.4.7",
+   "part": 2,
+   "title": "AC Output",
+   "text": "a. Voltage [208][220][240][480][_____] volts line-to-line[, [120][127][277][_____] volts line-to-neutral].\nb. Number of phases: Three-phase[ + neutral] + ground configuration.\nc. Voltage regulation:\nd. Balanced load: Plus or minus 1.0 percent.\ne. 50 percent load imbalance, phase-to-phase: Plus or minus 2 percent.\nf. 100 percent load imbalance, phase-to-phase Plus or minus 3 percent.\ng. Voltage drift: Plus or minus 1 percent over any 30 day interval (or length of test) at stated ambient conditions found in paragraph ENVIRONMENTAL CONDITIONS.\nh. Voltage adjustment: Plus or minus 5 percent.\ni. Frequency: [60][50] Hz.\nj. Frequency regulation: Plus or minus 0.1 percent, when on internal oscillator. Internal oscillator is to be temperature compensated.\nk. Frequency drift: Plus or minus 0.1 percent over any 24 hour interval (or length of test) at stated ambient conditions when on internal oscillator.\nl. Harmonic content (RMS voltage): Provide a system that meets the following voltage THD levels: maximum of 4 percent RMS total,2 percent total with 100 percent on any single harmonic (linear load) and 5 percent RMS total for up to 100 percent nonlinear load.\nm. Load power factor operating range (without derating): [0.9 leading to 0.9 lagging][0.95 leading to 0.9 lagging][______].\nn. Phase angle displacement/imbalance:\no. Balanced load: 120 degrees plus or minus [0.5][1] degree of bypass input.\np. 50 percent load imbalance phase-to-phase: 120 degrees plus or minus 3 degrees of input.\nq. Inverter overload capability (at full voltage with plus or minus 2 percent regulation) (excluding battery):\nr. 125 percent load for [10 minutes][30 seconds][60 seconds][______].\ns. 150 percent load for [60 seconds][40 ms].\nt. Fault clearing. Provide a UPS that is able to maintain output current during a fault condition for 20 cycles if bypass is unavailable or 1 cycle with bypass available. If the fault is not cleared and a bypass is available, the UPS is to transfer to bypass without interruption to clear the fault.\nu. Load sharing of parallel modules: Plus or minus 5 percent at full rated system load.\nv. Bypass Overload Capability."
+  },
+  {
+   "ref": "2.4.8",
+   "part": 2,
+   "title": "Transient Response",
+   "text": ""
+  },
+  {
+   "ref": "2.4.8.1",
+   "part": 2,
+   "title": "Voltage Transients",
+   "text": "a. 100 percent load step: Plus or minus 5 percent.\nb. Loss or return of ac input: Plus or minus [1][5] percent.\nc. Automatic transfer of load from UPS to bypass: Plus or minus 1 percent.\nd. Manual retransfer of load from bypass to UPS: Plus or minus 5 percent.\ne. Response time: Recovery to 1 percent of nominal within [20][50][16] milliseconds where there was a maximum deviation from nominal system output of volts plus or minus 5 percent."
+  },
+  {
+   "ref": "2.4.8.2",
+   "part": 2,
+   "title": "Frequency",
+   "text": "a. Transients: Plus or minus 0.6 Hz maximum.\nb. Slew Rate: under all conditions of operation, [provide 0.4 to 1.0 Hz per second][0.25 to 0.8 Hz per second]."
+  },
+  {
+   "ref": "2.4.9",
+   "part": 2,
+   "title": "Efficiency",
+   "text": "a. Minimum Single-Module Efficiency: [94][_____] percent at full load kW and [92][_____] percent at 50 percent load.\nb. Minimum System Efficiency: 93 percent at full system load kW.\nc. Provide Energy Star labeled battery charging systems and AC-DC/AC-AC power supplies. Provide proof of Energy Star label for battery charging systems and AC-DC/AC-AC power supply products."
+  },
+  {
+   "ref": "2.4.10",
+   "part": 2,
+   "title": "Energy Saving Mode",
+   "text": "Provide the UPS with an energy saving mode that operates by having the inverter charged and batteries on at all times, while the main power to the output is through the static bypass switch. When a power problem is sensed, the system is to operate in double-conversion mode and revert to energy saving mode after a pre-set period of time. Maximum transition time is [2][13] milliseconds."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "UPS MODULE",
+   "text": ""
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": null,
+   "text": ""
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Inverter Unit",
+   "text": "Include a bypass phase synchronization window adjustment to optimize compatibility with local engine-generator-set power source."
+  },
+  {
+   "ref": "2.5.2.1",
+   "part": 2,
+   "title": "Output Overload",
+   "text": ""
+  },
+  {
+   "ref": "2.5.2.2",
+   "part": 2,
+   "title": "Output Protective Device",
+   "text": "Provide an output protective device that is capable of opening on an applied control signal and has the proper frame size and trip rating to supply overload current as specified. Provide the external output protective device with provision for locking in the \"off\" position. The inverter output protective device works in conjunction with the bypass protective device for both manual and automatic load transfers to and from bypass power."
+  },
+  {
+   "ref": "2.5.2.3",
+   "part": 2,
+   "title": "Output Transformer",
+   "text": "The inverter output transformer is[ harmonic mitigating transformer type][ or][ capable of handling up to [K-13][_____] nonlinear loads in accordance with IEEE C57.110].[ Provide a transformer that meets the requirements for Department of Energy CSL-3.]"
+  },
+  {
+   "ref": "2.5.3",
+   "part": 2,
+   "title": "External Protection",
+   "text": "Provide the UPS module with built-in self-protection against undervoltage, overvoltage, overcurrent and surges introduced on the ac input source and/or the bypass source. Provide the UPS with built-in self-protection against overvoltage and voltage surges introduced at the output terminals by paralleled sources, load switching, or circuit breaker operation in the critical load distribution system."
+  },
+  {
+   "ref": "2.5.4",
+   "part": 2,
+   "title": "Internal Protection",
+   "text": "Provide the UPS module with the ability to be self-protected against overcurrent, sudden changes in output load and short circuits at the output terminals. Provide the UPS module with output reverse power detection which causes the module to be disconnected from the critical load bus when output reverse power is present. Provide the UPS module with built-in protection against permanent damage to itself and the connected load for predictable types of failure within itself and the connected load. At the end of battery discharge limit, the module shuts down without damage to internal components."
+  },
+  {
+   "ref": "2.5.5",
+   "part": 2,
+   "title": "Battery Protection",
+   "text": "Provide the inverter with monitoring and controls circuits to protect the battery system from damage due to excessive discharge. Inverter shutdown is be initiated when the battery has reached the end of discharge voltage. Manufacturer is to calculate the end-of-discharge voltage and automatically adjusted for partial load conditions to allow extended operation without damaging the battery. Automatic shutdown based on discharge time is not acceptable."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "STATIC BYPASS TRANSFER CIRCUIT",
+   "text": "Provide the control logic with an automatic transfer circuit that senses the status of the inverter logic signals and alarm conditions and provides an uninterrupted transfer of the load to the static bypass ac power source, without exceeding the transient limits specified herein, during times when maintenance is required, when a malfunction occurs in the UPS or when an external overload condition occurs.[ The power section of the static bypass transfer circuit consists of a plug-in type assembly to facilitate maintenance.] The static bypass transfer circuit is to be used to connect the input bypass ac power source to the critical load when required. Provide the static bypass transfer circuit with the following features:"
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "Construction",
+   "text": "Provide a static bypass switch with a continuous duty rating of at least 100 percent of the UPS output rating. Provide a static bypass transfer circuit as an integral part of the UPS that consists of a static switch, made up of two reverse-paralleled SCRs (silicon-controlled rectifiers) per phase conductor, and a bypass protective device, made up of a [circuit breaker][circuit breaker and fuses]. The bypass protective device is to be in series with the static switch. The inverter output protective device disconnects and isolates the inverter from the bypass transfer circuit. Provide a static switch that is of a modular design."
+  },
+  {
+   "ref": "2.6.2",
+   "part": 2,
+   "title": "Automatic Uninterrupted Transfer",
+   "text": "The static bypass transfer switch automatically causes the bypass ac power source to assume the critical load without interruption when the bypass control logic senses one of the following conditions and the UPS inverter output is synchronized to the bypass ac power source:\na. Inverter load exceeds unit's rating.\nb. Battery protection period is expired and bypass is available.\nc. System failure.\nd. Inverter output undervoltage or overvoltage."
+  },
+  {
+   "ref": "2.6.3",
+   "part": 2,
+   "title": "Interrupted Transfer",
+   "text": "If an overload occurs and the UPS inverter output is not synchronized to the bypass ac power source, the UPS inverter output current-limits for 200 milliseconds minimum. The inverter then turns off and an interrupted transfer to the bypass ac power source is made.\nIf the bypass ac power source is beyond the conditions stated below, an interrupted transfer is made upon detection of a fault condition:\na. Bypass voltage greater than plus or minus 10 percent from the UPS rated output voltage.\nb. Bypass frequency greater than plus or minus 0.5 Hz from the UPS rated output frequency.\nc. Phase differential of ac bypass voltage to UPS output voltage greater than plus or minus 3 degrees."
+  },
+  {
+   "ref": "2.6.4",
+   "part": 2,
+   "title": "Manual Load Transfer",
+   "text": "It must be possible to make a manually-initiated static transfer from the system status and control panel by turning the UPS inverter off or by initiating it through the UPS display interface. The transfer is to make-before-break utilizing the UPS output and system bypass circuit breakers. Do not use the static switch for manual transfer unless there isn't a parallel by-pass circuit breaker or contactor."
+  },
+  {
+   "ref": "2.6.5",
+   "part": 2,
+   "title": "Automatic Uninterrupted Forward Transfer",
+   "text": "Automatic transfer of the load back to the inverter is to take place when the transfer was caused by an overload and only after the load has returned to a level within the acceptable rating of the inverter source. Provide the ability to allow 1 to 3 transfers within any one-hour period to prevent cyclical transfers caused by overloads."
+  },
+  {
+   "ref": "2.6.6",
+   "part": 2,
+   "title": "Forced Transfer",
+   "text": "Provide control logic circuitry with the means of making a forced or reverse transfer of the static bypass transfer circuit on an interrupted basis. Minimum interruption is 200 milliseconds when the UPS inverter is not synchronized to the bypass ac power source."
+  },
+  {
+   "ref": "2.6.7",
+   "part": 2,
+   "title": "Overload Ratings",
+   "text": "The static bypass transfer switch is to withstand the following overload conditions:\na. 1000 percent of UPS output rating for one cycle.\nb. 125 percent of UPS output rating for 1 minute."
+  },
+  {
+   "ref": "2.6.8",
+   "part": 2,
+   "title": "System Protection",
+   "text": "Incorporate into the static bypass circuit back-feed protection per UL 1778. To achieve back-feed protection, provide a back-feed protection breaker/mechanical contactor upstream and in series with the bypass switch that is controlled by the UPS/static switch, to open immediately upon sensing a condition where back-feeding of the static switch by any source connected to the critical output bus of the system is occurring."
+  },
+  {
+   "ref": "2.6.9",
+   "part": 2,
+   "title": "Static Bypass Switch Disconnect",
+   "text": "Incorporate a static switch disconnect that can be used to isolate the static bypass transfer switch assembly so it can be removed for servicing. [Equip the device with auxiliary contacts and provisions for padlocking in either the \"on\" or \"off\" position.]"
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "MAINTENANCE BYPASS CIRCUIT",
+   "text": ""
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "General",
+   "text": "Provide a maintenance bypass switch or arrangement of switch devices [in a matching NEMA 250, type 1 cabinet adjacent to the UPS cabinet][in a wall-mounted NEMA 250, type 1 enclosure][in a free-standing floor-mounted NEMA 250 , type 1 enclosure].[ Provide a maintenance bypass enclosure configured as indicated.][ Provide a [two][three][four]switch maintenance bypass enclosure.][ Provide a two switch maintenance bypass with an input switch for each module.]"
+  },
+  {
+   "ref": "2.7.2",
+   "part": 2,
+   "title": "Interlock",
+   "text": "Electrically and mechanically interlock the switch(es) to prevent interrupting power to the load when switching to bypass mode. Key interlock requires unlocking bypass/isolating switch before switching from normal position with key that is released only when the UPS is bypassed by the static bypass transfer switch. Lock is designed specifically for mechanical and electrical component interlocking. Provide auxiliary contacts for the purpose of relaying status information of each circuit breaker/switch actuator to the UPS and static bypass."
+  },
+  {
+   "ref": "2.7.3",
+   "part": 2,
+   "title": "Load Transfer",
+   "text": "The maintenance bypass switch provides the capability of transferring the critical load from the UPS static bypass transfer switch to maintenance bypass and then back to the UPS static bypass transfer switch with no interruption to the critical load."
+  },
+  {
+   "ref": "2.7.4",
+   "part": 2,
+   "title": "Load Bank Protection Device",
+   "text": "Provide a load bank protective device that allows the UPS system to be tested using a portable load bank. The load bank protective device is connected on the line side of the maintenance bypass switch isolation protective device. Provide a [full system load bank][partial system load bank] sized at[_____]."
+  },
+  {
+   "ref": "2.7.5",
+   "part": 2,
+   "title": "[Voltage Matching][Isolation Transformer]",
+   "text": "The maintenance bypass cabinet contains [a voltage matching transformer][an isolation transformer] as required to match the output voltage requirements.Ensure the transformer and UPS are phase matched."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "DISPLAY,CONTROLS AND ALARMS",
+   "text": "Provide the UPS module with a microprocessor-controlled display unit located on the hinged door on the front of the system. Provide a LCD color alphanumeric display that uses a touchscreen to access the various system information. Controls, meters, alarms and indicators for operation of the UPS module are to be on this panel. Provide a menu driven graphical user interface for browsing the screens. All three-phases of three-phase parameters are to be displayed simultaneously."
+  },
+  {
+   "ref": "2.8.1",
+   "part": 2,
+   "title": "Module Meters",
+   "text": ""
+  },
+  {
+   "ref": "2.8.1.1",
+   "part": 2,
+   "title": "Monitored Functions",
+   "text": "Display the actual value along with the ability to show the peak, average and low values over various periods of time. Monitor and display the following functions:\na. Input voltage, phase-to-phase (all three phases).\nb. Input current, all three phases.\nc. Input frequency.\nd. Bypass voltage, phase-to-phase and phase-to-neutral (all three phases).\ne. Bypass frequency.\nf. Battery voltage.\ng. Battery current (charge/discharge).\nh. Output voltage, phase-to-phase and phase-to-neutral (all three phases).\ni. Output current, all three phases.\nj. Output frequency.\nk. Input power factor.\nl. Maintenance bypass voltage, phase-to-phase and phase-to-ground (all three phases)\nm. Output kilowatts or kilovoltamps.\nn. Bypass voltage, phase-to-phase and phase-to-ground (all three phases)."
+  },
+  {
+   "ref": "2.8.1.2",
+   "part": 2,
+   "title": "Meter Construction",
+   "text": "Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel."
+  },
+  {
+   "ref": "2.8.2",
+   "part": 2,
+   "title": "Module Controls",
+   "text": "Provide a module or equivalent features via touchscreen with the following controls:\na. Silence audible alarm..\nb. Display or set the date and time.\nc. Adjust setpoints on various alarms.\nd. Alarm test/reset pushbutton.\ne. Battery protective device trip pushbutton[, with guard].\nf. Emergency off pushbutton, with guard. Provide a hard-wired pushbutton even if touchscreen system is provided.\ng. DC voltage adjustment potentiometer, with locking guard or AC output voltage adjustment potentiometer. Provide potentiometer that is accessible only by authorized personnel.\nh. Control power off switch.\ni. Transfer load to and from static bypass circuit.\nj. Display control pushbuttons: up, down, select.\nk. Module input protective device trip pushbutton.\nl. Module output protective device trip pushbutton."
+  },
+  {
+   "ref": "2.8.3",
+   "part": 2,
+   "title": "Module or System Alarm Indicators",
+   "text": "Provide the module with indicators for the following alarm items. Any one of these conditions is to turn on an audible alarm and the appropriate summary indicator. The system is to register each new alarm without affecting any previous alarm. Provide a processor that time-date stamps each event.\na. Input ac power source failure.\nb. Input protective device open.\nc. Input power out of tolerance.\nd. Overload.\ne. Overload shutdown.\nf. DC overvoltage/shutdown.\ng. DC ground fault.\nh. Low battery.\ni. Battery discharged.\nj. Battery protective device open.\nk. Blower fan failure or overtemperature.\nl. Overtemperature shutdown.\nm. Hardware shutdown.\nn. Equipment overtemperature.\no. Fuse blown with annunciation..\np. Control power failure.\nq. Charger off/problem.\nr. Inverter fault/off.\ns. Emergency power off.\nt. External shutdown (Remote Emergency Power Off) activated.\nu. Output protective device open.\nv. Operating on internal oscillator\nw. UPS on battery\nx. Critical load on static bypass.\ny. Static bypass transfer switch disabled/failure.\nz. Inverter output overvoltage.\n{. Inverter output undervoltage.\n|. Inverter output overfrequency.\n}. Inverter output underfrequency.\n~. Bypass source overvoltage.\n. Bypass source undervoltage.\n. Bypass source overfrequency.\n. Bypass source underfrequency.\n. Bypass source to inverter out of synchronization."
+  },
+  {
+   "ref": "2.8.4",
+   "part": 2,
+   "title": "Module Emergency OFF Button",
+   "text": "Provide an emergency off pushbutton with a protective cover. Pressing the emergency off button causes the module input, output, and battery circuit breakers or contactors to open, completely isolating the UPS system from sources of power and transfer of the load to bypass."
+  },
+  {
+   "ref": "2.8.5",
+   "part": 2,
+   "title": "System Mimic Panel",
+   "text": "Provide a mimic panel in the format of a single-line diagram that graphically depicts whether the load is supplied from the inverter, bypass, or battery. Provide on status on the following:\na. Module one-line, one per UPS module.\nb. UPS output protective device status, one for closed (red), one for open (green), and one for withdrawn (amber).\nc. Static bypass protective device status, one for closed (red), one for open (green), and one for withdrawn (amber).\nd. Static switch status, one for connected (red), and one for disconnected (green).\ne. Status on the AC input circuit breaker, battery circuit breaker, and inverter circuit breaker. Connected (red) and disconnected (green)."
+  },
+  {
+   "ref": "2.9",
+   "part": 2,
+   "title": "SYSTEM CONTROL CABINET",
+   "text": ""
+  },
+  {
+   "ref": "2.9.1",
+   "part": 2,
+   "title": "General Description",
+   "text": "Provide the multi-module UPS system with a separate control cabinet for system output that contains; bus bar connections to collect the output from each module, the static switch and its bypass breaker, the UPS system output protective device, and the UPS output switchgear."
+  },
+  {
+   "ref": "2.9.2",
+   "part": 2,
+   "title": "UPS Output Switchgear",
+   "text": "The UPS output switchgear consists of a main protective device feeding the UPS output switchgear critical load bus, a load bank protective device (connected on the line side of the main protective device), a maintenance bypass protective device and associated feeder protective devices for the critical loads."
+  },
+  {
+   "ref": "2.9.2.1",
+   "part": 2,
+   "title": "Interlocking",
+   "text": "[The main protective device and the load bank protective device are interlocked to prevent both being closed at the same time. ]The maintenance bypass protective device is interlocked with the UPS system output protective device and the static bypass switch. The maintenance bypass protective device is not capable of closing until the static bypass switch is closed and the UPS system output protective device is open. Once the maintenance bypass protective device is closed, the UPS output switchgear main protective device is capable of opening to isolate the critical loads from the UPS output.[ The load bank protective device as well as the UPS system output protective device are then capable of closing to permit load bank testing.]"
+  },
+  {
+   "ref": "2.10",
+   "part": 2,
+   "title": "SELF-DIAGNOSTIC CIRCUITS",
+   "text": "Provide control logic with status indicators for trouble-shooting the control circuits. These indicators are mounted on the circuit card edge or face such that they will be visible without repositioning the card, and are labeled with the function name."
+  },
+  {
+   "ref": "2.11",
+   "part": 2,
+   "title": "REMOTE MONITORING PANEL",
+   "text": "Provide a remote monitoring panel to monitor system status. Wall mount the panel near the critical load or as indicated."
+  },
+  {
+   "ref": "2.11.1",
+   "part": 2,
+   "title": "Indicators",
+   "text": "Provide indicators for the following (minimum):\na. Load on UPS.\nb. Battery discharging.\nc. Load on bypass.\nd. Low battery.\ne. Overload.\nf. summary alarm.\ng. New alarm (to alert the operator that a second summary alarm condition has occurred)."
+  },
+  {
+   "ref": "2.11.2",
+   "part": 2,
+   "title": "Audible Alarm",
+   "text": "Any single indicator turns on the audible alarm. An audible alarm test/reset button and lamp test/reset button is to be included. The alarm on the module is not affected nor reset by the reset button."
+  },
+  {
+   "ref": "2.12",
+   "part": 2,
+   "title": "COMMUNICATIONS AND DATA ACQUISITION",
+   "text": "Provide an [RS 232][Internet Protocol (IP)][RS 485] communications and data acquisition port. This port allows the system parameters, status, alarm indication and control panel functions specified to be remotely monitored and controlled.\nAdditionally, provide additional terminal blocks or ports for use with the following:\na. Provide the following Form C contacts for remote indication:\nb. UPS on battery.\nc. UPS one-line.\nd. UPS load on bypass.\ne. UPS in alarm condition.\nf. UPS off (maintenance bypass closed).\ng. Provide four spare Form C contacts rated at 120V, 0.5A.\nh. Provide a SNMP (Simple Network Management Protocol) adapter to communicate UPS monitoring via a network or direct connection to [a personal computer (PC)][MODBUS][BACnet]. See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, for additional requirements.\ni. Provide a standard Web Browser adapter to remotely view and monitor UPS functions over the Internet. See Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, for additional requirements.\nProvide communication ports and contacts that are capable of simultaneous communication."
+  },
+  {
+   "ref": "2.12.1",
+   "part": 2,
+   "title": "Emergency Control Contacts",
+   "text": "Provide normally open contacts to signal when power is supplied to the UPS from engine generators or alternate source. The signal connects to an automatic transfer switch."
+  },
+  {
+   "ref": "2.13",
+   "part": 2,
+   "title": "TEMPERATURE CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.13.1",
+   "part": 2,
+   "title": "General",
+   "text": "Ensure cabinet and enclosure ventilation is adequate to operate the components within their ratings. Forced-air cooled rectifier, inverter, and control unit will be acceptable. If UPS input power is lost, then the cooling fans are to continue to operate. Provide redundancy that ensures failure of one fan or associated circuit breaker does not cause an overheat condition. Cooling air is to enter the lower front of the cabinets and exhaust at the [top][rear]. Provide visual and audible alarms on the control panel that indicate blower power failure. Provide replaceable filters on air inlets, which may be located on the inside of the cabinet doors and are easily accessible for replacement."
+  },
+  {
+   "ref": "2.13.2",
+   "part": 2,
+   "title": "Blower Power Source",
+   "text": "Provide a blower power source that is internally derived from the [output side] [input and output sides] of UPS module, with automatic transfer arrangement."
+  },
+  {
+   "ref": "2.13.3",
+   "part": 2,
+   "title": "Temperature Sensors",
+   "text": "Provide temperature sensors to monitor the air temperature. Provide a sensor or sensors to monitor the temperature of rectifier and inverter heat sinks.[ Provide separate sensors to monitor the transformer temperature.] Provide critical equipment over-temperature indication that starts a timer that shuts down the UPS system if the temperature does not return below the setpoint level recommended by the UPS manufacturer."
+  },
+  {
+   "ref": "2.14",
+   "part": 2,
+   "title": "BATTERY SYSTEM",
+   "text": ""
+  },
+  {
+   "ref": "2.14.1",
+   "part": 2,
+   "title": "General",
+   "text": "Battery system contains the battery cells, [cabinets,][racks,] battery disconnect, [and battery monitor]. Provide a storage battery with sufficient ampere-hour rating to maintain UPS output at full capacity for the specified duration for each UPS module. Provide a battery that is heavy-duty, industrial design suitable for UPS service. Provide the cells with flame arrestor vents, intercell connectors and cables, cell-lifting straps, cell-numbering sets, and terminal grease. Size intercell connectors to maintain terminal voltage within voltage window limits when supplying full load under power failure conditions. Provide cell and connector hardware that is the type of stainless steel capable of resisting corrosion from the electrolyte used. The battery plant is to consist of the following:\na. Provide a [lead calcium][pure lead] battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for [10][20] years.[ Battery is factory assembled in an isolated compartment of the UPS cabinet complete with battery disconnect switch.][ Battery is factory assembled in a separate matching cabinet, complete with battery disconnect switch.]\nb. Provide a [lead calcium][_____] battery that is of the wet cell (flooded) type. Provide heavy-duty industrial units in styrene acrylonitrile containers suitable for rack mounting. Assembly includes battery disconnect switch, hydrometer syringe, and thermometer with specific gravity-correction scales.\nc. Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules."
+  },
+  {
+   "ref": "2.14.2",
+   "part": 2,
+   "title": "Battery Cabinet",
+   "text": "Furnish the battery pack assembly in a battery cabinet matching the UPS cabinet. Design the battery cabinet to allow for checking the torque on the connections in the battery system and to provide adequate access for annual housekeeping chores. Provide an external wiring interface through the bottom or top of the assembly. Provide a high temperature alarm that annunciates detection of high temperature within the battery cabinet."
+  },
+  {
+   "ref": "2.14.3",
+   "part": 2,
+   "title": "Battery Rack",
+   "text": "Provide a suitable number of [two-tier][three-tier] racks to fit the room layout shown for the number of batteries provided. Provide a steel battery rack that is protected with electrolyte-resistant paint. Ship the battery rack unassembled with all necessary hardware for assembly. Provide each rack with a complete set with bus bars to accommodate cables from UPS module. Provide bus bar connectors for battery-to-battery connections and high-flex multi-stranded copper cable (ASTM B173 stranding class H) with proper cable supports for connecting top row of batteries to bottom row of batteries at rack ends. Cut end sections to length to prevent wasting floor space."
+  },
+  {
+   "ref": "2.14.4",
+   "part": 2,
+   "title": "Cell-Terminal Covers",
+   "text": "Provide acid-resistant transparent cell-terminal covers not exceeding 1.83 meters(6 feet) in length and with vent holes drilled on top where needed."
+  },
+  {
+   "ref": "2.14.5",
+   "part": 2,
+   "title": "Battery Disconnect",
+   "text": "Provide each battery string with a [circuit breaker][ or ][fused disconnect switch] provided in a NEMA 250, type 1 enclosure, finished with acid-resistant paint and located in line with the assembly. Provide each switch with line side and load side bus bars for connection to battery cells. Rate each switch [500][_____] V dc, [ampere rating per manufacturer][_____ amperes], 3-pole with interrupting rating as required by system capacity, and provide an external operator that is lockable in the \"off\" position. [Provide either a wall mounted disconnect or a cabinet mounted disconnecting means for cabinet mounted batteries. Disconnect is allowed to be in the battery cabinet.]"
+  },
+  {
+   "ref": "2.14.6",
+   "part": 2,
+   "title": "Battery Monitor",
+   "text": "Provide a battery monitor for each battery [string in the system][battery module]. Monitor the following minimum parameters by the device:\na. Total system voltage.\nb. Ambient room temperature.\nc. Minimum of 120 days activity history.\nd. Programmable alarm functions.\ne. Battery internal resistance.\nf. Temperature-compensated charging. Provide a battery temperature sensing unit to automatically reduce the float charge in response to increases in battery temperature. Set the response per the manufacturer's requirements. Monitor is to only indicate when the temperature compensation circuit is active.\ng. Provide a remote monitoring panel.\nThe monitor is to record the total accumulated discharge minutes and accumulated battery system discharge kW hours."
+  },
+  {
+   "ref": "2.15",
+   "part": 2,
+   "title": "BATTERY MONITOR - DISCHARGE",
+   "text": "The UPS is to have a specialized battery monitor system that collects and stores data related to discharging the UPS battery. The information is to be displayed on a separate screen available through a menu selection. The system is to collect and retain (minimum of 50 events) the following information for each discharge cycle:\na. System time and date.\nb. Duration of cycle.\nc. DC bus voltage range.\nd. kW carried by batteries at the start of the event."
+  },
+  {
+   "ref": "2.16",
+   "part": 2,
+   "title": "HYDROGEN GAS MONITORING SYSTEM",
+   "text": "Provide a hydrogen gas monitoring system to monitor the hydrogen levels in the room. The system is to consist of a [remote monitoring panel, ]hydrogen sensor and monitor/control panel. Provide a single gas detector/sensor located to be located [near the UPS batteries][as shown]. When a sensor detects hydrogen gas at a level of 1 percent, the system is to initiate an exhaust fan operation and provide a warning on the control panel[ and remote monitoring panel]. When a sensor detects hydrogen gas at a level of 2 percent, the system is to initiate an audible alarm and provide an alarm on the control panel[ and remote monitoring panel]."
+  },
+  {
+   "ref": "2.17",
+   "part": 2,
+   "title": "FACTORY TESTING",
+   "text": "Factory test the UPS system to meet the requirements specified using a test battery (not the battery to be supplied with the system) or D.C. simulator. Factory load test the UPS module as an independent assembly with 3-phase ac input power and with battery power for a minimum of 8 hours, with meter readings taken every 30 minutes. Balance the load at rated kVA and rated power factor.\na. Submit a detailed description of proposed factory test and field test procedures, including proposed dates and steps outlining each test, how it is to be performed, what it accomplishes, and its duration, not later than [1][_____] months prior to the date of each test.\nb. Run the factory test for each UPS module under full load that is witnessed by the Government. Should a malfunction occur, correct the problem and repeat the test. As a minimum, the factory tests are to include the parameters described in paragraphs AC INPUT, AC OUTPUT, TRANSIENT RESPONSE AND EFFICIENCY. Tests are to encompass all aspects of operation, such as module failure, static bypass operation, battery failure, input power failure and overload ratings.\nc. Notify the Government in writing at least 2 weeks before testing. Do not use factory-test time for system debugging and/or checkout. Perform such work prior to notifying the Government that the system is ready for testing. Perform factory tests during normal business hours. Interconnect and test the system for an additional 8 hours to ensure proper wiring and performance.\nd. Submit factory and field test reports in booklet form tabulating factory and field tests and measurements performed, upon completion and testing of the installed system. An official authorized to certify on behalf of the manufacturer of the UPS system that the system meets specified requirements will sign the factory and field test reports. Date each report after the award of this contract, which states the Contractor's name and address, name the project and location, and list the specific requirements, which are being certified."
+  },
+  {
+   "ref": "2.17.1",
+   "part": 2,
+   "title": "Transient Tests",
+   "text": "Conduct transient tests using high-speed oscillograph type recorders to demonstrate the operation of the components to the satisfaction of the Government. These tests consist of 50 percent to 100 percent load changes, manual transfer, manual retransfer, low dc bus initiated transfer and low ac output bus transfer. Use a recording instrument equipped with an event marker."
+  },
+  {
+   "ref": "2.17.2",
+   "part": 2,
+   "title": "Efficiency Tests",
+   "text": "Perform testing for efficiency at zero output up to 100 percent of stated kW output in 25 percent steps with battery fully charged and floating on the dc bus, with nominal input voltage, and with module connected to represent actual operating conditions."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Conform electrical installations to NFPA 70, and to requirements specified herein. Provide new equipment and materials unless indicated or specified otherwise. Set the UPS system in place that is wired and connected in accordance with the approved shop drawings and manufacturer's instructions."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Control Cable",
+   "text": "Install UPS control wiring in individual separate rigid steel conduits, unless connections are made between side by side matching cabinets of the UPS. Tag control wires with numeric identification tags corresponding to the terminal strip location to where the wires are connected. In addition to manufacturer's requirements, provide four additional spare conductors between UPS module and remote alarm panel in same conduit. When routing control cables inside UPS module, maintain a minimum 155 mm(6 inches) separation from power cables."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Grounding",
+   "text": ""
+  },
+  {
+   "ref": "3.1.2.1",
+   "part": 3,
+   "title": "Grounding Conductor",
+   "text": "Provide a grounding conductor that is separate from the electrical system neutral conductor in feeder and branch circuits. Ground battery racks and battery breaker cabinets with a separate equipment grounding conductor to the UPS cabinet."
+  },
+  {
+   "ref": "3.1.2.2",
+   "part": 3,
+   "title": "Separately Derived",
+   "text": "If not part of a listed power supply for a data-processing room, comply with NFPA 70 requirements for connecting to grounding electrodes and for bonding to metallic pipe."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "UPS Output Conductors",
+   "text": "Isolate the UPS output conductors from the UPS cabinet to the critical load panels and from other conductors by installing in separate conduit."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "DC Power Conductors",
+   "text": "When installed in conduits, place dc power conductors from the UPS cabinet to the battery circuit breaker such that each conduit contains an equal number of positive and negative conductors, for example, two positive and two negative conductors in each conduit. Size conductor for a maximum of 2 percent voltage drop at full discharge."
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Conduit Entries",
+   "text": "Ensure conduit entries use the available conduit areas shown on manufacturer's installation drawings. Do not make conduit entries through the front, side or rear panels of the UPS[ or Maintenance Bypass Cabinet][ or battery cabinet][ or battery disconnect enclosure]."
+  },
+  {
+   "ref": "3.1.6",
+   "part": 3,
+   "title": "Battery Rack Assembly",
+   "text": "Battery racks are typically shipped dismantled in separate rail, frame, and brace packages. Ensure that manufacturer furnished assembly hardware is used to assemble battery racks. Conform battery rack installation to the manufacturer's instructions."
+  },
+  {
+   "ref": "3.1.7",
+   "part": 3,
+   "title": "Battery Cabinet Assembly",
+   "text": "Conform battery cabinet installation to the manufacturer's instructions."
+  },
+  {
+   "ref": "3.1.8",
+   "part": 3,
+   "title": "Battery Installation",
+   "text": "Conform battery installation to the manufacturer's instructions."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Notify the Contracting Officer in writing at least 30 calendar days prior to completion of the UPS system installation. At this time, the Contractor will schedule the UPS manufacturer's technical representative to inspect the completed installation. Provide instruction for activity personnel by the UPS technical representative as specified in paragraph DEMONSTRATION."
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Installation Preparation",
+   "text": "Completely install the following items by the Contractor and be operational prior to the arrival of the UPS representative for inspection, unit start-up and testing:\na. Ventilation equipment in the UPS and battery rooms.\nb. Battery [cabinets][racks][modules] and cells.\nc. Battery connections including cell-to-cell, tier-to-tier, and rack-to-rack connections, with correct polarity;\nd. DC power and control connections between UPS and battery circuit breaker, with correct polarity;\ne. DC power connection between battery circuit breaker and battery, with correct polarity;\nf. Clockwise phase rotation of ac power connections;\ng. AC power to rectifier input bus;\nh. AC power to UPS bypass input bus;\ni. AC power to UPS maintenance bypass circuit breaker;\nj. AC power from UPS output to UPS maintenance bypass output circuit breaker;\nk. Remote monitors and control wiring;\nl. UPS system and battery system properly grounded;\nm. Emergency shower and eye wash;\nn. Control connections between UPS and emergency engine generator signal contacts;\no. Control connections between UPS module [and UPS maintenance bypass cabinet];\np. Clean and vacuum UPS and battery room floors, battery cells, and UPS equipment, both inside and outside.\nq. Ensure that shipping members have been removed.\nr. Provide IEEE 450 battery installation certification."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Initial Inspection and Tests",
+   "text": "The UPS technical representative and the Contracting Officer, in the presence of the Contractor, will inspect the completed installation. The Contractor is responsible to correct construction or installation deficiencies as directed. Perform acceptance checks in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections, performed in accordance with NETA ATS.\na. UPS Unit visual and mechanical inspection\nb. Compare equipment nameplate data with drawings, specifications and approved shop drawings.\nc. Inspect physical and mechanical condition. Inspect doors, panels, and sections for paint, dents, scratches, fit, and missing hardware. Inspect the displays for scratches, dark pixels or uneven brightness.\nd. Inspect anchorage, alignment, grounding, and required clearances.\ne. Verify that fuse sizes and types correspond to drawings.\nf. Verify the unit is clean inside and out.\ng. Test all electrical and mechanical interlock systems for correct operation and sequencing.\nh. Inspect bolted electrical connections for high resistance using one of the following methods:\ni. Use a low-resistance ohmmeter.\nj. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method.\nk. Perform thermographic survey.\nl. Verify operation of forced ventilation.\nm. Verify that vents are clear and new clean filters are installed.\nn. Inspect batteries and chargers according to requirements in NETA ATS\no. UPS Batteries visual and mechanical inspection\np. Compare equipment nameplate data with drawings, specifications and approved shop drawings.\nq. Inspect physical and mechanical condition. Inspect doors, panels, and sections for paint, dents, scratches, fit, and missing hardware. Inspect the displays for scratches, dark pixels or uneven brightness.\nr. Inspect anchorage, alignment, grounding, and required clearances.\ns. Verify that fuse sizes and types correspond to drawings.\nt. Verify the unit is clean inside and out.\nu. Verify the application of an oxide inhibitor on battery terminal connections.\nv. Inspect bolted electrical connections for high resistance using one of the following methods:\nw. Use a low-resistance ohmmeter.\nx. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method.\ny. Perform thermographic survey."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Performance Tests",
+   "text": "Provide equipment, test instruments, power, load bank, materials and labor required for tests. Contracting Officer will witness all tests and the tests are subject to their approval. Perform tests in accordance with the manufacturer's recommendations and include the following electrical tests."
+  },
+  {
+   "ref": "3.2.3.1",
+   "part": 3,
+   "title": "UPS Unit Performance Tests",
+   "text": "a. Electrical Tests\nb. Test static transfer from inverter to bypass and back. Use normal load, if possible.\nc. Test dc undervoltage trip level on inverter input breaker/relay. Set according to manufacturer's published data.\nd. Test alarm circuits.\ne. Verify synchronizing indicators for static switch and bypass switches.\nf. Perform electrical tests for UPS system breakers.\ng. Test valuves\nh. Measure negative post temperature.\ni. Measure charger float and equalizing voltages.\nj. Verify all charge functions and alarms.\nk. Test Values\nl. Verify bolt-torque levels.\nm. Maintenance Bypass Panel/Cabinet\nn. Verify interlocks (Kirk-Key or other means) operate properly. Verify that the breaker arrangement operates in the manner required for the number of possible combinations.\na. Load Test\nb. Full Load Burn In Test\nc. Battery Discharge Test"
+  },
+  {
+   "ref": "3.2.3.2",
+   "part": 3,
+   "title": "Generator Operation",
+   "text": ""
+  },
+  {
+   "ref": "3.2.3.3",
+   "part": 3,
+   "title": "Battery Performance Test (Constant kW)",
+   "text": ""
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "DEMONSTRATION",
+   "text": ""
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Training",
+   "text": "Furnish the services of competent instructors to give full instruction to designated Government personnel in the adjustment, operation, and maintenance of the specified systems and equipment, including pertinent safety requirements as required. Instructors are to be thoroughly familiar with all parts of the installation and be trained in operating theory as well as practical operation and maintenance work. Provide instruction during the first regular work week after the equipment or system has been accepted and turned over to the Government for regular operation. Provide [8][_____] hours of instruction for [_____] personnel.[ When more than 4 man-days of instruction are specified, use approximately half of the time for classroom instruction. Use other time for instruction with equipment or system. When significant changes or modifications in the equipment or system are made under the terms of the contract, provide additional instructions to acquaint the operating personnel with the changes or modifications.][record the field training with the recording left with the Contracting Officer.][ Provide a factory training video or [on-line training] as part of the training materials.]"
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FINAL ADJUSTMENTS",
+   "text": "a. Remove load bank and reconnect system for normal operation.\nb. Equalize battery per manufacturer instructions.\nc. Bring electrolyte level of all cells up to the bottom of the high level line by adding original filling gravity electrolyte.\nd. Resume charging battery at normal float voltage as defined by battery manufacturer recommendations.\ne. Prior to charging, check battery connections are properly torque to manufacturer's specifications. Take and record, for cell-to-cell and terminal connections, detailed micro-ohm resistance readings. Remake connections having a resistance of more than 10 percent above the average.\nf. Deliver all manufacturer's data and operation manuals, which are an integral part of, and shipped with UPS, to Contracting Officer."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "NAMEPLATE MOUNTING",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "Paint electrical equipment as required to match finish of adjacent surfaces or to meet the indicated or specified safety criteria. Painting is to comply with Section 09 90 00 PAINTS AND COATINGS."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "UPS Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "UPS Installation",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "UPS Module",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Technical Requirements UPS System",
+   "government_approval": false,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Energy Star Label for Battery Charging Systems and AC-DC/AC-AC Power Supply Products",
+   "government_approval": false,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Spare Parts",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Work Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Factory Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Factory Test Report",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Initial Inspection and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Performance Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Performance Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Performance Test Report",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "UPS Operation and Maintenance, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Data And Operation Manuals",
+   "government_approval": true,
+   "paragraph_ref": "3.4"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Installation",
+   "government_approval": false,
+   "paragraph_ref": "3.1"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "section_number": "26 05 19.00 10",
+ "title": "INSULATED WIRE AND CABLE",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 1202 (2006; R 2012; CORR 1 2012) Flame-Propagation Testing of Wire and Cable\nINSULATED CABLE ENGINEERS ASSOCIATION (ICEA)\nICEA S-58-679 (2014) Control, Instrumentation and Thermocouple Extension Conductor Identification\nICEA T-30-520 (1986) Conducting Vertical Cable Tray Flame Tests with Theoretical Heat Input Rate of 70,000 B.T.U./Hour\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI/NEMA WC 71/ICEA S-96-659 (2014; R 2022) Standard for Nonshielded Cables Rated 2001-5000 Volts for use in the Distribution of Electric Energy\nNEMA WC 26 (2008) Binational Wire and Cable Packaging Standard\nNEMA WC 57 (2014) Standard for Control, Thermocouple Extension, and Instrumentation Cables\nNEMA WC 70 (2021) Power Cable Rated 2000 Volts or Less for the Distribution of Electrical Energy\nNEMA WC 74/ICEA S-93-639 (2022) 5-46 kV Shielded Power Cable for Use in the Transmission and Distribution of Electric Energy\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nUL SOLUTIONS (UL)\nUL 44 (2018; Reprint Oct 2025 ) UL Standard for Safety Thermoset-Insulated Wires and Cables\nUL 83 (2017; Reprint Oct 2025) UL Standard for Safety Thermoplastic-Insulated Wires and Cables\nUL 1685 (2015) UL Standard for Safety Vertical-Tray Fire-Propagation and Smoke-Release Test for Electrical and Optical-Fiber Cables\nUL 2556 (2015) UL Standard for Safety Wire and Cable Test Methods"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-01 Preconstruction Submittals\nCable Installation Plan; G, [_____]\nSD-03 Product Data\nWire and Cable; G, [_____]\nConductors; G, [_____]\nCable Manufacturing Data\nSD-06 Test Reports\nTest Report(s), Inspection Report(s), and Verification Report(s); G, [_____]\nCable Installation Report; G, [_____]"
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING",
+   "text": "Furnish cables on reels or coils. Each cable and the outside of each reel or coil, must be plainly marked or tagged to indicate the cable length, voltage rating, conductor size, and manufacturer's lot number and reel number. Each coil or reel of cable must contain only one continuous cable without splices. Cables for exclusively dc applications, as specified in paragraph \"High-Voltage Test Source,\" must be identified as such. Shielded cables rated 2,001 volts and above must be reeled and marked in accordance with NEMA WC 26, as applicable. Reels must remain the property of the [Contractor] [Government]."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "PROJECT/SITE CONDITIONS",
+   "text": "[_____]"
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "MATERIALS",
+   "text": ""
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Wire Table",
+   "text": "Furnish wire and cable in accordance with the requirements of the [wire table below] [wire table appended to these specifications], conforming to the detailed requirements specified herein."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Rated Circuit Voltages",
+   "text": "All power wire and cable must have minimum rated circuit voltages in accordance with NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659 , or NEMA WC 74/ICEA S-93-639 as applicable. Power wire and cable for circuit voltages rated 0-600 volts must be rated not less than 600 volts. Control wire and cable must have minimum rated circuit voltages in accordance with NEMA WC 57, but must be rated 600 volts if routed in raceway with other conductors that are rated 600 volts."
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Conductors",
+   "text": ""
+  },
+  {
+   "ref": "2.1.3.1",
+   "part": 2,
+   "title": "Material for Conductors",
+   "text": "Conductors must conform to all the applicable requirements of NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659 , or NEMA WC 74/ICEA S-93-639 as applicable. Copper conductors must be annealed copper material and they may be bare, or tin- or lead-alloy-coated, if required by the type of insulation used. [Aluminum conductors must be Type AA-8000 aluminum conductors. Type 1350 is not acceptable. Intermixing of copper and aluminum conductors in the same raceway is not permitted.]\""
+  },
+  {
+   "ref": "2.1.3.2",
+   "part": 2,
+   "title": "Size",
+   "text": "Minimum wire size must be as listed below.\na. No. 12 AWG for power and lighting circuits\nb. No. 10 AWG for current transformer secondary circuits\nc. No. 14 AWG for potential transformer, relaying, and control circuits\nd. No. 16 AWG for annunciator circuits\ne. No. 19 AWG for alarm circuits\nMinimum wire sizes for rated circuit voltages of 2,001 volts and above must not be less than those listed for the applicable voltage in ANSI/NEMA WC 71/ICEA S-96-659 or NEMA WC 74/ICEA S-93-639, as applicable."
+  },
+  {
+   "ref": "2.1.3.3",
+   "part": 2,
+   "title": "Stranding",
+   "text": "Conductor stranding classes cited herein must be as defined for control conductors in NEMA WC 57 or as defined for 0-2,000 volts power conductors in NEMA WC 70, as applicable. Power and lighting conductors No. 10 AWG and smaller and under 1000 volts must be solid unless explicitly indicated otherwise. Any conductors used between stationary and moving devices, such as hinged doors or panels, must have Class H or K stranding. All other conductors must have Class B or C stranding, except that conductors as shown, or in the schedule, as No. 12 AWG may be 19 strands of No. 25 AWG, and conductors shown as No. 10 AWG may be 19 strands of No. 22 AWG. Conductor stranding classes for circuit voltages 2,001 volts and above must be as defined in ANSI/NEMA WC 71/ICEA S-96-659 and NEMA WC 74/ICEA S-93-639 , as applicable."
+  },
+  {
+   "ref": "2.1.3.4",
+   "part": 2,
+   "title": "Conductor Shielding",
+   "text": "Use conductor shielding conforming to NEMA WC 57 for control wire and cable as applicable. Use conductor shielding conforming to ANSI/NEMA WC 71/ICEA S-96-659 or NEMA WC 74/ICEA S-93-639, as applicable, on power cables having a rated circuit voltage above 2,000 volts."
+  },
+  {
+   "ref": "2.1.3.5",
+   "part": 2,
+   "title": "Separator Tape",
+   "text": "Where conductor shielding, strand filling, or other special conductor treatment is not required, a separator tape between conductor and insulation is permitted."
+  },
+  {
+   "ref": "2.1.4",
+   "part": 2,
+   "title": "Insulation",
+   "text": ""
+  },
+  {
+   "ref": "2.1.4.1",
+   "part": 2,
+   "title": "Insulation Material",
+   "text": "Unless specified otherwise or required by NFPA 70, wires in conduit, other than service entrance, must be 600-volt, [Type THWN/THHN conforming to UL 83] [or] [Type [XHHW] [or] [RHW] conforming to UL 44]. Insulation for control wire and cable must meet the requirements of NEMA WC 57. Insulation requirements for wire and cable rated less than 2,000 volts must meet the requirements of NEMA WC 70. Insulation requirements for wire and cable rated 2,001-5,000 volts must meet the requirements of ANSI/NEMA WC 71/ICEA S-96-659. Insulation requirements for wire and cable rated 5,001 volts and greater must meet the requirements of NEMA WC 74/ICEA S-93-639.\nFor shielded cables of rated circuit voltages above 2,000 volts, the following provisions must also apply:\na. XLPE, if used, must be tree-retardant.\nb. Insulation must be chemically bonded to conductor shielding.\nc. The insulation material and its manufacturing, handling, extrusion and vulcanizing processes must all be subject to strict procedures to prevent the inclusion of voids, contamination, or other irregularities on or in the insulation. Insulation material must be inspected for voids and contaminants.\nd. Cables with repaired insulation defects discovered during factory testing, or with splices or insulation joints, are prohibited [unless specifically approved]."
+  },
+  {
+   "ref": "2.1.4.2",
+   "part": 2,
+   "title": "Insulation Thickness",
+   "text": "The insulation thickness for each conductor must be based on its rated circuit voltage."
+  },
+  {
+   "ref": "2.1.4.2.1",
+   "part": 2,
+   "title": "Power Cables, 2,000 Volts and Below",
+   "text": "The insulation thickness for single-conductor and multiple-conductor power cables rated 2,000 volts and below must be as required by NEMA WC 70, as applicable. Some thicknesses of NEMA WC 70 will be permitted only for single-conductor cross-linked thermosetting polyethylene insulated cables without a jacket. NEMA WC 70 ethylene-propylene rubber-insulated conductors must have a jacket."
+  },
+  {
+   "ref": "2.1.4.2.2",
+   "part": 2,
+   "title": "Power Cables, Rated 2,001 Volts and Above",
+   "text": "Thickness of insulation for power cables rated 2,001 volts and above must be in accordance with the following\na. Non-shielded cables, 2,001 to 5,000 volts, must comply with ANSI/NEMA WC 71/ICEA S-96-659, as applicable.\nb. Shielded cables rated 5,000 volts to 46,000 volts must comply with NEMA WC 74/ICEA S-93-639, as applicable."
+  },
+  {
+   "ref": "2.1.4.2.3",
+   "part": 2,
+   "title": "Single-Conductor and Multiple-Conductor Control Cables",
+   "text": "The insulation thickness of control conductor sizes 22 AWG to 10 AWG used for control and related purposes must be as required by NEMA WC 57, as applicable. Control conductors larger than 10 AWG must be as required by NEMA WC 70 ."
+  },
+  {
+   "ref": "2.1.4.3",
+   "part": 2,
+   "title": "Insulation Shielding",
+   "text": "Unless otherwise specified, provide insulation shielding for conductors having rated circuit voltages of 2,001 volts and above. The voltage limits above which insulation shielding is required, and the material requirements, are given in ANSI/NEMA WC 71/ICEA S-96-659 or NEMA WC 74/ICEA S-93-639, as applicable. The material, if thermosetting, must meet the wafer boil test requirements as described in ANSI/NEMA WC 71/ICEA S-96-659 or NEMA WC 74/ICEA S-93-639 , as applicable. The method of shielding must be in accordance with the current practice of the industry; however, the application process must include strict precautions to prevent voids or contamination between the insulation and the nonmetallic component. Voids, protrusions, and indentations of the shield must not exceed the maximum allowances specified in ANSI/NEMA WC 71/ICEA S-96-659 or NEMA WC 74/ICEA S-93-639, as applicable. The cable must be capable of operating without damage or excessive temperature when the shield is grounded at both ends of each conductor. All components of the shielding system must remain tightly applied to the components they enclose after handling and installation in accordance with the manufacturer's recommendations. Shielding systems which require heat to remove are prohibited unless specifically approved."
+  },
+  {
+   "ref": "2.1.5",
+   "part": 2,
+   "title": "Jackets",
+   "text": "All cables must have jackets meeting the requirements of NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659 , and NEMA WC 74/ICEA S-93-639, as applicable, and as specified herein. Individual conductors of multiple-conductor cables must be required to have jackets only if they are necessary for the conductor to meet other specifications herein. Jackets of single-conductor cables and of individual conductors of multiple-conductor cables, except for shielded cables, must be in direct contact and adhere or be vulcanized to the conductor insulation. Multiple-conductor cables and shielded single-conductor cables must be provided with a common overall jacket, which must be tightly and concentrically formed around the core. Repaired jacket defects found and corrected during manufacturing are permitted if the cable, including jacket, afterward fully meets these specifications and the requirements of the applicable standards."
+  },
+  {
+   "ref": "2.1.5.1",
+   "part": 2,
+   "title": "Jacket Material",
+   "text": "The jacket must be one of the materials listed below. [Polyvinyl chloride compounds will not be permitted.] [Variations from the materials required below will be permitted only if approved for each specific use, upon submittal of sufficient data to prove that they exceed all specified requirements for the particular application.]"
+  },
+  {
+   "ref": "2.1.5.1.1",
+   "part": 2,
+   "title": "General Use",
+   "text": "Heavy-duty black neoprene | NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 Heavy-duty chlorosulfonated polyethylene | NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 Heavy-duty cross-linked (thermoset) chlorinated polyethylene | NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639"
+  },
+  {
+   "ref": "2.1.5.1.2",
+   "part": 2,
+   "title": "Accessible Use Only, 2,000 Volts or Less",
+   "text": "Cables installed where they are entirely accessible, such as cable trays and raceways with removable covers, or where they pass through less than 3 meters(10 feet) of exposed conduit only, must have jackets of one of the materials in item \"a. General Use\" or one of the following:\nGeneral-purpose neoprene | NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 Black polyethylene (MDPE) | NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 Thermoplastic chlorinated polyethylene | NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639"
+  },
+  {
+   "ref": "2.1.5.2",
+   "part": 2,
+   "title": "Jacket Thickness",
+   "text": "The minimum thickness of the jackets must be no less than 80 percent of the respective nominal thicknesses specified below."
+  },
+  {
+   "ref": "2.1.5.2.1",
+   "part": 2,
+   "title": "Multiple-Conductor Cables",
+   "text": "Thickness of the jackets of the individual conductors of multiple-conductor cables must be as required by NEMA WC 57 , NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 as applicable and must be in addition to the conductor insulation thickness required by the applicable respective NEMA publication for the insulation used. Thickness of the outer jackets and associated coverings of the assembled multiple-conductor cables must be as required by NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 as applicable."
+  },
+  {
+   "ref": "2.1.5.2.2",
+   "part": 2,
+   "title": "Single-Conductor Cables",
+   "text": "Single-conductor cables must have a jacket thickness as specified in NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659 , or NEMA WC 74/ICEA S-93-639 as applicable."
+  },
+  {
+   "ref": "2.1.6",
+   "part": 2,
+   "title": "Metal-Clad Cable",
+   "text": ""
+  },
+  {
+   "ref": "2.1.6.1",
+   "part": 2,
+   "title": "General",
+   "text": "The metallic covering or sheath must be [interlocked metal tape] [continuous corrugated metal], conforming to the applicable requirements of NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 . The type of metal for the metallic covering must be [galvanized steel] [aluminum] [copper] [copper alloy]. If the covering is of ferrous metal, it must be galvanized. Grounding conductor(s) conforming to NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 as applicable must be furnished for each multiple-conductor metal-clad cable. Assembly and cabling must be as specified in paragraph \"Cabling.\" The metallic covering must be applied over an inner jacket or filler tape. The cable must be assembled so that the metallic covering will be tightly bound over a firm core."
+  },
+  {
+   "ref": "2.1.6.2",
+   "part": 2,
+   "title": "Jackets",
+   "text": "Metal-clad cables may have a jacket under the armor, and must have a jacket over the armor. Jackets must comply with the requirements of NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 as applicable. The outer jacket for the metal-clad cable may be of polyvinyl chloride (PVC) only if specifically approved."
+  },
+  {
+   "ref": "2.1.7",
+   "part": 2,
+   "title": "Multiple-Conductor Cables",
+   "text": "Grounding conductor(s) conforming to NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 as applicable must be furnished for each multiple-conductor cable. Assembly and cabling must be as specified in paragraph CABLING."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "CABLE IDENTIFICATION",
+   "text": ""
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Color-Coding",
+   "text": "Insulation of individual conductors of multiple-conductor cables must be color-coded in accordance with ICEA S-58-679 , except that colored braids will not be permitted. Only one color-code method must be used for each cable construction type. Control cable color-coding must be [in accordance with ICEA S-58-679, Method [____]] [as indicated] [as follows: - [_____]]. Power cable color-coding must be as follows:\na. 208/120 volt, three-phase\nb. 480/277 volt, three-phase\nc. 240/120 volt, single phase: Black and red\nOther individual conductors must be color-coded as indicated, but such color-coding may be accomplished by applying colored plastic tapes or colored sleeves at terminations."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Shielded Cables Rated 2,001 Volts and Above",
+   "text": "Marking must be in accordance with ANSI/NEMA WC 71/ICEA S-96-659 or NEMA WC 74/ICEA S-93-639, as applicable."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Cabling",
+   "text": "Individual conductors of multiple-conductor cables must be assembled with flame-and moisture-resistant fillers, binders, and a lay conforming to NEMA WC 57, NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 . Flat twin cables are prohibited. Fillers must be used in the interstices of multiple-conductor round cables with a common covering where necessary to give the completed cable a substantially circular cross section. Fillers must be non-hygroscopic material, compatible with the cable insulation, jacket, and other components of the cable. The rubber-filled or other approved type of binding tape must consist of a material that is compatible with the other components of the cable and must be lapped at least 10 percent of its width."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Dimensional Tolerance",
+   "text": "The outside diameters of single-conductor cables and of multiple-conductor cables must not vary more than 5 percent and 10 percent, respectively, from the manufacturer's published catalog data."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION INSTRUCTIONS",
+   "text": "Submit cable manufacturing data [as requested]. The following information must be provided by the cable manufacturer for each size, conductor quantity, and type of cable furnished:\na. Minimum bending radius, in inches - For multiple-conductor cables, this information must be provided for both the individual conductors and the multiple-conductor cable.\nb. Pulling tension and sidewall pressure limits, in newtons(pounds).\nc. Instructions for stripping semiconducting insulation shields, if furnished, with minimum effort without damaging the insulation.\nd. Upon request, compatibility of cable materials and construction with specific materials and hardware manufactured by others must be stated. Also, if requested, recommendations must be provided for various cable operations, including installing, splicing, terminating, etc."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "CABLE INSTALLATION PLAN",
+   "text": "Provide a cable installation plan which includes the following for each raceway. Exclude raceways with less than [45][_____] degrees of total bending or shorter than ([20][_____] feet).\na. Raceway name\nb. Circuit names with wire sizes and quantities\nc. Maximum tolerable pulling tension\nd. Maximum tolerable sidewall pressure\ne. Estimated maximum pulling tension\nf. Estimated maximum sidewall pressure\ng. Jam ratio\nh. Lubricant and coefficient of friction\ni. Pulling device(s)\nj. Direction of pull"
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "TEST REPORT(S), INSPECTION REPORT(S), AND VERIFICATION REPORT(S)",
+   "text": ""
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Cable Data",
+   "text": "Do not begin any wire and cable fabrication until materials are submitted and approved by the Contracting Officer. Submit cable data for approval including, but not limited to, dimensioned sketches showing cable construction and sufficient additional data to show that wire and cable meet the requirements of this Section."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Inspection and Tests",
+   "text": "Inspection and tests of wire and cable furnished under these specifications must be made by and at the plant of the manufacturer, [and must be witnessed by the Contracting Officer, unless waived in writing.] [and the manufacturer must provide certification and certification reports of completed inspections and completed tests.] The Government may require or perform further tests before or after installation. Testing in general must comply with NEMA WC 57 , NEMA WC 70, ANSI/NEMA WC 71/ICEA S-96-659, or NEMA WC 74/ICEA S-93-639 as applicable. Specific tests required for particular materials, components, and completed cables must be as specified in the sections of the above standards applicable to those materials, components, and cable types. Tests must also be performed in accordance with the additional requirements specified below. Submit [_____] certified copies of test reports."
+  },
+  {
+   "ref": "3.3.2.1",
+   "part": 3,
+   "title": "High-Voltage Test Source",
+   "text": "Where the applicable standards allow a choice, high-voltage tests for cables to be used exclusively on dc circuits must be made with dc test voltages. Cables to be used exclusively on ac circuits must be tested with ac test voltages. If both ac and dc will be present, on either the same or separate conductors of the cable, ac test voltages must be used."
+  },
+  {
+   "ref": "3.3.2.2",
+   "part": 3,
+   "title": "Shielded Cables Rated 2,001 Volts or Greater",
+   "text": "The following test(s) must be performed in addition to those specified above:\na. If high-voltage testing is done with an AC test voltage as specified in paragraph \"High-Voltage Test Source,\" an additional test must be made using a DC test voltage rated at 75 percent of the specified full DC test voltage, for 5 consecutive minutes.\nb. If voltage tests after installation are required for 5-65kV shielded power cables then testing must be done in accordance with NEMA WC 74/ICEA S-93-639, Appendix F."
+  },
+  {
+   "ref": "3.3.2.3",
+   "part": 3,
+   "title": "Flame Tests",
+   "text": "All [multiple-conductor and single-conductor] cable assemblies must pass either the vertical cable tray flame tests required by ICEA T-30-520 (stated in, but not required by NEMA WC 70); the vertical tray flame propagation test requirements of UL 1685 Method 1; the vertical tray flame propagation test requirements of UL 1685 FT4 and IEEE 1202; the wire and cable burning characteristics test of the UL 2556 VW-1 Test; or (for control cables only) the flame test as required by NEMA WC 57. If such tests, however, have previously been made on identical cables, these tests need not be repeated. Instead, certified reports of the original qualifying tests must be submitted. In this case the reports furnished under paragraph \"Reports,\" must include information, identify critical information, and verify that all of each cable's materials, construction, and dimensions are the same as those in the qualifying tests."
+  },
+  {
+   "ref": "3.3.2.4",
+   "part": 3,
+   "title": "Cable Installation Report",
+   "text": "After installation, provide a report of each cable identified in the cable installation plan. Include the maximum applied pulling tension of each cable. Identify all cables with pulling tensions which exceeded 90% of the limit in the approved cable installation plan."
+  },
+  {
+   "ref": "3.3.2.5",
+   "part": 3,
+   "title": "Independent Tests",
+   "text": "The Government may make visual inspections, continuity or resistance checks, insulation resistance readings, power factor tests, or dc high potential tests at field test values. A cable's failure to pass these tests and inspections, or failure to produce readings consistent with acceptable values for the application, will be grounds for rejection of the cable."
+  },
+  {
+   "ref": "3.3.2.6",
+   "part": 3,
+   "title": "Reports",
+   "text": "Furnish results of tests. No wire or cable must be shipped until authorized. Lot number and reel or coil number of wire and cable tested must be indicated on the test reports."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "Cable Installation Plan",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Wire and Cable",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Conductors",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Manufacturing Data",
+   "government_approval": false,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Test Report(s), Inspection Report(s), and Verification Report(s)",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Cable Installation Report",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  }
+ ]
+}

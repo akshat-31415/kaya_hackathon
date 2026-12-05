@@ -1,0 +1,105 @@
+# Our own standard checklist, not an industry standard.
+# Used by the commercial-terms specialists to compare a quote or contract against what we would normally accept.
+# Numbers here are our house policy for the hackathon prototype; a person can change them.
+payment:
+  standard: "Payment is net 30 to net 60 days from receipt of a correct invoice, with no large advance payment unsecured."
+  acceptable:
+    min_days: 30
+    max_days: 60
+    max_advance_percent: 20
+    advance_needs_security: true
+  high_risk_if:
+    - "Payment is due in fewer than 30 days from invoice."
+    - "More than 20 percent is payable in advance with no advance-payment guarantee."
+    - "Payment is due before delivery or acceptance with no milestone tied to progress."
+    - "Payment terms are not stated."
+warranty:
+  standard: "Warranty runs at least 12 months from energisation or 18 months from delivery, whichever is first to end, and covers parts and labour."
+  acceptable:
+    min_months_from_energisation: 12
+    min_months_from_delivery: 18
+    covers_labour: true
+  high_risk_if:
+    - "Warranty is shorter than 12 months from energisation and shorter than 18 months from delivery."
+    - "Warranty covers parts only, with labour and travel charged to the buyer."
+    - "Warranty starts at order date or ex-works date and not at delivery."
+    - "Warranty is excluded or limited to 'as is' or 'as-available' terms."
+    - "Warranty is not stated."
+liquidated_damages:
+  standard: "Late delivery carries liquidated damages from the buyer's side, with a stated rate per week and a cap of at least 5 percent of the contract price."
+  acceptable:
+    min_cap_percent: 5
+    max_cap_percent: 15
+    rate_stated: true
+  high_risk_if:
+    - "The seller gives no liquidated damages for late delivery."
+    - "The cap on liquidated damages is below 5 percent of the contract price."
+    - "Liquidated damages are the buyer's sole remedy even when delay passes the cap."
+    - "Delivery dates are 'estimates' with no commitment."
+liability_cap:
+  standard: "The seller's total liability is capped at no less than 100 percent of the contract price, and the cap does not apply to death, personal injury, fraud or wilful default."
+  acceptable:
+    min_cap_percent_of_price: 100
+    carve_outs_required: [death_or_personal_injury, fraud, wilful_default]
+  high_risk_if:
+    - "The liability cap is below 100 percent of the contract price."
+    - "Liability is capped at the value of the defective part only."
+    - "Consequential losses are excluded with no exception for the buyer's direct costs of replacement or delay."
+    - "The cap also covers death, personal injury or fraud."
+escalation:
+  standard: "Price is fixed. If escalation is allowed it must name a published index, state a base date and carry a cap."
+  acceptable:
+    fixed_price_preferred: true
+    needs_named_index: true
+    needs_base_date: true
+    needs_cap: true
+    max_cap_percent: 10
+  high_risk_if:
+    - "Escalation is allowed but no named index is given."
+    - "Escalation has no cap."
+    - "The seller may change the price at its own discretion before delivery."
+    - "Escalation applies after the contractual delivery date because of the seller's own delay."
+validity:
+  standard: "The quote stays valid for at least 60 days from its date."
+  acceptable:
+    min_days: 60
+  high_risk_if:
+    - "Quote validity is shorter than 60 days."
+    - "The seller can withdraw the quote at any time before acceptance."
+    - "No validity period is stated."
+delivery:
+  standard: "A firm delivery date or lead time in weeks is stated, with the delivery terms (Incoterm or site delivery) named."
+  acceptable:
+    needs_firm_date_or_lead_time: true
+    needs_delivery_terms: true
+  high_risk_if:
+    - "Delivery is described only as 'subject to availability' or 'estimated'."
+    - "Lead time is stated from receipt of a 'complete' order with no definition of complete."
+    - "No delivery terms or place of delivery are given."
+title_risk:
+  standard: "Title and risk of loss pass to the buyer at delivery to the named place, not before."
+  acceptable:
+    transfer_at: delivery
+  high_risk_if:
+    - "Risk passes to the buyer before delivery (for example at the factory) while the buyer cannot insure the goods."
+    - "Title passes only on a payment date that the seller can change."
+    - "Title is kept by the seller after delivery and installation with no stated end."
+termination:
+  standard: "The buyer may terminate for the seller's material breach after a cure period, and for convenience with a stated, limited charge."
+  acceptable:
+    buyer_can_terminate_for_breach: true
+    max_cancellation_charge_percent: 10
+    needs_cure_period: true
+  high_risk_if:
+    - "Only the seller may terminate."
+    - "The cancellation charge is more than 10 percent of the contract price with no link to costs incurred."
+    - "Orders are non-cancellable and non-returnable with no exception for seller delay or breach."
+indemnity:
+  standard: "The seller indemnifies the buyer for third-party claims for intellectual-property infringement, bodily injury and property damage caused by the goods or the seller's work."
+  acceptable:
+    ip_indemnity_required: true
+    injury_and_damage_indemnity_required: true
+  high_risk_if:
+    - "The buyer indemnifies the seller for claims caused by the seller's own goods or work."
+    - "There is no intellectual-property indemnity."
+    - "The indemnity is limited to the price of the goods and excludes third-party claims."

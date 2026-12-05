@@ -1,0 +1,1 @@
+2026-12-05T17:13:26Z GET https://www.cslb.ca.gov/OnlineServices/DataPortal/ContractorList -> HTTP 200, 14829 bytes. Page is a download form (select file, request); no direct file link, so nothing fetched. not_run
