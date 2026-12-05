@@ -1,11 +1,12 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:25 · **Phase:** P1
+- **UTC:** 2026-12-05 17:37 · **Phase:** P1 (+ early P2 work)
 - **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
-- At G1 merge: SendMessage WP-C (and HO1/HO2) that main has the engine.
+- At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
+- Worktrees also: ../kaya-wp-a.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
@@ -26,11 +27,12 @@
 | --- | --- | --- | --- |
 | WP-0 | running (17:28) | wp-0 | opus; cap 100 main; engine, MCP, CLI, evals, pilot |
 | WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
-| WP-HO1 | running (~17:17) | main checkout, evals/heldout only | sonnet; 100 Tier 1 cases; no LLM calls; validates vs wp-0m models, re-validates vs main after G1; due Sun 00:30 |
+| WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
 | WP-HO2 | running (~17:27) | main checkout, evals/heldout only (_build_ho2) | sonnet; 80 Tier 2/3 cases; seeds 30000+; due Sun 02:00 |
 | WP-C | running (~17:30), pre-engine phase | wp-c | sonnet; cap 80; dev cases, scorers, CPM/date cores now; hooks/prompts after G1 (message it when G1 merges) |
-| WP-A, B, P, F, D, E, G, H | queued (P2, after G1) | | |
+| WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
+| WP-B, P, F, D, E, G, H | queued (P2, after G1) | | |
 
 ## Quota
 - Gemini main RPD unknown (api_check rpd null) → assume 1,000 per plan 12.3 until a 429 tells us otherwise.
