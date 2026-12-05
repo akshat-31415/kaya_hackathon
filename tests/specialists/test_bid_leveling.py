@@ -192,7 +192,7 @@ def test_pipeline_matches_key_with_a_perfect_reader(fake_llm, state_dir):
     assert s["metrics"]["leveled_within_2pct"] == 1.0 and s["metrics"]["award"] == 1.0, s
     assert s["metrics"]["exclusion_recall"] == 1.0, s
     assert all(e["verified"] for e in env["evidence"]), [e for e in env["evidence"] if not e["verified"]][:3]
-    assert env["usage"]["llm_calls"] == 2  # one reading of all bids, one narrative
+    assert env["usage"]["llm_calls"] == 3  # two readings (at most two bids each), one narrative
     res = env["result"]
     assert res["recommendation"]["bidder"] == case["answer_key"]["award"] and res["recommendation"]["reasons"]
     assert all(a["basis"].startswith("median of") for a in res["adjustments"])

@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from statistics import median
 from typing import Literal
@@ -146,6 +147,8 @@ def _scope_view(inp: Input) -> str:
     return f"<scope package=\"{inp.package.name}\">\n" + "\n".join(rows) + "\n</scope>"
 
 
+MAX_BIDS_PER_CALL = 2   # a long answer for many bids is where a slow reasoning model loses bids
+PARALLEL_CALLS = 3
 SUGGEST_MIN = 55
 RESCUE_MIN = 62     # an unclaimed priced line this similar to an item the model called not_mentioned is that item
 GLOBAL_MIN = 45     # second pass, also needs a price in line with the other bidders' prices for the item
@@ -187,11 +190,12 @@ def _bid_block(st: BidState, hints: dict[str, tuple[str, int]] | None = None) ->
             f"{lines}{hint}{cands}\n</bidder_lines>")
 
 
-def _groups(states: list[BidState], budget: int, inp: Input) -> list[list[BidState]]:
+def _groups(states: list[BidState], budget: int, inp: Input, max_bids: int) -> list[list[BidState]]:
+    """Bids grouped for the model: at most `max_bids` per call and within the token budget."""
     out, cur, used = [], [], 0
     for st in states:
         cost = ingest.estimate_tokens(_bid_block(st, suggest_matches(inp, st.parsed))) + 50
-        if cur and used + cost > budget:
+        if cur and (used + cost > budget or len(cur) >= max_bids):
             out.append(cur)
             cur, used = [], 0
         cur.append(st)
@@ -435,11 +439,19 @@ def run(inp: Input, ctx: RunContext) -> Final:
             if not todo:
                 break
             ctx.warn(f"asked again for {len(todo)} bid(s) missing from the first reading")
-        for group in _groups(todo, input_budget(), inp):
+        groups = _groups(todo, input_budget(), inp, MAX_BIDS_PER_CALL if ctx.profile != "private" else 99)
+
+        def read(group: list[BidState]):  # noqa: ANN202
             body = "\n\n".join(_bid_block(st, suggest_matches(inp, st.parsed)) for st in group if st.doc is not None)
             user = f"{_scope_view(inp)}\n\n{body}\n\n{MAP_TASK}"
-            resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
+            return ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
                            result_model=BatchDraft, effort="medium")  # mechanical reading, aided by program hints
+
+        # groups are independent: run them in parallel in the cloud (the limiter still applies), one by one locally
+        workers = 1 if ctx.profile == "private" else min(PARALLEL_CALLS, len(groups))
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+            responses = list(pool.map(read, groups))
+        for group, resp in zip(groups, responses):
             if resp.parsed is None:
                 ctx.warn(f"a group of {len(group)} bids returned no usable reading ({resp.finish_reason})")
                 continue
