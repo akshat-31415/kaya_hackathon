@@ -14,6 +14,7 @@ from dataclasses import dataclass, field
 from typing import Literal
 
 from pydantic import BaseModel, Field
+from rapidfuzz import fuzz
 
 from kaya.engine import ingest
 from kaya.engine.context import Final, RunContext
@@ -157,7 +158,7 @@ def _groups(states: list[BidState], budget: int) -> list[list[BidState]]:
     return out
 
 
-def _apply_draft(st: BidState, draft: BidDraft, scope_keys: list[str], ctx: RunContext) -> list:
+def _apply_draft(inp: Input, st: BidState, draft: BidDraft, scope_keys: list[str], ctx: RunContext) -> list:
     """Verify the statements, reconcile the cells with the price lines; returns findings."""
     assert st.doc is not None
     items, findings, index_of = assemble(st.doc, draft.statements, ctx)
@@ -165,18 +166,25 @@ def _apply_draft(st: BidState, draft: BidDraft, scope_keys: list[str], ctx: RunC
     by_no: dict[str, core.LineRec] = {}
     for ln in st.parsed.lines:
         by_no.setdefault(ln.line_no, ln)
-    taken: set[str] = set()
+    desc = {x.item_key: x.description for x in inp.package.scope_items}
+    claims: dict[str, list[str]] = {}
+    for c in draft.cells:
+        if c.item_key in desc:
+            for no in c.line_nos:
+                if str(no).strip() in by_no and c.item_key not in claims.setdefault(str(no).strip(), []):
+                    claims[str(no).strip()].append(c.item_key)
+    owner: dict[str, str] = {}
+    for no, keys in claims.items():  # a price line carries one item: the most similar item description wins
+        owner[no] = max(keys, key=lambda k: fuzz.token_set_ratio(normalize(desc[k]), normalize(by_no[no].description)))
+        if len(keys) > 1:
+            ctx.warn(f"{st.parsed.bidder}: line {no} was mapped to {len(keys)} scope items; kept for the closest")
     seen_keys: set[str] = set()
     for c in draft.cells:
         if c.item_key not in scope_keys or c.item_key in seen_keys:
             continue
         seen_keys.add(c.item_key)
-        lines = []
-        for no in c.line_nos:
-            ln = by_no.get(str(no).strip())
-            if ln is not None and ln.line_no not in taken:
-                taken.add(ln.line_no)
-                lines.append(ln)
+        lines = [by_no[str(no).strip()] for no in dict.fromkeys(str(n).strip() for n in c.line_nos)
+                 if owner.get(str(no).strip()) == c.item_key]
         idx = index_of[c.statement_idx] if c.statement_idx is not None and 0 <= c.statement_idx < len(index_of) else None
         status, amount = c.status, sum(ln.amount or 0.0 for ln in lines)
         if status in PRICED_STATUSES and amount <= 0:
@@ -190,6 +198,16 @@ def _apply_draft(st: BidState, draft: BidDraft, scope_keys: list[str], ctx: RunC
         st.cells[c.item_key] = (status, lines, idx)
     for k in scope_keys:
         st.cells.setdefault(k, ("not_mentioned", [], None))
+    claimed = {ln.line_no for _, lines, _ in st.cells.values() for ln in lines}
+    for k, (status, lines, idx) in list(st.cells.items()):  # rescue: an unclaimed priced line that clearly is the item
+        if status != "not_mentioned" or lines:
+            continue
+        cands = [ln for ln in st.parsed.lines if ln.line_no not in claimed and (ln.amount or 0) > 0]
+        best = max(cands, key=lambda ln: fuzz.token_set_ratio(normalize(desc[k]), normalize(ln.description)), default=None)
+        if best and fuzz.token_set_ratio(normalize(desc[k]), normalize(best.description)) >= 80:
+            claimed.add(best.line_no)
+            st.cells[k] = ("included", [best], None)
+            ctx.warn(f"{st.parsed.bidder}: line {best.line_no} matches {k} closely; treated as included")
     return findings
 
 
@@ -340,7 +358,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
         better = resolve_bidder(st.doc, d.bidder)  # type: ignore[arg-type]
         if better and normalize(better) != normalize(name) and name == (st.doc.title if st.doc else None):
             renamed[name] = better
-        findings += _apply_draft(st, d, scope_keys, ctx)
+        findings += _apply_draft(inp, st, d, scope_keys, ctx)
     for old, new in renamed.items():
         st = states.pop(old)
         st.parsed.bidder = new

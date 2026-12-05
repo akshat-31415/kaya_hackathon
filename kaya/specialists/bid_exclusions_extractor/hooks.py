@@ -56,7 +56,7 @@ TASK = (
     "- `quote` is the one sentence that states it, copied character for character from the bid. One entry per distinct "
     "statement. When a price table marks an item as excluded and a sentence of the letter says the same, report only "
     "the sentence.\n"
-    "- Skip greetings, company descriptions and generic promises that do not change what the price covers.\n"
+    "- Skip greetings, company descriptions, generic promises, and ordinary confirmations that the bid responds to the request documents; none of them changes what the price covers.\n"
     "- Give the bidder's company name as written in the bid.\n"
     "Return JSON: {\"bidder\": ..., \"statements\": [...]}."
 )
@@ -92,16 +92,6 @@ def locate(doc: ingest.Document, quote: str) -> ingest.Unit | None:
     return None
 
 
-def _exact(quote: str, unit_text: str) -> str:
-    """The quote as it appears in the unit text when only whitespace or case differ, else the quote itself."""
-    q = normalize(quote)
-    if q in normalize(unit_text):
-        m = re.search(r"\s+".join(re.escape(w) for w in quote.split()), unit_text, re.I)
-        if m:
-            return m.group(0)
-    return quote
-
-
 def resolve_bidder(doc: ingest.Document, claimed: str | None) -> str | None:
     """The bidder name: the model's when it occurs in the bid text, else a labelled name found by a rule."""
     text = normalize(doc.full_text())
@@ -126,7 +116,6 @@ def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext
             ctx.warn(f"dropped a {d.type} statement whose quote was not found in {doc.title}")
             index_of.append(None)
             continue
-        quote = _exact(quote, unit.text)
         key = id(unit)
         dup = next((i for k, q, i in seen if k == key and fuzz.token_set_ratio(normalize(quote), normalize(q)) >= 90),
                    None)

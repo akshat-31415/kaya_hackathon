@@ -8,7 +8,7 @@ Your job is to read.
 is by others or priced separately (exclusion), that a price holds only if something is true (condition), that the price
 assumes something (assumption), a clarification, an alternate offer, or how long the offer is valid (validity). Quote
 the sentence exactly as written. If a price table marks an item "Excluded" and a sentence says the same, report the
-sentence. Skip praise and generic promises.
+sentence. Skip praise, generic promises, and ordinary confirmations that the bid responds to the request documents.
 
 **Scope mapping.** For each scope item give the bid's status and the price lines that carry it. Match by meaning: bids
 word items differently from the scope list, and one scope item can be split over several lines. Use `included` only when
