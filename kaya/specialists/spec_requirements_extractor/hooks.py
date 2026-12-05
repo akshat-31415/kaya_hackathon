@@ -26,8 +26,6 @@ from kaya.specialists.spec_requirements_extractor.models import Input, Result
 CATEGORIES = ["rating", "performance", "construction", "material", "dimension", "environmental", "standard",
               "testing", "submittal", "warranty", "installation", "documentation", "general"]
 SKIP_TITLES = re.compile(r"^(references|related requirements|definitions|submittals)\b", re.I)
-BATCH_TOKENS_CLOUD = 6000
-BATCH_TOKENS_PRIVATE = 2500
 MAX_BATCHES = 6
 PARALLEL_CALLS = 3
 
@@ -159,8 +157,9 @@ def run(inp: Input, ctx: RunContext) -> Final:
     paras: list[dict] = ctx.facts.pop("paragraphs")
     sid: str = ctx.facts.pop("doc_source_id")
     doc = ctx.documents[sid]
-    budget = BATCH_TOKENS_PRIVATE if ctx.profile == "private" else BATCH_TOKENS_CLOUD
-    budget = min(budget, max(1000, config.max_input_tokens() - 3000))
+    st = config.settings().get("spec_requirements_extractor", {})  # batch sizes live in config/settings.yaml
+    budget = int(st["batch_tokens_private" if ctx.profile == "private" else "batch_tokens"])
+    budget = min(budget, max(int(st["min_batch_tokens"]), config.max_input_tokens() - int(st["reserve_tokens"])))
     batches = _batches(paras, budget)
     if len(batches) > MAX_BATCHES:  # keep the call count small: merge into at most MAX_BATCHES batches
         per = -(-len(paras) // MAX_BATCHES)
