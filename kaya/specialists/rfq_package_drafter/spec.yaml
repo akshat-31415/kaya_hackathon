@@ -1,0 +1,20 @@
+id: rfq_package_drafter
+number: 12
+name: RFQ package drafter
+tier: 2
+wp: WP-H
+status: beta
+version: 0.1.0
+description: >
+  Drafts an RFQ package from requirements and scope items. Call it with the package name, requirements, scope items, due date and questions deadline. Returns scope of work, inclusions, items to price separately, bid form lines, submittal requirements, and the requirement ids behind each line.
+input_model: kaya.specialists.rfq_package_drafter.models:Input
+result_model: kaya.specialists.rfq_package_drafter.models:Result
+prompt: prompt.md
+tools: [read_document]
+model_role: main
+effort: medium
+max_tokens: 16000
+max_turns: 8
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: [spec_requirements_extractor]

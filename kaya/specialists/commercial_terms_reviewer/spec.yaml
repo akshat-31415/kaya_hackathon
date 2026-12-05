@@ -1,0 +1,20 @@
+id: commercial_terms_reviewer
+number: 18
+name: Commercial terms reviewer
+tier: 2
+wp: WP-G
+status: beta
+version: 0.1.0
+description: >
+  Reviews a quote's commercial terms against the standard terms checklist. Call it with the terms document. Returns clauses by topic (payment, warranty, liquidated damages and others) with quoted text, risk level, deviation and recommendation.
+input_model: kaya.specialists.commercial_terms_reviewer.models:Input
+result_model: kaya.specialists.commercial_terms_reviewer.models:Result
+prompt: prompt.md
+tools: [read_document, search_documents]
+model_role: main
+effort: medium
+max_tokens: 16000
+max_turns: 8
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []
