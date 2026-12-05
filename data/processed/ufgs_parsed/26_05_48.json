@@ -1,0 +1,303 @@
+{
+ "section_number": "26 05 48",
+ "title": "SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN SOCIETY OF CIVIL ENGINEERS (ASCE)\nASCE 7-16 (2022) Minimum Design Loads and Associated Criteria for Buildings and Other Structures\nAMERICAN SOCIETY OF MECHANICAL ENGINEERS (ASME)\nASME B18.21.1 (2009; R 2016) Washers: Helical Spring-Lock, Tooth Lock, and Plain Washers (Inch Series)\nASME B18.22M (1981; R 2017) Metric Plain Washers\nAMERICAN WELDING SOCIETY (AWS)\nAWS D1.1/D1.1M (2025) Structural Welding Code - Steel\nASTM INTERNATIONAL (ASTM)\nASTM A36/A36M (2019) Standard Specification for Carbon Structural Steel\nASTM A53/A53M (2024) Standard Specification for Pipe, Steel, Black and Hot-Dipped, Zinc-Coated, Welded and Seamless\nASTM A153/A153M (2023) Standard Specification for Zinc Coating (Hot-Dip) on Iron and Steel Hardware\nASTM A307 (2023) Standard Specification for Carbon Steel Bolts, Studs, and Threaded Rod 60 000 PSI Tensile Strength\nASTM A500/A500M (2023) Standard Specification for Cold-Formed Welded and Seamless Carbon Steel Structural Tubing in Rounds and Shapes\nASTM A563 (2021; E 2022a) Standard Specification for Carbon and Alloy Steel Nuts\nASTM A572/A572M (2025) Standard Specification for High-Strength Low-Alloy Columbium-Vanadium Structural Steel\nASTM A603 (2019) Standard Specification for Zinc-Coated Steel Structural Wire Rope\nASTM A992/A992M (2022) Standard Specification for Structural Steel Shapes\nASTM B695 (2021) Standard Specification for Coatings of Zinc Mechanically Deposited on Iron and Steel\nASTM E580/E580M (2024a) Standard Practice for Installation of Ceiling Suspension Systems for Acoustical Tile and Lay-in Panels in Areas Subject to Earthquake Ground Motions\nASTM F436 (2011) Hardened Steel Washers\nASTM F959/F959M (2026a) Standard Specification for Compressible-Washer-Type Direct Tension Indicators for Use with Structural Fasteners, Inch and Metric Series\nASTM F1554 (2020) Standard Specification for Anchor Bolts, Steel, 36, 55, and 105-ksi Yield Strength\nASTM F3125/F3125M (2025A) Standard Specification for High Strength Structural Bolts and Assemblies, Steel and Alloy Steel, Heat Treated, Inch Dimensions 120ksi and 150ksi Min. Tensile Strength, and Metric Dimensions\nICC EVALUATION SERVICE, INC. (ICC-ES)\nICC ES AC156 (2012) Acceptable Criteria for Seismic Certification by Shake-Table Testing of Nonstructural Components\nINTERNATIONAL CODE COUNCIL (ICC)\nICC IBC (2024) International Building Code\nMETAL FRAMING MANUFACTURERS ASSOCIATION (MFMA)\nMFMA-4 (2004) Metal Framing Standards Publication\nU.S. DEPARTMENT OF DEFENSE (DOD)\nMIL-STD-810 (2022; Rev H; Change 1) Environmental Engineering Considerations and Laboratory Tests\nUFC 3-301-01 (Digital Version) Structural Engineering\nUFC 3-301-02 (2023; with Change 1, 2025) Design of Risk Category V Structures, National Strategic Military Assets\nUL SOLUTIONS (UL)\nUL 1598 (2021; Reprint Jan 2024) UL Standard for Safety Luminaires\nVIBRATION ISOLATION AND SEISMIC CONTROL MANUFACTURERS ASSOCIATION (VISCMA)\nVISCMA 413 (2014) Installing Seismic Restraints for Electrical Equipment"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "SYSTEM DESCRIPTION",
+   "text": ""
+  },
+  {
+   "ref": "1.2.1",
+   "part": 1,
+   "title": "General Requirements",
+   "text": "[Design and provide seismic supports and attachments in accordance with UFC 3-301-01 and ASCE 7-16.[ Design and provide seismic supports and attachments, and isolation and energy dissipation systems in accordance with UFC 3-301-02.]]\n[Provide seismic supports and attachments as indicated and in accordance with UFC 3-301-01 and ASCE 7-16.[ Provide seismic supports and attachments, and isolation and energy dissipation systems as indicated and in accordance with UFC 3-301-02.]]\nComponents, supports, and attachments must comply with following structural design criteria:\nRisk Category: [I] [II] [III] [IV] [V].\nSeismic Design Category: [C] [D] [E] [F].\nSeismic Design Spectral Response Acceleration Parameter at Short Period (SDS): [_____].\nSeismic Design Spectral Response Acceleration Parameter at period of 1 second (SD1): [_____].\n[Seismic relative displacement within structure[, between height [_____] and height [_____]]: [_____ mm (_____ inches).]]\n[Seismic relative displacement between structure [_____] and structure [_____][, at level _____]: [_____ mm (_____ inches).]]\nApply the seismic requirements described in this section and on the drawings to the electrical components listed in paragraph ELECTRICAL COMPONENTS.\nElectrical components and their supports must be attached or anchored to structure."
+  },
+  {
+   "ref": "1.2.2",
+   "part": 1,
+   "title": "Electrical Components",
+   "text": "Provide seismic supports and attachments for the following electrical components in accordance with the requirements of this specification:\nComponents with Importance Factor (Ip) = 1.0:\nBattery Systems\nControl Panels\nGenerators\nLight Fixtures\nMotors\nMotor Control Centers\nPhotovoltaic Panels\nSwitchgear\nSwitchboards\nSolar Heating Units\nStorage Racks\nTransformers\nUnit Substations\nUninterruptible Power Supply Systems\nDistribution Systems [Conduit, Cable Tray, Busway, and Raceway]\nUtility and Service Lines\n[Premanufacturered modular electrical systems: [_____]]\n[Other electrical components: [_____]]\n[_____]\nComponents with Importance Factor (Ip) = 1.5 [Designated Seismic Systems]\nEmergency and standby power systems\nFire detection and suppression systems\nEmergency exit lighting\nUtility and service lines in Risk Category IV: [_____]\n[ ]\n[Non-Mission Critical (NMC) Components in Risk Category V Insert edited list here similar to one above for Ip = 1.0]\n[Mission Critical Level 1 (MC-1) Components in Risk Category V Insert edited list here similar to one above for Ip = 1.0]\n[Mission Critical Level 2 (MC-2) Components in Risk Category V Insert edited list here similar to one above for Ip = 1.0]\n[Electrical components classified as nonbuilding structure: [_____]]"
+  },
+  {
+   "ref": "1.2.3",
+   "part": 1,
+   "title": "[Contractor Designed] Supports and Attachments",
+   "text": "Provide seismic supports and attachments[, and isolation and energy dissipation systems] for electrical components.\nContractor must retain services of a Registered Professional Engineer to design supports and attachments[, and isolation and energy dissipation systems] for electrical components.[ Supports and attachments, and isolation and energy dissipation systems that induce torsion in structural members are not permitted.]\nSubmit copies of the Design Calculations and Design Drawings. Calculations and Drawings must be stamped and signed by Contractor's Registered Professional Engineer.\nSubmit Independent Design Review Report, prepared by Contractor's independent Professional Engineer for Risk Category V electrical components, supports and attachments, and isolation and energy dissipation systems in accordance with UFC 3-301-02."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nEquipment Requirements; G, [_____]\nLighting Fixtures; G, [_____]\nSD-03 Product Data\nSupports and Attachments; G, [_____]\nEquipment Requirements; G, [_____]\nLighting Fixtures; G, [_____]\nFlexible Fittings; G, [_____]\nAnchors; G\nIsolation And Energy Dissipation Systems; G\nSD-05 Design Data\nDesign Calculations; G, [_____]\nDesign Drawings; G, [_____]\nIndependent Design Review Report; G\nSD-06 Test Reports\nAnchors; G, [_____]\nSD-07 Certificates\nICC ES AC156 Shake Table Test; G, [_____]"
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "EQUIPMENT REQUIREMENTS",
+   "text": "Equipment must be rugged enough to survive design seismic event.[ Equipment components designated as Designated Seismic Systems or MC-1 (Mission Critical Level 1) must remain operational as required in paragraph SPECIAL TESTING FOR SEISMIC-RESISTING EQUIPMENT.]\nSubmit detail drawings of supports and attachments[, and isolation and energy dissipation systems] along with[ calculations,] catalog cuts, templates, and erection and installation details, as appropriate, for the items listed in paragraph ELECTRICAL COMPONENTS. Indicate thickness, type, grade, class of metal, and dimensions; and show construction details, reinforcement, anchorage, and installation with relation to the building construction.\n[Submit calculations and drawings that are stamped and signed by Contractor's registered professional engineer. Design must be based on actual equipment and system layout. Design must include calculated loads and capacity of materials utilized for the connection of the equipment or system to the structure. Analysis must detail anchoring methods. ]Include drawing for[ Mission Critical Equipment and] Designated Seismic System Equipment indicating the equipment location in the facility to be used for the installation. Equipment must be rigidly or flexibly mounted as indicated. Roof mounted equipment both vibration isolated and nonisolated, must have support members designed and anchored to building structure."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Rigidly (Base and Suspended) Mounted Equipment",
+   "text": "The following specific items of equipment must be constructed and assembled to withstand the seismic forces specified in UFC 3-301-01 [UFC 3-301-02]. Entirely locate each item of rigid electrical equipment and rigidly attach on one side only of a building expansion joint. Provide items such as electrical conduit, which cross the building expansion joint with flexible joints that are capable of accommodating displacements equal to the full width of the joint in each orthogonal direction.\nEngine-Generators\nSubstations\nTransformers\nSwitch Boards and Switch Gear\nMotor Control Centers\nFree Standing Electric Motors\n[_____]\nEquipment furnished under this Contract must be [rigidly mounted] [rigidly mounted using cast-in-place anchor bolts or post-installed anchors that are qualified for use in cracked concrete. Cast-in-place anchor bolts must conform to ASTM F1554]. For any rigid equipment which is rigidly anchored, provide flexible joints for electrical conduit, cabletray, busway, and raceway, that are capable of accommodating displacements equal to the full width of the joint in both orthogonal directions. [Mission critical base mounted and suspended equipment for Risk Category (RC) V, and ]Designated Seismic Systems (DSS) for RC IV buildings assigned to Seismic Design Category (SDC) C, D, E, or F and Risk Category IV components needed for continued operation after an earthquake must have two nuts provided on each bolt."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Nonrigid or Flexibly-Mounted Equipment",
+   "text": "The following specific items of equipment must be constructed and assembled to resist seismic loads and meet associated seismic criteria.\nNonrigid or Flexibly-Mounted:\n[_____]\n[_____]"
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Premanufactured Modular Electrical Systems",
+   "text": "The following specific items of equipment must be manufactured, constructed, and assembled to resist seismic loads and meet associated seismic criteria.\nPremanufactured modular electrical systems:\n[_____]\n[_____]"
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "LIGHTING FIXTURES",
+   "text": "Provide lighting fixtures and supports and attachments conforming to UL 1598."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "SUPPORTS AND ATTACHMENTS",
+   "text": "Material used for members listed [in this section] [and] [on the drawings], must conform with the following:\na. Plates, rods, and rolled shapes, ASTM A36/A36M, ASTM A572/A572M Grade 50, or ASTM A992/A992M.\nb. Wire rope, ASTM A603 pre-stretched, with [Class B weight zinc-coated][Class C weight zinc-coated] wires throughout rope. Connect rope at ends using ferrule or saddle-type wire rope clamp systems. Ferrule clamps must be qualified by testing for use in seismic applications per VISCMA 413. Saddle-type clamps must be used with minimum of two clamps at each end of wire rope.\nc. Tubes, ASTM A500/A500M, Grade B.\nd. Pipes, ASTM A53/A53M, Grade B.\ne. Angles, ASTM A36/A36M.\nf. Channels (Struts) with in-turned lips and associated hardware for fastening to channels at discrete points conforming to MFMA-4.\ng. Fasteners:\nh. High-strength bolts, ASTM F3125/F3125M, Grade A325, heavy hex.\ni. Nuts, ASTM A563. Use heavy hex nuts for high strength bolts and anchor bolts.\nj. Washers, ASME B18.22M and ASME B18.21.1, except use ASTM F436 washers for high strength bolts.\nk. Galvanized coating, ASTM A153/A153M.\nl. Direct Tension Indicator Washers, ASTM F959/F959M.[ Provide ASTM B695, Class 55, Type 1 galvanizing.] Submit product data for direct tension indicator washers.\nm. Standard bolts, ASTM A307.\nn. Anchor bolts:\no. Cast in anchors: Refer to Section 05 12 00 STRUCTURAL STEEL [05 50 13 MISCELLANEOUS METAL FABRICATIONS] for requirements.\np. Post-installed anchors: Refer to Section 05 05 20 POST-INSTALLED CONCRETE AND MASONRY ANCHORS for requirements.\nq. Welding: Refer to Section 05 12 00 STRUCTURAL STEEL[ Section 05 50 14 STRUCTURAL METAL FABRICATIONS] for requirements."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "FLEXIBLE FITTINGS",
+   "text": "Provide flexible fittings to allow conduit, cabletray, busway, and raceway systems to accommodate seismic movement between equipment and conduit, cabletray, busway, and raceway systems and supporting structure. Use specification grade steel fittings conforming to [Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM][MIL-STD-810]. Provide suitable [watertight] expansion fittings that maintain electrical continuity by bonding jumper or other means.[ Flexible fittings must accommodate minimum of 100 mm(4 inches)[ [_____] mm([_____] inches)] seismic movement in each orthogonal directions]."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "SUPPORTS AND ATTACHMENTS",
+   "text": "Provide supports and attachments with continuous load path to distribute electrical component seismic loads to structure.\nProvide supports and attachments for electrical components that conform[ to the arrangements shown][ to UFC 3-301-01 requirements][ to UFC 3-301-02 requirements]. Install vertical diagonal braces at a 45-degree slope. Where interference is present, the slope may be minimum of 30 degrees or a maximum of 60 degrees per VISCMA 413.\nProvide bolted and welded connections for supports and attachments in accordance with UFC 3-301-01[ UFC 3-301-02 ].\nProvide welding in accordance with AWS D1.1/D1.1M.[ Grind visible welds smooth in the finished installation.]"
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "BUILDING DRIFT",
+   "text": "Do not attach electrical components to two dissimilar structural elements of a building that may respond differentially during an earthquake unless a flexible joint is provided. Electrical components, supports, and attachments must be capable of accommodating building story drifts, deflections, and relative displacements."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "CONDUIT, CABLETRAY, BUSWAY, AND RACEWAY",
+   "text": "Provide supports and attachments for conduit, cabletray, busway, and raceway conforming to the requirements of UFC 3-301-01[ UFC 3-301-02]."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "LIGHTING FIXTURES",
+   "text": "Provide lighting fixtures and supports conforming to the following:"
+  },
+  {
+   "ref": "3.4.1",
+   "part": 3,
+   "title": "Pendant Fixtures",
+   "text": "Provide pendant fixtures conforming to the requirements of UFC 3-301-01[ UFC 3-301-02]."
+  },
+  {
+   "ref": "3.4.2",
+   "part": 3,
+   "title": "Ceiling Attached Fixtures",
+   "text": ""
+  },
+  {
+   "ref": "3.4.2.1",
+   "part": 3,
+   "title": "Recessed Fixtures",
+   "text": "Support recessed individual or continuous-row mounted fixtures by a seismic-resistant suspended ceiling support system built in accordance with ASTM E580/E580M. Provide supports and attachments for the fixtures conforming to the requirements of UFC 3-301-01[ UFC 3-301-02]. Recessed lighting fixtures not over 25 kg(56 pounds) in weight and not required to be supported separately from the structure, may be supported by and attached directly to the ceiling system runners using screws or bolts, number and size as required by the seismic design. Provide lock or screw attachments for fixture accessories, including diffusers and lenses."
+  },
+  {
+   "ref": "3.4.2.2",
+   "part": 3,
+   "title": "Surface-Mounted Fixtures",
+   "text": "Attach surface-mounted individual or continuous-row fixtures to a seismic-resistant ceiling support system built in accordance with [ASTM E580/E580M][Section 09 51 00 ACOUSTICAL CEILINGS]. Provide supports and attachments for the fixtures conforming to the requirements of UFC 3-301-01[ UFC 3-301-02]."
+  },
+  {
+   "ref": "3.4.3",
+   "part": 3,
+   "title": "Assembly Mounted on Outlet Box",
+   "text": "Design a supporting assembly, that is intended to be mounted on an outlet box, to accommodate mounting features on [100] [75] mm([4] [3] inch) boxes, plaster rings, and fixture studs."
+  },
+  {
+   "ref": "3.4.4",
+   "part": 3,
+   "title": "Wall-Mounted Emergency Light Unit",
+   "text": "Design and secure attachments for wall-mounted emergency light units for the worst expected seismic disturbance at the site."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "ANCHORS",
+   "text": ""
+  },
+  {
+   "ref": "3.5.1",
+   "part": 3,
+   "title": "General",
+   "text": "Submit copies of test results to verify the adequacy of the specific anchor and application, as specified. Ensure housekeeping pads have adequate space to mount equipment and seismic restraint devices allowing adequate edge distance and embedment depth for restraint anchor bolts. Identify position of reinforcing steel and other embedded items prior to drilling holes for post-installed anchors. Do not drill holes in concrete or masonry until concrete, mortar, or grout has achieved full design strength.[ Fill annular gap with nonshrink grout at equipment anchor bolts where clearance between anchor and equipment support hole exceeds 3.175 mm(0.125 inches).]"
+  },
+  {
+   "ref": "3.5.2",
+   "part": 3,
+   "title": "Cast-In-Place Anchors",
+   "text": "Use templates to locate cast-in-place bolts accurately and securely in formwork. Provide anchor bolts with an embedded straight length with heavy hex nut and [plate] washer as[ shown on drawings][ to provide required strength and ductility]. Anchor bolts that exceed the normal depth of equipment foundation piers or pads must either extend into concrete floor or the foundation or increase depth of the piers or pads to accommodate bolt lengths."
+  },
+  {
+   "ref": "3.5.3",
+   "part": 3,
+   "title": "Post-Installed Anchors",
+   "text": "Refer to Section 05 05 20 POST-INSTALLED CONCRETE AND MASONRY ANCHORS for requirements."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "EQUIPMENT SUPPORT REQUIREMENTS",
+   "text": ""
+  },
+  {
+   "ref": "3.6.1",
+   "part": 3,
+   "title": "Suspended Equipment",
+   "text": "Provide supports and attachments for components supported from structural systems. Provide supports and attachments that consist of angles, rods, wire rope, bars, channels (struts) or pipes arranged as shown in bracing submittals and secured at both ends with not less than 13 mm(1/2 inch) bolts. Provide sufficient supports and attachments to resist seismic forces as specified in UFC 3-301-01[ UFC 3-301-02] without exceeding capacity of structural components.[ Provide, for approval, specific force calculations in accordance with UFC 3-301-01[ UFC 3-301-02 ] for the project.]\nSubmit details of supports and attachments for acceptance. In lieu of bracing with vertical supports, these items may be supported with hangers inclined at 45 degrees directed up and radially away from equipment and oriented symmetrically in 90-degree intervals on the horizontal plane, bisecting the angles of each corner of the equipment, provided that supporting members are properly sized to support operating weight when hangers are inclined. Where interference is present, the inclined hanger slope may be minimum of 30 degrees or a maximum of 60 degrees per VISCMA 413."
+  },
+  {
+   "ref": "3.6.2",
+   "part": 3,
+   "title": "Floor or Pad Mounted Equipment",
+   "text": ""
+  },
+  {
+   "ref": "3.6.2.1",
+   "part": 3,
+   "title": "Shear Resistance",
+   "text": "Bolt components to floor or pads. Provide bolts to resist seismic forces in accordance with paragraph ANCHORS."
+  },
+  {
+   "ref": "3.6.2.2",
+   "part": 3,
+   "title": "Overturning Resistance",
+   "text": "Use the ratio of the overturning moment from seismic forces to the resisting moment due to gravity loads to determine if overturning forces need to be considered in the sizing of anchor bolts. Provide calculations to verify the adequacy of the anchor bolts for combined shear and tension. Provide bolts to resist seismic forces in accordance with paragraph ANCHORS."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "SPECIAL TESTING FOR SEISMIC-RESISTING COMPONENTS",
+   "text": "Electrical components designated as Designated Seismic Systems [or MC-1 (Mission Critical Level 1)] required to remain operational after an earthquake must be seismic qualified by shake table testing conforming to ICC ES AC156 Shake Table Test procedures. The manufacturer is to provide a certification by a fully qualified testing agency for the specific components. Prequalified certifications are acceptable unless noted otherwise.[ Seismic qualification documentation for each component must contain the information required in UFC 3-301-02, Section 2-17.2.5 Component Qualification Documentation.]\nComponents that are required to be certified must bear permanent marking or nameplates constructed of a durable heat and water resistant material.\nProvide component identification nameplates in accordance with UFC 3-301-01[ UFC 3-301-02].\nMechanically attach nameplates to electrical components."
+  },
+  {
+   "ref": "3.8",
+   "part": 3,
+   "title": "SPECIAL INSPECTION FOR COMPONENTS, SUPPORTS, AND ATTACHMENTS",
+   "text": "Perform special inspections for seismic-resisting systems, designated seismic systems, components, supports and attachments, and equipment per[ Section 01 45 35 SPECIAL INSPECTION attachment Schedule of Special Inspections and] ICC IBC 1705.13.4; electrical components per ICC IBC 1705.13.6[, and seismic isolators and energy dissipation systems per UFC 3-301-02].\nSpecial Inspector must inspect and test items required in Schedule of Special Inspections and Statement of Special Inspection.\nSpecial Inspector must examine Designated Seismic Systems requiring seismic qualification in accordance with ASCE 7-16 and verify the label, anchorage and mounting conform to the certificate of compliance.\nContractor must employ an independent Professional Engineer to perform \"walk down\" inspection of MC-1 electrical components and anchorage in accordance with UFC 3-301-02.\nProvide a[ Statement of Special Inspections and] Final Special Inspection Report in accordance with UFC 3-301-01 [UFC 3-301-02]."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Equipment Requirements",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Lighting Fixtures",
+   "government_approval": true,
+   "paragraph_ref": "3.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Supports and Attachments",
+   "government_approval": true,
+   "paragraph_ref": "1.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Equipment Requirements",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Lighting Fixtures",
+   "government_approval": true,
+   "paragraph_ref": "3.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Flexible Fittings",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Anchors",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Isolation And Energy Dissipation Systems",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Design Calculations",
+   "government_approval": true,
+   "paragraph_ref": "1.2"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Design Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.2"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Independent Design Review Report",
+   "government_approval": true,
+   "paragraph_ref": "1.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Anchors",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "ICC ES AC156 Shake Table Test",
+   "government_approval": true,
+   "paragraph_ref": "3.7"
+  }
+ ]
+}

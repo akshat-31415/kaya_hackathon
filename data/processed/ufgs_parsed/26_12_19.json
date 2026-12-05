@@ -1,0 +1,394 @@
+{
+ "section_number": "26 12 19",
+ "title": "PAD-MOUNTED, LIQUID-FILLED, MEDIUM-VOLTAGE TRANSFORMERS",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN CONCRETE INSTITUTE (ACI)\nACI 318 (2019; R 2022) Building Code Requirements for Structural Concrete (ACI 318-19) and Commentary (ACI 318R-19)\nACI 318M (2019; Errata 2022) Building Code Requirements for Structural Concrete & Commentary\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nASTM INTERNATIONAL (ASTM)\nASTM A240/A240M (2025a) Standard Specification for Chromium and Chromium-Nickel Stainless Steel Plate, Sheet, and Strip for Pressure Vessels and for General Applications\nASTM C260/C260M (2024) Standard Specification for Air-Entraining Admixtures for Concrete\nASTM D92 (2012a) Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester\nASTM D97 (2017b) Standard Test Method for Pour Point of Petroleum Products\nASTM D117 (2018) Standard Guide for Sampling, Test Methods, and Specifications for Electrical Insulating Liquids\nASTM D877/D877M (2019) Standard Test Method for Dielectric Breakdown Voltage of Insulating Liquids Using Disk Electrodes\nASTM D1535 (2014; R 2018) Standard Practice for Specifying Color by the Munsell System\nASTM D3487 (2016; E 2017) Standard Specification for Mineral Insulating Oil Used in Electrical Apparatus\nFM GLOBAL (FM)\nFM APP GUIDE (updated on-line) Approval Guide https://www.approvalguide.com/\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 386 (2016) Separable Insulated Connector Systems for Power Distribution Systems Rated 2.5 kV through 35 kV\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C37.47 (2011) Standard for High Voltage Distribution Class Current-Limiting Type Fuses and Fuse Disconnecting Switches\nIEEE C57.12.00 (2021) General Requirements for Liquid-Immersed Distribution, Power, and Regulating Transformers\nIEEE C57.12.28 (2023) Standard for Pad-Mounted Equipment - Enclosure Integrity\nIEEE C57.12.29 (2023) Standard for Pad-Mounted Equipment - Enclosure Integrity for Coastal Environments\nIEEE C57.12.34 (2022) Standard Requirements for Pad-Mounted, Compartmental-Type, Self-Cooled, Three-Phase Distribution Transformers, 10 MVA and Smaller; High Voltage, 34.5 kV Nominal System Voltage and Below; Low Voltage, 15 kV Nominal System Voltage and Below\nIEEE C57.12.80 (2024) Standard Terminology for Power and Distribution Transformers\nIEEE C57.12.90 (2021) Test Code for Liquid-Immersed Distribution, Power, and Regulating Transformers\nIEEE C57.13 (2016) Standard Requirements for Instrument Transformers\nIEEE C57.98 (2011) Guide for Transformer Impulse Tests\nIEEE C62.11 (2020) Standard for Metal-Oxide Surge Arresters for Alternating Current Power Circuits (>1kV)\nIEEE Stds Dictionary (2009) IEEE Standards Dictionary: Glossary of Terms & Definitions\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C12.7 (2022) Requirements for Watthour Meter Sockets\nNEMA 260 (1996; R 2004) Safety Labels for Pad-Mounted Switchgear and Transformers Sited in Public Areas\nNEMA LI 1 (1998; R 2011) Industrial Laminating Thermosetting Products\nNEMA Z535.4 (2023) Product Safety Signs and Labels\nNEMA/ANSI C12.10 (2011; R 2021) Physical Aspects of Watthour Meters - Safety Standard\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OECD)\nOECD Test 203 (1992) Fish Acute Toxicity Test\nU.S. ENVIRONMENTAL PROTECTION AGENCY (EPA)\nEPA 712-C-98-075 (1998) Fate, Transport and Transformation Test Guidelines - OPPTS 835.3100- \"Aerobic Aquatic Biodegradation\"\nEPA 821-R-02-012 (2002) Methods for Measuring the Acute Toxicity of Effluents and Receiving Waters to Freshwater and Marine Organisms\nU.S. NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (NARA)\n10 CFR 431 Energy Efficiency Program for Certain Commercial and Industrial Equipment\nUL SOLUTIONS (UL)\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 08 00 APPARATUS INSPECTION AND TESTING applies to this section, with the additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "Unless otherwise specified or indicated, electrical and electronics terms used in these specifications, and on the drawings, are as defined in IEEE Stds Dictionary."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nPad-mounted Transformer Drawings; G, [_____]\nSD-03 Product Data\nPad-mounted Transformers; G, [_____]\nSD-06 Test Reports\nAcceptance Checks and Tests; G, [_____]\nSD-07 Certificates\nTransformer Efficiencies; G, [_____]\nSD-09 Manufacturer's Field Reports\nTransformer Test Schedule; G, [_____]\nPad-mounted Transformer Design Tests; G, [_____]\nPad-mounted Transformer Routine and Other Tests; G, [_____]\nSD-10 Operation and Maintenance Data\nTransformer(s), Data Package 5; G, [_____]"
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Government Submittal Review",
+   "text": "[Code CI44, NAVFAC LANT, Naval Facilities Engineering Systems Command][_____] will review and approve all submittals in this section requiring Government approval."
+  },
+  {
+   "ref": "1.4.2",
+   "part": 1,
+   "title": "Reduced Submittal Requirements",
+   "text": "Transformers designed and manufactured by ABB/Hitachi Energy in Jefferson City, MO; by Eaton's Cooper Power Series Transformers in Waukesha, WI; by ERMCO in Dyersburg, TN; or by Howard Industries in Laurel, MS need not submit the entire submittal package requirements of this contract. Instead, submit the following items:\na. A certification, signed by the manufacturer, stating that the manufacturer will meet the technical requirements of this specification.\nb. An outline drawing of the transformer with devices identified (paragraph PAD-MOUNTED TRANSFORMER DRAWINGS, item a).\nc. ANSI nameplate data of the transformer (paragraph PAD-MOUNTED TRANSFORMER DRAWINGS, item b).\nd. Manufacturer's published time-current curves in PDF format and in electronic format suitable for import or updating into the [EasyPower] [SKM PowerTools for Windows] [_____] computer program of the transformer high side fuses (paragraph PAD-MOUNTED TRANSFORMER DRAWINGS, item e).\ne. Provide transformer test schedule and routine and other tests required by submittal item \"SD-09 Manufacturer's Field Reports\".\nf. Provide acceptance test reports required by submittal item \"SD-06 Test Reports\".\ng. Provide operation and maintenance manuals required by submittal item \"SD-10 Operation and Maintenance Data\"."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Pad-Mounted Transformer Drawings",
+   "text": "Include the following as a minimum:\na. An outline drawing, including front, top, and side views.\nb. IEEE nameplate data.\nc. Elementary diagrams and wiring diagrams[ with terminals identified of watthour meter and current transformers].\nd. One-line diagram, including switch(es)[, current transformers, meters, and fuses].\ne. Manufacturer's published time-current curves in PDF format and in electronic format suitable for import or updating into the [EasyPower] [SKM PowerTools for Windows] [_____] computer program of the transformer high side fuses."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "In each of the publications referred to herein, consider the advisory provisions to be mandatory, except of NFPA 70 when more stringent requirements are specified or indicated, as though the word \"must\" had been substituted for \"should\" wherever it appears. Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officer. Provide equipment, materials, installation, and workmanship in accordance with NFPA 70 unless more stringent requirements are specified or indicated."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship, and:\na. Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.\nb. Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.\nc. Where two or more items of the same class of equipment are required, provide products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section."
+  },
+  {
+   "ref": "1.5.3.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a 2-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished."
+  },
+  {
+   "ref": "1.5.3.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Products manufactured more than 3 years prior to date of delivery to site are not acceptable."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "Additions to Operation and Maintenance Data",
+   "text": "Submit operation and maintenance data in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA and as specified herein. In addition to requirements of Data Package 5, include the following on the actual transformer(s) provided:\na. An instruction manual with pertinent items and information highlighted\nb. An outline drawing, front, top, and side views\nc. Prices for spare parts and supply list\nd. Routine and field acceptance test reports\ne. Fuse curves for primary fuses\nf. Information on watthour demand meter, CT's, and fuse block\ng. Actual nameplate diagram\nh. Date of purchase"
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "PRODUCT COORDINATION",
+   "text": "Products and materials not considered to be pad-mounted transformers and related accessories are specified in[ Section 33 71 01 OVERHEAD TRANSMISSION AND DISTRIBUTION,][ Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM,][ and] Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "THREE-PHASE PAD-MOUNTED TRANSFORMERS",
+   "text": "IEEE C57.12.34, IEEE C57.12.28 and as specified herein. Submit manufacturer's information for each component, device, insulating fluid, and accessory provided with the transformer."
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Compartments",
+   "text": "Provide high- and low-voltage compartments separated by steel isolating barriers extending the full height and depth of the compartments. Compartment doors: hinged lift-off type with stop in open position and three-point latching."
+  },
+  {
+   "ref": "2.2.1.1",
+   "part": 2,
+   "title": "High Voltage, Dead-Front",
+   "text": "High-voltage compartment contains: the incoming line, insulated high-voltage [load-break ][dead-break ]connectors, [bushing well inserts,][ feed-thru inserts,] six high-voltage [bushing wells][one-piece bushings] configured for loop feed application, load-break switch handle(s), [access to oil-immersed bayonet fuses,][ dead-front surge arresters,] tap changer handle, connector parking stands[ with insulated standoff bushings],[ protective caps,] and ground pad.\nMinimum high-voltage compartment dimensions: IEEE C57.12.34, Figures 16 and 17.\na. Insulated high-voltage load-break connectors: IEEE 386, rated [15 kV, 95 kV BIL][25 kV, 125 kV BIL][35 kV, 150 kV BIL]. Current rating: 200 amperes rms continuous. Short time rating: 10,000 amperes rms symmetrical for a time duration of 0.17 seconds. Connector must have a steel reinforced hook-stick eye, grounding eye, test point, and arc-quenching contact material.\nb. Insulated high-voltage dead-break connectors: IEEE 386, rated [15 kV, 95 kV BIL][25 kV, 125 kV BIL][35 kV, 150 kV BIL]. Current rating: 600 amperes rms continuous. Short time rating: 25,000 amperes rms symmetrical for a time duration of 0.17 seconds. Connector must have a [200 ampere bushing interface for surge arresters,] steel reinforced hook-stick eye, grounding eye, test point, and arc-quenching contact material.\nc. Bushing well inserts[ and feed-thru inserts]: IEEE 386, 200 amperes, [15][25] kV Class. Provide a bushing well insert for each bushing well unless indicated otherwise.[ Provide feed-thru inserts as indicated.]\nd. One-piece bushings: IEEE 386, [200][600] amperes, [15][25][35][_____] kV Class.\ne. Load-break switch\nf. Provide bayonet oil-immersed, expulsion fuses in series with oil-immersed, partial-range, current-limiting fuses. The bayonet fuse links sense both high currents and high oil temperature in order to provide thermal protection to the transformer. Coordinate transformer protection with expulsion fuse clearing low-current faults and current-limiting fuse clearing high-current faults beyond the interrupting rating of the expulsion fuse. Include an oil retention valve inside the bayonet assembly housing, which closes when the fuse holder is removed, and an external drip shield to minimize oil spills. Display a warning label adjacent to the bayonet fuse(s) cautioning against removing or inserting fuses unless the transformer has been de-energized and the tank pressure has been released.\ng. Surge arresters: IEEE C62.11, rated [3][6][9][10][12][15][18][21][24][27][30][36][_____] kV, fully shielded, dead-front, metal-oxide-varistor, elbow type with resistance-graded gap.[ Provide three arresters for radial feed circuits.][ Provide [three][six] arresters for loop feed circuits.]\nh. Parking stands: Provide a parking stand near each bushing.[ Provide insulated standoff bushings for parking of energized high-voltage connectors on parking stands.]\ni. Protective caps: IEEE 386, [200][600] amperes, [15][25][35][_____] kV Class. Provide insulated protective caps (not shipping caps) for insulating and sealing out moisture from unused bushings."
+  },
+  {
+   "ref": "2.2.1.2",
+   "part": 2,
+   "title": "High Voltage, Live-Front",
+   "text": "High-voltage compartment contains: the incoming line, transformer high-voltage bushings, load-break switch handle(s),[ access to oil-immersed bayonet fuses,][ surge arresters,] tap changer handle, insulated phase barriers, and ground pad.\na. Cable terminators: Provide as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION.\nb. Load-break switch\nc. Provide bayonet oil-immersed, expulsion fuses in series with oil-immersed, partial-range, current-limiting fuses. The bayonet fuse links sense both high currents and high oil temperature in order to provide thermal protection to the transformer. Coordinate transformer protection with expulsion fuse clearing low-current faults and current-limiting fuse clearing high-current faults beyond the interrupting rating of the expulsion fuse. Include an oil retention valve inside the bayonet assembly housing, which closes when the fuse holder is removed, and an external drip shield to minimize oil spills. Display a warning label adjacent to the bayonet fuse(s) cautioning against removing or inserting fuses unless the transformer has been de-energized and the tank pressure has been released.\nd. Surge arresters: IEEE C62.11, rated [3][6][9][10][12][15][18][21][24][27][30][36][_____] kV.[ Provide three arresters for radial feed circuits.][ Provide [three][six] arresters for loop feed circuits.]\ne. Insulated phase barriers: NEMA LI 1, Type GPO-3, 6.35 mm(0.25 inch) minimum thickness. Provide vertical barriers between the high-voltage bushings and a single horizontal barrier above the high-voltage bushings."
+  },
+  {
+   "ref": "2.2.1.3",
+   "part": 2,
+   "title": "Low Voltage",
+   "text": "Low-voltage compartment contains: low-voltage bushings with NEMA spade terminals, accessories, metering, stainless steel or laser-etched anodized aluminum diagrammatic transformer nameplate, and ground pad.\na. Include the following accessories: drain valve with sampler device, fill plug, pressure relief device, liquid level gage, pressure-vacuum gage, and dial type thermometer with maximum temperature indicator.\nb. Metering: Provide as specified in Section [26 27 14.00 20 ELECTRICITY METERING][26 27 13.10 30 ELECTRIC METERS].\nc. Metering: NEMA/ANSI C12.10. Provide a socket-mounted electronic programmable outdoor watthour meter, surface mounted flush against the side of the low-voltage compartment as indicated. Program the meter at the factory or in the field. When field programming is performed, turn field programming device over to the Contracting Officer at completion of project. Coordinate the meter to system requirements.\nd. Design: Provide meter designed for use on a 3-phase, 4-wire, [208Y/120][480Y/277] volt system with 3 current transformers. Include necessary KYZ pulse initiation hardware for Energy Monitoring and Control System (EMCS)[ as specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC].\ne. Coordination: Provide meter coordinated with ratios of current transformers and transformer secondary voltage.\nf. Class: 20; Form: [9S][_____]; Accuracy: plus or minus 1.0 percent; Finish: Class II\ng. Cover: Polycarbonate and lockable to prevent tampering and unauthorized removal.\nh. Kilowatt-hour Register: five digit electronic programmable type\ni. Demand Register:\nj. Provide solid state\nk. Meter reading multiplier: Indicate multiplier on the meter face.\nl. Demand interval length: programmed for [15][30][60] minutes with rolling demand up to six subintervals per interval.\nm. Meter fusing: Provide a fuse block mounted in the secondary compartment containing one fuse per phase to protect the voltage input to the watthour meter. Size fuses as recommended by the meter manufacturer.\nn. Socket: ANSI C12.7. Provide NEMA Type 3R, box-mounted socket having automatic circuit-closing bypass and having jaws compatible with requirements of the meter. Cover unused hub openings with blank hub plates. Paint box [Munsell 7GY3.29/1.5 green][Munsell 5BG7.0/0.4 sky gray (ANSI 70)] [_____] to match the pad-mounted transformer to which the box-mounted socket is attached. The Munsell color notation is specified in ASTM D1535.\no. Current transformers: IEEE C57.13. Provide butyl-molded window type current transformers with 600-volt insulation, 10 kV BIL and mount on the low-voltage bushings. Route current transformer leads in a location as remote as possible from the power transformer secondary cables to permit current measurements to be taken with hook-on-ammeters. Provide three current transformers per power transformer with characteristics listed in the following table."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Transformer",
+   "text": "a. Less-flammable [bio-based] liquid-insulated[ or oil-insulated], two winding, 60 hertz, 65 degrees C rise above a 30 degrees C average ambient, self-cooled type.\nb. Transformer rated [_____] kVA.\nc. Transformer voltage ratings: [_____] V [Delta][_____] - [_____] V [GrdY][_____].[ For GrdY - GrdY transformers, provide transformer with five-legged core design for third harmonic suppression.]\nd. Tap changer: externally operated, manual type for changing tap setting when the transformer is de-energized. Provide four 2.5 percent full capacity taps, two above and two below rated primary voltage. Indicate which tap setting is in use, clearly visible when the compartment is opened.\ne. Minimum tested percent impedance at 85 degrees C:\nf. .50 for units rated 75kVA and below\ng. .87 for units rated 112.5kVA to 300kVA\nh. .03 for 500kVA rated units\ni. .32 for units rated 750kVA and above\nj. Comply with the following audible sound level limits:\nk. Include:\nl. Lifting lugs and provisions for jacking under base, with base construction suitable for using rollers or skidding in any direction.\nm. An insulated low-voltage neutral bushing with NEMA spade terminal, and with removable ground strap.\nn. Provide transformer top with an access handhole.\no. kVA rating conspicuously displayed on its enclosure."
+  },
+  {
+   "ref": "2.2.2.1",
+   "part": 2,
+   "title": "Specified Transformer Efficiencies",
+   "text": "Provide transformer efficiency calculations utilizing the actual no-load and load loss values obtained during the routine tests performed on the actual transformer(s) prepared for this project. Reference no-load losses (NLL) at 20 degrees C. Reference load losses (LL) at 55 degrees C and at 50 percent of the nameplate load. The transformer is not acceptable if the calculated transformer efficiency is less than the efficiency indicated in the \"KVA / Efficiency\" table below. The table is based on requirements contained within 10 CFR 431, Subpart K. Submit certification, including supporting calculations, from the manufacturer indicating conformance."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Insulating Liquid",
+   "text": "a. Less-flammable transformer liquids: NFPA 70 and FM APP GUIDE for less-flammable liquids having a fire point not less than 300 degrees C tested per ASTM D92 and a dielectric strength not less than 33 kV tested per ASTM D877/D877M. Provide identification of transformer as \"non-PCB\" and \"manufacturer's name and type of fluid\" on the nameplate.\nb. Pour point: ASTM D97, less than -15 degree C\nc. Aquatic biodegradation: EPA 712-C-98-075, ultimately biodegradable as designated by EPA.\nd. Trout toxicity: OECD Test 203, zero mortality of EPA 821-R-02-012, pass\ne. Mineral oil: ASTM D3487, Type II, tested in accordance with ASTM D117. Provide identification of transformer as \"non-PCB\" and \"Type II mineral oil\" on the nameplate."
+  },
+  {
+   "ref": "2.2.3.1",
+   "part": 2,
+   "title": "Liquid-Filled Transformer Nameplates",
+   "text": "Provide nameplate information in accordance with IEEE C57.12.00 and as modified or supplemented by this section."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Corrosion Protection",
+   "text": "Provide corrosion resistant bases and cabinets of transformers, fabricated of stainless steel conforming to ASTM A240/A240M , Type 304 or 304L. Base includes any part of pad-mounted transformer that is within 75 mm(3 inches) of concrete pad.\nProvide entire transformer assembly, including tank and radiator, base, enclosure, and metering enclosure fabricated of stainless steel conforming to ASTM A240/A240M, Type 304 or 304L. Form enclosure of stainless steel sheets. The optional use of aluminum is permitted for the metering enclosure.\nPaint entire transformer assembly [Munsell 7GY3.29/1.5 green][Munsell 5BG7.0/0.4 sky gray (ANSI 70)][_____], with paint coating system complying with IEEE C57.12.28 [and IEEE C57.12.29 ]regardless of base, cabinet, and tank material. The Munsell color notation is specified in ASTM D1535."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "WARNING SIGNS AND LABELS",
+   "text": "Provide warning signs for the enclosures of pad-mounted transformers having a nominal rating exceeding 600 volts in accordance with NEMA Z535.4 and NEMA 260.\na. When the enclosure integrity of such equipment is specified to be in accordance with IEEE C57.12.28, such as for pad-mounted transformers, provide self-adhesive warning labels on the outside of the high voltage compartment door(s)with nominal dimensions of 178 by 255 mm(7 by 10 inches) with the legend \"WARNING HIGH VOLTAGE\" printed in two lines of nominal 50 mm(2 inch) high letters. Include the work \"WARNING\" in white letters on an orange background and the words \"HIGH VOLTAGE\" in black letters on a white background.\nb. When such equipment is guarded by a fence, mount signs on the fence. Provide metal signs having nominal dimensions of 355 by 255 mm(14 by 10 inches) with the legend \"WARNING HIGH VOLTAGE KEEP OUT\" printed in three lines of nominal 75 mm(3 inch) high white letters on an orange and black field."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "ARC FLASH WARNING LABEL",
+   "text": "Provide arc flash warning label for the enclosure of pad-mounted transformers. Locate this self-adhesive warning label on the outside of the high voltage compartment door warning of potential electrical arc flash hazards and appropriate PPE required. Provide label format as indicated."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "GROUNDING AND BONDING",
+   "text": "UL 467. Provide grounding and bonding as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "PADLOCKS",
+   "text": "Provide padlocks for pad-mounted equipment[ and for each fence gate], keyed [alike][as directed by the Contracting Officer]. Comply with Section 08 71 00 DOOR HARDWARE."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "CAST-IN-PLACE CONCRETE",
+   "text": "Provide concrete associated with electrical work for other than encasement of underground ducts rated for 30 MPa(4000 psi) minimum 28-day compressive strength unless specified otherwise. Conform to the requirements of Section 03 30 00 CAST-IN-PLACE CONCRETE.\nProvide concrete associated with electrical work as follows:\na. Composed of fine aggregate, coarse aggregate, portland cement, and water so proportioned and mixed as to produce a plastic, workable mixture.\nb. Fine aggregate: hard, dense, durable, clean, and uncoated sand.\nc. Coarse aggregate: reasonably well graded from 4.75 mm to 25 mm(3/16 inch to 1 inch).\nd. Fine and coarse aggregates: free from injurious amounts of dirt, vegetable matter, soft fragments or other deleterious substances.\ne. Water: fresh, clean, and free from salts, alkali, organic matter, and other impurities.\nf. Concrete associated with electrical work for other than encasement of underground ducts: 30 MPa(4000 psi) minimum 28-day compressive strength unless specified otherwise.\ng. Slump: Less than 100 mm(4 inches). Retempering of concrete will not be permitted.\nh. Exposed, unformed concrete surfaces: smooth, wood float finish.\ni. Concrete must be cured for a period of not less than 7 days, and concrete made with high early strength portland cement must be repaired by patching honeycombed or otherwise defective areas with cement mortar as directed by the Contracting Officer.\nj. Air entrain concrete exposed to weather using an air-entraining admixture conforming to ASTM C260/C260M .\nk. Air content: between 4 and 6 percent."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.8.1",
+   "part": 2,
+   "title": "Transformer Test Schedule",
+   "text": "The Government reserves the right to witness tests. Provide transformer test schedule for tests to be performed at the manufacturer's test facility. Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date. Notify Contracting Officer 15 calendar days in advance of changes to scheduled date.\na. Test Instrument Calibration\nb. Provide a calibration program which assures that all applicable test instruments are maintained within rated accuracy.\nc. Accuracy: Traceable to the National Institute of Standards and Technology.\nd. Instrument calibration frequency schedule: less than or equal to 12 months for both test floor instruments and leased specialty equipment.\ne. Dated calibration labels: visible on all test equipment.\nf. Calibrating standard: higher accuracy than that of the instrument tested.\ng. Keep up-to-date records that indicate dates and test results of instruments calibrated or tested. For instruments calibrated by the manufacturer on a routine basis, in lieu of third party calibration, include the following:\nh. Maintain up-to-date instrument calibration instructions and procedures for each test instrument.\ni. Identify the third party/laboratory calibrated instrument to verify that calibrating standard is met."
+  },
+  {
+   "ref": "2.8.2",
+   "part": 2,
+   "title": "Design Tests",
+   "text": "IEEE C57.12.00, and IEEE C57.12.90. Section 5.1.2 in IEEE C57.12.80 states that \"design tests are made only on representative apparatus of basically the same design.\" Submit design test reports (complete with test data, explanations, formulas, and results), in the same submittal package as the catalog data and drawings for[ each of] the specified transformer(s), with design tests performed prior to the award of this contract.\na. Tests: certified and signed by a registered professional engineer.\nb. Temperature rise: \"Basically the same design\" for the temperature rise test means a pad-mounted transformer with the same coil construction (such as wire wound primary and sheet wound secondary), the same kVA, the same cooling type (KNAN), the same temperature rise rating, and the same insulating liquid as the transformer specified.\nc. Lightning impulse: \"Basically the same design\" for the lightning impulse dielectric test means a pad-mounted transformer with the same BIL, the same coil construction (such as wire wound primary and sheet wound secondary), and a tap changer, if specified. Design lightning impulse tests includes the primary windings only of that transformer.\nd. IEEE C57.12.90, paragraph 10.3 entitled \"Lightning Impulse Test Procedures,\" and IEEE C57.98 .\ne. State test voltage levels.\nf. Provide photographs of oscilloscope display waveforms or plots of digitized waveforms with test report.\ng. Lifting and moving devices: \"Basically the same design\" requirement for the lifting and moving devices test means a test report confirming that the lifting device being used is capable of handling the weight of the specified transformer in accordance with IEEE C57.12.34.\nh. Pressure: \"Basically the same design\" for the pressure test means a pad-mounted transformer with a tank volume within 30 percent of the tank volume of the transformer specified.\ni. Short circuit: \"Basically the same design\" for the short circuit test means a pad-mounted transformer with the same kVA as the transformer specified."
+  },
+  {
+   "ref": "2.8.3",
+   "part": 2,
+   "title": "Routine and Other Tests",
+   "text": "IEEE C57.12.00. Routine and other tests: performed in accordance with IEEE C57.12.90 by the manufacturer on[ each of] the actual transformer(s) prepared for this project to ensure that the design performance is maintained in production. Submit test reports, by serial number and receive approval before delivery of equipment to the project site. Required tests and testing sequence as follows:\na. Phase relation\nb. Ratio\nc. No-load losses (NLL) and excitation current\nd. Load losses (LL) and impedance voltage\ne. Dielectric\nf. Impulse\ng. Applied voltage\nh. Induced voltage\ni. Leak"
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Conform to IEEE C2, NFPA 70, and to the requirements specified herein. Provide new equipment and materials unless indicated or specified otherwise."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "GROUNDING",
+   "text": "NFPA 70 and IEEE C2, except provide grounding systems with a resistance to solid earth ground not exceeding [25][_____] ohms."
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Grounding Electrodes",
+   "text": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION. Connect ground conductors to the upper end of ground rods by exothermic weld or compression connector. Provide compression connectors at equipment end of ground conductors."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Pad-Mounted Transformer Grounding",
+   "text": "Provide a ground ring around the transformer with [1/0][4/0] AWG bare copper.[ Provide four ground rods in the ground ring, one per corner.][ Provide two ground rods in the ground ring at opposite corners.][ Provide one ground rod in the ground ring with the ground rod located in the transformer cabinet.] Install the ground rods at least 3000 mm(10 feet) apart from each other. Provide separate copper grounding conductors and connect them to the ground loop as indicated. When work in addition to that indicated or specified is required to obtain the specified ground resistance, the provision of the contract covering \"Changes\" applies."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Connections",
+   "text": "Make joints in grounding conductors and loops by exothermic weld or compression connector. Install exothermic welds and compression connectors as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Grounding and Bonding Equipment",
+   "text": "UL 467, except as indicated or specified otherwise."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "INSTALLATION OF EQUIPMENT AND ASSEMBLIES",
+   "text": "Install and connect pad-mounted transformers furnished under this section as indicated on project drawings, the approved shop drawings, and as specified herein."
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Meters and Current Transformers",
+   "text": "ANSI C12.1."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "Where field painting of enclosures is required to correct damage to the manufacturer's factory applied coatings, provide manufacturer's recommended coatings and apply in accordance with manufacturer's instructions."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "WARNING SIGN MOUNTING",
+   "text": "Provide the number of signs required to be readable from each accessible side, but space the signs a maximum of 9 meters(30 feet) apart."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "FOUNDATION FOR EQUIPMENT AND ASSEMBLIES",
+   "text": "Mount transformer on concrete slab as follows:\na. Unless otherwise indicated, provide the slab with dimensions at least 200 mm(8 inches) thick, reinforced with a 152 by 152 mm MW19 by MW19(6 by 6 inches - W2.9 by W2.9) mesh placed uniformly 100 mm(4 inches) from the top of the slab.\nb. Place slab on a 150 mm(6 inch) thick, well-compacted gravel base.\nc. Install slab such that top of concrete slab is approximately 100 mm(4 inches) above the finished grade with gradual slope for drainage.\nd. Provide edges above grade with 15 mm(1/2 inch) chamfer.\ne. Provide slab of adequate size to project at least 200 mm(8 inches) beyond the equipment.\nStub up conduits, with bushings, 50 mm(2 inches) into cable wells in the concrete pad. Coordinate dimensions of cable wells with transformer cable training areas."
+  },
+  {
+   "ref": "3.6.1",
+   "part": 3,
+   "title": "Cast-In-Place Concrete",
+   "text": "Provide cast-in-place concrete work in accordance with the requirements of[ Section 03 30 00 CAST-IN-PLACE CONCRETE][ ACI 318][ ACI 318M]."
+  },
+  {
+   "ref": "3.6.2",
+   "part": 3,
+   "title": "Sealing",
+   "text": "When the installation is complete, seal all entries into the equipment enclosure with an approved sealing method. Provide seals of sufficient strength and durability to protect all energized live parts of the equipment from rodents, insects, or other foreign matter."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.7.1",
+   "part": 3,
+   "title": "Performance of Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS. Submit reports, including acceptance criteria and limits for each test in accordance with NETA ATS \"Test Values\"."
+  },
+  {
+   "ref": "3.7.1.1",
+   "part": 3,
+   "title": "Pad-Mounted Transformers",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition. Check for damaged or cracked insulators and leaks.\nd. Inspect anchorage, alignment, and grounding.\ne. Verify the presence of PCB content labeling.\nf. Verify the bushings and transformer interiors are clean.\ng. Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.\nh. Verify correct liquid level in tanks and bushings.\ni. Verify that positive pressure is maintained on gas-blanketed transformers.\nj. Perform specific inspections and mechanical tests as recommended by manufacturer.\nk. Verify de-energized tap changer position is left as specified.\nl. Verify the presence of transformer surge arresters.\nm. Electrical tests\nn. Perform resistance measurements through all bolted connections with low-resistance ohmmeter.\no. Verify proper secondary voltage phase-to-phase and phase-to-neutral after energization and prior to loading.\np. Perform insulation-resistance tests, winding-to-winding and each winding-to-ground. Calculate polarization index. Verify that the tap changer is set at the specified ratio.\nq. Perform turns-ratio tests at all tap positions.\nr. Perform insulation power-factor or dissipation-factor tests on all windings in accordance with test equipment manufacturer’s published data.\ns. Perform power-factor or dissipation-factor tests on each bushing equipped with a power-factor/capacitance tap. In the absence of a power-factor/capacitance tap, perform hot-collar tests.\nt. Measure the resistance of each high-voltage winding in each de-energized tap-changer position. Measure the resistance of each low-voltage winding in each de-energized tap-changer position, if applicable.\nu. Remove and test a sample of insulating liquid for the following: Dielectric breakdown voltage, Acid neutralization number, Specific gravity, Interfacial tension, Color, Visual Condition, Water in insulating liquids (Required on 25 kV or higher voltages and on all silicone-filled units.), and Power factor or dissipation factor.\nv. Perform dissolved-gas analysis (DGA) on a sample of insulating liquid."
+  },
+  {
+   "ref": "3.7.1.2",
+   "part": 3,
+   "title": "Current Transformers",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Verify correct connection.\ne. Verify that adequate clearances exist between primary and secondary circuit wiring.\nf. Verify the unit is clean.\ng. Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.\nh. Verify that all required grounding and shorting connections provide good contact.\ni. Verify correct operation of transformer withdrawal mechanism and grounding operation.\nj. Verify appropriate lubrication on moving current-carrying parts and on moving and sliding surfaces.\nk. Electrical tests\nl. Perform resistance measurements through all bolted connections with low-resistance ohmmeter, if applicable.\nm. Perform insulation-resistance test.\nn. Perform a polarity test.\no. Perform a ratio-verification test."
+  },
+  {
+   "ref": "3.7.1.3",
+   "part": 3,
+   "title": "Watthour Meter",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Verify tightness of electrical connections.\ne. Electrical tests\nf. Calibrate watthour meters according to manufacturer's published data.\ng. Verify that correct multiplier has been placed on face of meter, where applicable\nh. Verify that current transformer secondary circuits are intact."
+  },
+  {
+   "ref": "3.7.1.4",
+   "part": 3,
+   "title": "Grounding System",
+   "text": "a. Visual and mechanical inspection\nb. Inspect ground system for compliance with contract plans and specifications.\nc. Electrical tests\nd. Perform ground-impedance measurements utilizing the fall-of-potential method. On systems consisting of interconnected ground rods, perform tests after interconnections are complete. On systems consisting of a single ground rod perform tests before any wire is connected. Take measurements in normally dry weather, not less than 48 hours after rainfall. Use a portable ground resistance tester in accordance with manufacturer's instructions to test each ground or group of grounds. Use an instrument equipped with a meter reading directly in ohms or fractions thereof to indicate the ground value of the ground rod or grounding systems under test.\ne. Submit the measured ground resistance of each ground rod and grounding system, indicating the location of the rod and grounding system. Include the test method and test setup (i.e., pin location) used to determine ground resistance and soil conditions at the time the measurements were made."
+  },
+  {
+   "ref": "3.7.1.5",
+   "part": 3,
+   "title": "Surge Arresters, Medium- and High-Voltage",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Inspect anchorage, alignment, grounding, and clearances.\ne. Verify the arresters are clean.\nf. Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.\ng. Verify that the ground lead on each device is individually attached to a ground bus or ground electrode.\nh. Electrical tests\ni. Perform resistance measurements through all bolted connections with low-resistance ohmmeter, if applicable.\nj. Perform an insulation-resistance test on each arrester, phase terminal-to-ground.\nk. Test grounding connection."
+  },
+  {
+   "ref": "3.7.2",
+   "part": 3,
+   "title": "Follow-Up Verification",
+   "text": "Upon completion of acceptance checks and tests, show by demonstration in service that circuits and devices are in good operating condition and properly performing the intended function. As an exception to requirements stated elsewhere in the contract, notify the Contracting Officer 5 working days in advance of the dates and times of checking and testing."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Pad-mounted Transformer Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Pad-mounted Transformers",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.7"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Transformer Efficiencies",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Transformer Test Schedule",
+   "government_approval": true,
+   "paragraph_ref": "2.8"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Design Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.8"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Routine and Other Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.8"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Transformer(s), Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  }
+ ]
+}

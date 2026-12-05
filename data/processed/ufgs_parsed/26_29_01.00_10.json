@@ -1,0 +1,628 @@
+{
+ "section_number": "26 29 01.00 10",
+ "title": "ELECTRIC MOTORS, 3-PHASE VERTICAL INDUCTION TYPE",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN BEARING MANUFACTURERS ASSOCIATION (ABMA)\nABMA 9 (2015; R 2020; Errata 2026) Load Ratings and Fatigue Life for Ball Bearings\nABMA 11 (2014; R 2020) Load Ratings and Fatigue Life for Roller Bearings\nASTM INTERNATIONAL (ASTM)\nASTM A123/A123M (2024) Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products\nASTM A153/A153M (2023) Standard Specification for Zinc Coating (Hot-Dip) on Iron and Steel Hardware\nASTM B344 (2020; R 2025) Standard Specification for Drawn or Rolled Nickel-Chromium and Nickel-Chromium-Iron Alloys for Electrical Heating Elements\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 43 (2013) Recommended Practice for Testing Insulation Resistance of Rotating Machinery\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA MG 00001 (2024) Motors and Generators\nU.S. ARMY CORPS OF ENGINEERS (USACE)\nEM 385-1-1 (2024) Safety -- Safety and Occupational Health (SOH) Requirements"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "SUMMARY",
+   "text": "The work under this section includes providing all labor, equipment, and material and performing all operations required to design, manufacture, assemble, test, and package and deliver the vertical induction motors for driving pumps specified under Section 35 45 01 VERTICAL PUMPS, AXIAL-FLOW AND MIXED-FLOW IMPELLER TYPE.\na. Supply motors complete with all accessories, spare parts, tools, and manufacturer's data and instructions as specified herein.\nb. Submit complete instructions for the proper installation, inspection, and maintenance of the machines provided for this particular service. Submit instruction manuals to the Contracting Officer not later than the date the equipment is shipped from the manufacturer's plant. In the instructions, include a cross-sectional drawing indicating the major component parts of the motor and the procedure for disassembly.\nc. With the instruction manual, submit a complete list of renewal parts with prices for each different rating of motor."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-01 Preconstruction Submittals\nLong Term Storage; G, [_____]\nAntireverse Device Alternate; G, [_____]\nSD-02 Shop Drawings\nMotors; G, [_____]\nSD-03 Product Data\nInsulated Windings; G, [_____]\nDuty Cycle; G, [_____]\nMotors; G, [_____]\nGovernment Study\nSpare Parts\nSD-06 Test Reports\nStarting Capabilities\nFactory Tests\nAcceptance Checks And Tests; G, [_____]\nSD-07 Certificates\nEfficiency\nFactory Tests\nSD-10 Operation and Maintenance Data\nInstructions; G, [_____]"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Corrosion Prevention and Finish Painting",
+   "text": "The equipment provided under these specifications will be subjected to severe moisture conditions. Design the equipment to render it resistant to corrosion from such exposure. The general requirements to be followed to mitigate corrosion are specified below. Any additional special treatment or requirement considered necessary for any individual items is specified under the respective item. However, other corrosion-resisting treatments that are the equivalent of those specified herein may, with the approval of the Contracting Officer, be used."
+  },
+  {
+   "ref": "1.4.1.1",
+   "part": 1,
+   "title": "Fastenings and Fittings",
+   "text": "Where practicable, all screws, bolts, nuts, pins, studs, springs, washers, and other similar fittings must be of corrosion-resisting material or must be treated in an approved manner to render them resistant to corrosion."
+  },
+  {
+   "ref": "1.4.1.2",
+   "part": 1,
+   "title": "Corrosion-Resisting Materials",
+   "text": "Corrosion-resisting steel, copper, brass, bronze, copper-nickel, and nickel-copper alloys are acceptable corrosion-resisting materials."
+  },
+  {
+   "ref": "1.4.1.3",
+   "part": 1,
+   "title": "Corrosion-Resisting Treatments",
+   "text": "Hot-dip galvanizing must be in accordance with ASTM A123/A123M or ASTM A153/A153M as applicable. Other corrosion-resisting treatments may be used if approved by the Contracting Officer."
+  },
+  {
+   "ref": "1.4.1.4",
+   "part": 1,
+   "title": "Frames",
+   "text": "Clean rust, grease, millscale, and dirt from motor frames, end bells, covers, conduit boxes, and any other parts, if of steel, and if they will be coated during the process of insulating the windings. Then treat and rinse in accordance with manufacturer's standard process. If any of the above-listed parts are not coated during the process of insulating the windings then, in addition to the above, give the parts one coat of primer and then two coats of manufacturer's standard moisture-resistant coating, processed as required."
+  },
+  {
+   "ref": "1.4.1.5",
+   "part": 1,
+   "title": "Cores",
+   "text": "Thoroughly clean and immediately prime the assembled motor core by applying a minimum of two coats of a moisture-resisting and oil-resisting insulating compound. Give air gap surfaces a minimum of one coat."
+  },
+  {
+   "ref": "1.4.1.6",
+   "part": 1,
+   "title": "Shafts",
+   "text": "Clean rust, grease, and dirt from exposed surfaces of motor shafts. Except for bearing surfaces, give motor shafts one coat of a zinc molybdate or equivalent primer and two coats of a moisture-proof coating, each cured as required. Shafts of a corrosion-resisting steel may be used in lieu of the above treatment."
+  },
+  {
+   "ref": "1.4.1.7",
+   "part": 1,
+   "title": "Finish Painting",
+   "text": "Finish painting of all equipment must be in accordance with the standard practice or recommendation of the manufacturer for the installed conditions, as approved by the Contracting Officer."
+  },
+  {
+   "ref": "1.4.2",
+   "part": 1,
+   "title": "Government Study",
+   "text": "Submit the specified data. Supply to the Government, for completion of its Motor Torque and Accelerating Time Studies (MTATS), the following data:\na. Complete equivalent circuit data referred to the stator with friction, windage, and stray load losses.\nb. Current, power factor, and torque versus speed (0-100 percent, inclusive, in 1 percent increments up to 95 percent and in 0.1 percent increments above 95 percent) and load (0-125 percent, inclusive, in 25 percent increments) as a function of line voltage (from 80 percent to 110 percent, inclusive, in 5 percent increments), for rated and 90 percent of rated voltage at starter. Only tabulated data will be required.\nc. Load inertia, Wk2 of motor rotating parts, pound-foots.\nd. Load inertia, Wk2 of pump rotating parts (wet), pound-foot2."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING",
+   "text": "Ship each motor in the vertical position with the rotor blocked inside the stator to prevent damage to the bearings. Securely mount the motor on a skid or pallet of ample size. Box all small parts or elements. Perform the skid mounting and boxing in a manner which will prevent damage or distortion to the motor during loading, shipment, unloading, indoor storage, and subsequent handling. Provide weatherproof covers as necessary to protect the motor and appurtenances during shipment. [Furnish for unloading and handling at the destination any eyebolts, special slings, strongbacks, or other devices used in loading the equipment at the manufacturer's plant, and these items must become the property of the Government.]"
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Impact Recorder",
+   "text": "Ship each motor with a three-way temporary impact recorder to measure magnitude and direction of longitudinal (Y), lateral (X), and vertical (Z) impacts suffered during shipment. If the recorder indicates impacts equal to or greater than limits determined by the Contractor prior to shipment for any of the three directions specified herein, inspect and test motor to determine extent of damage, if any, and repair or replace any damaged equipment."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Long Term Storage",
+   "text": "Store all provided equipment provided for [_] [days][months]. The storage site must meet the manufacturer's recommendations for indoor storage. The equipment will be subject to periodic inspection by the Government to ensure that proper storage conditions are maintained. Submit the storage site description, location, description of environmental controls, and means of access."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 08 00 APPARATUS INSPECTION AND TESTING applies."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "NAMEPLATES",
+   "text": "Provide nameplates for each motor with motor characteristics in accordance with NEMA MG 00001. Nameplates must include rated voltage, rated full-load amperes, rated horsepower, service factor, number of phases, RPM at rated load, frequency, code letter, locked-rotor amperes, duty rating, insulation system designation, and maximum ambient design temperature."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "GUARDS AND PROTECTIVE ENCLOSURES",
+   "text": "For all moving, energized, or other parts where accidental contact might be hazardous to personnel, equip with adequate guards, rails, or other suitable enclosures to prevent accidental contact. For all lubrication fittings, pipe to convenient locations where fittings can be serviced."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "MOTORS",
+   "text": "The motors to be supplied under these specifications must be of the vertical shaft type as required by the pump manufacturer, normal or low starting torque, low starting current, squirrel-cage induction type, designed for full voltage starting, of drip-proof construction, and conforming to the applicable requirements of NEMA MG 00001 , except as hereinafter specified.\na. Submit equipment foundation dimensions; outline drawings with weights, nameplate data, and details showing method of mounting and anchoring the motor. Obtain Contracting Officer's approval in writing prior to the commencement of manufacture of motors.\nb. Submit complete descriptive specification of each type and size motor provided, with necessary cuts, photographs, and drawings to clearly indicate the construction of the motor, the materials and treatments used to prevent corrosion of parts, bearing construction, and type of insulation used on all windings.\nc. Submit all information required for selection of protective and control equipment and for operational setting, such as, but not limited to, normal and maximum operation temperature for windings and bearings, overload trip setting for motor at pump maximum head condition and starting times for starting at rated and 90 percent starter voltage."
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Rating",
+   "text": "Wind each motor for three-phase, 60-Hz, alternating current, and for the respective operating voltage listed below:\nPLANT | PUMP | SERVICE | MOTOR OPERATING VOLTAGE [_____] | [_____] | [_____] | [_____] [_____] | [_____] | [_____] | [_____]\nDesign the motor for operation in a 40 degrees C(105 degrees F)ambient temperature, and all temperature rises must be above this ambient temperature. The rated horsepower of the motor must be not less than 110 percent of the determined maximum load requirement of the pump. [Supply voltage unbalance will be [_] percent, and the motor must provide the indicated horsepower after the voltage unbalance derating of NEMA MG 00001 paragraph 20.24. ]Motors must have a service factor of 1.0 or must be applied using a service factor of 1.0 if standard service factor is greater than 1.0. The temperature rise above the ambient temperature for continuous rated full-load conditions and for the class of insulation used must not exceed the values given in NEMA MG 00001, paragraph 12.42 or paragraph 20.8."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "Operating Characteristics",
+   "text": ""
+  },
+  {
+   "ref": "2.3.2.1",
+   "part": 2,
+   "title": "Torques",
+   "text": "Starting torque must be sufficient to start the pump to which the motor will be connected under the maximum conditions specified, but in no case must the starting torque be less than 60 percent of full-load torque. Breakdown torque must be not less than [200] [150] percent of full-load torque."
+  },
+  {
+   "ref": "2.3.2.2",
+   "part": 2,
+   "title": "Locked-Rotor Current",
+   "text": "The locked-rotor current must not exceed [600] [500] percent of normal full-load running current. [The locked-rotor current must not exceed [_____] amps at 90 percent of rated voltage during any point in the starting cycle under worst case starting conditions. For reduced voltage starting, apply the above criteria to supply side of the starter.]"
+  },
+  {
+   "ref": "2.3.2.3",
+   "part": 2,
+   "title": "Starting Capabilities",
+   "text": "Large motors, on the basis of the load torque characteristics and the load inertia Wk2 listed in NEMA MG 00001 , paragraphs 20.10 and 20.11, must as a minimum be capable of making the starts required in NEMA MG 00001, paragraph 20.12. Smaller motors must conform to the requirements in NEMA MG 00001, paragraph 12.54. Submit certified test reports, when available, of tests previously performed on motors of each type and size specified or calculated data to substantiate the motor's capability to conform to the specified requirements."
+  },
+  {
+   "ref": "2.3.2.4",
+   "part": 2,
+   "title": "Duty Cycle",
+   "text": "Submit an analysis to verify that the motor, when operated in accordance with the duty cycle specified, will not undergo injurious temperature rise. If the duty cycle cannot be met with a standard NEMA design motor, the motor manufacturer must provide a description of proposed modifications to provide such compliance. Each motor, when operating at rated voltage and frequency and on the basis of the connected pump load inertia Wk2 and the speed-torque characteristics of the load during starting conditions as furnished by the pump manufacturer, must be capable of performing on a continuous basis the following motor duty cycle without injurious temperature rise: [operation at rated load over a period of approximately [_____] [hours] [days]] [a running period at rated load of not less than [_____] [minutes] [hours] and a standstill period of not less than [_____] [minutes] [hours].] Provided on each motor a starting information nameplate setting forth the starting capabilities. This nameplate must also include the minimum time at standstill and the minimum running time prior to an additional start."
+  },
+  {
+   "ref": "2.3.2.5",
+   "part": 2,
+   "title": "Balance",
+   "text": "The balance for each motor when measured in accordance with NEMA MG 00001, Part 7, must not exceed the values specified. [Each motor's characteristics must meet the provisions of Section 35 45 01 VERTICAL PUMPS, AXIAL-FLOW AND MIXED-FLOW IMPELLER-TYPE.]"
+  },
+  {
+   "ref": "2.3.2.6",
+   "part": 2,
+   "title": "Noise",
+   "text": "All motors must operate at a noise level less than 85 decibels A-weighted mean sound pressure level (dBA). Determine noise in accordance with NEMA MG 00001 Part 9. The specified noise limit applies for a reference distance of one meter for free-field conditions."
+  },
+  {
+   "ref": "2.3.2.7",
+   "part": 2,
+   "title": "Efficiency",
+   "text": "The tested full load efficiency must meet or exceed the minimum value listed in NEMA MG 00001 Table 12.[11][12]. The nameplate full load efficiency must meet or exceed the nominal value listed in NEMA MG 00001 Table 12[11][12]."
+  },
+  {
+   "ref": "2.3.3",
+   "part": 2,
+   "title": "Frames and Brackets",
+   "text": "Frames and end brackets must be of cast iron, cast steel, or welded steel. The mounting ring, unless otherwise approved, must be built integral with the frame or lower end bracket and arranged for direct mounting on the pump, or station floor, or as required by the installation conditions. Treatment against corrosion must be as specified in paragraph QUALITY ASSURANCE."
+  },
+  {
+   "ref": "2.3.3.1",
+   "part": 2,
+   "title": "Stator Frame",
+   "text": "The stator frame must be rigid and sufficiently strong to support the weight of the upper bearing bracket load, the weight of the stator core and windings, and to sustain the operating torques without perceptible distortion. Support the stator frame, if not directly mounted on the pump, on a motor base or drive pedestal which in turn will be supported on sole plates or other suitable structure installed in the concrete foundation constructed as part of the pumping station structure. Provide the motor base or drive pedestal with bolts and dowels for fastening to the sole plates or supporting structure for preserving the alignment."
+  },
+  {
+   "ref": "2.3.3.2",
+   "part": 2,
+   "title": "Supporting Bracket",
+   "text": "The upper bracket supporting the thrust bearing and upper guide bearings must have sufficient strength and rigidity to support the weight of the entire rotating element of the motor, together with the pump impeller and shaft, and the hydraulic thrust of the pump impeller."
+  },
+  {
+   "ref": "2.3.3.3",
+   "part": 2,
+   "title": "Overspeed Alternate",
+   "text": "Design each motor to withstand indefinitely, without injury, the maximum overspeed to which the motor will be subjected when the pump to which it is connected is acting as a hydraulic turbine under the maximum head with the pump discharge pipe open."
+  },
+  {
+   "ref": "2.3.3.4",
+   "part": 2,
+   "title": "Antireverse Device Alternate",
+   "text": "Installed as an integral part of the motor a self-actuated backstop device or antireversing ratchet, to prevent reverse rotation of the pump due to loss of power or failure of the electric prime mover. Submit the design of the device for approval by the Contracting Officer. The design must have sufficient capacity to prevent reverse rotation with a back-flow through the pump due to a [___] foot differential head. If the device requires a lubrication system, provide an oil reservoir independent of the one used for the thrust bearing and complete with visible oil level gauge and 120-volt a.c. rated high and low level contacts. Terminate all electrical leads in the accessory terminal box specified in paragraph MOTOR TERMINALS AND BOXES. The lubricant for the antireverse device must contain a corrosion inhibitor. Show the type and grade of lubricant on a special nameplate attached to the frame adjacent to the lubricating filling device."
+  },
+  {
+   "ref": "2.3.3.5",
+   "part": 2,
+   "title": "Eyebolts",
+   "text": "Provide eyebolts, lugs, or other approved means for assembling, dismantling, and removing the motor, if required, from above using an overhead crane. Provide with the motor all lifting devices required for use in conjunction with the crane."
+  },
+  {
+   "ref": "2.3.4",
+   "part": 2,
+   "title": "Cores",
+   "text": "The cores for the stators and rotors must be built up of separately punched thin laminations of low-hysteresis loss, nonaging, annealed, electrical silicon steel, assembled under heavy pressure, and clamped in such a manner as to ensure that the assembled core is tight at the top of the teeth of the laminated core. Properly insulate laminations from each other. Use only laminations free from burrs, and remove all burrs or projecting laminations from the slots of the assembled cores. Cores must be keyed, dovetailed, or otherwise secured to the shaft or frame in an approved manner. Treatment against corrosion must be as specified in paragraph QUALITY ASSURANCE."
+  },
+  {
+   "ref": "2.3.5",
+   "part": 2,
+   "title": "Insulated Windings",
+   "text": "All motors must have a nonhygroscopic, sealed, fungus-resisting insulation of a type designed and constructed to withstand severe moisture conditions, and insofar as practicable, to operate after long periods of idleness without previous drying out. All windings and connections must be of the sealed type as defined in NEMA MG 00001 paragraph 1.27.2. If, in the opinion of the Contracting Officer, the insulation proposed is not of the quality specified, the motors will not be accepted. Submit motor design curves and motor speed-torque curves, as specified. Unless otherwise approved, completely assemble insulated windings in the motor core before impregnating with the insulating compound. The compound must consist of 100 percent solid resin.\na. Impregnation of the windings with the insulating compound must be by vacuum impregnation method followed by baking. Repeat the procedure as often as necessary to fill in and seal over the interstices of the winding, but in no case must the number of dips and bakes be less than two dips and bakes when the vacuum method of impregnation is used. The completed stator must be of a type that is capable of passing the submerged or sprayed water test, as applicable, required by NEMA MG 00001 paragraph 12.62 and 20.18.\nb. Random wound coils may be used on motors supplied in NEMA frame size 445 TP and smaller. The components of the insulation system and the conductor insulation of the coils must be Class F insulation with a 1.15 service factor as defined in NEMA MG 00001 paragraph 1.66. After winding, encapsulate the completely wound stator with an insulating resin as defined in NEMA MG 00001 paragraph 1.27.1.\nc. Use form wound coils on motors supplied in NEMA frames larger than 445 TP. The components of the insulation system and the coil insulation of the rectangular conductors must conform to Class F insulation with a 110 percent continuous overload factor as defined in NEMA MG 00001, paragraph 1.66. The completed stator windings and connections must be of the sealed type as defined in NEMA MG 00001paragraph 1.27.2.\nd. Insulation to ground must be processed on the coil. Slot tubes or cells are not acceptable. The insulation must be of adequate thickness and breakdown strength throughout the length of the coil. Use mica in the slot portion, and mica must be of adequate thickness to withstand the dielectric tests specified in paragraph FACTORY TESTS. Form wound coils must be of such uniformity that the stator windings on motors of equal ratings must be alike, in shape and size, and be interchangeable.\ne. Submit motor design (characteristic) curves or tabulated data (test or calculated), indicating the speed, power factor, efficiency, current, and kilowatt input, all plotted or tabulated against torque or percent load as abscissa. The base value must be given whether ANSI or IEEE standard system is used. Provide the maximum allowable reverse rotation speed for the motor.\nf. Submit [pump and] motor speed-torque curves for the pump starting operation. Plot the motor speed-torque curves for the following values of voltage at the motor terminals: The output of the [closed transition auto-transformer-type reduced voltage] [_____] starter supplied at rated and 90 percent of rated motor voltage [and connected on its 65 percent and 80 percent taps]. [Plot the pump torque curve for starting and accelerating against maximum head. Furnish computations to demonstrate that the motor furnished will carry the pump load under all the foregoing conditions.]\ng. Coils of all windings must be fully braced so that vibration is virtually eliminated during repeated starts as required by the duty cycle specified as well as during normal operation. If a tied system is used it must be such that no tie depends upon the integrity of any other tie within the system."
+  },
+  {
+   "ref": "2.3.6",
+   "part": 2,
+   "title": "Thermal Protection",
+   "text": "For motors rated 6000 hp or greater, provide resistance temperature detectors (two per phase) in accordance with NEMA MG 00001, paragraph 20.27. Detectors must have a copper resistance element having a resistance of 10 ohms at 25 degrees C(76 degrees F). Terminate leads on the terminal blocks specified in paragraph MOTOR TERMINALS AND BOXES. For motors rated less than 6000 hp, embed resistance temperature dectors (one per phase) in the windings. The detectors with all necessary additional equipment, as required, must prevent motor operation when the critical temperature is reached. Terminate all outgoing wiring on the terminal blocks specified in paragraph MOTOR TERMINALS AND BOXES."
+  },
+  {
+   "ref": "2.3.7",
+   "part": 2,
+   "title": "Winding Heaters",
+   "text": "Wrap heaters around the winding end turns. Designate heaters for operation on 120 volts, 1-phase, 60 Hz, alternating current and of sufficient capacity or wattage that, when energized, they will hold the temperature of the motor windings approximately 10 degrees C above the ambient temperature. Design heaters for continuous operation and to withstand at least 10 percent overvoltage continuously. The rate of heat dissipation must be uniform throughout the effective length of the heater. Heaters installed around the winding end turns must consist of the required turns of heating cable wrapped around the end turns and secured in place before the winding is impregnated."
+  },
+  {
+   "ref": "2.3.7.1",
+   "part": 2,
+   "title": "Heating Element",
+   "text": "Heating element must conform to the requirements of ASTM B344 for an 80 percent nickel and 20 percent chromium alloy."
+  },
+  {
+   "ref": "2.3.7.2",
+   "part": 2,
+   "title": "Sheath",
+   "text": "Sheath must be of a corrosion-resisting, nonoxidizing metal and must have a wall thickness not less than 0.625 mm(0.025 inch)."
+  },
+  {
+   "ref": "2.3.7.3",
+   "part": 2,
+   "title": "Insulation",
+   "text": "Insulation must be a granular mineral refractory material, highly resistant to heat, and must have a minimum specific resistance of 1,000 megohms per inch cubed at 535 degrees C(1,000 degrees F). Insulation for the heating cable (winding wraparound type) type heaters must be suitable for a conductor temperature of 180 degrees C(356 degrees F)."
+  },
+  {
+   "ref": "2.3.7.4",
+   "part": 2,
+   "title": "Terminals",
+   "text": "Terminals of the heater, including the leads, must be watertight. Provide heater terminals with leads suitable for making connections to the drip-proof terminal box provided in paragraph MOTOR TERMINALS AND BOXES. [The terminal box must be readily accessible through the crating so that winding heaters can be energized while motors are in storage.]"
+  },
+  {
+   "ref": "2.3.8",
+   "part": 2,
+   "title": "Shafts",
+   "text": "Shafts must be made of high grade steel, finished all over, and of ample size to drive the pumps under maximum load conditions. Shafts must be of [hollow] [solid] types as required by the pump manufacturer. See paragraph QUALITY ASSURANCE for treatment against corrosion. Coordinate the connection with the pump shaft."
+  },
+  {
+   "ref": "2.3.9",
+   "part": 2,
+   "title": "Bearings",
+   "text": ""
+  },
+  {
+   "ref": "2.3.9.1",
+   "part": 2,
+   "title": "Loading",
+   "text": "Bearings must be capable of withstanding all stresses incidental to the normal operation of the unit [and the maximum speed of the pumping unit when operating in the reverse direction]."
+  },
+  {
+   "ref": "2.3.9.2",
+   "part": 2,
+   "title": "Thrust Bearings",
+   "text": "Thrust bearings must be of the antifriction type of either the ball or roller type. Do not use tandem or series bearing assemblies. Antifriction bearings must conform to the requirements of ABMA 9 an d ABMA 11."
+  },
+  {
+   "ref": "2.3.9.3",
+   "part": 2,
+   "title": "Guide Bearings",
+   "text": "Guide bearings must be of the sleeve or antifriction type of either the ball or roller type or a combination of sleeve and antifriction bearings."
+  },
+  {
+   "ref": "2.3.9.4",
+   "part": 2,
+   "title": "Lubrication",
+   "text": "Bearings must be either oil or grease lubricated, and the lubricant used must contain a corrosion inhibitor. Show the type and grade of lubricant used on a special nameplate which must be attached to the frame of the motor adjacent to the bearing lubricant filling device. In addition to the quantity of lubricant required to fill each motor's lubricating system initially, provide spare lubricant in sufficient quantity to purge and refill each motor's lubricating system."
+  },
+  {
+   "ref": "2.3.9.5",
+   "part": 2,
+   "title": "Bearing Housings",
+   "text": "Bearing housings must be of a design and method of assembly that will permit ready removal of the bearings, prevent escape of lubricant and entrance of foreign matter, and protected by the lubricant when the motor is idle. Except for prelubricated antifriction bearings of an approved type, provide suitable means to apply and drain the lubricant. For oil-lubricated bearing housings, provide readily visible oil-level indicator gauges."
+  },
+  {
+   "ref": "2.3.9.6",
+   "part": 2,
+   "title": "Cooling",
+   "text": "All bearings must be self-cooling unless otherwise specifically approved by the Contracting Officer. If the use of cooling is approved, the means employed must, unless otherwise approved by the Contracting Officer, require no auxiliary pumping equipment; and provide suitable means to indicate the bearing temperature, actuate an alarm when the bearing temperature is above normal, and actuate a device to shut down the motor when the maximum safe operating temperature of the bearing is reached. Cooling coils must be of copper tubing and designed for the operating pressure used to circulate the cooling water. Cooling water temperature will be [_____] degrees C."
+  },
+  {
+   "ref": "2.3.9.7",
+   "part": 2,
+   "title": "Rating",
+   "text": "Antifriction bearings must be rated on the basis of a minimum life factor of 8,800 hours, based on the life expectancy of 90 percent of the group, unless otherwise approved by the Contracting Officer."
+  },
+  {
+   "ref": "2.3.9.8",
+   "part": 2,
+   "title": "Shaft Currents",
+   "text": "Insulate or otherwise protect bearings against the damaging effects of shaft currents."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "SURGE PROTECTION",
+   "text": ""
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Surge Capacitors",
+   "text": "Provide a three-pole capacitor unit, equipped with built-in discharge resistors and using a non-polychlorinated biphenyl (PCB) insulating medium, in the main terminal box. Each pole must be rated [0.5 microfarad and [2,400] [4,160] volts line-to-line] [1.0 microfarad and 650 volts line-to-line]. Provide removable bus links for motor testing. These links must be treated to resist corrosion, designed to maintain a positive contact, and have low contact resistance."
+  },
+  {
+   "ref": "2.4.2",
+   "part": 2,
+   "title": "Surge Arresters",
+   "text": "In the main terminal box, provide surge arresters of the station type with porcelain tops. The arresters must be of the metal-oxide type rated [3,000] [4,500] [_____] volts maximum continuous operating voltage (MCOV) line-to-ground. Provide removable bus links for motor testing. These links must be treated to resist corrosion, designed to maintain a positive contact, and have low contact resistance."
+  },
+  {
+   "ref": "2.4.3",
+   "part": 2,
+   "title": "Space Heater",
+   "text": "If recommended by the surge protection manufacturer, provide a space heater of adequate capacity and rated 120 volts. Space heaters must have a maximum watt density of 20 watts per square inch."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "MOTOR TERMINALS AND BOXES",
+   "text": ""
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "Stator Terminal Box",
+   "text": "Supply drip-proof cast iron or steel conduit terminal boxes, treated as specified for frames in paragraph QUALITY ASSURANCE, for housing the stator lead connections [surge capacitors] [and surge arresters]. Boxes must have adequate space to facilitate the installation and maintenance of cables and equipment. Boxes must have a [bolted] [hinged securable] cover providing unrestricted access, be mounted on the motor frame, and have an auxiliary floor supporting structure, when required, supplied by the motor manufacturer. Conduit entrance must be from the bottom. Design the boxes to permit removal of motor supply leads when the motor is removed. [Provide a \"HIGH VOLTAGE - [_____] VOLTS\" warning sign on the cover of the box.] [When looking down on the motor/pump assembly, the terminal box must be located between [_____] degrees and [_____] degrees clockwise from the discharge elbow of the pump.]"
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Stator Terminals",
+   "text": "Insulated terminal leads must receive a treatment equal to that of the motor winding. Bring leads out of the stator frame and provide with terminal lugs for connection to the motor supply wiring."
+  },
+  {
+   "ref": "2.5.3",
+   "part": 2,
+   "title": "Grounding",
+   "text": "In the stator terminal box, provide a ground bus and means for external connection to the station grounding system when surge protection is provided."
+  },
+  {
+   "ref": "2.5.4",
+   "part": 2,
+   "title": "Accessory Leads and Boxes",
+   "text": "Bring terminal leads for motor winding space heaters, [surge protection equipment space heater], [resistance temperature detectors] [thermistors] and any other auxiliary equipment into conveniently located terminal boxes. Provide terminal leads with terminal blocks for extension by others. The terminal boxes must be drip-proof and treated as specified for frames in paragraph QUALITY ASSURANCE. All auxiliary wiring must be stranded copper conductors with 600-volt flame-retardant insulation, except temperature detector leads may be in accordance with the manufacturer's standard practice. Legibly and accurately identify all wiring and terminals."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "WRENCHES, TOOLS, AND SPECIAL EQUIPMENT",
+   "text": "Provide all nonstandard and special equipment required for dismantling, reassembly, and general maintenance of the motor units. Provide one complete set of lifting attachments such as detachable eyebolts or special slings for handling various parts with a hoist."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "FACTORY TESTS",
+   "text": "Give one motor of each rating type, selected at random by the Contracting Officer, a complete test. Give the remaining motors a check test.\na. Submit test reports recording all data obtained during the tests specified to the Contracting Officer for each motor used. Test reports must include performance curves indicating the results of subparagraph COMPLETE TEST below.\nb. Submit certified results of a \"Complete Test\" for duplicate equipment. It will be accepted in lieu of the \"Complete Test\" as specified in subparagraph COMPLETE TEST below for equipment of the respective rating and type.\nc. No substitute will be accepted for the \"Check Test.\" The base value must be given whether ANSI or IEEE standard system is used. All complete tests must be [witnessed by the Contracting Officer] [unless waived in writing]."
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "Complete Test",
+   "text": "A complete test of a motor must include the following:"
+  },
+  {
+   "ref": "2.7.1.1",
+   "part": 2,
+   "title": "Excitation Test",
+   "text": "Including a plot of volts as abscissa versus amperes and watts as ordinates."
+  },
+  {
+   "ref": "2.7.1.2",
+   "part": 2,
+   "title": "Impedance Test",
+   "text": "Including a plot of volts as abscissa versus amperes and watts as ordinates."
+  },
+  {
+   "ref": "2.7.1.3",
+   "part": 2,
+   "title": "Performance Test",
+   "text": "Including a plot of torque or percent load as abscissa versus efficiency, power factor, amperes, watts, and RPM or percent slip as ordinates."
+  },
+  {
+   "ref": "2.7.1.4",
+   "part": 2,
+   "title": "Speed-Torque Test",
+   "text": "Pony brake or other equivalent method. Including a plot of torque in foot-pounds as abscissa versus speed in RPM as ordinate."
+  },
+  {
+   "ref": "2.7.1.5",
+   "part": 2,
+   "title": "Temperature Test",
+   "text": "Made on completion of paragraph c above. (If screens are provided over openings, test will be made with screens removed and by thermometer)."
+  },
+  {
+   "ref": "2.7.1.6",
+   "part": 2,
+   "title": "Insulation Resistance-Temperature Test",
+   "text": "Perform the test after a heat run, readings being taken at approximately 10 degrees C intervals. Determine temperature by the resistance method. Plot test result values on semilogarithmic graphs, the insulation resistance values as logarithmic ordinates, and the temperature values as uniform abscissas. For comparison purposes, on the same sheet with the insulation resistance-temperature test curve, plot a curve indicating the safe operating value of insulation resistance."
+  },
+  {
+   "ref": "2.7.1.7",
+   "part": 2,
+   "title": "Cold and Hot Resistance Measurement",
+   "text": ""
+  },
+  {
+   "ref": "2.7.1.8",
+   "part": 2,
+   "title": "Dielectric Test",
+   "text": ""
+  },
+  {
+   "ref": "2.7.1.9",
+   "part": 2,
+   "title": "Sound Level Test",
+   "text": "In accordance with EM 385-1-1."
+  },
+  {
+   "ref": "2.7.1.10",
+   "part": 2,
+   "title": "Vibration Measurement",
+   "text": "In accordance with NEMA MG 00001 Part 7."
+  },
+  {
+   "ref": "2.7.1.11",
+   "part": 2,
+   "title": "Conformance Tests",
+   "text": "In accordance with NEMA MG 00001 paragraph [12.62][12.63][20.18]."
+  },
+  {
+   "ref": "2.7.2",
+   "part": 2,
+   "title": "Check Test",
+   "text": "A check test of a motor must include the following:"
+  },
+  {
+   "ref": "2.7.2.1",
+   "part": 2,
+   "title": "Routine Test",
+   "text": "Test in accordance with NEMA MG 00001 paragraph [12.55][20.16.2][31.6.2]."
+  },
+  {
+   "ref": "2.7.2.2",
+   "part": 2,
+   "title": "Cold Resistance Measurement",
+   "text": ""
+  },
+  {
+   "ref": "2.7.2.3",
+   "part": 2,
+   "title": "Insulation Resistance and Winding Temperature",
+   "text": "Insulation resistance and winding temperature at time the insulation resistance was measured."
+  },
+  {
+   "ref": "2.7.2.4",
+   "part": 2,
+   "title": "Conformance Test",
+   "text": "In accordance with NEMA MG 00001 paragraph [12.62][12.63][20.18]."
+  },
+  {
+   "ref": "2.7.2.5",
+   "part": 2,
+   "title": "Vibration",
+   "text": "Vibration measurement in accordance with NEMA MG 00001 Part 7."
+  },
+  {
+   "ref": "2.7.3",
+   "part": 2,
+   "title": "Form Wound Coil Test",
+   "text": "Test all form wound coils, either before or after they are placed in the slots, for short circuits between turns of the individual coils by applying a high frequency voltage of not less than 75 percent of the voltage for which the machine is insulated, or by applying a surge test voltage of equivalent value to the terminals of each coil. Equivalent surge voltage must be a wave whose peak value is equal to 1.06 times the voltage for which the motor is insulated."
+  },
+  {
+   "ref": "2.7.4",
+   "part": 2,
+   "title": "Winding Space Heater Test",
+   "text": "At the factory, test each winding space heater unit for successful operation and dielectric strength."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Perform the following acceptance checks and tests in accordance with NETA ATS section 7.15.1."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Visual and Mechanical Inspection",
+   "text": "(1) Compare equipment nameplate data with drawings and specifications.\n(2) Inspect physical and mechanical condition.\n(3) Inspect anchorage, alignment, and grounding.\n(4) Inspect air baffles, filter media, stator winding, stator core, rotor, cooling fans, slip rings, brushes, brush rigging, and bearings.\n(5) Inspect bolted electrical connections for high resistance using a low-resistance ohmmeter. Correct values which deviate by more than 50 percent of the lowest value.\n(6) Verify the application of appropriate lubrication and lubrication systems.\n(7) Verify that resistance temperature detector (RTD) circuits conform to drawings."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Electrical Tests",
+   "text": "(1) Perform insulation-resistance tests in accordance with IEEE 43. Test duration must be [10 minutes][one minute]. The [polarization index][dielectric-absorption ratio] must be at least [2.0][1.4].\n(2) Perform insulation-resistance test on insulated bearings in accordance with manufacturer’s published data.\n(3) Test surge protection devices.\n(4) Test motor starter.\n(5) Perform resistance tests on resistance temperature detector (RTD) circuits.\n(6) Verify operation of machine space heater."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "Long Term Storage",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "Antireverse Device Alternate",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Motors",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Insulated Windings",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Duty Cycle",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Motors",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Government Study",
+   "government_approval": false,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Spare Parts",
+   "government_approval": false,
+   "paragraph_ref": "1.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Starting Capabilities",
+   "government_approval": false,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Factory Tests",
+   "government_approval": false,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks And Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Efficiency",
+   "government_approval": false,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Factory Tests",
+   "government_approval": false,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Instructions",
+   "government_approval": true,
+   "paragraph_ref": "1.2"
+  }
+ ]
+}

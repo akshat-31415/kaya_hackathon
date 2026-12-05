@@ -1,0 +1,377 @@
+{
+ "section_number": "26 29 23",
+ "title": "ADJUSTABLE SPEED DRIVE (ASD) SYSTEMS UNDER 600 VOLTS",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nEUROPEAN COMMITTEE FOR STANDARDIZATION (CEN/CENELEC)\nEN 61800-3 (2017) Requirements for the Control of Electromagnetic Interference Characteristics of Subsystems and Equipment\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 519 (2022) Standard for Harmonic Control in Electrical Power Systems\nIEEE C62.41.1 (2002; R 2008) Guide on the Surges Environment in Low-Voltage (1000 V and Less) AC Power Circuits\nIEEE C62.41.2 (2002) Recommended Practice on Characterization of Surges in Low-Voltage (1000 V and Less) AC Power Circuits\nINTERNATIONAL ELECTROTECHNICAL COMMISSION (IEC)\nIEC 61000-3-12 (2012) Electromagnetic Compatibility (EMC) - Part 3-12: Limits - Limits for harmonic currents produced by equipment connected to public low-voltage systems with input current >16 A and </=75 A per phase\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA 250 (2020) Enclosures for Electrical Equipment (1000 Volts Maximum)\nNEMA ICS 1 (2022) Standard for Industrial Control and Systems: General Requirements\nNEMA ICS 3.1 (2019) Guide for the Application, Handling, Storage, Installation and Maintenance of Medium-Voltage AC Contactors, Controllers and Control Centers\nNEMA ICS 6 (1993; R 2016) Industrial Control and Systems: Enclosures\nNEMA ICS 7 (2020) Adjustable-Speed Drives\nNEMA ICS 7.2 (2021) Application Guide for AC Adjustable Speed Drive Systems\nNEMA ICS 61800-2 (2005) Adjustable Speed Electrical Power Drive Systems Part 2: General Requirements - Rating Specifications for Low Voltage Adjustable Frequency A.C. Power Drive Systems\nNEMA MG 00001 (2024) Motors and Generators\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nU.S. NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (NARA)\n47 CFR 15 Radio Frequency Devices\nUL SOLUTIONS (UL)\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures\nUL 61800-5-1 (2022) Adjustable Speed Electrical Power Drive Systems - Part 5-1: Safety Requirements - Electrical, Thermal and Energy"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM applies to this section with additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SYSTEM DESCRIPTION",
+   "text": ""
+  },
+  {
+   "ref": "1.3.1",
+   "part": 1,
+   "title": "Performance Requirements",
+   "text": ""
+  },
+  {
+   "ref": "1.3.1.1",
+   "part": 1,
+   "title": "Electromagnetic Interference Suppression",
+   "text": "Computing devices, as defined by 47 CFR 15 and EN 61800-3 rules and regulations, must be certified to comply with the requirements for class A computing devices and labeled."
+  },
+  {
+   "ref": "1.3.1.2",
+   "part": 1,
+   "title": "Electromechanical and Electrical Components",
+   "text": "Ensure electrical and electromechanical components of the Adjustable Speed Drive (ASD) do not cause electromagnetic interference to adjacent electrical or electromechanical equipment while in operation."
+  },
+  {
+   "ref": "1.3.2",
+   "part": 1,
+   "title": "Electrical Requirements",
+   "text": ""
+  },
+  {
+   "ref": "1.3.2.1",
+   "part": 1,
+   "title": "Power Line Surge Protection",
+   "text": "IEEE C62.41.1 and IEEE C62.41.2, IEEE 519, IEC 61000-3-12 Control panel must have surge protection, included within the panel to protect the unit from damaging transient voltage surges. Surge protective device must be mounted near the incoming power source and properly wired to all three phases and ground. Fuses must not be used for surge protection."
+  },
+  {
+   "ref": "1.3.2.2",
+   "part": 1,
+   "title": "Sensor and Control Wiring Surge Protection",
+   "text": "I/O functions as specified must be protected against surges induced on control and sensor wiring installed outdoors and as shown. Test the inputs and outputs in both normal mode and common mode using the following two waveforms:\na. A 10 microsecond by 1000 microsecond waveform with a peak voltage of 1500 volts and a peak current of 60 amperes.\nb. An 8 microsecond by 20 microsecond waveform with a peak voltage of 1000 volts and a peak current of 500 amperes."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nSchematic Diagrams; G, [_____]\nInterconnecting Diagrams; G, [_____]\nInstallation Drawings; G, [_____]\nAs-Built Drawings; G, [_____]\nSD-03 Product Data\nAdjustable Speed Drives; G, [_____]\nWires and Cables\nEquipment Schedule\nSD-06 Test Reports\nASD Test\nPerformance Verification Tests\nEndurance Test\nSD-07 Certificates\nTesting Agency's Field Supervisor NETA Certificate; G, [_____]\nSD-08 Manufacturer's Instructions\nInstallation instructions\nSD-09 Manufacturer's Field Reports\nASD Test Plan; G, [_____]\nStandard Products\nSD-10 Operation and Maintenance Data\nAdjustable Speed Drives, Data Package 4"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Schematic Diagrams",
+   "text": "Submit diagrams showing circuits and device elements for each replaceable module. Schematic diagrams of printed circuit boards are permitted to group functional assemblies as devices, provided that sufficient information is provided for government maintenance personnel to verify proper operation of the functional assemblies."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Interconnecting Diagrams",
+   "text": "Show interconnections between equipment assemblies, and external interfaces, including power and signal conductors. Include for enclosures and external devices."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Installation Drawings",
+   "text": "Show floor plan of each site, with ASD's and motors indicated. Indicate ventilation requirements, adequate clearances, and cable routes. Submit drawings for government approval prior to equipment construction or integration. Immediately record modifications to original drawings made during installation for inclusion into the as-built drawings."
+  },
+  {
+   "ref": "1.5.4",
+   "part": 1,
+   "title": "Equipment Schedule",
+   "text": "Provide schedule of equipment supplied. Schedule must provide a cross reference between manufacturer data and identifiers indicated in shop drawings. Schedule must include the total quantity of each item of equipment supplied and data indicating compatibility with motors being driven. For complete assemblies, such as ASD's, provide the serial numbers of each assembly, and a sub-schedule of components within the assembly. Provide recommended spare parts listing for each assembly or component."
+  },
+  {
+   "ref": "1.5.5",
+   "part": 1,
+   "title": "Installation Instructions",
+   "text": "Provide installation instructions issued by the manufacturer of the equipment, including notes and recommendations, prior to shipment to the site. Provide operation instructions prior to acceptance testing."
+  },
+  {
+   "ref": "1.5.6",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship and:\na. Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.\nb. Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.\nc. Where two or more items of the same class of equipment are required, provide products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "DELIVERY AND STORAGE",
+   "text": "Store delivered equipment to protect from the weather, humidity and temperature variations, dirt and dust, or other contaminants."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "The complete system must be warranted by the manufacturer for a period of [one year] [[_____] years]. Repair or replace any component failing to perform its function as specified and documented at no additional cost to the Government. Items repaired or replaced must be warranted for an additional period of at least one year from the date that it becomes functional again, as specified in FAR 52.246-21 Warranty of Construction."
+  },
+  {
+   "ref": "1.8",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.8.1",
+   "part": 1,
+   "title": "Spare Parts",
+   "text": "Manufacturers provide spare parts in accordance with recommended spare parts list.\nProvide one [_____] spare ASD of each model provided for HVAC equipment, fully programmed and ready for back-up operation when connected."
+  },
+  {
+   "ref": "1.8.2",
+   "part": 1,
+   "title": "Operation and Maintenance Data",
+   "text": "Provide in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA. Provide service and maintenance information including preventive maintenance, assembly, and disassembly procedures. Include electrical drawings from electrical general sections. Provide additional information necessary to provide complete operation, repair, and maintenance information, detailed to the smallest replaceable unit. Include copies of as-built submittals. Provide routine preventative maintenance instructions, and equipment required. Provide instructions on how to modify program settings, and modify the control program. Provide instructions on drive adjustment, trouble-shooting, and configuration. Provide instructions on process tuning and system calibration."
+  },
+  {
+   "ref": "1.8.3",
+   "part": 1,
+   "title": "Maintenance Support",
+   "text": "During the warranty period, provide on-site, on-call maintenance services by drive manufacturer's personnel on the following basis: The service must be on a per-call basis with 36 hour response. Contractor is responsible for the maintenance of all hardware and software of the system during the warranty period. Various personnel of different expertise must be sent on-site depending on the nature of the maintenance service required. Costs must include travel, local transportation, living expenses, and labor rates of the service personnel while responding to the service request. The provisions of this Section are not in lieu of, nor relieve the Contractor of, warranty responsibilities covered in this specification. Should the result of the service request be the uncovering of a system defect covered under the warranty provisions, all costs for the call, including the labor necessary to identify the defect, must be borne by the Contractor."
+  },
+  {
+   "ref": "1.8.4",
+   "part": 1,
+   "title": "Technical Support",
+   "text": "Provide the ASDs with manufacturer's technical telephone support in English, readily available during normal working hours."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "ADJUSTABLE SPEED DRIVES (ASD)",
+   "text": "Provide adjustable speed drive to control the speed of induction motor(s). The ASD must include the following minimum functions, features and ratings.\na. Input circuit breaker in accordance with UL 489 with a minimum of 10,000 amps symmetrical interrupting capacity and door interlocked external operator.\nb. A converter stage in accordance with UL 61800-5-1 must change fixed voltage, fixed frequency, ac line power to a fixed dc voltage. The converter must utilize a full wave bridge design incorporating diode rectifiers. Silicon Controlled Rectifiers (SCR) are not acceptable. The converter must be insensitive to three phase rotation of the ac line and must not cause displacement power factor of less than .95 lagging under any speed and load condition.\nc. An inverter stage must change fixed dc voltage to variable frequency, variable ac voltage for application to a standard NEMA MG 00001 Part 30 motor designed for use with adjustable frequency power supplies. Switch the inverter to produce a sine coded pulse width modulated (PWM) output waveform.\nd. The ASD must be capable of supplying 110 percent of rated full load current for one minute at maximum ambient temperature.\ne. The ASD must be designed to operate from a [_____] volt, plus or minus 10 percent, three phase, 60 Hz supply, and control motors with a corresponding voltage rating.\nf. Acceleration and deceleration time must be independently adjustable from one second to 60 seconds.\ng. Adjustable full-time current limiting must limit the current to a preset value which must not exceed 110 percent of the controller rated current. The current limiting action must maintain the V/Hz ratio constant so that variable torque can be maintained. Short time starting override must allow starting current to reach 175 percent of controller rated current to maximum starting torque.\nh. The controllers must be capable of producing an output frequency over the range of 3 Hz to 60 Hz (20 to one speed range), without low speed cogging. Over frequency protection must be included such that a failure in the controller electronic circuitry must not cause frequency to exceed 110 percent of the maximum controller output frequency selected.\ni. Minimum and maximum output frequency must be adjustable over the following ranges: 1) Minimum frequency 3 Hz to 50 percent of maximum selected frequency; 2) Maximum frequency 40 Hz to 60 Hz.\nj. The controller efficiency at any speed must not be less than 96 percent.\nk. The controllers must be capable of being restarted into a motor coasting in the forward direction without tripping.\nl. Protection of power semiconductor components must be accomplished without the use of fast acting semiconductor output fuses. Subjecting the controllers to any of the following conditions must not result in component failure or the need for fuse replacement:\nm. Short circuit at controller output\nn. Ground fault at controller output\no. Open circuit at controller output\np. Input undervoltage\nq. Input overvoltage\nr. Loss of input phase\ns. AC line switching transients\nt. Instantaneous overload\nu. Sustained overload exceeding 115 percent of controller rated current\nv. Over temperature\nw. Phase reversal\nx. Solid state motor overload protection must[ be included such that current exceeding an adjustable threshold must activate a 60 second timing circuit. Should current remain above the threshold continuously for the timing period, the controller will automatically shut down.][ have[ sensor in each phase,][ [Class 10] [Class 20] [Class 10/20 selectable] tripping characteristic selected to protect motor against voltage and current unbalance and single phasing,][ Class II ground-fault protection, with start and run delays to prevent nuisance trip on staring,][ analog communication module,][ [NC][NO] isolated overload alarm contact,][ external overload, reset push button].]\ny. Include slip compensation circuit that will sense changing motor load conditions and adjust output frequency to provide speed regulation of NEMA MG 00001 Part 30 designed for use with adjustable frequency power supplies motors to within plus or minus 0.5 percent of maximum speed without the necessity of a tachometer generator.\nz. The ASD must be factory set for manual restart after the first protective circuit trip for malfunction (overcurrent, undervoltage, overvoltage or overtemperature) or an interruption of power. The ASD must be capable of being set for automatic restart after a selected time delay. If the drive faults again within a specified time period (adjustable 0-60 seconds), a manual restart will be required.[ Provide Bidirectional Autospeed Search capable of starting the ASD into rotating loads spinning in either direction and returning motor to set speed in proper direction, without causing damage to drive, motor, or load.]\n{. The ASD must include external fault reset capability. All the necessary logic to accept an external fault reset contact must be included.\n|. Provide critical speed lockout circuitry to prevent operating at frequencies with critical harmonics that cause resonant vibrations. The ASD must have a minimum of three user selectable bandwidths.\n}. Provide properly sized [NEMA][IEC] rated by-pass and isolation contactors to enable operation of motor in the event of ASD failure[ and for safety transfers motor between power converter output and bypass circuit using a field-selectable automatic and manual bypass mode]. Install mechanical and electrical interlocks between the by-pass and isolation contactors. Provide a selector switch and transfer delay timer. Motor overload and short circuit protective features must remain in use during the bypass mode.\n~. Each individual ASD must meet the following Total Harmonic Distortion (THD) requirements at the input terminals to the factory assembly of the ASD or at the load disconnecting means serving the ASD and filter assembly. These measurements should be taken with the drive set at 90 percent frequency (rpms) and the motor under a minimum of 50 percent demand.\n. The Voltage THD should not exceed 2.0 percent THD.\n. The Current THD should not exceed 15.0 percent THD.\n. If the standard factory ASD does not meet or exceed these requirements the factory must install appropriate equipment (Harmonic Traps, Filters, different Drive technology, etc.) to mitigate the distortion to assure performance of the VFD is within the limits.\n. These tests should be performed at the Manufacturers Laboratory facilities and submitted as part of the Product Data Submittals, in order to prevent the necessity of adding mitigation equipment in the field. If the requirements listed above are met, IEEE 519 will also be met.\n. Minimum Operating Conditions. Designed and constructed ASD's to operate within the following service conditions:\n. Ambient Temperature Rating: 0 to 120 degrees F.\n. Non-condensing relative humidity rating: less than 95 percent.\n. Ambient rating: Not exceed 1,006 meters(3,300 feet)."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "ASD for Industrial Application",
+   "text": "Provide the following operator control and monitoring devices mounted on the front panel of the ASD:\na. Manual speed potentiometer.\nb. Hand-Off-Auto (HOA) switch.\nc. Power on light.\nd. Drive run power light.\ne. Local display[ capable of including ASD status, frequency, motor RPM, phase current, fault diagnostic in descriptive text, and all programmed parameters]."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "ASD for HVAC Application",
+   "text": "ASDs must have the following features:\na. A local operator control providing the following functions:\nb. Remote/Local operator selection with password access.\nc. Run/Stop and manual speed commands.\nd. All programming functions.\ne. Scrolling through all display functions.\nf. A local operator control panel with the following data displayed:\ng. ASD status.\nh. Frequency.\ni. Motor RPM.\nj. Phase current.\nk. Scrolling through all display functions.\nl. Fault diagnostics in descriptive text.\nm. All programmed parameters.\nn. Standard PI loop controller with input terminal for controlled variable and parameter settings.\no. User interface terminals for remote control of ASD speed, speed feedback, and an isolated form C SPDT relay, which energizes on a drive fault condition.\np. An isolated form C SPDT auxiliary relay which energizes on a run command.\nq. An adjustable carrier frequency with 16 KHz minimum upper limit.\nr. A built-in or external line reactor with 3 percent minimum impedance to protect the DC bus capacitors and rectifier section diodes[, reduce power line transient voltage, line notching, DC bus over-voltage tripping and improve the inverter over-current and over-voltage conditions].\ns. Historical logging information and displays:\nt. Real-time clock with current time and date.\nu. Running log of total power versus time.\nv. Total run time.\nw. Fault log, maintaining last [four][_____] faults with time and data stamp for each.\nx. [_____].\ny. The ASD must be capable of automatic control by a remote [4-20 mA][0 to 10 VDC][_____] signal, by [BACnet][LONworks][_____] network command, or manually by the ASD control panel.\nz. ASDs must include the following operator programmable parameters:\n{. Upper and lower limit frequency.\n|. Acceleration and deceleration rate.\n}. Variable torque volts per Hertz curve.\n~. Starting voltage level.\n. Starting frequency level.\n. Display speed scaling.\n. Enable/disable soft stall feature.\n. Motor overload level.\n. Motor stall level.\n. Jump frequency and hysteresis band.\n. PWM carrier frequency.\n. ASD must have the following protective features:\n. An electronic adjustable inverse time current limit with consideration for additional heating of the motor at frequencies below 45Hz, for the protection of the motor.\n. An electronic adjustable soft stall feature, allowing the ASD to lower the frequency to a point where the motor will not exceed the full-load amperage when an overload ASD will automatically return to the requested frequency when load conditions permit.\n. A separate electronic stall at 110 percent ASD rated current, and a separate hardware trip at 190 percent current.\n. The ability to shut down if inadvertently started into a rotating load without damaging the ASD or the motor.\n. The ability to keep a log of a minimum of four previous fault conditions, indicating the fault type and time of occurrence in descriptive text.\n. The ability to sustain 110 percent rated current for 60 seconds.\n. The ability to shutdown safely or protect against and record the following fault conditions:\n. Over current (and an indication if the over current was during acceleration, deceleration, or running).\n. Over current internal to the drive.\n. Motor overload at start-up.\n. Over voltage from utility power.\n. Motor running overload.\n. Over voltage during deceleration.\n. ASD over heat.\n. Load and ground fault.\n. Abnormal parameters or data in ASD EEPROM."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "ENCLOSURES",
+   "text": "Provide equipment enclosures conforming to NEMA 250, NEMA ICS 7, and NEMA ICS 6, with a heater if located outdoors. An HMCP device must provide the disconnecting means. The operating handle must protrude through the door, but the disconnect must not be mounted on the door. The handle must indicate ON, OFF, and tripped conditions. The handle must have provisions to accommodate a minimum of three padlocks in the OFF position. Interlocks must prevent unauthorized opening or closing of the ASD door with the disconnect handle in the ON position. The door handle interlock should have provisions to be defeated by qualified maintenance personnel."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "WIRES AND CABLES",
+   "text": "All wires and cables must conform to NEMA 250, NEMA ICS 7, NFPA 70."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "NAMEPLATES",
+   "text": "Nameplates external to NEMA enclosures must conform with the requirements of Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM. Provide manufacturer's standard, permanent nameplates for internal areas of enclosures."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "ASD Test Plan",
+   "text": "To ensure quality, each ASD must be subject to a series of in-plant quality control inspections before approval for shipment from the manufacturer's facilities. Provide test plans."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "ASD Test Report",
+   "text": "To ensure quality, each ASD must be subject to a series of in-plant quality control inspections before approval for shipment from the manufacturer's facilities. Provide test reports."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Per NEMA ICS 3.1, install equipment in accordance with the approved manufacturer's printed installation drawings, instructions, wiring diagrams, and as indicated on project drawings and the approved shop drawings. A field representative of the drive manufacturer must supervise the installation of all equipment, and wiring."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "GROUNDING",
+   "text": "Per NEMA ICS 7.2, ASD must be solidly grounded to the main distribution."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Specified products must be tested as a system for conformance to specification requirements prior to scheduling the acceptance tests. Conduct performance verification tests in the presence of Government representative, observing and documenting complete compliance of the system to the specifications. Submit a signed copy of the test results, certifying proper system operation before scheduling tests."
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "ASD Test",
+   "text": "A proposed test plan must be submitted to the contracting officer at least 28 calendar days prior to proposed testing for approval. The tests must conform to NEMA ICS 1, NEMA ICS 7, and all manufacturer's safety regulations. The Government reserves the right to witness all tests and review any documentation. Inform the Government at least 14 working days prior to the dates of testing. Perform the ASD test[ with the assistance of a factory-authorized service representative][ engaging a qualified testing agency's field supervisor currently certified by NETA to supervise on-site testing]."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Performance Verification Tests",
+   "text": "\"Performance Verification Test\" plan must provide the step by step procedure required to establish formal verification of the performance of the ASD. Compliance with the specification requirements must be verified by inspections, review of critical data, demonstrations, and tests. The Government reserves the right to witness all tests, review data, and request other such additional inspections and repeat tests as necessary to ensure that the system and provided services conform to the stated requirements. Inform the Government 14 calendar days prior to the date the test is to be conducted."
+  },
+  {
+   "ref": "3.3.3",
+   "part": 3,
+   "title": "Endurance Test",
+   "text": "Immediately upon completion of the performance verification test, the endurance test must commence. The system must be operated at varying rates for not less than 192 consecutive hours, at an average effectiveness level of 0.9998, to demonstrate proper functioning of the complete PCS. Continue the test on a day-to-day basis until performance standard is met. The contractor is not allowed in the building during the endurance test. The system must respond as designed."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "DEMONSTRATION",
+   "text": ""
+  },
+  {
+   "ref": "3.4.1",
+   "part": 3,
+   "title": "Training",
+   "text": "Coordinate training requirements with the Contracting Officer. Provide video tapes, if available, of all training provided to the Government for subsequent use in training new personnel. Provide all training aids, texts, and expendable support material for a self-sufficient presentation must be provided, the amount of which to be determined by the contracting officer."
+  },
+  {
+   "ref": "3.4.1.1",
+   "part": 3,
+   "title": "Instructions to Government Personnel",
+   "text": "Provide the services of competent instructors with minimum two-year field experience with the operation and maintenance of similar ASDs who will give full instruction to designated personnel in operation, maintenance, calibration, configuration, and programming of the complete control system. Orient the training specifically to the system installed. Instructors must be thoroughly familiar with the subject matter they are to teach. The number of training days of instruction furnished must be as specified. A training day is defined as eight hours of instruction, including two 15-minute breaks and excluding lunch time; Monday through Friday. Provide a training manual for each student at each training phase which describes in detail the material included in each training program. Provide one additional copy for archiving. Provide equipment and materials required for classroom training. Provide a list of additional related courses, and offers, noting any courses recommended. List each training course individually by name, including duration, approximate cost per person, and location of course. Unused copies of training manuals must be turned over to the Government at the end of last training session."
+  },
+  {
+   "ref": "3.4.1.2",
+   "part": 3,
+   "title": "Operating Personnel Training Program",
+   "text": "Provide one 2-hour training session at the site at a time and place mutually agreeable between the Contractor and the Government. Provide session to train 4 operation personnel in the functional operations of the system and the procedures that personnel will follow in system operation. This training must include:\na. System overview\nb. General theory of operation\nc. System operation\nd. Alarm formats\ne. Failure recovery procedures\nf. Troubleshooting"
+  },
+  {
+   "ref": "3.4.1.3",
+   "part": 3,
+   "title": "Engineering/Maintenance Personnel Training",
+   "text": "Accomplish the training program as specified. Training must be conducted on site at a location designated by the Government. Provide a one-day training session to train four [_____] engineering personnel in the functional operations of the system. This training must include:\na. System overview\nb. General theory of operation\nc. System operation\nd. System configuration\ne. Alarm formats\nf. Failure recovery procedures\ng. Troubleshooting and repair\nh. Maintenance and calibration\ni. System programming and configuration"
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Schematic Diagrams",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Interconnecting Diagrams",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Installation Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "As-Built Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Adjustable Speed Drives",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Wires and Cables",
+   "government_approval": false,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Equipment Schedule",
+   "government_approval": false,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "ASD Test",
+   "government_approval": false,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Performance Verification Tests",
+   "government_approval": false,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Endurance Test",
+   "government_approval": false,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Testing Agency's Field Supervisor NETA Certificate",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-08",
+   "sd_title": "Manufacturer's Instructions",
+   "description": "Installation instructions",
+   "government_approval": false,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "ASD Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Standard Products",
+   "government_approval": false,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Adjustable Speed Drives, Data Package 4",
+   "government_approval": false,
+   "paragraph_ref": "2.1"
+  }
+ ]
+}

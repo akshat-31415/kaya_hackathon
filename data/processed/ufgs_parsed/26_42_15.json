@@ -1,0 +1,1127 @@
+{
+ "section_number": "26 42 15",
+ "title": "CATHODIC PROTECTION SYSTEM FOR THE INTERIOR OF STEEL WATER TANKS",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN SOCIETY OF MECHANICAL ENGINEERS (ASME)\nASME B1.1 (2024) Unified Inch Screw Threads (UN, UNR, and UNJ Thread Form)\nASME B18.2.1 (2012; R 2021) Square, Hex, Heavy Hex, and Askew Head Bolts and Hex, Heavy Hex, Hex Flange, Lobed Head, and Lag Screws (Inch Series)\nASME B18.2.2 (2022) Nuts for General Applications: Machine Screw Nuts, and Hex, Square, Hex Flange, and Coupling Nuts (Inch Series)\nAMERICAN WATER WORKS ASSOCIATION (AWWA)\nAWWA D104 (2011) Automatically Controlled, Impressed-Current Cathodic Protection for the Interior Submerged Surfaces of Steel Water Storage Tanks\nASSOCIATION FOR MATERIALS PROTECTION AND PERFORMANCE (AMPP)\nNACE SP0188 (2024) Discontinuity (Holiday) Testing of New Protective Coatings on Conductive Substrates\nNACE SP0193 (2016) Application of Cathodic Protection to Control External Corrosion of Carbon Steel On-Grade Storage Tank Bottoms\nNACE SP0196 (2020) Galvanic Anode Cathodic Protection of Internal Submerged Surfaces of Steel Water Storage Tanks\nNACE SP0388 (2018) Impressed Current Cathodic Protection of Internal Submerged Surfaces of Carbon Steel Water Storage Tanks - Item No. 21040\nASTM INTERNATIONAL (ASTM)\nASTM A194/A194M (2026) Standard Specification for Carbon Steel, Alloy Steel, and Stainless Steel Nuts for Bolts for High-Pressure or High-Temperature Service, or Both\nASTM A307 (2023) Standard Specification for Carbon Steel Bolts, Studs, and Threaded Rod 60 000 PSI Tensile Strength\nASTM A518/A518M (1999; R 2022) Standard Specification for Corrosion-Resistant High-Silicon Iron Castings\nASTM B3 (2013; R 2024) Standard Specification for Soft or Annealed Copper Wire\nASTM B8 (2023) Standard Specification for Concentric-Lay-Stranded Copper Conductors, Hard, Medium-Hard, or Soft\nASTM B418 (2016a; R2021) Standard Specification for Cast and Wrought Galvanic Zinc Anodes\nASTM B843 (2018; R 2025) Standard Specification for Magnesium Alloy Anodes for Cathodic Protection\nASTM C94/C94M (2026b) Standard Specification for Ready-Mixed Concrete\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nASTM D1248 (2016) Standard Specification for Polyethylene Plastics Extrusion Materials for Wire and Cable\nASTM D2028/D2028M (2015; R 2021) Cutback Asphalt (Rapid-Curing Type)\nASTM D3381/D3381M (2018) Standard Specification for Viscosity-Graded Asphalt Binder for Use in Pavement Construction\nASTM F1182 (2007; R 2023) Anodes, Sacrificial Zinc Alloy\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 81 (2025) IEEE Guide for Measuring Earth Resistivity, Ground Impedance, and Earth\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C135.30 (1988) Standard for Zinc-Coated Ferrous Ground Rods for Overhead or Underground Line Construction\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C119.1 (2023) Electric Connectors - Sealed Insulated Underground Connector Systems Rated 600 Volts\nNEMA BI 50009 (2024) Low Voltage Cartridge Fuses\nNEMA ICS 6 (1993; R 2016) Industrial Control and Systems: Enclosures\nNEMA RN 1 (2018) Polyvinyl-Chloride (PVC) Externally Coated Galvanized Rigid Steel Conduit and Intermediate Metal Conduit\nNEMA ST 1 (1988; R 1994; R 1997) Specialty Transformers (Except General Purpose Type)\nNEMA TC 2 (2020) Standard for Electrical Polyvinyl Chloride (PVC) Conduit\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNSF INTERNATIONAL (NSF)\nNSF/ANSI/CAN 61 (2024) Drinking Water System Components - Health Effects\nU.S. DEPARTMENT OF DEFENSE (DOD)\nMIL-A-18001 (1993) Anodes, Sacrificial Zinc Alloy\nMIL-I-1361 (1985; Rev C; Notice 1 1991; Notice 2 2021) Instrument Auxiliaries, Electrical Measuring: Shunts, Resistors and Transformers\nUL SOLUTIONS (UL)\nUL 6 (2022) UL Standard for Safety Electrical Rigid Metal Conduit-Steel\nUL 44 (2018; Reprint Oct 2025 ) UL Standard for Safety Thermoset-Insulated Wires and Cables\nUL 83 (2017; Reprint Oct 2025) UL Standard for Safety Thermoplastic-Insulated Wires and Cables\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment\nUL 486A-486B (2025) UL Standard for Safety Wire Connectors\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures\nUL 506 (2017; Reprint Jan 2022) UL Standard for Safety Specialty Transformers\nUL 510 (2020; Dec 2022) UL Standard for Safety Polyvinyl Chloride, Polyethylene and Rubber Insulating Tape\nUL 514A (2024; Reprint Apr 2026) UL Standard for Safety Metallic Outlet Boxes\nUL 514B (2012; Reprint Mar 2024) UL Standard for Safety Conduit, Tubing and Cable Fittings\nUL 854 (2020; Reprint Jul 2024) Standard for Service-Entrance Cables"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "It is convenient to classify corrosion by the forms in which it manifests itself, the basis for this classification being the appearance of the corroded metal. Each form can be identified by visual observation, although, in some cases, magnification is required. Valuable information for the solution of a corrosion problem can often be obtained through careful observation of the corroded test specimens or failed equipment. Examination before cleaning is particularly desirable. Cathodic Protection is a method used to control corrosion."
+  },
+  {
+   "ref": "1.2.1",
+   "part": 1,
+   "title": "Cathodic Protection",
+   "text": "Cathodic Protection (CP) is an electrochemical (half electrical and half chemical) method used to control corrosion of buried or submerged metallic structures. It prevents corrosion by making the protected structure a cathode by installing a more anodic metal (sacrificial or galvanic) anode or a metallic (impressed current) anode connected to a Direct Current (DC) power source. When the proper amount of current is applied to the structure, it becomes a cathode. Since all corrosion occurs at the anode, the structure no longer corrodes. The electrons move in the metallic path (electrical). Reduction (chemical) reactions occur at the surface of the cathode resulting in a hydrogen coating and more alkaline environment. Oxidation (chemical) reactions occur at the surface of the anode resulting in corrosion and a more acidic environment. After a CP system is installed and adjusted to provide adequate protection, the hydrogen coats the defects in the coating and polarizes in the negative direction (to a copper/copper sulfate reference electrode) over time the current and potentials remain relatively stable; changes in currents or potentials indicate a problem. An error-free measurement of negative 850 millivolts DC or more negative to the copper/copper-sulfate reference electrode proves the structure is a cathode and corrosion has been mitigated."
+  },
+  {
+   "ref": "1.2.2",
+   "part": 1,
+   "title": "Corrosion",
+   "text": "It is convenient to classify corrosion by the forms in which it manifests itself, the basis for this classification being the appearance of the corroded metal. Each form can be identified by visual observation, although, in some cases, magnification is required. Valuable information for the solution of a corrosion problem can often be obtained through careful observation of the corroded test specimens or failed equipment. Examination before cleaning is particularly desirable. Some of the eight forms of corrosion are unique, but all of them are more or less interrelated.\nThe eight forms of corrosion are: (1) Uniform Attack, (2) Galvanic or Two-Metal Corrosion, (3) Crevice Corrosion, (4) Pitting Corrosion, (5) Intergranular Corrosion, (6) Selective Leaching, (7) Erosion Corrosion, and (8) Stress Corrosion Cracking. This listing is arbitrary but covers practically all corrosion failures and problems. The forms are not listed in any particular order of importance. Below, the eight forms of corrosion are discussed in terms of their characteristics, mechanisms, and preventive measures. Hydrogen damage, although not a form of corrosion, often occurs indirectly as a result of corrosive attack and is, therefore, included in this discussion."
+  },
+  {
+   "ref": "1.2.3",
+   "part": 1,
+   "title": "Alternating Current (AC) Corrosion",
+   "text": "AC corrosion occurs when there is a source of AC current, typically from a high voltage overhead AC (OHAC) power-line, when there is a low soil resistivity - typically less than 5,000 ohm-cm and there is very small coating holidays. The AC corrosion pits typically have a tubercle of corrosion product at the pit. AC interference study modeling software can determine the mitigation solution to solve this problem. Typically, AC Corrosion mitigation is done in conjunction with high AC potentials and fault current mitigation."
+  },
+  {
+   "ref": "1.2.4",
+   "part": 1,
+   "title": "AC Interference",
+   "text": "AC interference occurs when a pipeline parallels a high-voltage overhead AC (OHAC) power-line. An interference study is required when this situation occurs as AC interference can cause high AC potentials along the pipeline (safety), can cause a fault condition between the pipeline and power-line and could cause AC corrosion to occur. The pipeline coating when exposed can have blisters/bubbles caused by the excessive AC. The interference study will use modeling software to determine what combination of interference may be occurring (if any) and provide the mitigation solution to solve the problem."
+  },
+  {
+   "ref": "1.2.5",
+   "part": 1,
+   "title": "Uniform Attack",
+   "text": "Uniform attack is the most common form of corrosion. It is normally characterized by a chemical or electrochemical reaction that proceeds uniformly over the entire exposed surface or over a large area. The metal becomes thinner and eventually fails. For example, a piece of steel or zinc immersed in dilute sulfuric acid normally dissolves at a uniform rate over its entire surface. A sheet iron roof shows essentially the same degree of rusting over its entire outside surface.\nUniform attack, or general overall corrosion, represents the greatest destruction of metal on a tonnage basis. This form of corrosion, however, is not of great concern from a technical standpoint, because the life of equipment can be accurately estimated on the basis of comparatively simple tests. Merely immersing specimens in the fluid involved is often sufficient. Uniform attack can be prevented or reduced by (1) materials, such as coatings, that reduce contact between metal and electrolytes, (2) inhibitors, or (3) cathodic protection."
+  },
+  {
+   "ref": "1.2.6",
+   "part": 1,
+   "title": "Galvanic or Two-Metal Corrosion",
+   "text": "A potential difference usually exists between two dissimilar-metals when they are immersed in a corrosive or conductive solution. If these metals are placed in contact (or otherwise electrically connected), this potential difference produces electron flow between them. Corrosion of the less corrosion-resistant metal is usually increased, and attack of the more resistant material is decreased, compared to the behavior of these metals when they are not in contact. The less resistant metal becomes anodic and the more resistant metal becomes cathodic. Usually the cathode or cathodic metal corrodes very little or not at all in this type of couple. Because of the electric currents and dissimilar-metals involved, this form of corrosion is called galvanic, bi-metallic or two-metal, corrosion. Galvanic corrosion is restricted to electrochemical corrosion caused by dissimilar-metal effects. It is electrochemical corrosion, but this document must restrict the term galvanic to dissimilar-metal effects for purposes of clarity."
+  },
+  {
+   "ref": "1.2.7",
+   "part": 1,
+   "title": "Crevice Corrosion",
+   "text": "Intense localized corrosion frequently occurs within crevices and other shielded areas on metal surfaces exposed to corrosives. This type of attack is usually associated with small volumes of stagnant solution caused by holes, gasket surfaces, lap joints, surface deposits, and crevices under bolt and rivet heads. As a result, this form of corrosion is called crevice corrosion or, sometimes, deposit or gasket corrosion."
+  },
+  {
+   "ref": "1.2.8",
+   "part": 1,
+   "title": "Pitting Corrosion",
+   "text": "Pitting is a form of extremely localized attack that results in holes in the metal. These holes may be small or large in diameter, but in most cases they are relatively small. Pits are sometimes isolated or so close together that they look like a rough surface. Generally a pit may be described as a cavity or hole with the surface diameter about the same as or less than the depth. Pitting is one of the most destructive and insidious forms of corrosion. It causes equipment to fail because of perforation with only a small percent weight loss of the entire structure. It is often difficult to detect pits because of their small size and because the pits are often covered with corrosion products. In addition, it is difficult to measure quantitatively and compare the extent of pitting because of the varying depths and numbers of pits that may occur under identical conditions. Pitting is also difficult to predict by laboratory tests. Sometimes the pits require a long time (several months or a year) to show up in actual service. Pitting is particularly vicious because it is a localized and intense form of corrosion, and failures often occur with extreme suddenness."
+  },
+  {
+   "ref": "1.2.9",
+   "part": 1,
+   "title": "Intergranular Corrosion",
+   "text": "Grain boundary effects are of little or no consequence in most applications or uses of metals. If a metal corrodes, uniform attack results since grain boundaries are usually only slightly more reactive than the matrix. However, under certain conditions, grain interfaces are very reactive and intergranular corrosion results. Localized attack at and adjacent to grain boundaries, with relatively little corrosion of the grains, is intergranular corrosion. The alloy disintegrates (grains fall out) or loses its strength. Intergranular corrosion can be caused by impurities at the grain boundaries, enrichment of one of the alloying elements, or depletion of one of these elements in the grain-boundary areas. Small amounts of iron in aluminum, wherein the solubility of iron is low, have been shown to segregate in the grain boundaries and cause intergranular corrosion. It has been shown that, based on surface tension considerations, the zinc content of a brass is higher at the grain boundaries. Depletion of chromium in the grain-boundary regions results in intergranular corrosion of stainless steels."
+  },
+  {
+   "ref": "1.2.10",
+   "part": 1,
+   "title": "Selective Leaching",
+   "text": "Selective leaching is the removal of one element from a solid alloy by corrosion processes. The most common example is the selective removal of zinc in brass alloys (dezincification). Similar processes occur in other alloy systems in which aluminum, iron, cobalt, chromium, and other elements are removed. Selective leaching is the general term to describe these processes, and its use precludes the creation of terms such as de-aluminumification, de-cobaltification. Parting is a metallurgical term that is sometimes applied, but selective leaching is preferred."
+  },
+  {
+   "ref": "1.2.11",
+   "part": 1,
+   "title": "Erosion Corrosion",
+   "text": "Erosion corrosion is the acceleration or increase in rate of deterioration or attack on a metal because of relative movement between a corrosive fluid and the metal surface. Generally, this movement is quite rapid, and mechanical wear effects or abrasion are involved. Metal is removed from the surface as dissolved ions, or it forms solid corrosion products, which are mechanically swept from the metal surface. Sometimes, movement of the environment decreases corrosion, particularly when localized attack occurs under stagnant conditions; this is not erosion corrosion because deterioration is not increased. Erosion corrosion is characterized in appearance by grooves, gullies, waves, rounded holes, and valleys and usually exhibits a directional pattern. In many cases, failures because of erosion corrosion occur in a relatively short time, and they are unexpected largely because evaluation corrosion tests were run under static conditions or because the erosion effects were not considered."
+  },
+  {
+   "ref": "1.2.12",
+   "part": 1,
+   "title": "Stress-Corrosion Cracking",
+   "text": "Stress-corrosion cracking refers to cracking caused by the simultaneous presence of tensile stress and a specific corrosive medium. Many investigators have classified all cracking failures occurring in corrosive media as stress-corrosion cracking, including failures due to hydrogen embrittlement. However, these two types of cracking failures respond differently to environmental variables. To illustrate, CP is an effective method for preventing stress-corrosion cracking; however, hydrogen-embrittlement may be caused when excessive current is applied, especially on stainless steel. Hence, the importance of considering stress-corrosion cracking and hydrogen embrittlement as separate phenomena is obvious. During stress-corrosion cracking, the metal or alloy is virtually unattacked over most of its surface, while fine cracks progress through it. This cracking phenomenon has serious consequences, since it can occur at stresses within the range of typical design stress."
+  },
+  {
+   "ref": "1.2.13",
+   "part": 1,
+   "title": "Exothermic Welding",
+   "text": "Exothermic welding is used in CP to connect a copper wire to a metallic structure, usually steel or cast-iron. It is a pyrotechnic composition of copper oxide, aluminum powder and magnesium powder. The magnesium powder is ignited with a spark gun or electronic ignition equipment. The aluminum powder serves as fuel, and melts the copper oxide, which bonds the wire to the structure. Although not explosive, it can create brief bursts of heat and high temperature in a small area."
+  },
+  {
+   "ref": "1.2.14",
+   "part": 1,
+   "title": "Error-Free",
+   "text": "Potential measurement error due to a voltage drop caused by current flowing through a resistor (the electolyte) between the reference electrode and the protected structure."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "ADMINISTRATIVE REQUIREMENTS",
+   "text": "After award of the contract, but prior to commencement of any work at the site, meet with the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager. Develop a mutual understanding relative to the administration of the value engineering, the safety program, preparation of the schedule of prices or the earned value report. Review shop drawings, other submittals, scheduling programming, execution of the work, and clear expectations of the \"Interim Department of Defense (DD) Form 1354\" submittal. Major subcontractors who will engage in the work must also attend."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-01 Preconstruction Submittals\nPreconstruction Survey\nSD-02 Shop Drawings\nDrawings; G, [_____]\nWiring and Schematic Diagram\nAnode junction boxes\nContractor's Modifications; G, [_____]\nSD-03 Product Data\nQualifications\nEquipment; G, [_____]\nComponents; G, [_____]\nRectifiers; G, [_____]\nRemote Monitoring Equipment; G, [_____]\nAnodes; G, [_____]\nPermanent reference electrodes; G, [_____]\nAnode junction boxes\nCable and wire\nShunts\nExtra Materials; G, [_____]\nSpare Parts\nSD-05 Design Data\nContractor's Modifications; G, [_____]\nSD-06 Test Reports\nAnode Connecting Cables\nRectifier Testing\nSD-10 Operation and Maintenance Data\nCathodic Protection System; G, [_____]\nTraining Course; G, [_____]\nContractor's Modifications; G, [_____]\nSD-11, Closeout Submittals\nInitial Cathodic Protection System Testing; G, [_____]\nOne Year Warranty Period Cathodic Protection System Field Test Report; G, [_____]\nFinal Acceptance Field Testing; G, [_____]"
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Material and Equipment Manufacturer Data",
+   "text": "DATE | ISSUE NO. | REQUEST DATE | REQUESTED BY | REQUEST REF. NO.\n| | | | \nMANUFACTURER NAME\n\nDESCRIPTION OF EQUIPMENT"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "MAINTENANCE MATERIAL SUBMITTALS",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Spare Parts",
+   "text": "After approval of shop drawings, furnish spare parts data for each different item of material and equipment specified. The data must include a complete list of parts, special tools, and supplies, with current unit prices and source of supply.\nAfter approval of shop drawings, furnish revised spare parts for any changes made from original submittal. One spare anode of each type must be furnished. In addition, supply information for material and equipment replacement for all other components of the complete system, including anodes, cables, splice kits and connectors, corrosion test stations, and any other components not listed above. Furnish [one reference electrode on a hand reel with 120 meters(350 feet) of conductor], [one digital voltmeter that can be used in the maintenance of this CP system]. Demonstrate use of furnished equipment in actual tests during the training course. Provide a description of equipment of the pipe-to-soil protected structure and foreign structures at electrical isolation between the utility supplier and the facility piping."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Extra Materials",
+   "text": "Furnish [one submersible reference electrode on a reel with enough wire to reach the bottom of the tank, or the bottom of the riser as required] and [one high input impedance multimeter that can be used in the maintenance of this CP system]. Demonstrate equipment in actual tests during the training course. Include a description of the equipment and measurement of the tank-to-water potentials, anode voltage, anode current and water level."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "Obtain the services of a corrosion expert to supervise, inspect, and test the installation and performance of the CP system. The term \"corrosion expert\" refers to a person, who by thorough knowledge of the physical sciences and the principles of engineering and mathematics, acquired by professional education and related practical experience, is qualified to engage in the practice of corrosion control of buried or submerged metallic structures."
+  },
+  {
+   "ref": "1.6.2",
+   "part": 1,
+   "title": "Qualifications",
+   "text": "The corrosion expert must be accredited or certified by NACE International, as a CP-4 CP Specialist or be a NACE International certified Corrosion Specialist or a registered professional engineer who has certification or licensing that includes education and experience in CP of the type of CP system being installed. The corrosion expert must have not less than [three] [five] [_____] years of experience in the type of CP for buried or submerged metallic structures under this contract. Submit evidence of qualifications of the corrosion expert including their name and qualifications certified in writing to the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager prior to the start of construction. Certification must be submitted giving the name of the firm, the number of years of experience, and a list of not less than five of the firm's installations, three or more years old, that have been tested and found satisfactory."
+  },
+  {
+   "ref": "1.6.3",
+   "part": 1,
+   "title": "Services of Corrosion Expert",
+   "text": "The corrosion expert must make a minimum of three visits to the project site. The first of these visits will include obtaining water/electrolyte resistivity data, acknowledging the type of tank coatings to be used and reporting to the contractor the type of CP required (GACP or ICCP). Once the submittals are approved and the materials delivered, the corrosion expert will revisit the site to verify the materials meet submittal requirements, ensure the contractor understands installation practices and that the contractor is capable and qualified to complete the installation.\nThe \"corrosion expert\" will be available (but not necessarily be onsite the entire time) during the installation of the CP system to answer questions, approve any changes or additions required during construction, or to provide recommendations as required. The third visit is to complete the training and demonstrations to applicable personnel on proper testing and maintenance techniques and to complete testing the installed CP systems to ensure it has been installed properly and meets adequate CP criteria. An additional visit is required if the One-Year-Warranty-Period-Testing is required."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "DELIVERY, STORAGE AND HANDLING",
+   "text": "Storage area for corrosion material will be designated by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager. If materials are not stored in a building, tarps or similar protection must be used to protect materials from inclement weather."
+  },
+  {
+   "ref": "1.8",
+   "part": 1,
+   "title": "PROJECT/SITE CONDITIONS",
+   "text": ""
+  },
+  {
+   "ref": "1.8.1",
+   "part": 1,
+   "title": "Environmental Requirements",
+   "text": ""
+  },
+  {
+   "ref": "1.8.2",
+   "part": 1,
+   "title": "Existing Conditions",
+   "text": "Prior to start of any onsite construction activities, perform a Preconstruction Survey of the project site with the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager, and take photographs showing existing environmental conditions in and adjacent to the site. Submit a report for the record. Include in the report a plan describing the features requiring protection under the provisions of the Contract Clauses, which are not specifically identified on the drawings as environmental features requiring protection along with the condition of trees, shrubs and grassed areas immediately adjacent to the site of work and adjacent to the contractor's assigned storage area and access route(s), as applicable. The Contractor and the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager will sign this survey report upon mutual agreement regarding its accuracy and completeness. Protect those environmental features included in the survey report and any indicated on the drawings, regardless of interference that their preservation may cause to the work under the Contract."
+  },
+  {
+   "ref": "1.9",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "Provide equipment items that are supported by service organizations which are reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "SYSTEM DESCRIPTION",
+   "text": ""
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Corrosion Control System Description",
+   "text": "Coating Systems (CS) are a critical factor in performance of all CP systems. All coatings, including coatings in structure guide specifications and Green Seal (GS) coatings, must be compatible with the structure and the CP system, and have high disbondment capabilities. A high resistance to cathodic disbondment is critical for long term service life of coatings on buried or submerged metallic structures under CP. Due to the limited voltage and current of galvanic anodes, a highly dielectric bonded coating is required to attain adequate protective current distribution using galvanic CP systems. For paints and coatings refer to Section 09 97 13 HIGH PERFORMANCE STEEL COATINGS. For discontinuity (Holiday) testing of new protective coatings on conductive substrates refer to NACE SP0188. Discontinuity (Holiday) Testing of New Protective Coatings on Conductive Substrates.\na. Construction Design Requirements (CDR) for the interior of steel water tanks are found in the UFGS. Section 33 16 15 WATER STORAGE STEEL TANKS NACE SP0196 and NACE SP0388, External CP of On-Grade Carbon Steel Tank Bottoms NACE SP0193."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Design Requirements",
+   "text": ""
+  },
+  {
+   "ref": "2.1.2.1",
+   "part": 2,
+   "title": "Drawings",
+   "text": "Submit [six] [_____] copies of detail drawings consisting of a complete list of equipment and material including manufacturer's descriptive and technical literature, catalog cuts, Contractor's modifications, results of system design calculations including water/electrolyte-resistivity, installation instructions and certified test data showing location of anodes and stating the maximum recommended anode current output density. Include in the detail drawings complete wiring and schematic diagrams, permanent reference electrodes and bonding and any other details required to demonstrate that the system has been coordinated and will function properly as a unit. Reference locations to two permanent facilities or mark points. Provide [one] [_____] electronic [digital] [PDF] [_____] copy and digital photos of the completed installation."
+  },
+  {
+   "ref": "2.1.2.2",
+   "part": 2,
+   "title": "Summary of Services Required",
+   "text": "Include the following scope of services:\na. CP Installation System requirements,\nb. System testing,\nc. Training,\nd. Operating and maintenance manual,\ne. Coating and holiday testing.\nTake potential test measurements on all permanent reference electrodes, witnessed by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager.\nProvide submittals identifying test locations on separate drawing, showing all metal to be protected and all CP equipment. Distinguish and identify test points equipment and protected metal."
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Performance Requirements",
+   "text": "The design must allow for synchronized interruption of all applied current."
+  },
+  {
+   "ref": "2.1.3.1",
+   "part": 2,
+   "title": "Criteria of Cathodic Protection",
+   "text": "The design must allow for synchronized interruption of all applied current. Criteria for adequate CP must be identified by the designer or the contractor's corrosion engineer and approved by the Government corrosion engineer. The method of voltage drop consideration must also be identified by the contractor's corrosion engineer and approved by the Government. Use of the 100 mV shift criteria is not applicable to bi-metallic structures.\na. The measurements for the native potential measurement must be made before the CP system is energized. If CP has previously been applied, use the polarized potentials or the polarization decay potentials to determine if adequate CP has been achieved.\nb. Determination of the on and polarized (instant off) potentials must be made with the protective current applied to the [structure] [tank] for a minimum of [2] [4] [7] [_____] [days].\nc. The polarization decay (off) potentials must be made with the protective current off for a minimum of [24] [48] [_____] hours.\nd. Polarized (instant off) potentials and polarization decay potentials must be made with the reference electrode at the same location.\ne. The polarization decay will be the difference between the polarized potential and the polarization decay (off) potential made after the interruption of protective current."
+  },
+  {
+   "ref": "2.1.3.1.1",
+   "part": 2,
+   "title": "Maximum Potential",
+   "text": "The polarized potential between a copper/copper sulfate reference electrode and the tank [riser pipe] at any point must not be more negative than a negative 1.1 volts (with the protective current interrupted instantaneously or modulated). Do not use on potentials to determine maximum allowed potentials."
+  },
+  {
+   "ref": "2.1.3.1.2",
+   "part": 2,
+   "title": "Tanks Subject to Icing Conditions",
+   "text": "Suspend anodes in a manner similar to that in non-icing climates, except provisions must be made to prevent the anodes and suspending cables from being damaged by freezing or falling ice or by suspended floating flexible anode rings from the tank walls."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "EQUIPMENT",
+   "text": ""
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Remote Monitoring",
+   "text": "Remote monitoring equipment must be designed, manufactured and procured specifically for CP use and must be provided as per design and drawings to monitor [potential (requires permanent reference electrode)] [bond(s)] [interference bond] [test station(s) shunts] [_____] and must match or be compatible with previously installed remote monitoring equipment in use at the installation."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Corrosion Rate Monitoring",
+   "text": "Corrosion probes must be designed, manufactured and procured specifically for the application and matched to the structure being protected. Manufacturer must match or be compatible with previously installed rate monitoring equipment in use at the installation."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Rectifiers",
+   "text": ""
+  },
+  {
+   "ref": "2.2.3.1",
+   "part": 2,
+   "title": "Air Cooled Enclosure",
+   "text": "NEMA ICS 6 Type [3] [3R] [3X] [4X] Air Cooled enclosure suitable for [wall] [post] [pad] mounting. Enclosures must be of 3.1 mm((11 gauge)) steel or heavier. Enclosure must include front hinged door with [padlock hasp] [key lock, provide [three] [_____] keys.] [locks keyed alike.] [left side door] [right side door] fit with screened openings to provide for cooling by natural convection. Provide holes, conduit knockouts and threaded hubs of sufficient size and location. The cabinet and mounting support must be [painted][hot-dipped galvanized] [aluminum] [stainless] steel [according to the manufacturer's standards]."
+  },
+  {
+   "ref": "2.2.3.2",
+   "part": 2,
+   "title": "Oil Cooled Enclosure",
+   "text": "NEMA ICS 6 Type 11-Oil Immersed Enclosure, suitable for pad mounting. Enclosure must include top hinged door with [padlock hasp] [key lock, provide [three] [_____] keys.] [locks keyed alike.] Enclosures must be of 3.1 mm(11 gauge) steel or heavier, with an accessible drain plug. The oil level must be clearly marked. The lid must be hinged and have quick release clamps to secure it in the closed position. A stop must limit the swing of the lid when opened. A compressible, oil resistant, positive sealing gasket must be provided. The gasket must return to its original shape upon release of lid pressure. The gasket attached to the tank or lid and joints must be free of gaps. Base mounting using 102 mm(4 inch) high channels provided. Conduits entering the enclosure must be internally sealed and enter or exit above the oil fill line."
+  },
+  {
+   "ref": "2.2.3.3",
+   "part": 2,
+   "title": "Explosion Proof Enclosure",
+   "text": "NEMA ICS 6 Type 7 Explosion Proof Enclosure suitable for pad mounting. Enclosure must include top hinged lid with [padlock hasp] [key lock, provide [three] [_____] keys.] [locks keyed alike.] Enclosures must be of 3.1 mm(11 gauge) steel or heavier, with an accessible drain plug. The oil level must be clearly marked. The lid must have quick release clamps to secure it in the closed position. A stop must limit the swing of the lid when opened. A compressible, oil resistant, positive sealing gasket must be provided. The gasket must return to its original shape upon release of lid pressure. The gasket attached to the tank or lid and joints must be free of gaps. Base mounting using 102 mm(4 inch) high channels provided. Conduits entering the enclosure must be internally sealed and enter or exit above the oil fill line."
+  },
+  {
+   "ref": "2.2.3.4",
+   "part": 2,
+   "title": "Cabinet Paint System",
+   "text": "[The cabinet and mounting support must be [painted] [hot dipped galvanized] [aluminum] [stainless steel] with the manufacturer's standard painting system.] [The mounting support for the fiberglass cabinet must be [painted] [hot dipped galvanized] [aluminum] [stainless steel] with the manufacturer's standard painting system.]"
+  },
+  {
+   "ref": "2.2.3.5",
+   "part": 2,
+   "title": "Transformers",
+   "text": "UL 506 and NEMA ST 1, as applicable."
+  },
+  {
+   "ref": "2.2.3.6",
+   "part": 2,
+   "title": "Electrical Ratings",
+   "text": "Electrical ratings as follows: Input voltage at 60 Hz: [[115] [208] [230] volts single phase] [[208] [230] [460] volts three phase].\na. Output voltage, dc: [9] [12] [18] [24] [_____] volts [as indicated].\nb. Output current, dc: [8] [16] [24] [32] [_____] amperes [as indicated].\nThe rectifier must be capable of supplying continuous full rated output at an ambient temperature of 44 degrees C(112 degrees F) in full sunlight with expected life of 10 years minimum."
+  },
+  {
+   "ref": "2.2.3.7",
+   "part": 2,
+   "title": "Rectifying Elements",
+   "text": "Provide silicon diode rectifying elements, connected in such manner as to provide full-wave rectification.[ Protect silicon diodes with selenium cells or varistors against overvoltage surges and by current limiting devices against overcurrent surges.]"
+  },
+  {
+   "ref": "2.2.3.8",
+   "part": 2,
+   "title": "Wiring and Schematic Diagram",
+   "text": "Provide a complete wiring and schematic diagram of the power unit showing both the ac and the dc connections to anodes on the inside of the cabinet door. Show and label components."
+  },
+  {
+   "ref": "2.2.3.9",
+   "part": 2,
+   "title": "Overload and Short Circuit Protection",
+   "text": "Provide UL 489, single-pole, flush-mounted molded case circuit breaker, [magnetic] [thermal-magnetic] type, in the primary circuit of the rectifier supply transformer."
+  },
+  {
+   "ref": "2.2.3.9.1",
+   "part": 2,
+   "title": "Circuit Breaker(s)",
+   "text": "A [single] [double] [three]-pole, flush-mounted, fully magnetic, properly rated non-terminal type circuit breaker must be installed in the primary circuit of the rectifier supply transformer."
+  },
+  {
+   "ref": "2.2.3.9.2",
+   "part": 2,
+   "title": "Fuses",
+   "text": "Cartridge-type fuses conforming to NEMA BI 50009. Provide suitable fuse holders in each leg of the D.C. circuit."
+  },
+  {
+   "ref": "2.2.3.9.3",
+   "part": 2,
+   "title": "Surge Protection",
+   "text": "Protect silicon diodes by use of AC and DC lightning arresters or metal oxide varistors against overvoltage surges and by current-limiting device against overcurrent surges."
+  },
+  {
+   "ref": "2.2.3.10",
+   "part": 2,
+   "title": "DC Output Control",
+   "text": "Provide adjustable DC output voltage by [transformer taps] [automatic controls]."
+  },
+  {
+   "ref": "2.2.3.10.1",
+   "part": 2,
+   "title": "Transformer Taps",
+   "text": "[Transformer taps, [5] [_____] coarse, [5] [_____] fine.] [Variac.] [_____]."
+  },
+  {
+   "ref": "2.2.3.10.2",
+   "part": 2,
+   "title": "Automatic Controls",
+   "text": "Provide a control system capable of maintaining a preselected tank-to-water potential, within plus or minus 0.025 volt regardless of changes in water chemistry, temperature, or water level in the tank. [Provide separate dc output circuits, means of adjustment, reference electrodes, and metering for the tank bowl and riser pipe.] Make provisions for readily changing the range and limits of the operating potential. Refer to AWWA D104 Automatically Controlled Impressed-Current Cathodic Protection for the Interior Submerged Surfaces of Steel Water Storage Tanks."
+  },
+  {
+   "ref": "2.2.3.11",
+   "part": 2,
+   "title": "Meters",
+   "text": "Provide separate panel voltmeter and ammeter, not less than 63.5 mm(2 1/2 inch) [round] [rectangular] 2 percent full scale accuracy at 30 degrees C(80 degrees F), temperature stability above and below 30 degrees C(80 degrees F) of at least 1 percent per 5 degrees C(10 degrees F). Provide toggle switch for each meter."
+  },
+  {
+   "ref": "2.2.3.12",
+   "part": 2,
+   "title": "Grounding Provisions",
+   "text": "Grounding provisions must [be as specified in Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM.] [comply with NFPA 70 and UL 467 including a ground terminal in the cabinet.] The grounding conductor from the terminal to the earth grounding system must be solid or stranded copper not smaller than No. 6 AWG. Provide an earth grounding system consisting of one or more rods. Ground rods must be [copper-clad steel conforming to UL 467] [zinc-coated steel conforming to IEEE C135.30] [solid stainless steel] not less than [16] [19] mm([5/8] [3/4] inch) in diameter by [2.4] [3.1] m([8] [10] feet) in length. Drive rods full length into the earth. Sectional type rods may be used."
+  },
+  {
+   "ref": "2.2.3.13",
+   "part": 2,
+   "title": "Resistance to Ground",
+   "text": "Measure the resistance to ground using the fall-of-potential method described in IEEE 81. The maximum resistance of driven ground must not exceed 25 ohms under normally dry conditions. If this resistance cannot be obtained with a single rod, [_____] additional rods not less than 1.8 m(6 feet) on centers, or if sectional type rods are used, [_____] additional couple sections and drive with the first rod. In high-ground-resistance, use UL listed chemically charged ground rods. If the resultant resistance exceeds 25 ohms measured not less than 48 hours after rainfall, notify the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager immediately. Exothermically weld all connections below grade. Exothermically weld connections above grade or use UL 467 approved connectors."
+  },
+  {
+   "ref": "2.2.3.14",
+   "part": 2,
+   "title": "Efficiency",
+   "text": "Overall efficiency of [65 percent] [90 percent] [_____] minimum when operated at full output."
+  },
+  {
+   "ref": "2.2.3.15",
+   "part": 2,
+   "title": "Optional Rectifier Special Required Features",
+   "text": "a. An efficiency filter (choke) (may be required to improve the rectifiers efficiency).[ Capacitor] (A capacitor may also be required to be used in conjunction with the filter to further improve the efficiency and minimize noise.)\nb. Convenience Outlet mounted on Faceplate\nc. Safety shield panel covering Taps or all energized conductors on faceplate\nd. Stainless Steel Perforated screens on Air Cooled Rectifiers\ne. Heavy duty Draw-pull Stainless steel cabinet latch\nf. Separate Slide-out equipment racks for Transformer and Stack\ng. Additional [_____]coarse or [_____] fine voltage control link bar taps\nh. Quick-change, heavy-duty knobs for changing tap link bars Minimum 5/16\" diameter\ni. Soldered tap changing studs 3/16\" Grade XX\nj. Phenolic front panel\nk. Nickel Plated and double-nutted or soldered connections\nl. Terminal block for AC input wires\nm. Terminal block for Remote Monitoring Connections\nn. Primary tap change panel for dual input voltages (Single Phase models only)"
+  },
+  {
+   "ref": "2.2.3.16",
+   "part": 2,
+   "title": "Potable Water Storage Tanks",
+   "text": "Provide CP and protective coatings for the interior submerged surfaces of potable water storage tanks, including bolted panel tanks in accordance with NSF/ANSI/CAN 61. Include requirements in the contract specifying that the contractor is responsible for providing an interior coating system and ensuring that the coating system is compatible with an impressed current CP (ICCP) system, if specified, and NSF/ANSI/CAN 61. For bolted panel storage tanks, require the contractor to ensure all panels of a bolted panel storage tank are electrically continuous."
+  },
+  {
+   "ref": "2.2.3.17",
+   "part": 2,
+   "title": "Fire Protection Water Storage Tanks",
+   "text": "Fire protection water storage tanks are mission critical facilities and must be properly protected against corrosion. Provide an ICCP system for the interior submerged surfaces of all fire protection water storage tanks, including bolted panel tanks. When the backfill beneath an on-grade tank is corrosive, provide an ICCP system for the exterior bottom of the on-grade tank. Refer to UFGS Section 26 42 17 IMPRESSED CURRENT CATHODIC PROTECTION (ICCP) SYSTEM, NACE International SP0193 External Cathodic Protection of On-Grade Carbon Steel Storage Tank Bottoms. Include requirements in the contract specifying that the contractor is responsible for providing an interior coating system and ensuring that the coating system is compatible with the ICCP system. For bolted panel storage tanks, require the contractor to ensure all panels of a bolted panel storage tank are electrically continuous.\nFor Navy projects, allow ICCP or galvanic anode (GCP) systems for fire protection water storage tanks. See above references and UFGS Section 26 42 13 GALVANIC (SACRIFICIAL) ANODE CATHODIC PROTECTION (GACP) SYSTEM."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "COMPONENTS",
+   "text": ""
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Junction Box Enclosures (Access and Physical Protection)",
+   "text": "NEMA ICS 6, Type [3R] [4X] [_____] enclosure with [clamped cover] [Type [304] [316] stainless steel hinges and [clamped] [latched] cover] [and padlocked hasp]. Enclosure must be of [galvanized steel] [painted steel] [aluminum] [fiberglass] [non-metallic] construction with terminal board. Knockout for conduit must be the size and location as per design drawings."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "Shunts for Junction Boxes",
+   "text": "[MIL-I-1361. ][0.1] [0.01] [_____] ohm, [2] [8] ampere, accuracy plus or minus one percent, polycarbonate circuit board type, color coded for value recognition [red for 0.1 ohm shunt] [yellow for 0.01 ohm shunt] with Nickel plated brass posts and standard [64] 6.35 mm(0.25 inch) holes on 2.54 cm(1 inch) centers to fit test stations and terminal boards 0.01 ohm(6 ampere), accuracy plus or minus one percent, manganin (Trade Mark/alloy)."
+  },
+  {
+   "ref": "2.3.2.1",
+   "part": 2,
+   "title": "Nameplates",
+   "text": "Provide nameplate in accordance with Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM and ASTM D709. Provide laminated plastic nameplates for each enclosure as specified or as indicated on the drawings. Each nameplate inscription must identify the function. Nameplates will be melamine plastic, 3 mm (0.125 inch) thick, white with [black] [_____] center core. Surface will be matte finish. Corners will be square. Accurately align lettering and engrave into the core. Minimum size of nameplates must be 635 mm(25 inch) by 65 mm(2.5 inch)es. Lettering must be a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.3.3",
+   "part": 2,
+   "title": "Terminal Boards",
+   "text": "Provide terminal boards for anode junction boxes, bonding boxes, and test stations made of phenolic plastic [3] [6] [_____] mm([1/8] [1/4] [_____] inch) thick with dimensions as indicated. Insulated terminal boards must have the required number of terminals (one terminal required for each conductor). Install solderless copper lugs and copper buss bars, shunts, and variable resistors on the terminal board as indicated. Test station terminal connections will be permanently tagged to identify each termination of conductors (e.g. identify the conductors connected to the protected structure, anodes, reference electrodes and coupons)."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "MATERIALS",
+   "text": ""
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Anodes",
+   "text": ""
+  },
+  {
+   "ref": "2.4.1.1",
+   "part": 2,
+   "title": "Dimensions and Weights",
+   "text": "Bare anode weight [4.1] [7.72] [9.7] [14.53] [_____] kg([9] [17] [20] [32] [_____] pounds) not including core."
+  },
+  {
+   "ref": "2.4.1.2",
+   "part": 2,
+   "title": "High-Silicon Chromium Bearing Cast Iron",
+   "text": "ASTM A518/A518M. Provide cast iron anodes with the following characteristics:\na. Electrical resistivity: 72 micro-ohm-centimeter at minus 6.6 degrees C(20 degrees F) (maximum).\nb. Physical properties (nominal):\nc. Coefficient of expansion from zero to 100 degrees C(32 to 212 degrees F): 0.132 micrometers per degree C(0.733 micrometers per degree F)."
+  },
+  {
+   "ref": "2.4.1.2.1",
+   "part": 2,
+   "title": "Chemical Composition (Nominal)",
+   "text": "Element | Percent by Weight Grade 2 Silicon | 14.20-14.75 Manganese | 1.50 Max. Carbon | 0.75-1.15 Chromium | 3.25-5.00 Iron | Balance"
+  },
+  {
+   "ref": "2.4.1.2.2",
+   "part": 2,
+   "title": "Electrical Resistivity",
+   "text": "Seventy-two microhm-centimeter at minus 7 degrees C(20 degrees F)."
+  },
+  {
+   "ref": "2.4.1.2.3",
+   "part": 2,
+   "title": "Physical Properties (Nominal)",
+   "text": "Tensile strength | 103.4 MPa 15,000 psi Compressive strength | 689.5 MPa 100,000 psi Brinell hardness | 520 Density | 7.0 grams per cubic centimeter Melting Point | 1260 degrees C 2300 degrees F Coefficient of expansion from 0 to 100 degrees C 32 to 212 degrees F | 132 nanometer per degree C 0.733 micrometer per degree F"
+  },
+  {
+   "ref": "2.4.1.2.4",
+   "part": 2,
+   "title": "Anode Connecting Cables",
+   "text": "Anodes must have connecting cables installed at the factory."
+  },
+  {
+   "ref": "2.4.1.3",
+   "part": 2,
+   "title": "Aluminum Anodes",
+   "text": "Provide aluminum anodes with composition and size conforming to NACE mandated requirements."
+  },
+  {
+   "ref": "2.4.1.4",
+   "part": 2,
+   "title": "Precious Metal Anodes",
+   "text": "Provide [precious metal anodes] [_____], [solid] [composite] [wire] [rod] [expanded mesh] [ribbon] in form. Anode core must be [copper] [niobium] [titanium] with [platinum] [mixed metal oxide] [_____] coating with thickness of [_____] [millimeters]([mils]).[ Precious metal anode assemblies must have factory sealed and tested electrical connections to the anodes.] Size and length as indicated by engineering design drawings."
+  },
+  {
+   "ref": "2.4.1.5",
+   "part": 2,
+   "title": "Mixed Metal Oxide (MMO) Anodes",
+   "text": "Titanium Wire anodes with a mixed metal oxide crystalline electrically conductive coating with [1.5 mm (0.062 inches)] [3.0 mm (0.118 inches)] diameter.\nTitanium Rod anodes with a mixed metal oxide crystalline electrically conductive coating with [3.175 mm (0.125 inches STD)] [3.175 mm (0.125 inches XL)] [6.35 mm (0.25 inches STD)] [13.97 mm (0.55 inches)] [19.05 mm (0.75 inches STD)] diameter and [60.96 mm (24 inches XL)] [121.92 mm (48 inches XL)] length for use in [freshwater or brackish water] [seawater]. STD is standard MMO coating thickness, XL is extended life (greater MMO coating thickness). Titanium tubular anodes with a mixed metal oxide crystalline electrically conductive coating with [___] diameter, [___] length."
+  },
+  {
+   "ref": "2.4.1.6",
+   "part": 2,
+   "title": "Platinized Niobium [Titanium] Anode",
+   "text": "Standard platinized niobium anode must be [20 percent][40 percent] niobium by cross-sectional area with a copper core and [single][double] platinum thickness. The following table shows examples of platinized niobium anodes. Other platinized niobium anodes and platinized titanium may be specified.\n20 Percent Niobium\nDiameter | Niobium Thickness | Resistance | Platinum Thickness\ninches | inches | micro-ohm/ft | u-in. | u-in.\n0.75 | 0.038 | 22 | 300 | 600\n0.5 | 0.025 | 50 | 200 | 400\n0.375 | 0.019 | 89 | 150 | 300\n0.25 | 0.013 | 201 | 100 | 200\n0.188 | 0.009 | 356 | 75 | 150\n0.125 | 0.006 | 806 | 50 | 100\n40 Percent Niobium\n0.375 | 0.038 | 113 | 150 | 300\n0.25 | 0.025 | 256 | 100 | 200\n0.188 | 0.019 | 453 | 75 | 150\n0.125 | 0.013 | 1025 | 50 | 100\n0.093 | 0.01 | 1822 | 38 | 75\n0.063 | 0.007 | 4102 | 25 | 50"
+  },
+  {
+   "ref": "2.4.1.7",
+   "part": 2,
+   "title": "Anode Life Test",
+   "text": "The anode wire material must sustain current densities of 100 amperes per square meter(9.29 amperes per square feet) in an oxygen-generating electrolyte for 20 years. The manufacturer must certify that a representative sample taken from the same lot used to construct the anode, has been tested and meets the following criteria. The test cell must sustain a current density of 10,000 amperes per square meter(9.29 amperes per square feet) in a 15-weight percent sulfuric acid electrolyte at 66 degrees C(150 degrees F) without an increase in anode to cathode potential of more than 1 volt. The cell containing the anode is to be powered with a constant current power supply for the 30-day test period. The representative sample must include a minimum of 125 mm(5 inch) in length taken from the lot of wire that is to be used for the anode."
+  },
+  {
+   "ref": "2.4.2",
+   "part": 2,
+   "title": "Galvanic Anodes",
+   "text": ""
+  },
+  {
+   "ref": "2.4.2.1",
+   "part": 2,
+   "title": "Magnesium",
+   "text": "[ASTM B843] Chemical composition as mandated by NACE.\nBare anode weight: [7.71] [9.07] [14.51] [_____] kg([17] [20] [32] [_____] pounds) [not including core]."
+  },
+  {
+   "ref": "2.4.2.2",
+   "part": 2,
+   "title": "Zinc",
+   "text": "[ASTM B418, Type [I] [II].] [ASTM F1182.] [MIL-A-18001] Bare anode weight: [2.2] [2.27] [6.8] [13.61] [_____] kg([5] [15] [30] [_____] pounds) [not including core]."
+  },
+  {
+   "ref": "2.4.3",
+   "part": 2,
+   "title": "Anode Wires and Cable",
+   "text": ""
+  },
+  {
+   "ref": "2.4.3.1",
+   "part": 2,
+   "title": "Anode Connecting Wire",
+   "text": "Anode connecting wire must be No. [8] [_____] AWG stranded copper wire with type CP High Molecular Weight Polyethylene (HMWP) insulation, 2.8 mm(7/64 inch) thick, 600 volt rating. Cable-to-anode contact resistance must be 0.003 ohms maximum."
+  },
+  {
+   "ref": "2.4.3.2",
+   "part": 2,
+   "title": "Anode Header Cable",
+   "text": "Cable for anode header and distribution must be No. [_____] AWG stranded copper wire with type [CP HMWP, 2.8 mm(7/64 inch) thick insulation] [HMWPE protective jacketed cable with a fluoropolymer inner or primary insulation], 600-volt rating."
+  },
+  {
+   "ref": "2.4.3.3",
+   "part": 2,
+   "title": "Polyethylene Insulation",
+   "text": "Polyethylene insulation must comply with the requirements of ASTM D1248 and of the following types, classes, and grades:"
+  },
+  {
+   "ref": "2.4.3.3.1",
+   "part": 2,
+   "title": "HMWP",
+   "text": "HMWP must be Type I, Class C, Grade E5."
+  },
+  {
+   "ref": "2.4.3.3.2",
+   "part": 2,
+   "title": "High Density Polyethylene (HDPE)",
+   "text": "HDPE must be Type III, Class C, Grade E3."
+  },
+  {
+   "ref": "2.4.3.4",
+   "part": 2,
+   "title": "Attachment of Anode Lead Wire",
+   "text": "Install anode lead wires at factory."
+  },
+  {
+   "ref": "2.4.3.5",
+   "part": 2,
+   "title": "End-Connected Anode",
+   "text": "[Drill] [Cast] a recess [150] [_____] mm([6] [_____] inches) deep in one end of the anode. Attach the lead wire to the anode with an anchor device. Not more than 10 mm(1/2 inch) of bare wire must protrude from the anchor device. Attachment must withstand a 1446 Newton(325 pound) pull without loosening the wire or anchor device. Fill the recess with an epoxy sealing compound [, leaving sufficient space for a plug]. [Provide non-metallic plug flush with the anode end surface.] [Install a heat shrinkable anode cap over the attachment. Cap must extend not less than 65 mm(2 1/2 inches) on the lead wire and 75 mm(3 inches) on the anode.] Cable-to-anode contact resistance must not exceed 0.02 ohms."
+  },
+  {
+   "ref": "2.4.3.6",
+   "part": 2,
+   "title": "Center-Connected Anode",
+   "text": "Attach the lead wire to the center of the anode with an anchor device suitably fastened to the wire. Not more than 20 mm(one inch) of bare wire must protrude from the anchor device. Encapsulate [each side of] the connection point with [a minimum of 152 mm(6 inches) [_____] of] high voltage insulating compound mastic and 102 mm(4 inches) [_____] of epoxy resin. Attachment must withstand [4000] [6675] [_____] N([900] [1500] [_____] pounds) pull without loosening the wire or anchor device. Provide a non-metallic [plug flush with the anode end] [end cap] to prevent chaffing of the anode lead wire. Cable-to-anode contact resistance must not exceed 0.02 ohms."
+  },
+  {
+   "ref": "2.4.3.7",
+   "part": 2,
+   "title": "Mixed-Metal-Oxide-Anode Lead Wires",
+   "text": "[[Solidly crimp] [and solder] the connection between the anode rod or ribbon and the lead wire. Seal the connection [with two layers of half lapped mastic tape covered with a heat shrinkable sleeve] [in cast epoxy].] [Tin and anneal the copper wire and hydraulically swage the tubular anode onto copper bushings in contact with the wire. Place a 28 mm(1 1/8 inch) copper sleeve, inner diameter slightly larger than the tubular anode outer diameter, over the tube prior to swaging.] Cable to anode contact resistance must not exceed 0.02 ohms."
+  },
+  {
+   "ref": "2.4.4",
+   "part": 2,
+   "title": "Permanent Reference Electrodes",
+   "text": "Permanent reference electrodes must be [copper/copper-sulfate] [silver silver-chloride] [zinc] [Hydrocarbon-Proof Palladium (Pd/PdCl2)] specifically manufactured for submersible use, [32] [_____] mm([1 1/4] [_____] inch) diameter, by [203] [255] [_____] mm([8] [10] [_____] inches) long, [plastic] [_____] tube with a minimum surface sensing area of [_____] [_____] square centimeters([_____] square inches). Must never need recharging, maintenance, or recalibration. Must have impregnated membrane which keeps electrode electrolytes from drying out or getting the reference electrode electrolyte contaminated. Must have ion trap to prevent reference electrode damage from hydrogen sulfide or excess chloride ions. Provide electrodes with No. [10] [12] [_____] AWG, Rubber Heat (resistant) Wire (RHW) [RHW] Thermoplastic Heat and Water-resistant Nylon-coated (THHN) [THHN] [_____] cable of sufficient length to extend to the [rectifier] [junction box] without splicing. No splices are allowed below the high-water level. Reference electrodes will have a minimum 20-year life, stability of plus or minus 5 millivolts under 3 microamp load. The manufacturer must calibrate the PRC to 316 mV plus or minus 10mV referenced to a standard hydrogen electrode (SHE) and provide a calibration certificate detailing the results of the calibration. Procedures for evaluating the accuracy annually must be included in the Operation and Maintenance Manual."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "ACCESSORIES",
+   "text": ""
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "Shunt Resistors",
+   "text": "[0.01] [_____] ohm, [6] [_____] amp, with an accuracy of plus or minus one percent.[ Shunts must conform to MIL-I-1361 [rating as shown]]."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Conduit",
+   "text": "[UL 6, rigid galvanized steel.] [Outlet boxes: UL 514A and Fitting: UL 514B, threaded hubs.] [Metallic conduit and fittings to be polyvinyl-chloride coated in accordance with [NEMA RN 1, Type A40] [NEMA TC 2, Type EPC-40-PVC]]. Provide non-metallic conduit conforming to NEMA TC 2. Provide conduit support in accordance with NFPA 70."
+  },
+  {
+   "ref": "2.5.3",
+   "part": 2,
+   "title": "Wires and Cables (other than Anodes)",
+   "text": "Provide copper wire conforming to ASTM B3 and ASTM B8. Wires terminating in a rectifier, junction box or test station must have a cable identification tag."
+  },
+  {
+   "ref": "2.5.3.1",
+   "part": 2,
+   "title": "AC Power Supply Wiring",
+   "text": "[UL 83, Type [THW] [THWN] [THHN]] [UL 44, Type RHW,] [UL 854, Type USE], stranded [solid] copper conductors, gauge (AWG) and color coded as indicated."
+  },
+  {
+   "ref": "2.5.3.2",
+   "part": 2,
+   "title": "Reference Electrode Wire",
+   "text": "[UL 83, Type [THW] [THWN] [THHN]] [UL 44, Type RHW,] stranded [solid] copper conductors, gauge (AWG) and color coded as indicated."
+  },
+  {
+   "ref": "2.5.4",
+   "part": 2,
+   "title": "Wire Connectors",
+   "text": "Safety Standard for Wire Connectors must conform to UL 486A-486B."
+  },
+  {
+   "ref": "2.5.5",
+   "part": 2,
+   "title": "Splices",
+   "text": "[Splices are not permitted in submerged sections of anode lead wire or anode header cable.] Provide splices with a compression connector on the conductor, and insulation and waterproofing using one of the following methods which are suitable for continuous submersion in water and comply with ANSI C119.1.\n(1) Provide cast-type splice insulation by means of molded casting process employing a thermosetting epoxy-resin-insulating material applied by a gravity-poured method or pressure-injected method. Provide component materials of the resin insulation in a packaged form ready for convenient mixing without removing from the package.\n(2) Gravity poured method must employ materials and equipment contained in and approved commercial splicing kit which includes a mold suitable for the cables to be spliced. When the mold is in place around the joined conductors, prepare the resin mix and pour into the mold.\n(3) Provide [heavy wall] heat-shrinkable splice insulation by means of a thermoplastic adhesive sealant material which must be applied with a clean burning propane gas torch per manufacturer's instructions."
+  },
+  {
+   "ref": "2.5.6",
+   "part": 2,
+   "title": "Insulating Tape",
+   "text": "Safety Standard for Insulating Tape must conform to UL 510."
+  },
+  {
+   "ref": "2.5.7",
+   "part": 2,
+   "title": "Bolting",
+   "text": "ASTM A307, Grade B for bolts; ASTM A194/A194M, Grade 2 for nuts. Dimensions: ASME B18.2.1 for bolts, ASME B18.2.2 for nuts. Threads: ASME B1.1, Class 2A fit for bolts, Class 2B fit for nuts. Bolts must extend completely through the nuts and may have reduced shanks of a diameter not less than the diameter at the roof of threads."
+  },
+  {
+   "ref": "2.5.8",
+   "part": 2,
+   "title": "Cable and Wire Identification Tags",
+   "text": "[Laminated plastic material with black letters on a yellow background] [[Brass] [Stainless steel] material with stamped or engraved letters.] Print letters and numbers a minimum 5 mm(3/16 inch) in size. Provide identifier legend [in accordance with the drawings] [_____]."
+  },
+  {
+   "ref": "2.5.9",
+   "part": 2,
+   "title": "Clevis Assemblies",
+   "text": "Provide clevis assemblies, 6.35 mm(1/4 inch) flat steel with a spool opening of 53.975 mm(2 1/8 inch), 114.3 mm(4 1/2 inch) long to the centerline of the spindle. Provide porcelain spools, with an outside diameter of 57.15 mm(2 1/4 inch) and an overall height of 53.975 mm(2 1/8 inch)."
+  },
+  {
+   "ref": "2.5.10",
+   "part": 2,
+   "title": "Pin Insulators",
+   "text": "Provide pin insulator assemblies, 100 mm(4 inches) long overall and 6.35 mm (1/4 inch) diameter aluminum bolt 19 mm(3/4 inch) long attached to the flat end with an aluminum nut and lock washer. Provide porcelain insulator of non-conducting material with hard glazed finish. Provide insulator with a hole through the bottom at least 13 mm (1/2 inch) diameter."
+  },
+  {
+   "ref": "2.5.11",
+   "part": 2,
+   "title": "Hand-hole Assemblies",
+   "text": "Provide aluminum hand-hole covers, 175 mm (7 inches) in diameter and 1.588 mm(1/16 inch) thick and connected to insulating rubber gasket, 175 mm(7 inches) in diameter and 3.175 mm(1/8 inch) thick. Cut handholes 150 mm(6 inches) in diameter. Provide hand-hole assemblies with 12.7 mm(1/2 inch) bolts and 6.35 mm(1/4 inch) plate clamping bars."
+  },
+  {
+   "ref": "2.5.12",
+   "part": 2,
+   "title": "Exothermic Weld Kits",
+   "text": "Provide exothermic weld kits specifically designed by the manufacturer for welding the types of materials and shapes provided."
+  },
+  {
+   "ref": "2.5.13",
+   "part": 2,
+   "title": "Manufacturer's Nameplate",
+   "text": "Each item of equipment must have a nameplate bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+  },
+  {
+   "ref": "2.5.14",
+   "part": 2,
+   "title": "Field Fabricated Nameplates",
+   "text": "ASTM D709. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device, as specified or as indicated on the drawings. Each nameplate inscription must identify the function and, when applicable, the position. Nameplates must be melamine plastic, 3 mm(0.125 inch) thick, white with [black] [_____] center core. Surface must be matte finish. Corners must be square. Accurately align lettering and engrave into the core. Minimum size of nameplates must be 25 by 65 mm(one by 2.5 inches). Lettering must be a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.5.15",
+   "part": 2,
+   "title": "Cathodic Protection System Operation and Maintenance Manual",
+   "text": "A Cathodic Protection System Operation and Maintenance Manual must outline the step-by-step procedures required for system startup, operation, adjustment of current flow, and shutdown. The manual must include the manufacturer's name, model number, service manual, parts list, and brief description of all equipment and their basic operating features. The manual must list routine maintenance procedures, recommendations for maintenance testing, possible breakdowns and repairs, and troubleshooting guides. The manual must include single line diagrams for the system as installed, instructions in making tank-to-reference electrode potential measurements and frequency of monitoring. The instructions must include precautions to ensure safe conditions during troubleshooting and repair of the CP system."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "SAFETY PRECAUTIONS AND HAZARDOUS LOCATIONS",
+   "text": "Any operations that will generate heat, sparks, or flame include, but are not limited to, grinding, soldering, welding, cutting, brazing and exothermic welding. Ensure that hot work equipment is in good repair and used according to manufacturer's recommendations. A thorough safety inspection of the area must be conducted. Remove flammable gasses and liquids from the area. Combustibles in the work area must be moved or covered with fire-retardant blankets. One or more 20-pound ABC-type fire extinguisher(s) must be inspected before each planned use, and be readily available. A qualified fire watch must be present and remain 30 minutes after completion of the task(s). If work is being conducted in an area where explosive vapors could accumulate, adequate ventilation must be provided and air monitoring must be conducted."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": ""
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Anode Installation",
+   "text": "[IEEE C2] [NFPA 70]."
+  },
+  {
+   "ref": "3.2.1.1",
+   "part": 3,
+   "title": "Icing Climate Requirements",
+   "text": "Suspend anodes in a manner similar to that in non-icing climates, except provisions must be made to prevent the anodes and suspending cables from being damaged by freezing or falling ice or by suspended floating flexible anode rings from the tank walls."
+  },
+  {
+   "ref": "3.2.1.2",
+   "part": 3,
+   "title": "Anode Placement",
+   "text": "Arrange anodes in the tank [and riser pipe] as shown in the drawings [so that protection can be provided to surfaces without exceeding potentials [in the vicinity of the anodes] that will be detrimental to coatings]. Suspend anodes from [roof] [wall] [plate] [structure] by means of factory-installed connecting wire designed to support the anodes in air [before submergence] without failure of the electrical wire insulation or the electrical conductors. Prevent contact between anode and tank surfaces such as man-access hatches, ladders, heater pipes, and stay rods."
+  },
+  {
+   "ref": "3.2.1.3",
+   "part": 3,
+   "title": "Anode Hangers",
+   "text": "Anode hangers must electrically insulate the anode suspending wire from the tank steel."
+  },
+  {
+   "ref": "3.2.1.4",
+   "part": 3,
+   "title": "Handholes",
+   "text": "Provide a handhole having a diameter of 150 mm(6 inches) in the tank roof for each anode string to permit replacement or inspection of anodes."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Anode Connection",
+   "text": ""
+  },
+  {
+   "ref": "3.2.2.1",
+   "part": 3,
+   "title": "Anode Lead Wires",
+   "text": "Electrically connect anodes to the positive D.C. header cable with compression connectors or split bolts, or the header cable may terminate in a junction box for connection with all anode cables. Use a minimum of two split bolts for each connection if split bolts are used. Mark each of the wires terminating in the junction box."
+  },
+  {
+   "ref": "3.2.2.2",
+   "part": 3,
+   "title": "Anode Header Cable",
+   "text": "Provide header cable on the [underside of the roof] [wall] with electrically insulating hangers which enter the tank near the roof line from an externally mounted junction box. External wiring must be in conduit. Mark each of the wires terminating in the junction box."
+  },
+  {
+   "ref": "3.2.2.3",
+   "part": 3,
+   "title": "Splices and Terminations",
+   "text": "Locate under-roof electric wire splices above the high water line and seal water-tight using cast-type splice, gravity-poured method or heat shrinkable splice insulation as described in Section 2. Splices are not permitted in submerged sections of the anode lead wire or anode header cable."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Rectifiers",
+   "text": ""
+  },
+  {
+   "ref": "3.2.3.1",
+   "part": 3,
+   "title": "Rectifier Installation",
+   "text": "Location and mounting as indicated. Assemble and attach equipment enclosures to [wall] [post] [pad] in accordance with the manufacturer's instructions. Handle wires to prevent stretching or kinking the conductors or damaging the insulation. Use lubricants when pulling wires into conduits. Bond the equipment enclosures to a grounding electrode."
+  },
+  {
+   "ref": "3.2.3.2",
+   "part": 3,
+   "title": "Rectifier Grounding",
+   "text": "Locate ground rod(s) as indicated in drawings. Measure resistance to earth. If resistance to earth is more than 25 ohms, install additional ground rod(s) at a distance of 3.65 meters(12 feet) or more and retest. Repeat if required. Low-resistance backfill, certified for use in grounding systems, may be required in exceptionally high soil resistivities using manufacturer's recommendations."
+  },
+  {
+   "ref": "3.2.3.3",
+   "part": 3,
+   "title": "Wire-To-Tank Connections",
+   "text": "Connect the structure wire to the tank [_____] [by use of an exothermic weld kit] [by brazing]. Clean the structure surface by scraping, filing, or wire brushing to produce a clean, bright surface. [Weld connections using the exothermic weld kits in accordance with the manufacturer's instructions. Test the integrity of the weld, prior to coating, by striking with a 908 gram(2 pound) hammer.] [Cover connections and surrounding cleaned surface with an electrically insulating coating compatible with the existing coating.]"
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Permanent Reference Electrodes",
+   "text": ""
+  },
+  {
+   "ref": "3.2.4.1",
+   "part": 3,
+   "title": "Permanent Reference Electrode Verification",
+   "text": "Verify permanent reference electrodes against a portable electrode in the presence of the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager before installation. Verify in a non-metallic container of water with the same composition as the tank to be protected. Permanent electrode must measure a reference potential agreeing with that measured by the portable electrode within plus or minus 0.010 volt when the sensing windows of the two electrodes being compared are not more than 2 mm(0.07 inch) apart but not touching. Remove permanent reference electrodes not within this potential range from the construction site by the end of the day and replace at the contractor's expense. The testing provision applies to replacement permanent reference electrodes as well."
+  },
+  {
+   "ref": "3.2.4.2",
+   "part": 3,
+   "title": "Installation",
+   "text": "Provide permanent reference electrodes at points in the tank [and riser pipe] which monitor minimum and maximum [tank] [/riser]-to-water [potentials], regulate the automatic control system [_____], and maintain continuous immersion. Sensing windows of reference electrodes must be equidistant to and located within 25 mm(one inch) of the steel tank/riser pipe surface and be fixed in position, preventing contact with tank wall or appurtenances."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "BOLTED AND RIVETED TANKS",
+   "text": "Ensure electrical continuity of joining components."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "GASEOUS EVOLUTION",
+   "text": "Provide for possible evolution of gases from anode reaction and ventilation requirements."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Field tests must be witnessed by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager or their designated representative. Advise the Contracting Officer or Contracting Officer's Representative [5] [_____] days prior to performing each field test. Quality control for the cathodic protection system must consist of the following:\na. Initial field testing by the contractor upon construction.\nb. Government field testing after contractor has submitted initial field test report.\nc. Warranty period field testing by the contractor.\nd. Final field testing by the contractor after one year of service."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "TESTS AND MEASUREMENTS",
+   "text": ""
+  },
+  {
+   "ref": "3.6.1",
+   "part": 3,
+   "title": "Native Potentials",
+   "text": "Notify the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager a minimum of five (5) working days prior to each test. Base potential tests: At least [one week] [24 hours] [_____] after [installation of structure to be protected] [initial operation of structures containing fluids] and installation of the anodes, but before connection of anodes to the structure, measure base (native) structure-to-electrolyte potentials of the [structure]. Perform measurements at anode junction boxes, test stations and other locations suitable for test purposes. The locations of these measurements must be identical to the locations specified for potential measurements with anodes connected. Use the same measuring equipment that is specified for measuring protected potential measurements."
+  },
+  {
+   "ref": "3.6.2",
+   "part": 3,
+   "title": "Protected Potentials",
+   "text": "Systems must be tested and inspected by the contractor's corrosion engineer in the presence of the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager corrosion protection engineer or an approved representative. Notify the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager a minimum of five working days prior to each test. At least [one week] [24 hours] [_____] after native potential testing and connection of anodes to the structure, measure protected structure-to-electrolyte potentials. The locations of these measurements must be identical to the locations specified for native potential measurements. Use the same measuring equipment that is specified for measuring protected potential measurements. Record test data, including date, time, and locations of testing and submit report to the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager. Contractor must correct and retest, at the contractors and Technical Experts expense, deficiencies in the materials and installation observed by these tests and inspections."
+  },
+  {
+   "ref": "3.6.3",
+   "part": 3,
+   "title": "Reference Electrode Potential Measurements",
+   "text": "Upon completion of the installation and with the entire CP system in operation, electrode potential measurements must be made using a copper/copper sulfate reference electrode and a potentiometer-voltmeter, or a direct-current voltmeter having an internal resistance (sensitivity) of not less than 10 megohms per volt and a full scale of 10 volts. The locations of these measurements must be identical to the locations used for baseline potentials. The values obtained and the date, time, and locations of measurements must be recorded. No less than eight (8) measurements will be made."
+  },
+  {
+   "ref": "3.6.4",
+   "part": 3,
+   "title": "Holiday Test",
+   "text": "Any damage to the protective coating during installation must be repaired before completion. After repair-coating has been applied, the entire structure, tank, wall or pipe must be inspected by an electric holiday detector with impressed current in accordance with NACE SP0188. The holiday detector will be equipped with a bell, buzzer, or other type of audible signal which sounds when a holiday is detected. Holidays in the protective coating must be repaired upon detection. Occasional checks of holiday detector potential will be made by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager to determine suitability of the detector. Labor, materials, and equipment necessary for conducting the inspection must be furnished by the contractor. The coating system must be inspected for holes, voids, cracks, and other damage during installation."
+  },
+  {
+   "ref": "3.6.5",
+   "part": 3,
+   "title": "Rectifier Testing (impressed current systems only)",
+   "text": "The purpose of the rectifier operational inspection is to determine the serviceability of all components required to impress current to the anodes of the impressed current system. The inspection must be thorough to ensure dependable current until the next inspection.\na. Before energizing the rectifier, visually check all rectifier components, shunt box components, safety switches, circuit breakers, and other system power components.\nb. Tighten all accessible connections and check temperature of all the components.\nc. Ensure all permanent reference electrode caps are removed and placed inside the rectifier cabinet for verification of removal and for use during tank cleaning.\nd. Startup testing of the rectifier must include voltage and current testing at all tap settings up to the level of protection or maximum of the rectifier rated current, whichever is the lowest. Do not apply excessive current to the tank. For automatic rectifiers, record each tap setting (if available) before switching to automatic potential control.\ne. Using a dependable hand-held meter, measure the output voltage and current, and calibrate the rectifier meters, if present. For rectifiers with more than one circuit, measure the output voltage and current for each circuit using a dependable hand-held meter, and calibrate the rectifier meters, if present.\nf. For systems with permanent reference electrodes, using a calibrated reference electrode, measure the potential difference to each installed permanent reference electrode by placing both electrodes together in the electrolyte with CP current off (may be tested before installation). If the difference is more than 10 mV, replace the permanent reference electrode. For rectifiers with potential voltmeters, using a dependable hand-held meter, measure the potentials for each voltmeter, and calibrate that rectifier meter.\ng. Calculate the CP system circuit resistance of each circuit by dividing the rectifier DC voltage output of each circuit by the rectifier DC ampere output for that circuit.\nh. Calculate the rectifier efficiency."
+  },
+  {
+   "ref": "3.6.6",
+   "part": 3,
+   "title": "Initial Cathodic Protection System Testing",
+   "text": "Initial field testing must be completed by the contractor upon completion of construction. Field testing must be witnessed by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager or their designated representative. Advise the Contracting Officer or Contracting Officer's Representative [5] [_____] days prior to performing each field test. Field testing must include native and protected potentials, anode current testing and permanent reference electrode testing.\nThe contractor must submit an initial field test report of the CP system. Tank-to-electrolyte measurements, including initial potentials, protected potentials, anode outputs, rectifier and other required testing must be recorded on applicable forms. Identification of test locations, test station and anode test stations will coordinate with the as-built drawings and be provided on system drawings included in the report. The contractor must locate, correct, and report to the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager any short circuits encountered during the checkout of the installed CP system."
+  },
+  {
+   "ref": "3.6.7",
+   "part": 3,
+   "title": "Government Field Testing",
+   "text": "The government corrosion [engineer] [program manager] must review the contractor's initial testing report. Approximately four weeks after receipt of the contractor's initial test report, the system will be tested and inspected in the contractor's presence by the government corrosion [engineer] [program manager]. The contractor must correct, at the contractor's expense, materials and installations observed by these tests and inspections to not be in conformance with the plans and specifications. The contractor will pay for all retesting done by the government engineer made necessary by the correction of deficiencies. ."
+  },
+  {
+   "ref": "3.6.8",
+   "part": 3,
+   "title": "One-Year-Warranty-Period-Testing",
+   "text": "The contractor must inspect, test, and adjust the CP system [quarterly] [semi-annually] [_____] for one year, [4] [2] [_____] interim inspections total, to ensure its continued conformance with the criteria outlined below. The performance period for these tests will commence upon the completion of all CP work, including changes required to correct deficiencies identified during initial testing, and preliminary acceptance of the CP system by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager. Copies of the One Year Warranty Period Cathodic Protection System Field Test Report, including field data, and certified by the contractor's corrosion engineer must be submitted to the Contracting Officer or Contracting Officer's Representative, the activity, and the geographic EFD corrosion [engineer] [program manager] [Contracting Officer] [Contracting Officer's Representative] [Technical Expert] [Project Manager]."
+  },
+  {
+   "ref": "3.6.9",
+   "part": 3,
+   "title": "Final Acceptance Field Testing",
+   "text": "Conduct final acceptance field testing of the CP system utilizing the same procedures specified under the Initial Field Testing of the CP systems. The contractor will inspect, test, and adjust the CP system after one year of operation to ensure its continued conformance with the criteria outlined below. The performance period for these tests will commence upon preliminary acceptance for the CP system by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager. Copies of the Final Cathodic Protection System Test Report, certified by the contractor's corrosion engineer must be submitted to the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager and the geographic EFD corrosion [engineer] [program manager] for approval, and as an attachment to the Operation and Maintenance Manual in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA. The government corrosion [engineer] [program manager] must review the contractor's final field testing report."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "CLOSEOUT ACTIVITIES",
+   "text": ""
+  },
+  {
+   "ref": "3.7.1",
+   "part": 3,
+   "title": "Reconditioning of Surfaces",
+   "text": ""
+  },
+  {
+   "ref": "3.7.1.1",
+   "part": 3,
+   "title": "Concrete",
+   "text": "Concrete must be 20 MPa(3000 psi) minimum ultimate 28-day compressive strength with 25 mm(one inch) minimum aggregate conforming to [ASTM C94/C94M] [Section 03 30 00 CAST-IN-PLACE CONCRETE]."
+  },
+  {
+   "ref": "3.7.1.2",
+   "part": 3,
+   "title": "Restoration of Sod",
+   "text": "Restore unpaved surfaces disturbed during the installation to their original elevation and condition. In areas where grass cover exists, it is possible that sod can be carefully removed, watered, and stored during construction operations, and replaced after the operations are completed. Where the surface is disturbed in a newly seeded area, re-seed the area with the same quality and formula of seed as that used in the original seeding. Seeding must be done as directed, in all unsurfaced locations where sod and topsoil could not be preserved and replaced. The use of sod in lieu of seeding will require approval by the Contracting Officer or the Contracting Officer’s Representative, Technical Expert and Project Manager."
+  },
+  {
+   "ref": "3.7.1.3",
+   "part": 3,
+   "title": "Restoration of Pavement",
+   "text": "Repair pavement, sidewalks, curbs, and gutters where existing surfaces are removed or disturbed for construction. Saw cut pavement edges. Graded aggregate base course must have a maximum aggregate size of 40 millimeters(1 1/2 inches). Prime base course with [liquid asphalt, ASTM D2028/D2028M, Grade RC-70] [_____] prior to paving. Match base course thickness to existing but must be atleast 150 millimeters(6 inches). Asphalt aggregate size must be 15 mm(1/2 inch) [_____], asphalt cement must [conform to ASTM D3381/D3381M, Grade AR-2000] [_____]. Match asphalt concrete thickness to existing but must not be less than 50 millimeters(2 inches). Repair Portland cement concrete pavement, sidewalks, curbs, and gutters using 20.67 MPa(3,000 psi) concrete conforming to [ASTM C94/C94M ] [Section 03 30 00 CAST-IN-PLACE CONCRETE.] Match existing pavement, sidewalk, curb, and gutter thicknesses. Final surface must be the same level as the existing surface."
+  },
+  {
+   "ref": "3.7.1.4",
+   "part": 3,
+   "title": "Cleanup",
+   "text": "The contractor is responsible for cleanup of the construction site. All paper bags, wire clippings, must be disposed of as directed. Paper bags, wire clippings and other waste will not be put in bell holes or anodes excavation."
+  },
+  {
+   "ref": "3.7.2",
+   "part": 3,
+   "title": "Training",
+   "text": ""
+  },
+  {
+   "ref": "3.7.2.1",
+   "part": 3,
+   "title": "Instruction to Government Personnel",
+   "text": "During the warranty testing or at a time designated by the Contracting Officer or the Contracting Officer's Representative, Technical Expert and Project Manager, make available the services of a technician regularly employed or authorized by the manufacturer of the CP system for instructing Government personnel in the proper operation, maintenance, safety, and emergency procedures of the CP system. The period of instruction must be atleast [two] [four] [_____] hour[s] and at most [two] [_____] 8-hour working day[s]. Conduct the training at the jobsite or at another location mutually satisfactory to the government and the contractor. The field instructions will cover all of the items contained in the Operation and Maintenance Manual."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "Preconstruction Survey",
+   "government_approval": false,
+   "paragraph_ref": "1.8"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Drawings",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Wiring and Schematic Diagram",
+   "government_approval": false,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Anode junction boxes",
+   "government_approval": false,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Contractor's Modifications",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Qualifications",
+   "government_approval": false,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Equipment",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Components",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Rectifiers",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Remote Monitoring Equipment",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Anodes",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Permanent reference electrodes",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Anode junction boxes",
+   "government_approval": false,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable and wire",
+   "government_approval": false,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Shunts",
+   "government_approval": false,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Extra Materials",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Spare Parts",
+   "government_approval": false,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Contractor's Modifications",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Anode Connecting Cables",
+   "government_approval": false,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Rectifier Testing",
+   "government_approval": false,
+   "paragraph_ref": "3.6"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "SD-10 Operation and Maintenance Data",
+   "government_approval": false,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Cathodic Protection System",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Training Course",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Contractor's Modifications",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": ", Closeout Submittals",
+   "description": "Initial Cathodic Protection System Testing",
+   "government_approval": true,
+   "paragraph_ref": "3.6"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": ", Closeout Submittals",
+   "description": "One Year Warranty Period Cathodic Protection System Field Test Report",
+   "government_approval": true,
+   "paragraph_ref": "3.6"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": ", Closeout Submittals",
+   "description": "Final Acceptance Field Testing",
+   "government_approval": true,
+   "paragraph_ref": "3.6"
+  }
+ ]
+}

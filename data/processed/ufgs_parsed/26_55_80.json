@@ -1,0 +1,165 @@
+{
+ "section_number": "26 55 80",
+ "title": "SURGICAL, PROCEDURE AND EXAM LIGHTING FIXTURES",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nASSOCIATION FOR THE ADVANCEMENT OF MEDICAL INSTRUMENTATION (AAMI)\nANSI/AAMI ES60601-1 (2005; R 2012) Medical Electrical Equipment - Part 1: General Requirements for Basic Safety and Essential Performance\nINTERNATIONAL ELECTROTECHNICAL COMMISSION (IEC)\nIEC 60601-2-41 (2013) Medical Electrical Equipment – Part 2-41: Particular Requirements for the Basic Safety and Essential Performance of Surgical Luminaires and Luminaires for Diagnosis\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 99 (2024, TIA 24-2) Health Care Facilities Code"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nStructural Support; G, [_____]\nStructural Shop Drawings; G, [_____]\nSD-03 Product Data\nLight Fixtures; G, [_____]\nFixture Arm Supports; G, [_____]\nWall Controls; G, [_____]\nSD-09 Manufacturer's Field Reports\nInstallation Report; G, [_____]\nSD-10 Operation and Maintenance Data\nOperation and Maintenance Manual; G, [_____]"
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "OPERATION AND MAINTENANCE MANUAL",
+   "text": "Include the following information for each light fixture in the operation and maintenance manual:\na. Vendor/manufacturer product data\nb. Assembly information\nc. Mounting details: structural support, wiring, transformers, all accessories and co-ordination with architectural features and finishes\nd. Wiring diagram(s)\ne. Recommended maintenance\nf. Infection control measures, [sterile removable fixture covers][ or ][removable sterilizable handles]\ng. Replacement parts list\nh. Structural support shop drawings and supporting calculations"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Structural Support[ and Structural Shop Drawings]",
+   "text": "Coordinate structural support with vendor/manufacturer, building structural system and other MEP services.[ Use[ prefabricated] supporting frames with welded joints to the greatest extent possible.] Comply with 26 05 48 SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT. Include the following information for the structural support submittal for each light fixture:\na. Vendor/manufacturer's structural design data.\nb. Structural shop drawings indicating the construction method, materials, arrangement and attachment to the building structure and the light fixture arm[ signed and sealed by a registered engineer].\nc. Structural calculations signed and sealed by a registered engineer."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING",
+   "text": "Deliver equipment, components, and materials in original packaging, labeled with the manufacturer/vendor, brand name and part number(s) as appropriate. Inspect equipment, components, and materials upon receipt. Remove and replace damaged items. Comply with manufacturers/vendors instructions and recommendations for storage and handling of all equipment, components, and materials. Protect materials and components from deleterious environments including weather, direct sunlight, temperature, moisture, contamination, corrosion, and construction traffic."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "LIGHT FIXTURES",
+   "text": "Submit the following for each light fixture:\na. Vendor/manufacturer product data.\nb. Assembly information, including wiring, transformers, all accessories and coordination with architectural features and finishes.\nc. Mounting details including structural support.\nd. Wiring diagrams for power and communication.\ne. Infection control measures."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Design Requirements",
+   "text": "Provide surgical lighting fixtures for use in surgical operating rooms, with the following characteristics:\na. Comply with IEC 60601-2-41 and ANSI/AAMI ES60601-1.\nb. Electrical service: [120][120-240] volts, [60][50/60] Hz, single-phase, three-wire grounded circuits.\nc. Maximum allowable fixture current leakage 0.1 milliampere, measured between metal parts and ground.\nd. Restricted frequency ranges for ballasts, drivers, and controls: 20KHz to 25KHz, 32KHz to 39KHz, and above 60KHz. Avoid interference with medical devices.\ne. Infection control: [sterile removable fixture covers][ or ][removable sterilizable handles]."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Surgical Light Fixtures[ - JSN [_____]]",
+   "text": "Ceiling mounted with [one][two][three] light head[s][ and [one][two] flat screen displays on radial arm(s)]. Radial arms to provide [minimum of 330][360][_____] degree rotation[ with limit stop]. [LED][_____] light source with illumination level of [160,000][_____] lux at working distance of [32-47][39.37][_____] inches with a[n adjustable] pattern size between [6.5-9.5][_____] inches, and shadow reduction capability. Provide color temperature [between][of][3500-5000][4000][4500][5000][, adjustable] with a color rendering index (Ra) of [96][_____] (minimum) and (R9) of [90][_____] (minimum). Minimum service life [40,000][_____] hours. Provide [recessed][surface mount] wall controller[ with ____].[ Configure [each][_____] light head for camera installation.]"
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Surgical Light Fixtures - Minor Surgery and Procedure Room[ - JSN [_____]]",
+   "text": "[Ceiling mounted][_____] with [one][two] light head[s][ and flat screen display on radial arm]. Radial arm(s) to provide [minimum 330][_____] degree rotation[ with limit stop]. [LED][_____] light source with illumination level of [50,000][80,000][125,000][_____] lux at working distance of [at least 12][39.37][_____] inches, with a[n adjustable] pattern size [of at least 6][_____] inches[ and shadow reduction capability]. Provide color temperature [between][of][3500-5000][4500][5500][, adjustable] with a color rendering index (Ra) of [at least 95][96][_____] and (R9) of [90][_____] (minimum). Minimum service life [40,000][_____] hours. Provide [recessed][surface mount] wall controller[ with [on/off control with dimming][_____]].[ Configure[ each] light head for camera installation.]"
+  },
+  {
+   "ref": "2.1.4",
+   "part": 2,
+   "title": "Exam Light Fixtures[ - JSN [_____]]",
+   "text": "[Wall Mounted][Ceiling mounted][_____] with one light head. Radial arm to provide [minimum 330][_____] degree rotation[ with limit stop]. [LED][_____] light source with illumination level of [20,000][50,000][_____] lux at working distance of [at least 12][_____] inches, with a[n adjustable] pattern size [of at least 4][_____] inches[ and shadow reduction capability]. Provide color temperature [between 3600-5500][of ___][ with a color rendering index (Ra) of [at least 95][_____]] and (R9) of [90][_____] (minimum). Minimum service life [40,000][_____] hours. Provide [switch mounted on light head][touchless on/off][wall controller][_____]."
+  },
+  {
+   "ref": "2.1.5",
+   "part": 2,
+   "title": "Labor and Delivery Light Fixtures[ - JSN M7440]",
+   "text": "Recessed, ceiling mounted fixture with [one][two] light head[s][, with each light head in a recessed enclosure]. [LED][_____] light source with an illumination level of [43,000][_____] lux with[ remote] rotation adjustment of [25][30][_____] degrees. Provide color temperature [between 3600-5500][4400][ with a color rendering index (Ra) of [at least 95][_____]] and (R9) of [90][_____]. Minimum service life [40,000][_____] hours. Provide wall controller to control light intensity and light head position."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "FIXTURE ARM SUPPORTS",
+   "text": "Mount lighthead[s][ and flat screen display(s)] on an arm assembly. Configure the lighthead[s][ and flat screen display(s)] to rotate within a clearance circle of [15 1/2][_____] feet. Provide vertical height adjustment to allow positioning of fixture[s][ and displays] between [3 feet 11 inches][_____] and [7 feet 6 inches][_____] above the floor. Provide control for fixture within[ and outside of] sterile field. Enable free, smooth, and silent movement of each arm assembly throughout its range of maneuverability without drifting, regardless of its position.[ Provide fully independent repositioning throughout the full range of movement for each arm on a single multi-fixture mount, bypassing other components.]"
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "WALL CONTROLS",
+   "text": "[Recessed][ or ][Surfaced] mounted. Include[ overcurrent protection,] on/off switch located outside the sterile field and indicator light."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Reference section 11 70 00 GENERAL REQUIREMENTS FOR MEDICAL AND DENTAL EQUIPMENT, NFPA 99 and NFPA 70. Install [surgical][, ][exam][,][ and ][labor and delivery] light assembly and fixture arm supports in accordance with the approved installation drawings and manufacturer's instructions and recommendations for each assembly."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Wiring Methods",
+   "text": "Provide conduit, wiring, and rough in for each light assembly[ and any future add-on option(s)] in accordance with Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Installation Report",
+   "text": "For each assembly submit a [vendor/manufacturer][factory-authorized installer] installation report confirming each light fixture and associated equipment has been properly installed, adjusted and tested, and meets the manufacturer's installation requirements."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Structural Support",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Structural Shop Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Light Fixtures",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Fixture Arm Supports",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Wall Controls",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Installation Report",
+   "government_approval": true,
+   "paragraph_ref": "3.2"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Operation and Maintenance Manual",
+   "government_approval": true,
+   "paragraph_ref": "1.3"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "section_number": "26 41 00",
+ "title": "LIGHTNING PROTECTION SYSTEM",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 81 (2025) IEEE Guide for Measuring Earth Resistivity, Ground Impedance, and Earth\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 780 (2026) Standard for the Installation of Lightning Protection Systems\nU.S. AIR FORCE (USAF)\nDAFMAN 32-1065 (2020) Grounding and Electrical Systems\nU.S. DEPARTMENT OF DEFENSE (DOD)\nUFC 3-575-01 (Digital Version) Lightning and Static Electricity Protection Systems\nUL SOLUTIONS (UL)\nUL 96 (2025) UL Standard for Safety Lightning Protection Components\nUL 96A (2023) UL Standard for Safety Installation Requirements for Lightning Protection Systems\nUL 1449 (2021; Reprint Oct 2025) UL Standard for Safety Surge Protective Devices\nUL Electrical Construction (2026) Electrical Construction Equipment Directory(Product IQ)"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": ""
+  },
+  {
+   "ref": "1.2.1",
+   "part": 1,
+   "title": "Verification of Dimensions",
+   "text": "Confirm all details of work, verify all dimensions in field, and advise Contracting Officer of any discrepancy before performing work. Obtain prior approval of Contracting Officer after engineering approval and before making any departures from the design."
+  },
+  {
+   "ref": "1.2.2",
+   "part": 1,
+   "title": "System Requirements",
+   "text": "Provide a system furnished under this specification consisting of the latest products of a manufacturer regularly engaged in production of lightning protection system components. Products must be UL listed for use on lightning protection systems unless this rating does not exist for items in question.\nComply with NFPA 70, NFPA 780, UL 96, and UFC 3-575-01."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nOverall Design; G, [_____]\nEach Major Component; G, [_____]\nSD-06 Test Reports\nLightning Protection and Grounding System Test Plan; G, [_____]\nGrounding Systems Testing; G, [_____]\nSD-07 Certificates\nLightning Protection System Installer Documentation; G, [_____]\nComponent UL Listed and Labeled; G, [_____]\nLightning Protection System; G, [_____]\nRoof Manufacturer's Warranty; G, [_____]"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": "In each standard referred to herein, consider the advisory provisions to be mandatory, as though the word \"shall\" or \"must\" has been substituted for \"should,\" wherever it appears. Interpret references that require LPS expertise in these standards to mean Base Civil Engineer (BCE) or BCE-designated representative with LPS training certification."
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Installation Drawings",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1.1",
+   "part": 1,
+   "title": "Overall System Drawing",
+   "text": "Submit installation shop drawing for the overall design. Include on the drawings the physical layout of the equipment (plan view and elevations), mounting details, relationship to other parts of the work, and wiring diagrams."
+  },
+  {
+   "ref": "1.4.1.2",
+   "part": 1,
+   "title": "Major Components",
+   "text": "Submit detail drawings for each major component including manufacturer's descriptive and technical literature, catalog cuts, and installation instructions."
+  },
+  {
+   "ref": "1.4.2",
+   "part": 1,
+   "title": "Component UL Listed and Labeled",
+   "text": "Submit proof of compliance that components are UL Listed and Labeled for use on lightning protection systems. Listing alone in UL Electrical Construction, which is the UL Electrical Construction Directory, is not acceptable evidence. In lieu of Listed and Labeled, submit written certificate from an approved, nationally-recognized testing organization equipped to perform such services, stating that items have been tested and conform to requirements and testing methods of Underwriters Laboratories (UL)."
+  },
+  {
+   "ref": "1.4.3",
+   "part": 1,
+   "title": "Lightning Protection and Grounding System Test Plan",
+   "text": "Provide lightning protection system and grounding system test plans in compliance with NFPA 780[ and DAFMAN 32-1065 chapters 8 and 10, and Attachment 7].[ Identify (by number or letter, at the preference of the base - 1.2.3. or a.b.c.) the system test points/locations along with a listing or description of the item to be tested and the type of test to be conducted.][ DAFMAN 32-1065, Attachment 7, contains a Sample Visual Inspection Form (Figure A7.6) and a Sample 24-month Resistance/Continuity Test/Visual Inspection of LPS and Grounding System (Figure A7.7). Substitute-Forms may be used, but those forms created or substituted by the base must include the same contents and information as the samples provided in Attachment 7, Figures A7.6 and A7.7.] As a minimum, include a sketch of the facility and surrounding lightning protection system as part of the specific test plan for each structure. Include the requirements as \"Testing of [Integral][Catenary][Mast] Lightning Protection System\" in the test plan. For explosives facilities, the rolling sphere must be superimposed in elevation drawings, on all three of these types of lightning protection systems for installations with a high strike density as indicated in the NOAA Strike Density Maps. This may be accomplished by Computer Aided Design (CAD). Integral systems are discouraged on explosives and communications facilities because it has the potential to bring lightning closer to what is being protected. For explosives facilities, record drawings with materials description (wire size, air terminal material, etc.) is required by the base Weapons Safety Office. Testing of Surge Protective Devices must comply with UL 1449 and annual inspection of Surge Protective Devices should be included on Figures A7.6 and A7.7."
+  },
+  {
+   "ref": "1.4.4",
+   "part": 1,
+   "title": "Lightning Protection System Installer Documentation of Qualifications",
+   "text": "Provide an approved third-party inspector who meets training certification requirements for final acceptance of the LPS. Inspection and certification of the LPS must be completed and certified in writing, before occupancy of the building. Compliance requirements are in UFC 3-575-01[ and DAFMAN 32-1065, paragraphs 4.2 and 4.3]. Signed Certificate of Qualifications must be placed in the LPS records.\nOptional certification (also described in UFC 3-575-01 and DAFMAN 32-1065): If available, base may provide LPS third-party qualified personnel via BCE-designated base individual who 1) routinely maintains and tests the lightning protection system and 2) has had advanced training, with a Certificate or Qualification signed and provided by the trainer, for LPS records. This option removes the requirement for a project-included third-party inspector to certify the LPS prior to LPS system acceptance.\nNote that the Contracting Officer may not accept the LPS system without a recommendation from a qualified person identified in the project documents."
+  },
+  {
+   "ref": "1.4.5",
+   "part": 1,
+   "title": "Lightning Protection System Installer Documentation",
+   "text": "Lightning protection system installer must submit installer qualifications including evidence of having previously completed[ three][ five] [_____] projects of similar size and complexity."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "SITE CONDITIONS",
+   "text": "Confirm all details of work, verify all dimensions in the field, and advise the Contracting Officer of any discrepancy before starting any work, if known at that time, or when it becomes known while performing work. Obtain prior approval of the BCE or BCE-designated representative with LPS training certification before design changes are made."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "MATERIALS",
+   "text": "See NFPA 70, NFPA 780, UFC 3-575-01[, DAFMAN 32-1065]. Do not use a combination of materials that forms an electrolytic couple of such nature that corrosion is accelerated in the presence of moisture unless moisture is permanently excluded from the junction of such metals. Where unusual conditions exist which would cause corrosion of conductors, provide conductors with protective coatings, such as tin or lead, or oversize conductors. Where a mechanical hazard is involved, increase conductor size to compensate for the hazard or protect conductors. When metallic conduit or tubing is provided, electrically bond conductor to conduit or tubing at the upper and lower ends by clamp type connectors or welds (including exothermic). All lightning protection components, such as bonding plates, air terminals, air terminal supports and braces, chimney bands, clips, connector fittings, and fasteners are to comply with the requirements of UL 96 classes, as applicable."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Main and Bonding Conductors",
+   "text": "Main and Bonding Conductors should be NFPA 780 and UL 96 Class I or Class II materials, as applicable. For explosives, Class II materials are in accordance with NFPA 780, Chapter 8."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Conductors",
+   "text": "Provide copper or aluminum conductors, as applicable. See NFPA 780, UFC 3-575-01[, DAFMAN 32-1065]."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "COMPONENTS",
+   "text": ""
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Air Terminals on Integral Systems",
+   "text": "Provide solid air terminals. Tubular air terminals are not permitted. Support air terminals more than 600 mm(24 inches) in length by suitable brace, supported at not less than one-half the height of the terminal."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Ground Rods",
+   "text": "Provide ground rods conforming to NFPA 780. Provide ground rods that are not less than 16 mm(5/8 inch) in diameter and 2440 mm(8 feet) in length. Do not mix ground rods of copper-clad steel and solid copper on the job."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Connections and Terminations",
+   "text": "Provide connectors for splicing conductors that conform to UL 96, class as applicable. Conductor connections can be made by compression clamps or welds (including exothermic). Provide style and size connectors required for the installation."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Connector Fittings",
+   "text": "Provide connector fittings for \"end-to-end\", \"Tee\", or \"Y\" splices that conform to NFPA 780 and UL 96."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "LIGHTNING PROTECTION SYSTEMS",
+   "text": "Provide a lightning protection system that meets the requirements of NFPA 780 and UFC 3-575-01."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Integral Lightning Protection System",
+   "text": "The integral type lightning protection system consists of air terminals, roof conductors, down conductors, ground connections, grounding electrodes and ground ring electrode conductor for the purpose of carrying lightning current from a direct strike to ground in a manner that will protect assets and personnel. Expose all conductors on the structures except where exterior down conductors are required to be in protective sleeves for prevention of mechanical damage (1830 mm (6 feet)above grade level). Integral systems are the least preferred, especially for explosives and communications facilities. When use of integral systems is determined by the designer or site conditions to be necessary, do not run down conductors inside columns or other methods which will prevent visual access for required inspections. Visual access is required by NFPA 780[ and DAFMAN 32-1065] so that the annual visual inspection may be performed on all LPS components.\nMake interconnections within side-flash distances between down conductors and metallic equipment mounted on the exterior or interior of a facility, at or below the level of the grounded metallic parts. Calculate side-flash distances in accordance with NFPA 780. Be aware of side flashes that may occur through exterior walls.\nNote that integral systems should be avoided as LPS for Explosives and Communications facilities and is discouraged for general facilities. Installation and maintenance costs of an integral system are excessive and this method is maintenance intensive. The complexity and number of test points dictates frequent interruption to missions and daily operations for required annual inspections and testing. Integral systems require fall protection and maintenance of that fall protection system. For fall protection, maintain NFPA 780-compliant separation distance between the integral system and metallic fall protection."
+  },
+  {
+   "ref": "3.1.1.1",
+   "part": 3,
+   "title": "Roof-Mounted Components",
+   "text": "Coordinate with the roofing manufacturer and provide certification that the roof manufacturer's warranty is not violated by the installation methods for air terminals and roof conductors. Adhesive fasteners may be used on the roof if the installation is observed by base-qualified personnel to be compliant with manufacturer's instructions. Installation must be observed until the observer is satisfied that the proper methods for preparing the surface are being performed. These fasteners will be added and considered a test point in Base records and must be part of the annual inspection. Observer must date and sign the test record.\nNo connection or physical attachment is allowed to any coping system on the roof as this violates the integrity and warranty of the coping system."
+  },
+  {
+   "ref": "3.1.1.2",
+   "part": 3,
+   "title": "Air Terminals",
+   "text": "Use of adhesive fasteners, when installing air terminals on \"rubber\" (EPDM) type roofs, should be in accordance with adhesive and roof manufactures’ recommendations. See paragraph ROOF-MOUNTED COMPONENTS."
+  },
+  {
+   "ref": "3.1.1.3",
+   "part": 3,
+   "title": "Roof Conductors",
+   "text": "Roof conductors should comply with NFPA 780[ and DAFMAN 32-1065]."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Catenary Lightning Protection System",
+   "text": "A catenary lightning protection system consists of at least two wooden poles or metallic masts with overhead wires (cross conductors). Install air terminals on wooden masts at least 254 mm(10 inches) higher than the top of the wooden pole, or use steel saddles on top of the wooden pole for conductor placement if saddle is at least 152 mm(6 inches) above the wooden pole. Provide at two paths to ground for an overhead ground wire (cross conductor) and down conductors, to transport the current from a direct strike to grounding electrodes that are 16 mm by 2440 mm(5/8 in. by 8 ft). The class (diameter at the top of the pole and the pole height) of wooden pole must be designed to withstand the horizontal force of the cross conductor and any ice loading it could be subject to. Metallic masts used in a catenary lighting protection system do not require air terminals, but must be rated for use on electrical distribution or transmission lines because of horizontal forces that must be considered when sizing and selecting the metallic mast manufacturer. Consider resonant frequency in the design, if applicable, and use appropriate damping designed by the mast manufacturer. A rolling sphere proof of protection is a required submittal that must be approved prior to sizing or ordering the masts. This system shall comply with NFPA 780 . Note that for randomly-shaped facilities (non-rectangular facilities), a catenary system is not required to be symmetrical. To maintain symmetry on the widest part of the building, the overhead ground wire (cross conductor) length sometimes drives the height of the masts by several sizes to compensate for added weight of the cross conductor and the fact that it could be laden with ice during winter, in some areas of a country. This system shall comply with NFPA 780 and UFC 3-575-01[, and DAFMAN 32-1065]."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Mast Lightning Protection System",
+   "text": "A mast lightning protection system consists of one or more individual masts not interconnected to each other, and isolated from the building, that provide sufficient protection for the structure contents. These masts may be wooden or metallic. Wood poles (masts) require air terminals on top that are at least 254 mm(10 inches) higher than the top of the mast, down conductors that provide at least two paths to ground (as close to 180 degrees apart on the pole perimeter as possible), to transport the current from a direct strike directly to grounding electrodes (ground) that are 16 mm by 2440 mm(5/8 inches by 8 feet). Metallic masts do not require air terminals and are not required be rated for use on electrical distribution or transmission lines because only vertical forces are experienced by the mast. If lights or other items are mounted on the top of the masts, guy wires and proper bonding of the guy wires are required. The base of a metallic mast should have connections to two separate ground rods, 16 mm by 2440 mm(5/8 inches by 8 feet), unless equivalent protection is provided (designed within) in the footer or some other documented manner. Paths to ground must possess a visible test point. A rolling sphere diagram showing proof of protection is a required submittal that must be approved prior to sizing or ordering the masts. This system shall comply with NFPA 780 and UFC 3-575-01[, and DAFMAN 32-1065].\nA lightning protection system may consist of a mixture of these three systems, in order to limit cost of the system while still providing protection. For instance, an irregularly shaped building that uses a catenary system may use a single mast to cover an area that is just outside the zone of protection created by the catenary, as indicated by a rolling sphere diagram."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "Down Conductors",
+   "text": "A minimum of two paths to ground shall be provided on any system. This may be by two down conductors or with a down conductor in combination with other metallic connections to ground. Protect exposed down conductors from physical damage from ground level up to 1830 mm(6 feet). If this protection is a metal conduit, both ends must be bonded to the down conductor passing through it. For Schedule 80 conduit providing this protection, no bonding at both ends is necessary. Schedule 80 conduit or metallic conduit may be painted to match the surrounding surface. NO CONNECTIONS OR FASTENERS OF ANY LIGHTNING PROTECTION SYSTEM MAY BE PAINTED because this affects the ease with which lightning current can pass to ground."
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Ground Connections",
+   "text": "Attach each down conductor and ground ring electrode to a ground rod below grade by exothermic weld for all buried connections and exothermic weld or compression connectors for connections inside test wells. Terminate all down conductors to a grounding electrode inside a test well. Test connections and record resistances and continuity readings prior to covering.\nAccessible connections above ground level and in test wells can be grounded with mechanical clamping, meeting installation requirements in NFPA 780."
+  },
+  {
+   "ref": "3.1.6",
+   "part": 3,
+   "title": "Installation of Grounding Electrodes (Ground Rods)",
+   "text": "Extend driven ground rods vertically into the existing undisturbed earth for a distance of not-less-than 2400 mm(8 feet) if exothermic welds are used for bonds. Inside test wells, the 16 mm by 2400 mm(5/8 in. by 8 ft) rod may be driven to a point above the base of the test well, that will provide working/testing access to the mechanically-fastened bond. Set ground rods not less than 915 mm(3 feet) nor more than 1830 mm(6 feet) (see NFPA 780) from the structural foundation, and at least 915 mm(3 feet) beyond the drip line for the facility. After the completed installation, measure the total resistance to ground using the fall-of-potential method described in IEEE 81. Maximum allowed resistance of a single driven ground rod is 25 ohms (NFPA 70). If resistance-to-ground of a single ground rod for the lightning protection system exceeds 25 ohms and another ground rod is driven in accordance with NFPA 780 , 25 ohms does not apply to this test point. See NFPA 70 exception to Article 250.53.\nFor explosives facilities: For a ground ring electrode, provide continuous No. 1/0 (minimum) bare stranded copper cable (NFPA 780-2023, Chapter 8, Explosives Facilities)."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "APPLICATIONS",
+   "text": ""
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Personnel Ramps and Covered Passageways",
+   "text": "Lightning Protection is required in accordance with NFPA 780 and UFC 3-575-01."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "INTERFACE WITH OTHER STRUCTURES",
+   "text": ""
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Fences",
+   "text": "Bond metal fence and gate systems to the lightning protection system at the point where the fence, any fence post, or gate is within 1830 mm(6 feet) of any part of the lightning protection system (usually a down conductor) in accordance with ANSI C2 and NFPA 780 and UFC 3-575-01."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "RESTORATION",
+   "text": "Where sod has been removed, replace sod as soon as possible after completing the backfilling. Restore areas disturbed by trenching, storing of dirt, cable laying, and other work, to original condition. Overfill the trench to accommodate for settling. Include necessary topsoil, fertilizing, liming, seeding, sodding, sprigging or mulching in any restoration, to match existing. Maintain disturbed surfaces and replacements until final acceptance. Return to site after six months to fill in compacted surface."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.5.1",
+   "part": 3,
+   "title": "Lightning Protection Systems Testing",
+   "text": "A 100 percent test point test and inspection is required by all services. Identify test points for lightning protection system connections and bonds. Provide a sketch (NTS) with identified test points as part of the contract acceptance. Number points in a manner consistent with the installation (Base or Post) nomenclature for existing lightning protection systems; for example, use letters or numbers to track the test results. Test each lightning protection system connection to ensure continuity across each connection or bond is 1 ohm or less, and record the value indicated on a copy of the test form located at the back of DAFMAN 32-1065, Attachment 7.\na. LPS testing must also be accomplished on smaller projects, such as roofing and HVAC projects, where lightning protection systems are installed on any facility with existing LPS, to ensure the LPS is not damaged or reconfigured during construction.\nb. Comply with UL 96A. A third-party inspector (not the designer and not the installer) must be present for the 100 percent inspection and data documentation by the contractor. This is to take place prior to project acceptance. Note that in many cases Air Force personnel have been trained to inspect and accept projects as the third-party inspector. Verify this before contract award."
+  },
+  {
+   "ref": "3.5.2",
+   "part": 3,
+   "title": "Grounding Systems Testing",
+   "text": "A 100 percent test point resistance test and inspection is required. Identify all test points for grounding system connections and bonds. Provide a sketch (NTS) with identified test points as part of the contract acceptance. Number points in a manner consistent with the installation (Base or Post) nomenclature for existing grounding systems; for example, use letters or numbers to track the test results. Test each grounding system connection or bond to ensure resistance-to-ground is 25 ohms or less or as excepted by NFPA 70 or NFPA 780. Record the resistance measurement on a copy of the test form located at the back of DAFMAN 32-1065 for Air Force or a similar form provided by the Army or Navy. Test the ground rod for resistance to ground before making connections to the rod. Tie the grounding system together and test for resistance to ground. Make resistance measurements in dry weather, and not earlier than 48 hours after rainfall. Include in the written report: locations of test points, measured values for continuity and ground resistances, and soil conditions at the time that measurements were made. Submit results of each test to the Contracting Officer."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "RECORD DRAWINGS",
+   "text": "Provide record drawings representing the final installed conditions as outlined in Section 01 78 00 CLOSEOUT SUBMITTALS."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Overall Design",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Each Major Component",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Lightning Protection and Grounding System Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Grounding Systems Testing",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Lightning Protection System Installer Documentation",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Component UL Listed and Labeled",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Lightning Protection System",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Roof Manufacturer's Warranty",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  }
+ ]
+}

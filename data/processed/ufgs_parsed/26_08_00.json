@@ -1,0 +1,89 @@
+{
+ "section_number": "26 08 00",
+ "title": "APPARATUS INSPECTION AND TESTING",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM applies to this section with additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-06 Test Reports\nAcceptance Tests and Inspections; G, [_____]\nSD-07 Certificates\nQualifications of Organization, and Lead Engineering Technician; G, [_____]\nAcceptance Test and Inspections Procedure; G, [_____]"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Qualifications",
+   "text": "Engage the services of a qualified testing organization to provide inspection, testing, calibration, and adjustment of the electrical distribution system and generation equipment listed in paragraph ACCEPTANCE TESTS AND INSPECTIONS herein. Organization must be independent of the supplier, manufacturer, and installer of the equipment. The organization must be a first tier subcontractor. No work required by this section of the specification may be performed by a second tier subcontractor.\na. Submit name and qualifications of organization. Organization must have been regularly engaged in the testing of electrical materials, devices, installations, and systems for a minimum of 5 years. The organization must have a calibration program, and test instruments used must be calibrated in accordance with NETA ATS .\nb. Submit name and qualifications of the lead engineering technician performing the required testing services. Include a list of three comparable jobs performed by the technician with specific names and telephone numbers for reference. Testing, inspection, calibration, and adjustments must be performed by an engineering technician, certified by NETA (Level III) or the National Institute for Certification in Engineering Technologies (NICET) with a minimum of 5 years' experience inspecting, testing, and calibrating electrical distribution and generation equipment, systems, and devices."
+  },
+  {
+   "ref": "1.4.2",
+   "part": 1,
+   "title": "Acceptance Tests and Inspections Reports",
+   "text": "Submit certified copies of inspection reports and test reports. Include certification of compliance with specified requirements, identify deficiencies, and recommend corrective action when appropriate. Type and neatly bind test reports to form a part of the final record. Submit test reports documenting the results of each test not more than 10 days after test is completed."
+  },
+  {
+   "ref": "1.4.3",
+   "part": 1,
+   "title": "Acceptance Test and Inspections Procedure",
+   "text": "Submit test procedure reports for each item of equipment to be field tested at least 45 days prior to planned testing date. Do not perform testing until after test procedure has been approved."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "ACCEPTANCE TESTS AND INSPECTIONS",
+   "text": "Testing organization will perform acceptance tests and inspections. Test methods, procedures, and test values must be performed and evaluated in accordance with NETA ATS, the manufacturer's recommendations, and paragraph FIELD QUALITY CONTROL of each applicable specification section. Tests identified as optional in NETA ATS are not required unless otherwise specified. Place equipment in service only after completion of required tests and evaluation of the test results have been completed. Supply to the testing organization complete sets of shop drawings, settings of adjustable devices, and other information necessary for an accurate test and inspection of the system prior to the performance of any final testing. Notify Contracting Officer at least 14 days in advance of when tests will be conducted by the testing organization. Perform acceptance tests and inspections on applicable equipment and systems specified in the following sections:\na. Section 26 32 15 ENGINE-GENERATOR SET STATIONARY 15-2500 KW, WITH AUXILIARIES. Functional engine shutdown tests, vibration base-line test, and load bank test will not be performed by the testing organization, but by the start-up engineer.\nb. Section 26 12 19 PAD-MOUNTED, LIQUID-FILLED, MEDIUM-VOLTAGE TRANSFORMERS\nc. Section 26 12 21 SINGLE-PHASE PAD-MOUNTED TRANSFORMERS\nd. Section 33 71 01 OVERHEAD TRANSMISSION AND DISTRIBUTION\ne. Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION. Medium voltage cables and grounding systems only.\nf. Section 26 13 00 SF6/HIGH-FIREPOINT FLUID INSULATED PAD-MOUNTED SWITCHGEAR\ng. Section 26 11 16 SECONDARY UNIT SUBSTATIONS\nh. Section 26 36 23 AUTOMATIC TRANSFER SWITCHES AND BY-PASS/ISOLATION SWITCH\ni. Section 26 23 00 LOW VOLTAGE SWITCHGEAR\nj. Section 26 24 13 SWITCHBOARDS\nk. Section 26 35 43 400 HERTZ ((HZ) SOLID STATE FREQUENCY CONVERTER. The NETA ATS representative must coordinate with the Contractor and the Converter Manufacturers' representative to witness, document, and validate the Converter Field Quality Control, Inspection and Testing. These tests will be performed by the converter manufacturers' representative, however include the documentation in the overall NETA report as well.\nl. Section 26 35 44 270 VDC SOLID STATE CONVERTER. The NETA ATS representative must coordinate with the Contractor and the Converter Manufacturers' representative to witness, document, and validate the Converter Field Quality Control, Inspection and Testing. These tests will be performed by the converter manufacturers' representative, however include the documentation in the overall NETA report as well."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "SYSTEM ACCEPTANCE",
+   "text": "Final acceptance of the system is contingent upon satisfactory completion of acceptance tests and inspections."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "PLACING EQUIPMENT IN SERVICE",
+   "text": "A representative of the approved testing organization must be present when equipment tested by the organization is initially energized and placed in service."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Tests and Inspections",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Qualifications of Organization, and Lead Engineering Technician",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Acceptance Test and Inspections Procedure",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  }
+ ]
+}

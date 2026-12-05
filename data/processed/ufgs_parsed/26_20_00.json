@@ -1,0 +1,1737 @@
+{
+ "section_number": "26 20 00",
+ "title": "INTERIOR DISTRIBUTION SYSTEM",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nASTM INTERNATIONAL (ASTM)\nASTM B1 (2013) Standard Specification for Hard-Drawn Copper Wire\nASTM B8 (2023) Standard Specification for Concentric-Lay-Stranded Copper Conductors, Hard, Medium-Hard, or Soft\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 81 (2025) IEEE Guide for Measuring Earth Resistivity, Ground Impedance, and Earth\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE Stds Dictionary (2009) IEEE Standards Dictionary: Glossary of Terms & Definitions\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL ELECTRICAL CONTRACTORS ASSOCIATION (NECA)\nNECA NEIS 1 (2015) Standard for Good Workmanship in Electrical Construction\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C12.7 (2022) Requirements for Watthour Meter Sockets\nANSI C80.1 (2020) American National Standard for Electrical Rigid Steel Conduit (ERSC)\nANSI C80.3 (2020) American National Standard for Electrical Metallic Tubing (EMT)\nANSI C80.5 (2020) American National Standard for Electrical Rigid Aluminum Conduit\nNEMA 250 (2020) Enclosures for Electrical Equipment (1000 Volts Maximum)\nNEMA BU 1.1 (2010) General Instructions for Proper Handling, Installation, Operation and Maintenance of Busway Rated 600 V or Less\nNEMA FU 1 (2012) Low Voltage Cartridge Fuses\nNEMA ICS 1 (2022) Standard for Industrial Control and Systems: General Requirements\nNEMA ICS 2 (2000; R 2020) Industrial Control and Systems Controllers, Contactors, and Overload Relays Rated 600 V\nNEMA ICS 3 (2005; R 2010) Medium-Voltage Controllers Rated 2001 to 7200 V AC\nNEMA ICS 4 (2015) Application Guideline for Terminal Blocks\nNEMA ICS 6 (1993; R 2016) Industrial Control and Systems: Enclosures\nNEMA KS 1 (2013) Enclosed and Miscellaneous Distribution Equipment Switches (600 V Maximum)\nNEMA MG 00001 (2024) Motors and Generators\nNEMA MG 10 (2017) Energy Management Guide for Selection and Use of Fixed Frequency Medium AC Squirrel-Cage Polyphase Induction Motors\nNEMA MG 11 (1977; R 2012) Energy Management Guide for Selection and Use of Single Phase Motors\nNEMA RN 1 (2018) Polyvinyl-Chloride (PVC) Externally Coated Galvanized Rigid Steel Conduit and Intermediate Metal Conduit\nNEMA ST 20 (2014) Dry-Type Transformers for General Applications\nNEMA TC 2 (2020) Standard for Electrical Polyvinyl Chloride (PVC) Conduit\nNEMA TC 3 (2021) Polyvinyl Chloride (PVC) Fittings for Use With Rigid PVC Conduit and Tubing\nNEMA TC 14 (2002) Standard for Reinforced Thermosetting Resin Conduit (RTRC) and Fittings\nNEMA VE 1 (2017) Metal Cable Tray Systems\nNEMA WD 1 (1999; R 2020) Standard for General Color Requirements for Wiring Devices\nNEMA WD 6 (2021) Wiring Devices Dimensions Specifications\nNEMA Z535.4 (2023) Product Safety Signs and Labels\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 70E (2024) Standard for Electrical Safety in the Workplace\nNFPA 780 (2026) Standard for the Installation of Lightning Protection Systems\nU.S. NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (NARA)\n10 CFR 431 Energy Efficiency Program for Certain Commercial and Industrial Equipment\n29 CFR 1910.147 The Control of Hazardous Energy (Lock Out/Tag Out)\n29 CFR 1910.303 Electrical, General\nUL SOLUTIONS (UL)\nUL 1 (2005; Reprint Jan 2022) UL Standard for Safety Flexible Metal Conduit\nUL 4 (2026) UL Standard for Safety Armored Cable\nUL 5 (2016; Reprint Jul 2022) UL Standard for Safety Surface Metal Raceways and Fittings\nUL 5A (2015; Reprint Apr 2024) Nonmetallic Surface Raceways and Fittings\nUL 6 (2022) UL Standard for Safety Electrical Rigid Metal Conduit-Steel\nUL 6A (2008; Reprint Nov 2024) UL Standard for Safety Electrical Rigid Metal Conduit - Aluminum, Red Brass, and Stainless Steel\nUL 20 (2025) UL Standard for Safety General-Use Snap Switches\nUL 44 (2018; Reprint Oct 2025 ) UL Standard for Safety Thermoset-Insulated Wires and Cables\nUL 50 (2024) UL Standard for Safety Enclosures for Electrical Equipment, Non-Environmental Considerations\nUL 67 (2018; Reprint Aug 2025) UL Standard for Safety Panelboards\nUL 83 (2017; Reprint Oct 2025) UL Standard for Safety Thermoplastic-Insulated Wires and Cables\nUL 248-4 (2010; Reprint Apr 2019) Low-Voltage Fuses - Part 4: Class CC Fuses\nUL 248-8 (2011; Reprint Aug 2020) Low-Voltage Fuses - Part 8: Class J Fuses\nUL 248-10 (2011; Reprint Aug 2020) Low-Voltage Fuses - Part 10: Class L Fuses\nUL 248-12 (2011; Reprint Aug 2020) Low Voltage Fuses - Part 12: Class R Fuses\nUL 248-15 (2018) Low-Voltage Fuses - Part 15: Class T Fuses\nUL 360 (2025) UL Standard for Safety Liquid-Tight Flexible Metal Conduit\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment\nUL 486A-486B (2025) UL Standard for Safety Wire Connectors\nUL 486C (2023; Reprint Feb 2025) UL Standard for Safety Splicing Wire Connectors\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures\nUL 498 (2017; Reprint Jun 2024) UL Standard for Safety Attachment Plugs and Receptacles\nUL 506 (2017; Reprint Jan 2022) UL Standard for Safety Specialty Transformers\nUL 508 (2018; Reprint Jul 2021) UL Standard for Safety Industrial Control Equipment\nUL 510 (2020; Dec 2022) UL Standard for Safety Polyvinyl Chloride, Polyethylene and Rubber Insulating Tape\nUL 514A (2024; Reprint Apr 2026) UL Standard for Safety Metallic Outlet Boxes\nUL 514B (2012; Reprint Mar 2024) UL Standard for Safety Conduit, Tubing and Cable Fittings\nUL 514C (2014; Reprint Apr 2024) UL Standard for Safety Nonmetallic Outlet Boxes, Flush-Device Boxes, and Covers\nUL 651 (2011; Reprint Apr 2026) UL Standard for Safety Schedule 40, 80, Type EB and A Rigid PVC Conduit and Fittings\nUL 674 (2022) UL Standard for Safety Electric Motors and Generators for Use in Hazardous (Classified) Locations\nUL 719 (2025) UL Standard for Safety Nonmetallic-Sheathed Cables\nUL 797 (2007; Reprint Apr 2023) UL Standard for Safety Electrical Metallic Tubing -- Steel\nUL 817 (2025) UL Standard for Safety Cord Sets and Power-Supply Cords\nUL 845 (2021; Reprint Feb 2025) UL Standard for Safety Motor Control Centers\nUL 854 (2020; Reprint Jul 2024) Standard for Service-Entrance Cables\nUL 857 (2025) UL Standard for Safety Busways\nUL 869A (2026) UL Standard for Safety Reference Standard for Service Equipment\nUL 870 (2016; Reprint Nov 2023) UL Standard for Safety Wireways, Auxiliary Gutters, and Associated Fittings\nUL 943 (2016; Reprint Aug 2025) UL Standard for Safety Ground-Fault Circuit-Interrupters\nUL 984 (1996; Reprint Sep 2005) Hermetic Refrigerant Motor-Compressors\nUL 1004-1 (2012; Reprint Jan 2026) UL Standard for Safety Rotating Electrical Machines - General Requirements\nUL 1063 (2017; Reprint Jun 2022) UL Standard for Safety Machine-Tool Wires and Cables\nUL 1203 (2023; Reprint May 2024) UL Standard for Safety Explosion-Proof and Dust-Ignition-Proof Electrical Equipment for Use in Hazardous (Classified) Locations\nUL 1242 (2025) UL Standard for Safety for Electrical Intermediate Metal Conduit – Steel\nUL 1283 (2025) UL Standard for Safety Electromagnetic Interference Filters\nUL 1449 (2021; Reprint Oct 2025) UL Standard for Safety Surge Protective Devices\nUL 1561 (2011; Reprint Aug 2023) Dry-Type General Purpose and Power Transformers\nUL 1569 (2018; Reprint Apr 2024) UL Standard for Safety Metal-Clad Cables\nUL 1660 (2019; Reprint May 2024) Liquid-Tight Flexible Nonmetallic Conduit\nUL 1699 (2025) UL Standard for Safety Arc-Fault Circuit-Interrupters\nUL 4248-1 (2022; Reprint Jun 2025) UL Standard for Safety Fuseholders - Part 1: General Requirements\nUL 4248-12 (2025) UL Standard for Safety Fuseholders - Part 12: Class R"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "Unless otherwise specified or indicated, electrical and electronics terms used in these specifications, and on the drawings, are as defined in IEEE Stds Dictionary."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS applies to this section, with the additions and modifications specified herein."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nPanelboards; G, [_____]\nTransformers; G, [_____]\nBusway; G, [_____]\nCable Trays; G, [_____]\nMotor Control Centers; G, [_____]\nWireways; G, [_____]\nLoad Centers for Housing Units; G, [_____]\nMarking Strips Drawings; G, [_____]\nSD-03 Product Data\nSwitches; G, [_____]\nReceptacles; G, [_____]\nCircuit Breakers; G, [_____]\nFuses; G, [_____]\nResidential Load Center Circuit Breakers; G, [_____]\nHousing Unit Load Center Circuit Breakers; G, [_____]\nEnclosed Circuit Breakers; G, [_____]\nTransformers; G, [_____]\nMotor Controllers; G, [_____]\nCombination Motor Controllers; G, [_____]\nLoad Centers for Housing Units; G, [_____]\nManual Motor Starters; G, [_____]\nResidential Load Centers; G, [_____]\nMetering; G, [_____]\nMeter Base Only; G, [_____]\nCATV Outlets; G, [_____]\nSecondary Bonding Busbar; G, [_____]\nSurge Protective Devices; G, [_____]\nCable Trays; G, [_____]\nSD-05 Design Data\nCable Tray Design; G, [_____]\nSD-06 Test Reports\n600-volt Wiring Test; G, [_____]\nGrounding System Test; G, [_____]\nTransformer Tests; G, [_____]\nGround-fault Receptacle Test; G, [_____]\nArc-fault Receptacle Test; G, [_____]\nSD-07 Certificates\nFuses; G, [_____]\nSD-09 Manufacturer's Field Reports\nTransformer Factory Tests\nSD-10 Operation and Maintenance Data\nElectrical Systems, Data Package 5; G, [_____]\nMetering, Data Package 5; G, [_____]"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Electrician Qualifications",
+   "text": "Electrical work must be performed by qualified persons with verifiable credentials who are familiar with applicable code requirements. Verifiable credentials consist of State, National [and][or] Local Certifications or Licenses that a Master or Journeyman Electrician may hold, depending on work being performed."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Fuses",
+   "text": "Submit coordination data as specified in paragraph, FUSES of this section."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "In each of the publications referred to herein, consider the advisory provisions to be mandatory, as though the word, \"must\" had been substituted for \"should\" wherever it appears. Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officer. Provide equipment, materials, installation, and workmanship in accordance with NFPA 70 unless more stringent requirements are specified or indicated. NECA NEIS 1 is the minimum standard for workmanship."
+  },
+  {
+   "ref": "1.5.4",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship and:\na. Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.\nb. Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.\nc. Where two or more items of the same class of equipment are required, provide products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section."
+  },
+  {
+   "ref": "1.5.4.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a 2-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 consecutive hours, exclusive of the manufacturers' factory or laboratory tests, is furnished."
+  },
+  {
+   "ref": "1.5.4.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Products manufactured more than 3 years prior to date of delivery to site are not acceptable."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "Electrical Systems",
+   "text": "Submit operation and maintenance data in accordance with Section 01 78 23, OPERATION AND MAINTENANCE DATA and as specified herein. Submit operation and maintenance manuals for electrical systems that provide basic data relating to the design, operation, and maintenance of the electrical distribution system for the building. Include the following:\na. Single line diagram of the \"as-built\" building electrical system.\nb. Schematic diagram of electrical control system (other than HVAC, covered elsewhere).\nc. Manufacturers' operating and maintenance manuals on active electrical equipment."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "Provide equipment items supported by service organizations that are located within 250 miles of the equipment installation in order to render service to the equipment on a regular and emergency basis during the warranty period of the contract."
+  },
+  {
+   "ref": "1.8",
+   "part": 1,
+   "title": "SEISMIC REQUIREMENTS",
+   "text": "Provide seismic work[ conforming to[ Section 13 48 73 SEISMIC CONTROL FOR NONSTRUCTURAL COMPONENTS][ and to][ Section 26 05 48 SEISMIC PROTECTION FOR ELECTRICAL EQUIPMENT]][ as indicated]."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "MATERIALS AND EQUIPMENT",
+   "text": "As a minimum, meet requirements of UL, where UL standards are established for those items, and requirements of NFPA 70 for all materials, equipment, and devices."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "CONDUIT AND FITTINGS",
+   "text": "Conform to the following:"
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Rigid Metallic Conduit",
+   "text": ""
+  },
+  {
+   "ref": "2.2.1.1",
+   "part": 2,
+   "title": "Rigid, Threaded Zinc-Coated Steel Conduit",
+   "text": "ANSI C80.1, UL 6."
+  },
+  {
+   "ref": "2.2.1.2",
+   "part": 2,
+   "title": "Rigid Aluminum Conduit",
+   "text": "ANSI C80.5, UL 6A."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Rigid Nonmetallic Conduit",
+   "text": "PVC Type EPC-40[, and EPC-80] in accordance with NEMA TC 2,UL 651[, or fiberglass conduit, in accordance with NEMA TC 14]."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Intermediate Metal Conduit (IMC)",
+   "text": "UL 1242, zinc-coated steel only."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Electrical, Zinc-Coated Steel Metallic Tubing (EMT)",
+   "text": "UL 797, ANSI C80.3."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Plastic-Coated Rigid Steel and IMC Conduit",
+   "text": "NEMA RN 1, Type 40 (1 mm (40 mils) thick)."
+  },
+  {
+   "ref": "2.2.6",
+   "part": 2,
+   "title": "Flexible Metal Conduit",
+   "text": "UL 1, limited to 1829 mm(6 feet) in areas where not accessible or below a raised floor installation."
+  },
+  {
+   "ref": "2.2.6.1",
+   "part": 2,
+   "title": "Liquid-Tight Flexible Metal Conduit, Steel",
+   "text": "UL 360, limited to 1829 mm(6 feet) in areas where not accessible or below a raised floor installation. The use of flexible metal conduit for bends or transitions in RMC, IMC, or EMT is prohibited."
+  },
+  {
+   "ref": "2.2.7",
+   "part": 2,
+   "title": "Liquid-Tight Flexible Nonmetallic Conduit",
+   "text": "UL 1660. The use of liquid-tight flexible metal conduit for bends or transitions in RMC, IMC, or EMT is prohibited."
+  },
+  {
+   "ref": "2.2.8",
+   "part": 2,
+   "title": "Surface Metal Raceway",
+   "text": "UL 5, two-piece painted steel, totally enclosed, snap-cover type.[ Provide multiple outlet-type raceway with grounding-type receptacle where indicated. Provide receptacles as specified herein, spaced a minimum of one every [455][_____] mm([18][_____] inches).][ Wire alternate receptacles on different circuits.]"
+  },
+  {
+   "ref": "2.2.9",
+   "part": 2,
+   "title": "Surface Nonmetallic Raceway",
+   "text": "UL 5A, nonmetallic totally enclosed, snap-cover type.[ Provide multiple outlet-type raceway with grounding-type receptacle where indicated. Provide receptacles as specified herein, spaced a minimum of one every [455][_____] mm([18][_____] inches).][ Wire alternate receptacles on different circuits.]"
+  },
+  {
+   "ref": "2.2.10",
+   "part": 2,
+   "title": "Fittings for Metal Conduit, EMT, and Flexible Metal Conduit",
+   "text": "UL 514B. Ferrous fittings: cadmium- or zinc-coated in accordance with UL 514B."
+  },
+  {
+   "ref": "2.2.10.1",
+   "part": 2,
+   "title": "Fittings for Rigid Metal Conduit and IMC",
+   "text": "Threaded-type. Split couplings unacceptable."
+  },
+  {
+   "ref": "2.2.10.2",
+   "part": 2,
+   "title": "Fittings for EMT",
+   "text": "[Die Cast][Steel] compression type."
+  },
+  {
+   "ref": "2.2.11",
+   "part": 2,
+   "title": "Fittings for Rigid Nonmetallic Conduit",
+   "text": "NEMA TC 3 for PVC[ and NEMA TC 14 for fiberglass], and UL 514B."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "BUSWAY",
+   "text": "NEMA BU 1.1, UL 857. Provide the following:\na. Buses: [ copper][ or][ aluminum].\nb. Busways: rated [_____] volts, [_____] continuous current amperes, three-phase,[ three-][ four-]wire, and include integral or internal[ 50-percent] ground bus.\nc. Short circuit rating: [ [_____] root mean square (rms) symmetrical amperes minimum][ as indicated].\nd. Busway systems: suitable for use indoors. [Fixed][Spring] support system.[ Provide flexible bus systems in accordance with NFPA 70.]\ne. Enclosures: [ steel][ aluminum][ metallic].\nf. Hardware: plated or otherwise protected to resist corrosion.\ng. Joints: one-bolt type with through-bolts, which can be checked for tightness without de-energizing system.\nh. Maximum hot spot temperature rise at any point in busway at continuous rated load: do not exceed 55 degrees C above maximum ambient temperature of 40 degrees C in any position.\ni. Internal barriers to prevent movement of superheated gases.\nj. Coordinate proper voltage phasing of entire bus duct system, for example where busway interfaces with transformers, switchgear, switchboards, motor control centers, and other system components."
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Feeder Busways",
+   "text": "Provide[ ventilated, except that vertical busways within 1830 mm(6 feet) of floors must be unventilated,][ unventilated, totally enclosed] low-impedance busway. Provide bus bars fully covered with insulating material, except at stabs. Provide an entirely polarized busway system."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "Plug-In Busways",
+   "text": "Unventilated type. Provide the following:\na. Plug-in units: [ fusible, handle-operated, switch type, horsepower-rated][ circuit breaker-type][ handle-operated, switch type, equipped with high interrupting-capacity, current-limiting fuses].\nb. Bus bars: covered with insulating material throughout, except at joints and other connection points.\nc. A hook stick of suitable length for operating plug-in units from the floor."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "CABLE TRAYS",
+   "text": "NEMA VE 1. Provide the following:\nSubmit cable tray design, including dimensional layout, load and seismic calculations, and fill calculations. Dimensional layout includes cable spacings, cable tray splices, and supports. Fill calculations include an index of cables for each section and identification of the lb/ft, cross sectional area, and insulation voltage class for each cable.\na. Cable trays: form a wireway system, with a nominal[ [75][100][150] mm([3][4][6] inch)] depth[ as indicated]. Cable tray is to have a span/load class designation of [_____] in accordance with NEMA VE 1.\nb. Cable trays: constructed of[ aluminum][ copper-free aluminum][ steel that has been hot-dipped galvanized after fabrication].\nc. Cable trays: include splice and end plates, dropouts, and miscellaneous hardware.\nd. Edges, fittings, and hardware: finished free from burrs and sharp edges.\ne. Fittings: ensure not less than load-carrying ability of straight tray sections and have manufacturer's minimum standard radius.\nf. Radius of bends: [ [305][610][915] mm([12][24][36] inches).][ as indicated.]"
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Trough-Type Cable Trays",
+   "text": "Provide[ size as indicated][ of nominal [150][305][455][610][760][915] mm([6][12][18][24][30][36] inch) width].[ Cable tray must be suitable for use as an equipment grounding conductor.]"
+  },
+  {
+   "ref": "2.4.2",
+   "part": 2,
+   "title": "Ladder-Type Cable Trays",
+   "text": "Provide[ size as indicated][ of nominal [150][305][455][610][760][915] mm([6][12][18][24][30][36] inch) width] with maximum rung spacing of [150][225][305][455] mm([6][9][12][18] inches).[ Cable tray must be suitable for use as an equipment grounding conductor.]"
+  },
+  {
+   "ref": "2.4.3",
+   "part": 2,
+   "title": "Channel-Type Cable Trays",
+   "text": "Provide[ size as indicated][ of nominal [75][100][150] mm([3][4][6] inch) width]. Provide trays with one-piece construction having slots spaced not more than 115 mm(4 1/2 inches) on centers.[ Cable tray must be suitable for use as an equipment grounding conductor.]"
+  },
+  {
+   "ref": "2.4.4",
+   "part": 2,
+   "title": "Solid Bottom-Type Cable Trays",
+   "text": "Provide[ size as indicated][ of nominal [150][305][455][610][760][915] mm([6][12][18][24][30][36] inch) width].[ Provide solid covers.][ Do not provide solid covers.]"
+  },
+  {
+   "ref": "2.4.5",
+   "part": 2,
+   "title": "Cantilever",
+   "text": "Cantilever-type, may be provided at the Contractor's option in lieu of other cable tray types specified."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "OUTLET BOXES AND COVERS",
+   "text": "UL 514A, cadmium- or zinc-coated, if ferrous metal. UL 514C, if nonmetallic."
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "Floor Outlet Boxes",
+   "text": "Provide the following:\na. Boxes: [ adjustable][ nonadjustable] and concrete tight.\nb. Each outlet: consisting of [nonmetallic][ or ][cast-metal] body with threaded openings,[ or sheet-steel body with knockouts] for conduits,[ adjustable][,][ brass flange] ring, and cover plate with [19][25][31.75][53.92] mm([3/4][1][1 1/4][2 1/8] inch) threaded plug.\nc. Receptacle outlets: consisting of[ surface-mounted, horizontal][ flush] aluminum or stainless steel housing with duplex-type receptacle as specified herein.\nd. Provide gaskets where necessary to ensure watertight installation.\ne. Provide plugs with installation instructions to the Contracting Officer for [5][_____] percent of outlet boxes for the capping of outlets upon removal of service fittings."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Clock Outlet for Use in Other Than Wired Clock System",
+   "text": "Provide the following:\na. Outlet box with plastic cover, where required, and single receptacle with clock outlet plate.\nb. Receptacle: recessed sufficiently within box to allow complete insertion of standard cap, flush with plate.\nc. Suitable clip or support for hanging clock: secured to top plate.\nd. Material and finish of plate: as specified in paragraph DEVICE PLATES of this section."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "CABINETS, JUNCTION BOXES, AND PULL BOXES",
+   "text": "UL 50; volume greater than 1640 mL(100 cubic inches), NEMA Type 1 enclosure; sheet steel, hot-dip, zinc-coated. Where exposed to wet, damp, or corrosive environments, NEMA Type [3R][4X][_____][as indicated]."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "WIRES AND CABLES",
+   "text": "Provide wires and cables in accordance with applicable requirements of NFPA 70 and UL for type of insulation, jacket, and conductor specified or indicated. Do not use wires and cables manufactured more than 24 months prior to date of delivery to site."
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "Conductors",
+   "text": "Provide the following:\na. Conductor sizes and capacities shown are based on copper, unless indicated otherwise.\nb. Conductors 6 mm^2(No. 8 AWG) and larger diameter: stranded.\nc. Conductors 4 mm^2(No. 10 AWG) and smaller diameter: solid.\nd. Conductors for remote control, alarm, and signal circuits, classes 1, 2, and 3: stranded unless specifically indicated otherwise.\ne. [All conductors: copper.][Conductors indicated to be No. 16 mm^2(6 AWG) or smaller diameter: copper. Conductors indicated to be No. 25 mm^2(4 AWG) and larger diameter: either copper or aluminum, unless type of conductor material is specifically indicated, or specified, or required by equipment manufacturer.]"
+  },
+  {
+   "ref": "2.7.1.1",
+   "part": 2,
+   "title": "Equipment Manufacturer Requirements",
+   "text": "When manufacturer's equipment requires copper conductors at the terminations or requires copper conductors to be provided between components of equipment, provide copper conductors or splices, splice boxes, and other work required to satisfy manufacturer's requirements."
+  },
+  {
+   "ref": "2.7.1.2",
+   "part": 2,
+   "title": "Aluminum Conductors",
+   "text": "Provide aluminum conductors of AA-8000 series electrical grade aluminum alloy conductors. Type EC/1350 aluminum is not acceptable. If Contractor chooses to provide aluminum for conductors No. 25 mm^2(4 AWG) and larger diameter, Contractor is responsible for increasing conductor size to have same ampacity as copper size indicated; increasing conduit and pull box sizes to accommodate larger size aluminum conductors in accordance with NFPA 70; ensuring that pulling tension rating of aluminum conductor is sufficient; providing panelboards[ and motor control centers] that are UL listed for use with aluminum, and so labeled; relocating equipment, modifying equipment terminations, resizing equipment; and resolving problems that are direct results of providing aluminum conductors in lieu of copper."
+  },
+  {
+   "ref": "2.7.1.3",
+   "part": 2,
+   "title": "Minimum Conductor Sizes",
+   "text": "Provide minimum conductor size in accordance with the following:\na. Branch circuits: 4 mm^2(No. 12 AWG).\nb. Class 1 remote-control and signal circuits: 14 mm^2(No. 14 AWG).\nc. Class 2 low-energy, remote-control and signal circuits: 1.5 mm^2(No. 16 AWG).\nd. Class 3 low-energy, remote-control, alarm and signal circuits: 0.34 mm^2(No. 22 AWG).\ne. Digital low voltage lighting control (DLVLC) system at 24 Volts or less: Category [5 UTP][_____] cables[ in EMT conduit][ in accordance with DLVLC system manufacturer requirements]."
+  },
+  {
+   "ref": "2.7.2",
+   "part": 2,
+   "title": "Color Coding",
+   "text": "Provide color coding for service, feeder, branch, control, and signaling circuit conductors."
+  },
+  {
+   "ref": "2.7.2.1",
+   "part": 2,
+   "title": "Ground and Neutral Conductors",
+   "text": "Provide color coding of ground and neutral conductors as follows:\na. Grounding conductors: Green.\nb. Neutral conductors: White.\nc. Exception, where neutrals of more than one system are installed in same raceway or box, other neutrals color coding: white with a different colored (not green) stripe for each."
+  },
+  {
+   "ref": "2.7.2.2",
+   "part": 2,
+   "title": "Ungrounded Conductors",
+   "text": "Provide color coding of ungrounded conductors in different voltage systems as follows:\na. 208/120 volt, three-phase\nb. Phase A - black\nc. Phase B - red\nd. Phase C - blue\ne. 480/277 volt, three-phase\nf. Phase A - brown\ng. Phase B - orange\nh. Phase C - yellow\ni. 120/240 volt, single phase: Black and red\nj. On three-phase, four-wire delta system, high leg: orange, as required by NFPA 70."
+  },
+  {
+   "ref": "2.7.3",
+   "part": 2,
+   "title": "Insulation",
+   "text": "Unless specified or indicated otherwise or required by NFPA 70, provide power and lighting wires rated for 600-volts,[ Type THWN/THHN conforming to UL 83][ or][ Type[ XHHW][ or][ RHW] conforming to UL 44], except that grounding wire may be type TW conforming to UL 83; remote-control and signal circuits: Type TW or TF, conforming to UL 83 . Where equipment or devices require 90-degree Centigrade (C) conductors, provide only conductors with 90-degree C insulation or better."
+  },
+  {
+   "ref": "2.7.4",
+   "part": 2,
+   "title": "Bonding Conductors",
+   "text": "ASTM B1, solid bare copper wire for sizes 10 mm^2(No. 8 AWG) and smaller diameter; ASTM B8, Class B, stranded bare copper wire for sizes 16 mm^2(No. 6 AWG) and larger diameter."
+  },
+  {
+   "ref": "2.7.5",
+   "part": 2,
+   "title": "Service Entrance Cables",
+   "text": "Service Entrance (SE) and Underground Service Entrance (USE) Cables, UL 854."
+  },
+  {
+   "ref": "2.7.6",
+   "part": 2,
+   "title": "Nonmetallic Sheathed Cable",
+   "text": "UL 719, Type NM or NMC."
+  },
+  {
+   "ref": "2.7.7",
+   "part": 2,
+   "title": "Wire and Cable for 400 Hertz (Hz) Circuits",
+   "text": "Insulated copper conductors."
+  },
+  {
+   "ref": "2.7.8",
+   "part": 2,
+   "title": "Metal-Clad Cable",
+   "text": "UL 1569; NFPA 70, Type MC cable."
+  },
+  {
+   "ref": "2.7.9",
+   "part": 2,
+   "title": "Armored Cable",
+   "text": "UL 4; NFPA 70, Type AC cable."
+  },
+  {
+   "ref": "2.7.10",
+   "part": 2,
+   "title": "Mineral-Insulated, Metal-Sheathed Cable",
+   "text": "UL listed; NFPA 70, Type MI cable. Do not use sheathing containing asbestos fibers."
+  },
+  {
+   "ref": "2.7.11",
+   "part": 2,
+   "title": "Flat Conductor Cable",
+   "text": "UL listed; NFPA 70, Type FCC."
+  },
+  {
+   "ref": "2.7.12",
+   "part": 2,
+   "title": "Cable Tray Cable or Power Limited Tray Cable",
+   "text": "UL listed; type TC or PLTC."
+  },
+  {
+   "ref": "2.7.13",
+   "part": 2,
+   "title": "Cord Sets and Power-Supply Cords",
+   "text": "UL 817."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "SPLICES AND TERMINATION COMPONENTS",
+   "text": "UL 486A-486B for wire connectors and UL 510 for insulating tapes. Connectors for 6 mm^2(No. 10 AWG) and smaller diameter wires: insulated, pressure-type in accordance with UL 486A-486B or UL 486C (twist-on splicing connector). Provide solderless terminal lugs on stranded conductors."
+  },
+  {
+   "ref": "2.9",
+   "part": 2,
+   "title": "DEVICE PLATES",
+   "text": "Provide the following:\na. UL listed, one-piece device plates for outlets to suit the devices installed.\nb. For metal outlet boxes, plates on unfinished walls: zinc-coated sheet steel or cast metal having round or beveled edges.\nc. For nonmetallic boxes and fittings, other suitable plates may be provided.\nd. Plates on finished walls: nylon or lexan, minimum 0.792 mm(0.03 inch) wall thickness and same color as receptacle or toggle switch with which they are mounted.\ne. Plates on finished walls: satin finish stainless steel or brushed-finish aluminum, minimum 0.792 mm(0.03 inch) thick.\nf. Screws: machine-type with countersunk heads in color to match finish of plate.\ng. Sectional type device plates are not be permitted.\nh. Plates installed in wet locations: gasketed and UL listed for \"wet locations.\"\ni. Device plates in areas normally accessible to prisoners: brown or ivory finish nylon-device plates rated for high abuse. Test device plates for compliance with UL 514A and UL 514C for physical strength. Attach device plates with spanner head bolts."
+  },
+  {
+   "ref": "2.10",
+   "part": 2,
+   "title": "SWITCHES",
+   "text": ""
+  },
+  {
+   "ref": "2.10.1",
+   "part": 2,
+   "title": "Toggle Switches",
+   "text": "NEMA WD 1, UL 20,[ single pole][, double pole][, three-way][, and four-way], totally enclosed with bodies of thermoplastic or thermoset plastic and mounting strap with grounding screw. Include the following:\na. Handles: [white][ivory][brown] thermoplastic.\nb. Wiring terminals: screw-type, side-wired. Do not use back-stabbed conductor terminals.\nc. Contacts: silver-cadmium and contact arm - one-piece copper alloy.\nd. Switches: rated quiet-type ac only, 120/277 volts, with current rating and number of poles indicated."
+  },
+  {
+   "ref": "2.10.2",
+   "part": 2,
+   "title": "Switch with Red Pilot Handle",
+   "text": "NEMA WD 1. Provide the following:\na. Pilot lights that are integrally constructed as a part of the switch's handle.\nb. Pilot light color: red and illuminate whenever the switch is closed or \"on\".\nc. Pilot lighted switch: rated 20 amps and 120 volts or 277 volts as indicated.\nd. The circuit's neutral conductor to each switch with a pilot light."
+  },
+  {
+   "ref": "2.10.3",
+   "part": 2,
+   "title": "Breakers Used as Switches",
+   "text": "For 120- and 277-Volt fluorescent fixtures, mark breakers \"SWD\" in accordance with UL 489."
+  },
+  {
+   "ref": "2.10.4",
+   "part": 2,
+   "title": "Disconnect Switches",
+   "text": "NEMA KS 1. Provide heavy duty-type switches where indicated, where switches are rated higher than 240 volts, and for double-throw switches. Utilize Class R fuseholders and fuses for fused switches, unless indicated otherwise. Provide horsepower rated for switches serving as the motor-disconnect means. Provide switches in NEMA[ 1][ 3R][ 4X Type 304 stainless steel][ 4X fiberglass][ 4X plastic][_____], enclosure[ as indicated] in accordance with NEMA ICS 6."
+  },
+  {
+   "ref": "2.11",
+   "part": 2,
+   "title": "FUSES",
+   "text": "NEMA FU 1. Provide complete set of fuses for each fusible[ switch][ panel][ and control center]. Coordinate time-current characteristics curves of fuses serving motors or connected in series with circuit breakers[ or other circuit protective devices] for proper operation. Submit coordination data for approval. Provide fuses with a voltage rating not less than circuit voltage."
+  },
+  {
+   "ref": "2.11.1",
+   "part": 2,
+   "title": "Fuseholders",
+   "text": "Provide in accordance with UL 4248-1."
+  },
+  {
+   "ref": "2.11.2",
+   "part": 2,
+   "title": "Cartridge Fuses, Current Limiting Type (Class R)",
+   "text": "UL 248-12, Class[ RK-1][ RK-5][ time-delay type]. Provide only Class R associated fuseholders in accordance with UL 4248-12."
+  },
+  {
+   "ref": "2.11.3",
+   "part": 2,
+   "title": "Cartridge Fuses, High-Interrupting Capacity, Current Limiting Type (Classes J, L, and CC)",
+   "text": "UL 248-8, UL 248-10, UL 248-4, Class J for zero to 600 amperes, Class L for 601 to 6,000 amperes, and Class CC for zero to 30 amperes."
+  },
+  {
+   "ref": "2.11.4",
+   "part": 2,
+   "title": "Cartridge Fuses, Current Limiting Type (Class T)",
+   "text": "UL 248-15, Class T for zero to 1,200 amperes, 300 volts; and zero to 800 amperes, 600 volts."
+  },
+  {
+   "ref": "2.12",
+   "part": 2,
+   "title": "RECEPTACLES",
+   "text": "Provide the following:\na. [UL 498, general purpose specification grade,][UL 498, hospital grade,] grounding-type. Residential grade receptacles are not acceptable.\nb. Ratings and configurations: as indicated.\nc. Bodies: [white][ivory][brown] in accordance with NEMA WD 1.\nd. Face and body: thermoplastic supported on a metal mounting strap.\ne. Dimensional requirements: in accordance with NEMA WD 6.\nf. Screw-type, side-wired wiring terminals. Do not use back-stabbed conductor terminals.\ng. Grounding pole connected to mounting strap.\nh. The receptacle: containing triple-wipe power contacts and double or triple-wipe ground contacts.\ni. Controlled receptacles: as required in accordance with ASHRAE 90.1. Provide marking for controlled receptacle in accordance with NFPA 70."
+  },
+  {
+   "ref": "2.12.1",
+   "part": 2,
+   "title": "Split Duplex Receptacles",
+   "text": "Provide separate terminals for each ungrounded pole. One receptacle must be controlled separately."
+  },
+  {
+   "ref": "2.12.2",
+   "part": 2,
+   "title": "Weather Resistant Receptacles",
+   "text": "Provide receptacles, UL listed for use in \"wet locations\" with integral GFCI protection. Include cast metal box with gasketed, hinged, lockable and weather resistant while-in-use,[ polycarbonate, UV resistant/stabilized][ die-cast metal/aluminum] extra-duty rated hood."
+  },
+  {
+   "ref": "2.12.3",
+   "part": 2,
+   "title": "Ground-Fault Circuit Interrupter Receptacles",
+   "text": "UL 943, duplex type for mounting in standard outlet box. Provide device capable of detecting current leak when the current to ground is 6 milliamperes or higher, and tripping in accordance with requirements of UL 943 for Class A ground-fault circuit interrupter devices. Provide screw-type, side-wired wiring terminals or pre-wired (pigtail) leads."
+  },
+  {
+   "ref": "2.12.4",
+   "part": 2,
+   "title": "Special Purpose Receptacles",
+   "text": "Receptacles serving [_____] are special purpose.[ Provide in ratings indicated.][ NEMA [_____] configuration, rated [_____] amperes, [_____] volts.][ Furnish one matching plug with each receptacle.]"
+  },
+  {
+   "ref": "2.12.5",
+   "part": 2,
+   "title": "Plugs",
+   "text": "Provide heavy-duty, rubber-covered[ three-,][ four-,][ or][ five-]wire cord of required size, install plugs thereon, and attach to equipment. Provide UL listed plugs with receptacles, complete with grounding blades. Where equipment is not available, turn over plugs and cord assemblies to the Government."
+  },
+  {
+   "ref": "2.12.6",
+   "part": 2,
+   "title": "Range Receptacles",
+   "text": "NEMA 14-50 configuration,[ flush mounted for housing units,] rated 50 amperes, 125/250 volts.[ Furnish one matching plug with each receptacle.]"
+  },
+  {
+   "ref": "2.12.7",
+   "part": 2,
+   "title": "Dryer Receptacles",
+   "text": "NEMA 14-30 configuration, rated 30 amperes, 125/250 volts.[ Furnish one matching plug with each receptacle.]"
+  },
+  {
+   "ref": "2.12.8",
+   "part": 2,
+   "title": "Tamper-Resistant Receptacles",
+   "text": "Provide duplex receptacle with mechanical sliding shutters that prevent the insertion of small objects into its contact slots."
+  },
+  {
+   "ref": "2.12.9",
+   "part": 2,
+   "title": "Arc-Fault Circuit Interrupter Receptacles",
+   "text": "UL 1699, duplex type for mounting in standard outlet box. Provide device capable of detecting series arcing current when the current to ground is 5 amperes or higher, and tripping in accordance with requirements of UL 1699 ."
+  },
+  {
+   "ref": "2.13",
+   "part": 2,
+   "title": "PANELBOARDS",
+   "text": "Provide panelboards in accordance with the following:\na. UL 67 and UL 50 having a short-circuit current rating[ as indicated][ of 10,000 amperes symmetrical minimum for voltages 240 V and below][ of 14,000 amperes symmetrical minimum for 480 V].\nb. Panelboards for use as service disconnecting means: additionally conform to UL 869A.\nc. Panelboards: circuit breaker-equipped.\nd. Designed such that individual breakers can be removed without disturbing adjacent units or without loosening or removing supplemental insulation supplied as means of obtaining clearances as required by UL.\ne. \"Specific breaker placement\" is required in panelboards to match the breaker placement indicated in the panelboard schedule on the design drawings. If it is not possible to match \"specific breaker placement\" during construction, obtain Government approval prior to device installation.\nf. Use of \"Subfeed Breakers\" is not acceptable.\ng. Main breaker: \"separately\" mounted[ \"above\"][ or][ \"below\"] branch breakers.\nh. Where \"space only\" is indicated, make provisions for future installation of breakers.\ni. Directories: indicate load served by each circuit in panelboard.\nj. Directories: indicate source of service to panelboard (e.g., Panel PA served from Panel MDP).\nk. Provide new directories for existing panels modified by this project as indicated.\nl. Type directories and mount in holder behind transparent protective covering.\nm. Panelboards: listed and labeled for their intended use.\nn. Panelboard nameplates: provided in accordance with paragraph FIELD FABRICATED NAMEPLATES."
+  },
+  {
+   "ref": "2.13.1",
+   "part": 2,
+   "title": "Enclosure",
+   "text": "Provide panelboard enclosure in accordance with the following:\na. UL 50.\nb. Cabinets mounted outdoors or flush-mounted: [ hot-dipped galvanized after fabrication][ fiberglass enclosure].\nc. Cabinets: painted in accordance with paragraph FIELD APPLIED PAINTING.\nd. Outdoor cabinets: [NEMA 3R raintight][NEMA 4x] with[ conduit hubs welded to the cabinet][ a removable steel plate 7 mm(1/4 inch) thick in the bottom for field drilling for conduit connections].\ne. Front edges of cabinets: form-flanged or fitted with structural shapes welded or riveted to the sheet steel, for supporting the panelboard front.\nf. All cabinets: fabricated such that no part of any surface on the finished cabinet deviates from a true plane by more than 3 mm(1/8 inch).\ng. Holes: provided in the back of indoor surface-mounted cabinets, with outside spacers and inside stiffeners, for mounting the cabinets with a 15 mm(1/2 inch) clear space between the back of the cabinet and the wall surface.\nh. Flush doors: mounted on hinges that expose only the hinge roll to view when the door is closed.\ni. Each door: fitted with a combined catch and lock latch.\nj. Keys: two provided with each lock, with all locks keyed alike.\nk. Finished-head cap screws: provided for mounting the panelboard fronts on the cabinets."
+  },
+  {
+   "ref": "2.13.2",
+   "part": 2,
+   "title": "Panelboard Buses",
+   "text": "Support bus bars on bases independent of circuit breakers. Design main buses and back pans so that breakers may be changed without machining, drilling, or tapping. Provide isolated neutral bus in each panel for connection of circuit neutral conductors. Provide separate ground bus identified as equipment grounding bus in accordance with UL 67 for connecting grounding conductors; bond to steel cabinet.[ In addition to equipment grounding bus, provide second \"isolated\" ground bus, where indicated.]"
+  },
+  {
+   "ref": "2.13.2.1",
+   "part": 2,
+   "title": "Panelboard Neutrals for Non-Linear Loads",
+   "text": "Provide in accordance with the following:.\na. UL listed, with panelboard type specifically UL heat rise tested for use on non-linear loads.\nb. Panelboard: heat rise tested in accordance with UL 67, except with the neutral assembly installed and carrying 200 percent of the phase bus current during testing.\nc. Verification of the testing procedure: provided upon request.\nd. Two neutral assemblies paralleled together with cable is not acceptable.\ne. Nameplates for panelboard rated for use on non-linear loads: marked \"SUITABLE FOR NON-LINEAR LOADS\" and in accordance with paragraph FIELD FABRICATED NAMEPLATES.\nf. Provide a neutral label with instructions for wiring the neutral of panelboards rated for use on non-linear loads."
+  },
+  {
+   "ref": "2.13.3",
+   "part": 2,
+   "title": "Circuit Breakers",
+   "text": "UL 489,[ thermal magnetic-type][ solid state-type] having a minimum short-circuit current rating equal to the short-circuit current rating of the panelboard in which the circuit breaker will be mounted. Breaker terminals: UL listed as suitable for type of conductor provided.[ Where indicated on the drawings, provide circuit breakers with shunt trip devices.] Series rated circuit breakers and plug-in circuit breakers that do not use a retaining bolt are unacceptable."
+  },
+  {
+   "ref": "2.13.3.1",
+   "part": 2,
+   "title": "Multipole Breakers",
+   "text": "Provide common trip-type with single operating handle. Design breaker such that overload in one pole automatically causes all poles to open. Maintain phase sequence throughout each panel so that any three adjacent breaker poles are connected to Phases A, B, and C, respectively."
+  },
+  {
+   "ref": "2.13.3.2",
+   "part": 2,
+   "title": "Circuit Breaker With Ground-Fault Circuit Interrupter",
+   "text": "UL 943 and NFPA 70. Provide with auto-monitoring (self-test) and lockout features, \"push-to-test\" button, visible indication of tripped condition, and ability to detect and trip when current imbalance is 6 milliamperes or higher in accordance with requirements of UL 943 for Class A ground-fault circuit interrupter devices."
+  },
+  {
+   "ref": "2.13.3.3",
+   "part": 2,
+   "title": "Arc-Fault Circuit Interrupters",
+   "text": "UL 489, UL 1699 and NFPA 70. Molded case circuit breakers: rated as indicated.[ Two pole arc-fault circuit-interrupters: rated 120/240 volts. The provision of (two) one pole circuit breakers for shared neutral circuits in lieu of (one) two pole circuit breaker is unacceptable.] Provide with \"push-to-test\" button."
+  },
+  {
+   "ref": "2.13.3.4",
+   "part": 2,
+   "title": "LSIG Type Circuit Breakers",
+   "text": "Provide circuit breaker rated for the appropriate current and voltage level as indicated by the system design and a short circuit current capacity as indicated for the system's fault levels. The circuit breaker must have a reliable operating mechanism for manual and automatic operation. Provide circuit breaker with a suitable enclosure for the installation environment (e.g., indoor, outdoor, hazardous locations) and be suitable for the specified environmental conditions (e.g., temperature, humidity, altitude)."
+  },
+  {
+   "ref": "2.13.3.4.1",
+   "part": 2,
+   "title": "Long-Time Protection (L)",
+   "text": "Provide adjustable long-time current protection with a time delay measured in seconds to safeguard against sustained, moderate levels of overcurrent."
+  },
+  {
+   "ref": "2.13.3.4.2",
+   "part": 2,
+   "title": "Short-Time Protection (S)",
+   "text": "Provide adjustable short-time current protection with a time delay measured in seconds to respond to temporary overcurrent conditions."
+  },
+  {
+   "ref": "2.13.3.4.3",
+   "part": 2,
+   "title": "Instantaneous Protection (I)",
+   "text": "Provide adjustable instantaneous current protection with no intentional delay to interrupt severe short circuits."
+  },
+  {
+   "ref": "2.13.3.4.4",
+   "part": 2,
+   "title": "Ground Fault Protection (G)",
+   "text": "Provide ground fault protection with adjustable settings to detect and interrupt ground fault conditions."
+  },
+  {
+   "ref": "2.13.4",
+   "part": 2,
+   "title": "Fusible Switches for Panelboards",
+   "text": "NEMA KS 1, hinged door-type. Provide switches serving as motor disconnect means rated for kilowatt(horsepower) ."
+  },
+  {
+   "ref": "2.13.5",
+   "part": 2,
+   "title": "400 Hz Panelboard and Breakers",
+   "text": "Provide panelboards and breakers for use on 400 Hz systems rated and labeled \"400 Hz.\""
+  },
+  {
+   "ref": "2.13.6",
+   "part": 2,
+   "title": "Branch Circuit Monitoring Panelboards",
+   "text": "Provide a microprocessor-based panelboard monitoring system having the following features:\na. ANSI C12.1 and IEC 62053-21 Class 1 energy revenue metering accuracy.\nb. Direct reading metered or calculated values for up to forty-two branch circuits.\nc. Monitored values at the branch circuit level for current (A), power (kW), and energy (kWh).\nd. Four user-configurable alarm thresholds.\ne. Communications with building automation system using Modbus RTU protocol via RS-485 cable connection."
+  },
+  {
+   "ref": "2.13.7",
+   "part": 2,
+   "title": "Lighting Control Panelboards",
+   "text": "Provided a lighting control panelboard having the following features:\na. Minimum sixteen schedules including a 7-day repeating schedule with sixteen daily on/off periods.\nb. Minimum sixteen lighting zones grouping branch breakers that are controlled by schedules, manual inputs, or override commands.\nc. Electronic clock including real-time, astronomical clock, and leap year and daylight savings time adjustments.\nd. Burn-hour tracking.\ne. Remote circuit breaker operation.\nf. Master Lighting Control Panelboard with controller to control up to [8] [_____] control bussed located [individually][in slave panelboard] up to [400] [_____] feet away from the master panelboard.\ng. Communications with building automation system using Modbus RTU protocol via RS-485 cable connection."
+  },
+  {
+   "ref": "2.14",
+   "part": 2,
+   "title": "RESIDENTIAL LOAD CENTERS",
+   "text": "Provide residential load centers (RLCs) in accordance with the following:\na. UL 67 and UL 50.\nb. RLCs for use as service disconnecting means: additionally conform to UL 869A.\nc. Circuit breaker equipped.\nd. Designed such that individual breakers can be removed without disturbing adjacent units or without loosening or removing supplemental insulation supplied as means of obtaining clearances as required by UL.\ne. Where \"space only\" is indicated, make provisions for future installation of breakers sized as indicated.\nf. Provide load centers with keyed locks.\ng. Provide printed directories."
+  },
+  {
+   "ref": "2.14.1",
+   "part": 2,
+   "title": "RLC Buses",
+   "text": "Support bus bars on bases independent of circuit breakers. Design main buses and back pans so that breakers may be changed without machining, drilling, or tapping. Provide isolated groundable neutral bus in each panel for connection of circuit neutral conductors. Provide separate ground bus identified as equipment grounding bus in accordance with UL 67 for connecting grounding conductors; bond to steel cabinet."
+  },
+  {
+   "ref": "2.14.2",
+   "part": 2,
+   "title": "Residential Load Center Circuit Breakers",
+   "text": "UL 489, thermal magnetic-type with interrupting capacity[ as indicated][ of 10,000 minimum amperes rms symmetrical]. Breaker terminals: UL listed as suitable for the type of conductor provided."
+  },
+  {
+   "ref": "2.14.2.1",
+   "part": 2,
+   "title": "Multipole Breakers",
+   "text": "Provide common trip-type with single operating handle. Provide a breaker design such that overload in one pole automatically causes all poles to open. Maintain phase sequence throughout each panel so that any two adjacent breaker poles are connected to alternate phases in sequence."
+  },
+  {
+   "ref": "2.14.2.2",
+   "part": 2,
+   "title": "Circuit Breaker With Ground-Fault Circuit Interrupter",
+   "text": "UL 943 and NFPA 70. Provide with auto-monitoring (self-test) and lockout features, \"push-to-test\" button, visible indication of tripped condition, and ability to detect and trip when current imbalance is 6 milliamperes or higher in accordance with requirements of UL 943 for Class A ground-fault circuit interrupter devices."
+  },
+  {
+   "ref": "2.14.2.3",
+   "part": 2,
+   "title": "Arc-Fault Circuit-Interrupters",
+   "text": "UL 489, UL 1699 and NFPA 70. Molded case circuit breakers: rated as indicated.[ Two pole arc-fault circuit-interrupters: rated 120/240 volts. The provision of (two) one pole circuit breakers for shared neutral circuits in lieu of (one) two pole circuit breaker is unacceptable.] Provide with \"push-to-test\" button."
+  },
+  {
+   "ref": "2.14.3",
+   "part": 2,
+   "title": "Load Centers For Housing Units",
+   "text": "Provide single-phase panelboards for housing units on this project in accordance with the following:\na. Load center type, circuit breaker equipped, conforming to UL 67 and UL 50.\nb. Panelboards series short-circuit current rating: 22,000 amperes symmetrical minimum for the main breaker and the branch breakers.\nc. Panelboards for use as service disconnecting means: additionally conform to UL 869A.\nd. Designed such that individual breakers can be removed without disturbing adjacent units or without loosening or removing supplemental insulation supplied as means of obtaining clearances as required by UL.\ne. \"Specific breaker placement\" is required in panelboards to match the breaker placement indicated in the panelboard schedule on the drawings.\nf. Where \"space only\" is indicated, make provisions for future installation of breakers.\ng. Provide cover with latching door.\nh. Directories: indicate load served by each circuit in panelboard.\ni. Directories: indicate source of service to panelboard (e.g., Panel PA served from panel MDP)\nj. Type directories and mount behind in holder with transparent protective covering on inside of panel door."
+  },
+  {
+   "ref": "2.14.3.1",
+   "part": 2,
+   "title": "Panelboard Buses",
+   "text": "Support bus bars on bases independent of circuit breakers. Design main buses and back pans so that breakers may be changed without machining, drilling, or tapping. Provide copper or aluminum bus bars, either tin plated or silver plated. Provide isolated neutral bus in each panel for connection of circuit neutral conductors. Provide separate ground bus identified as equipment grounding bus in accordance with UL 67 for connecting grounding conductors; bond to steel cabinet."
+  },
+  {
+   "ref": "2.14.3.2",
+   "part": 2,
+   "title": "Housing Unit Load Center Circuit Breakers",
+   "text": "UL 489 thermal magnetic type having a minimum short-circuit current rating equal to the short-circuit current rating of the panelboard in which the circuit breaker will be mounted. Breaker terminals: UL listed as suitable for type of conductor provided. Half-size and tandem breakers are not acceptable. Provide switch duty rated 15 and 20 ampere breakers. Breakers must not require use of panel trim to secure them to the bus."
+  },
+  {
+   "ref": "2.14.3.2.1",
+   "part": 2,
+   "title": "Multipole Breakers",
+   "text": "Provide common trip-type with single operating handle. Design breaker such that overload in one pole automatically causes all poles to open. Maintain phase sequence throughout each panel so that any two adjacent breaker poles are connected to Phases A and B respectively."
+  },
+  {
+   "ref": "2.14.3.2.2",
+   "part": 2,
+   "title": "Arc-Fault Circuit-Interrupters",
+   "text": "UL 489, UL 1699 and NFPA 70. Molded case circuit breakers: rated as indicated.[ Two pole arc-fault circuit-interrupters: rated 120/240 volts. The provision of (two) one pole circuit breakers for shared neutral circuits in lieu of (one) two pole circuit breaker is unacceptable.] Provide with \"push-to-test\" button."
+  },
+  {
+   "ref": "2.15",
+   "part": 2,
+   "title": "ENCLOSED CIRCUIT BREAKERS",
+   "text": "UL 489. Individual molded case circuit breakers with voltage and continuous current ratings, number of poles, overload trip setting, and short circuit current interrupting rating as indicated. Enclosure type as indicated.[ Provide solid neutral.]"
+  },
+  {
+   "ref": "2.16",
+   "part": 2,
+   "title": "TRANSFORMERS",
+   "text": "Provide transformers in accordance with the following:\na. NEMA ST 20, general purpose, dry-type, self-cooled,[ ventilated][ unventilated][ sealed].\nb. Provide transformers in NEMA[ 1][ 3R][_____] enclosure.\nc. Provide nameplate including, but not limited to, the following information: rated kVA, voltages, impedance, and X/R ratio.\nd. d. Taps for transformers 15 kVA and larger: [ Two 2.5 percent taps Full Capacity Above Nominal (FCAN) and four 2.5 percent taps Full Capacity Below Nominal (FCBN)][ Two 2.5 percent taps Full Capacity Above Nominal (FCAN) and two 2.5 percent taps Full Capacity Below Nominal (FCBN)][_____].\ne. e. Transformer insulation system:\nf. 220 degrees C insulation system for transformers 15 kVA and greater, with temperature rise not exceeding [115] [80] degrees C under full-rated load in maximum ambient of 40 degrees C.\ng. 180 degrees C insulation for transformers rated 10 kVA and less, with temperature rise not exceeding 80 degrees C under full-rated load in maximum ambient of 40 degrees C.\nh. f. Transformer of 150 degrees C temperature rise is not acceptable.\ni. g. Transformer of 115 degrees C temperature rise: capable of carrying continuously 115 percent of nameplate kVA without exceeding insulation rating.\nj. h. Transformer of 80 degrees C temperature rise: capable of carrying continuously 130 percent of nameplate kVA without exceeding insulation rating.\nk. i. Transformers: quiet type with maximum sound level at least 3 decibels less than NEMA standard level for transformer ratings indicated."
+  },
+  {
+   "ref": "2.16.1",
+   "part": 2,
+   "title": "Specified Transformer Efficiency",
+   "text": "Transformers, indicated and specified with: 480V primary, 80 degrees C or 115 degrees C temperature rise, kVA ratings of 37.5 to 100 for single phase or 30 to 500 for three phase, energy efficient type. The transformer is not acceptable if the calculated transformer efficiency is less than the efficiency indicated in 10 CFR 431 , Subpart K."
+  },
+  {
+   "ref": "2.16.2",
+   "part": 2,
+   "title": "K-Rated Transformers",
+   "text": "Provide K-rated transformers for non-linear loads in accordance with the following:\na. Transformer insulation: UL recognized 220 degrees C system. Neither the primary nor the secondary temperature is allowed to exceed 220 degrees C at any point in the coils while carrying their full rating of non-sinusoidal load.\nb. Transformers are to be UL listed and labeled for[ K-4][ K-9][ K-13][ K-Factor rating as indicated] in accordance with UL 1561.\nc. Transformers evaluated by the UL K-Factor evaluation: listed for[ 115][ 80] degrees C average temperature rise only.\nd. Transformers with K-Factor ratings with temperature rise of 150 degrees C rise are not acceptable.\ne. K-Factor rated transformers impedance: allowed range of 3 percent to 5 percent, with a minimum reactance of 2 percent to prevent excessive neutral current when supplying loads with large amounts of third harmonic."
+  },
+  {
+   "ref": "2.16.3",
+   "part": 2,
+   "title": "Harmonic Mitigating Transformers",
+   "text": "Provide harmonic mitigating transformers for non-linear loads in accordance with the following:\na. Transformer insulation: UL recognized 220 or 200 degrees C system. Neither the primary nor the secondary temperature is allowed to exceed 220 or 200 degrees C at any point in the coils while carrying their full rating of non-sinusoidal load.\nb. Transformers are to be UL listed and labeled in accordance with UL 1561.\nc. Transformers are to have a temperature rise of [115][80] degrees C.\nd. Provide neutral conductor rated at 200 percent of the phase current.\ne. Transformers impedance: allowed range of 3 percent to 7 percent, with a minimum reactance of 2 percent to prevent excessive neutral current when supplying loads with large amounts of third harmonic."
+  },
+  {
+   "ref": "2.17",
+   "part": 2,
+   "title": "MOTORS",
+   "text": "Provide motors in accordance with the following:\na. NEMA MG 00001[ except provide fire pump motors as specified in Section 21 30 00 FIRE PUMPS].\nb. Hermetic-type sealed motor compressors: Also comply with UL 984.\nc. Provide the size in terms of kW(HP), or kVA, or full-load current, or a combination of these characteristics, and other characteristics, of each motor as indicated or specified.\nd. Determine specific motor characteristics to ensure provision of correctly sized starters and overload heaters.\ne. Rate motors for operation on 208-volt, 3-phase circuits with a terminal voltage rating of 200 volts, and those for operation on 480-volt, 3-phase circuits with a terminal voltage rating of 460 volts.\nf. Use motors designed to operate at full capacity with voltage variation of plus or minus 10 percent of motor voltage rating.\ng. Unless otherwise indicated, use continuous duty type motors if rated 746 Watts(1 HP) and above.\nh. Where fuse protection is specifically recommended by the equipment manufacturer, provide fused switches in lieu of non-fused switches indicated.\ni. Use [Inverter-Rated ][Inverter-Duty ]motors designed to operate with adjustable speed drive (ASD).\nj. Coordinate with the motor supplier to determine and provide accordingly the requisite thermal protection, and coordinate across trades for the location of the thermal protection, which may be a combination device encompassing the motor thermal protection, the motor disconnecting means, [and][or] the motor controller."
+  },
+  {
+   "ref": "2.17.1",
+   "part": 2,
+   "title": "High Efficiency Single-Phase Motors",
+   "text": "Single-phase fractional-horsepower alternating-current motors: high efficiency types are not acceptable. In exception, for special purpose motors and motor-driven equipment with a minimum seasonal or overall efficiency rating, such as a SEER rating, provide equipment with motor to meet the overall system rating indicated."
+  },
+  {
+   "ref": "2.17.2",
+   "part": 2,
+   "title": "Premium Efficiency Polyphase and Single-Phase Motors",
+   "text": "Select polyphase and continuous-duty single phase motors based on high efficiency characteristics relative to typical characteristics and applications as listed in NEMA MG 10 and NEMA MG 11. In addition, continuous rated, polyphase squirrel-cage medium induction motors must meet the requirements for premium efficiency electric motors in accordance with NEMA MG 00001, including the NEMA full load efficiency ratings. In exception, for motor-driven equipment with a minimum seasonal or overall efficiency rating, such as a SEER rating, provide equipment with motor to meet the overall system rating indicated. The rotor must be of a permanent magnet type supported by ball bearings to increase motor efficiency and longevity. The motor must maintain 70 percent or greater efficiency for its design application. ECM motors to comply with UL 1004-1."
+  },
+  {
+   "ref": "2.17.3",
+   "part": 2,
+   "title": "Electronically Commutated Motors",
+   "text": "Provide Electronically Commutated Motor (ECM) designed as a DC brushless motor for variable speed or constant speed motor control. ECM will be complete with and be operated by a single-phase or three-phase integrated controller/inverter. The integrated controller must sense rotor position and electronically commutate the stator windings to provide synchronous rotation. AC power must be rectified, filtered and then converted to DC power. ECM controller must be capable of accepting a 0-10VDC or a 4-20mA signal for manual/automatic control. Ensure efficiency is a minimum of 70 percent over the motors entire operating range."
+  },
+  {
+   "ref": "2.17.4",
+   "part": 2,
+   "title": "Motor Sizes",
+   "text": "Provide size for duty to be performed, not exceeding the full-load nameplate current rating when driven equipment is operated at specified capacity under most severe conditions likely to be encountered. When motor size provided differs from size indicated or specified, make adjustments to wiring, disconnect devices, and branch circuit protection to accommodate equipment actually provided. Provide controllers for motors rated 1-hp and above with electronic phase-voltage monitors designed to protect motors from phase-loss, undervoltage, and overvoltage. Provide protection for motors from immediate restart by a time adjustable restart relay."
+  },
+  {
+   "ref": "2.17.5",
+   "part": 2,
+   "title": "Wiring and Conduit",
+   "text": "Provide internal wiring for components of packaged equipment as an integral part of the equipment. Provide power wiring and conduit for field-installed equipment[ using adjustable speed drive (ASD) manufacturer required wiring type and length][, and motor control equipment forming part of motor control centers or switchgear assemblies, the conduit and wiring connecting such centers, assemblies, or other power sources to equipment] as specified herein. Power wiring and conduit: conform to the requirements specified herein. Control wiring: provided under, and conform to, the requirements of the section specifying the associated equipment."
+  },
+  {
+   "ref": "2.18",
+   "part": 2,
+   "title": "MOTOR CONTROLLERS",
+   "text": "Provide motor controllers in accordance with the following:\na. UL 508, NEMA ICS 1, and NEMA ICS 2[, except fire pump controllers as specified in Section 21 30 00 FIRE PUMPS].\nb. Provide controllers with thermal overload protection in each phase, and one spare normally open auxiliary contact, and one spare normally closed auxiliary contact.\nc. Provide controllers for motors rated 1-hp 746 watts and above with electronic phase-voltage monitors designed to protect motors from phase-loss, undervoltage, and overvoltage.\nd. Provide protection for motors from immediate restart by a time adjustable restart relay.\ne. When used with pressure, float, or similar automatic-type or maintained-contact switch, provide a hand/off/automatic selector switch with the controller.\nf. Connections to selector switch: wired such that only normal automatic regulatory control devices are bypassed when switch is in \"hand\" position.\ng. Safety control devices, such as low and high pressure cutouts, high temperature cutouts, and motor overload protective devices: connected in motor control circuit in \"hand\" and \"automatic\" positions.\nh. Control circuit connections to hand/off/automatic selector switch or to more than one automatic regulatory control device: made in accordance with indicated or manufacturer's approved wiring diagram.\ni. Provide selector switch with the means for locking in any position.\nj. Provide a disconnecting means, capable of being locked in the open position, for the motor that is located in sight from the motor location and the driven machinery location. As an alternative, provide a motor controller disconnect, capable of being locked in the open position, to serve as the disconnecting means for the motor if it is in sight from the motor location and the driven machinery location.\nk. Overload protective devices: provide adequate protection to motor windings; be thermal inverse-time-limit type; and include manual reset-type pushbutton on outside of motor controller case.\nl. Cover of combination motor controller and manual switch or circuit breaker: interlocked with operating handle of switch or circuit breaker so that cover cannot be opened unless handle of switch or circuit breaker is in \"off\" position.\nm. Minimum short circuit withstand rating of combination motor controller: [_____] rms symmetrical amperes.\nn. Provide controllers in hazardous locations with classifications as indicated."
+  },
+  {
+   "ref": "2.18.1",
+   "part": 2,
+   "title": "Control Wiring",
+   "text": "Provide control wiring in accordance with the following:\na. All control wire: stranded tinned copper switchboard wire with 600-volt flame-retardant insulation Type SIS meeting UL 44, or Type MTW meeting UL 1063, and passing the VW-1 flame tests included in those standards.\nb. Hinge wire: Class K stranding.\nc. Current transformer secondary leads: not smaller than 6 mm^2(No. 10 AWG).\nd. Control wire minimum size: 2.5 mm^2(No. 14 AWG).\ne. Power wiring for 480-volt circuits and below: the same type as control wiring with 4 mm^2(No. 12 AWG) minimum size.\nf. Provide wiring and terminal arrangement on the terminal blocks to permit the individual conductors of each external cable to be terminated on adjacent terminal points."
+  },
+  {
+   "ref": "2.18.2",
+   "part": 2,
+   "title": "Control Circuit Terminal Blocks",
+   "text": "Provide control circuit terminal blocks in accordance with the following:\na. NEMA ICS 4.\nb. Control circuit terminal blocks for control wiring: molded or fabricated type with barriers, rated not less than 600 volts.\nc. Provide terminals with removable binding, fillister or washer head screw type, or of the stud type with contact and locking nuts.\nd. Terminals: not less than No. 10 in size with sufficient length and space for connecting at least two indented terminals for 6 mm^2(10 AWG) conductors to each terminal.\ne. Terminal arrangement: subject to the approval of the Contracting Officer with not less than four spare terminals or 10 percent, whichever is greater, provided on each block or group of blocks.\nf. Modular, pull apart, terminal blocks are acceptable provided they are of the channel or rail-mounted type.\ng. Submit data showing that any proposed alternate will accommodate the specified number of wires, are of adequate current-carrying capacity, and are constructed to assure positive contact between current-carrying parts."
+  },
+  {
+   "ref": "2.18.2.1",
+   "part": 2,
+   "title": "Types of Terminal Blocks",
+   "text": "a. Short-Circuiting Type: Short-circuiting type terminal blocks: furnished for all current transformer secondary leads with provision for shorting together all leads from each current transformer without first opening any circuit. Terminal blocks: comply with the requirements of paragraph CONTROL CIRCUIT TERMINAL BLOCKS above.\nb. Load Type: Load terminal blocks rated not less than 600 volts and of adequate capacity: provided for the conductors for NEMA Size 3 and smaller motor controllers and for other power circuits, except those for feeder tap units. Provide terminals of either the stud type with contact nuts and locking nuts or of the removable screw type, having length and space for at least two indented terminals of the size required on the conductors to be terminated. For conductors rated more than 50 amperes, provide screws with hexagonal heads. Conducting parts between connected terminals must have adequate contact surface and cross-section to operate without overheating. Provide each connected terminal with the circuit designation or wire number placed on or near the terminal in permanent contrasting color."
+  },
+  {
+   "ref": "2.18.3",
+   "part": 2,
+   "title": "Control Circuits",
+   "text": "Control circuits: maximum voltage of 120 volts derived from control transformer in same enclosure. Transformers: conform to UL 506, as applicable. Transformers, other than transformers in bridge circuits: provide primaries wound for voltage available and secondaries wound for correct control circuit voltage. Size transformers so that 80 percent of rated capacity equals connected load. Provide disconnect switch on primary side.[ Provide fuses in each ungrounded primary feeder]. Provide one fused secondary lead with the other lead grounded.[ For designated systems, as indicated, provide backup power supply, including transformers connected to [emergency power source][_____]. Provide for automatic switchover and alarm upon failure of primary control circuit.]\nControl circuits: maximum voltage of 120 volts derived from a separate control source. Provide terminals and terminal boards. Provide separate control disconnect switch within controller. Provide one fused secondary lead with the other lead grounded.[ For designated systems, as indicated, provide backup power supply, including connection to [emergency power source][_____]. Provide for automatic switchover and alarm upon failure of primary control circuit.]"
+  },
+  {
+   "ref": "2.18.4",
+   "part": 2,
+   "title": "Enclosures for Motor Controllers",
+   "text": "NEMA ICS 6."
+  },
+  {
+   "ref": "2.18.5",
+   "part": 2,
+   "title": "Multiple-Speed Motor Controllers and Reversible Motor Controllers",
+   "text": "Across-the-line-type, electrically and mechanically interlocked. Multiple-speed controllers: include compelling relays and multiple-button, station-type with pilot lights for each speed."
+  },
+  {
+   "ref": "2.18.6",
+   "part": 2,
+   "title": "Pushbutton Stations",
+   "text": "Provide with \"start/stop\" momentary contacts having one normally open and one normally closed set of contacts, and red lights to indicate when motor is running. Stations: heavy duty, oil-tight design."
+  },
+  {
+   "ref": "2.18.7",
+   "part": 2,
+   "title": "Pilot and Indicating Lights",
+   "text": "[Provide LED cluster lamps.][Provide transformer, resistor, or diode type.]"
+  },
+  {
+   "ref": "2.18.8",
+   "part": 2,
+   "title": "Reduced-Voltage Controllers",
+   "text": "Provide for polyphase motors [_____] kilowatt(horsepower) and larger. Reduced-voltage starters: single-step, closed transition[ autotransformer,][ reactor,][ primary resistor-type,][ solid state-type,] with an adjustable time interval between application of reduced and full voltages to motors.[ Wye-delta reduced voltage starter or part winding increment starter having adjustable time delay between application of voltage to first and second winding of motor may be used in lieu of the reduced-voltage starters for starting of[ motor-generator sets,][ centrifugally operated equipment,][ or][ reciprocating compressors provided with automatic unloaders].]"
+  },
+  {
+   "ref": "2.19",
+   "part": 2,
+   "title": "MANUAL MOTOR STARTERS (MOTOR RATED SWITCHES)",
+   "text": "[Single][Double][Three] pole designed for[ flush][ surface] mounting with overload protection[ and pilot lights]."
+  },
+  {
+   "ref": "2.19.1",
+   "part": 2,
+   "title": "Pilot Lights",
+   "text": "[Provide yoke-mounted, seven element LED cluster light module. Color:[ green][ red][ amber][ in accordance with NEMA ICS 2].][Provide yoke-mounted, candelabra-base sockets rated 125 volts and fitted with glass or plastic jewels. Provide clear, 6 watt lamp in each pilot switch. Jewels for use with switches controlling motors: green; jewels for other purposes:[ white][ red][ amber].]"
+  },
+  {
+   "ref": "2.20",
+   "part": 2,
+   "title": "MOTOR SHORT-CIRCUIT PROTECTOR (MSCP)",
+   "text": "Motor short-circuit protectors, also called motor circuit protectors (MCPs): UL 508 and UL 489, and provided as shown. Provide MSCPs that consist of an adjustable instantaneous trip circuit breaker used only in conjunction with a combination motor controller which provides coordinated motor branch-circuit overload and short-circuit protection. Rate MSCPs in accordance with the requirements of NFPA 70."
+  },
+  {
+   "ref": "2.21",
+   "part": 2,
+   "title": "MOTOR CONTROL CENTERS",
+   "text": "Submit wiring diagrams and installation details of equipment indicating proposed location, layout and arrangement, control panels, accessories, piping, ductwork, and other items that must be shown to ensure a coordinated installation. Identify circuit terminals on wiring diagrams and indicate the internal wiring for each item of equipment and the interconnection between each item of equipment. Indicate on the drawings adequate clearance for operation, maintenance, and replacement of operating equipment devices.\nProvide motor control centers in accordance with the following:\na. UL 845, NEMA ICS 2, NEMA ICS 3.\nb. Wiring: Class[ I][ II], Type[ A][ B][ C], in NEMA Type[ 1][ 3R][ 12][_____] enclosure.\nc. Provide control centers suitable for operation on [_____]-volt, [_____]-phase, [_____]-wire, [_____] Hz system with minimum short-circuit withstand and interrupting rating of[ 100,000][ 65,000][ 42,000][ 25,000][_____] amperes rms symmetrical.\nd. Incoming power feeder: [ bus duct][ cable] entering at the[ top][ bottom] of enclosure and terminating on[ terminal lugs][ main protective device].\ne. Main protective device: [ molded case circuit breaker][ low-voltage power circuit breaker][ fusible switch] rated at [_____] amperes rms symmetrical interrupting capacity.\nf. Arrange busing so that control center can be expanded from both ends.\ng. Interconnecting wires: copper.\nh. Terminal blocks: plug-in-type so that controllers may be removed without disconnecting individual control wiring."
+  },
+  {
+   "ref": "2.21.1",
+   "part": 2,
+   "title": "Bus Systems",
+   "text": "Provide the following bus systems. Power bus: be braced to withstand fault current of[ 100,000][ 65,000][ 42,000][ 25,000][_____] amperes rms symmetrical. Wiring troughs: isolated from horizontal and vertical bus bars."
+  },
+  {
+   "ref": "2.21.1.1",
+   "part": 2,
+   "title": "Horizontal and Main Buses",
+   "text": "Horizontal bus: continuous current rating of[ 600][ 800][ 1000][ 1200][_____] amperes. Main bus: [ aluminum, tin-plated][ copper, silver-plated] enclosed in isolated compartment at top of each vertical section. Main bus: isolated from wire troughs, starters, and other areas."
+  },
+  {
+   "ref": "2.21.1.2",
+   "part": 2,
+   "title": "Vertical Bus",
+   "text": "Vertical bus: continuous current rating of[ 300][ 450][ 600][_____] amperes, and [ aluminum, tin-plated][ copper, tin-plated][ copper, silver-plated]. Vertical bus: enclosed in flame-retardant, polyester glass \"sandwich.\""
+  },
+  {
+   "ref": "2.21.1.3",
+   "part": 2,
+   "title": "Ground Bus",
+   "text": "Copper ground bus: provided full width of motor control center and equipped with necessary lugs."
+  },
+  {
+   "ref": "2.21.1.4",
+   "part": 2,
+   "title": "Neutral Bus",
+   "text": "Insulated neutral bus: provided continuous through the motor control center; neutral full rated. Provide lugs of appropriate capacity, as required."
+  },
+  {
+   "ref": "2.21.2",
+   "part": 2,
+   "title": "Combination Motor Controllers",
+   "text": "UL 508 and other requirements in paragraph, MOTOR CONTROLLERS. Provide in controller a[ molded case circuit breaker][ fusible switch with clips for [_____]-type fuses for branch circuit protection].[ Minimum short circuit withstand rating of combination motor controller: [_____] rms symmetrical amperes.][ Circuit breakers for combination controllers: [ thermal magnetic][ magnetic only].]"
+  },
+  {
+   "ref": "2.21.3",
+   "part": 2,
+   "title": "Space Heaters",
+   "text": "Provide space heaters where indicated on the drawings, controlled using an adjustable 10 to 35 degrees C(50 to 90 degrees F) thermostat, magnetic contactor, and a molded-case circuit breaker[ and a 480-120 volt single-phase transformer]. Provide space heaters equipped with 250-watt, 240 volt strip elements operated at 120 volts and[ supplied from the motor control center bus][ wired to terminal blocks for connection to 120-volt single-phase power sources located external to the control centers]. Contactors: open type, electrically-held, rated 30 amperes, 2-pole, with 120-volt ac coils."
+  },
+  {
+   "ref": "2.22",
+   "part": 2,
+   "title": "LOCKOUT REQUIREMENTS",
+   "text": "Provide circuit breakers, disconnecting means, and other devices that are electrical energy-isolating capable of being locked out for machines and other equipment to prevent unexpected startup or release of stored energy in accordance with 29 CFR 1910.147, NFPA 70E and 29 CFR 1910.303. Comply with requirements of Division 23, \"Heating, Ventilating, and Air Conditioning (HVAC)\" for mechanical isolation of machines and other equipment."
+  },
+  {
+   "ref": "2.23",
+   "part": 2,
+   "title": "TELECOMMUNICATIONS SYSTEM",
+   "text": "Provide system of telecommunications wire-supporting structures (pathway), including: outlet boxes, conduits with pull wires[ wireways,][ cable trays,] and other accessories for telecommunications outlets and pathway as specified herein.[ Additional telecommunications requirements are specified in Section 27 10 00 BUILDING TELECOMMUNICATIONS CABLING SYSTEM.]"
+  },
+  {
+   "ref": "2.23.1",
+   "part": 2,
+   "title": "Community Antenna Television (CATV) System",
+   "text": "Additional CATV requirements are specified in Section 27 05 13.43 TELEVISION DISTRIBUTION SYSTEM."
+  },
+  {
+   "ref": "2.23.1.1",
+   "part": 2,
+   "title": "CATV Outlets",
+   "text": "Provide flush mounted, 75-ohm, F-type connector outlet rated from 5 to 1000 MHz in standard electrical outlet boxes[ with isolation barrier] with mounting frame."
+  },
+  {
+   "ref": "2.23.1.2",
+   "part": 2,
+   "title": "CATV Faceplates",
+   "text": "Provide modular faceplates for mounting of CATV Outlets.[ Faceplate: include designation labels and label covers for circuit identification.] Faceplate color: match outlet and switch coverplates."
+  },
+  {
+   "ref": "2.23.1.3",
+   "part": 2,
+   "title": "Backboards",
+   "text": "[Provide void-free, fire rated interior grade plywood, 19 mm(3/4 inch) thick, [1200 by 2400 mm]([4 by 8 feet])[ as indicated]. Do not cover the fire stamp on the backboard.][ Coordinate CATV backboard requirements with telecommunications backboard requirements as specified in Section 27 10 00 BUILDING TELECOMMUNICATIONS CABLING.]"
+  },
+  {
+   "ref": "2.23.2",
+   "part": 2,
+   "title": "Secondary Bonding Busbar",
+   "text": "Provide corrosion-resistant grounding busbar suitable for[ indoor][ outdoor] installation. Busbars: plated for reduced contact resistance. If not plated, clean the busbar prior to fastening the conductors to the busbar and apply an anti-oxidant to the contact area to control corrosion and reduce contact resistance. Provide a Primary bonding busbar (PBB) in the telecommunications entrance facility[ and a Secondary bonding busbar (SBB) in all other telecommunications rooms and equipment rooms]. The Primary bonding busbar (PBB)[ and the Secondary bonding busbar (SBB)]: sized in accordance with the immediate application requirements and with consideration of future growth. Provide Secondary bonding busbars with the following:\na. Predrilled copper busbar provided with holes for use with standard sized lugs,\nb. Minimum dimensions of 6 mm(0.25 in) thick by 100 mm(4 in) wide for the PBB[ and 50 mm(2 in) wide for SBBs] with length as indicated;\nc. Listed by a nationally recognized testing laboratory."
+  },
+  {
+   "ref": "2.24",
+   "part": 2,
+   "title": "GROUNDING AND BONDING EQUIPMENT",
+   "text": ""
+  },
+  {
+   "ref": "2.24.1",
+   "part": 2,
+   "title": "Ground Rods",
+   "text": "UL 467. Ground rods: cone pointed[ copper-clad steel][ solid copper][ stainless steel], with minimum diameter of 19 mm(3/4 inch) and minimum length [of 3050 mm][of 6100 mm](10 feet). Sectional type rods may be used for rods 20 feet or longer."
+  },
+  {
+   "ref": "2.24.2",
+   "part": 2,
+   "title": "Ground Bus",
+   "text": "Copper ground bus: provided in the electrical equipment rooms as indicated."
+  },
+  {
+   "ref": "2.25",
+   "part": 2,
+   "title": "HAZARDOUS LOCATIONS",
+   "text": "Electrical materials, equipment, and devices for installation in hazardous locations, as defined by NFPA 70: specifically approved by Underwriters' Laboratories, Inc., or Factory Mutual for particular \"Class,\" \"Division,\" and \"Group\" of hazardous locations involved. Boundaries and classifications of hazardous locations: as indicated. Equipment in hazardous locations: comply with UL 1203 for electrical equipment and industrial controls and UL 674 for motors."
+  },
+  {
+   "ref": "2.26",
+   "part": 2,
+   "title": "NAMEPLATES AND SIGNS",
+   "text": ""
+  },
+  {
+   "ref": "2.26.1",
+   "part": 2,
+   "title": "Manufacturer's Nameplate",
+   "text": "Provide on each item of equipment a nameplate bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+  },
+  {
+   "ref": "2.26.2",
+   "part": 2,
+   "title": "Field Fabricated Nameplates",
+   "text": "Provide field fabricated nameplates in accordance with the following:\na. ASTM D709.\nb. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings.\nc. Each nameplate inscription: identify the function and, when applicable, the position.\nd. Nameplates: melamine plastic, 3 mm(0.125 inch) thick, white with [black] [_____] center core.\ne. Provide red laminated plastic label with white center core where indicated.\nf. Surface: matte finish. Corners: square. Accurately align lettering and engrave into the core.\ng. Minimum size of nameplates: 25 by 65 mm(one by 2.5 inches).\nh. Lettering size and style: a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.26.3",
+   "part": 2,
+   "title": "Warning Signs",
+   "text": "Provide warning signs for flash protection in accordance with NFPA 70E and NEMA Z535.4 for switchboards, panelboards, industrial control panels, and motor control centers that are in other than dwelling occupancies and are likely to require examination, adjustment, servicing, or maintenance while energized. Provide field installed signs to warn qualified persons of potential electric arc flash hazards when warning signs are not provided by the manufacturer. Provide marking that is clearly visible to qualified persons before examination, adjustment, servicing, or maintenance of the equipment."
+  },
+  {
+   "ref": "2.27",
+   "part": 2,
+   "title": "FIRESTOPPING MATERIALS",
+   "text": "Provide firestopping around electrical penetrations in accordance with Section 07 84 00 FIRESTOPPING."
+  },
+  {
+   "ref": "2.28",
+   "part": 2,
+   "title": "WIREWAYS",
+   "text": "UL 870. Material: steel[ epoxy painted][ galvanized] 16 gauge for heights and depths up to 150 by 150 mm(6 by 6 inches), and 14 gauge for heights and depths up to 305 by 305 mm(12 by 12 inches). Provide in length[ indicated][ required for the application] with[ hinged-][ screw-]cover NEMA[ 1][ 3R][ 12] enclosure in accordance with NEMA ICS 6 ."
+  },
+  {
+   "ref": "2.29",
+   "part": 2,
+   "title": "METERING",
+   "text": "ANSI C12.1. Provide a self-contained, socket-mounted, electronic programmable outdoor watthour meter. Meter: either programmed at the factory or programmed in the field. Turn field programming device over to the Contracting Officer at completion of project. Coordinate meter to system requirements. Coordinate meter, system components, and meter location to be compatible with the Activity's central advanced metering system.\na. Design: Provide watthour meter designed for use on a single-phase, three-wire,[ 240/120][ 480/240] volt system. Include necessary KYZ pulse initiation hardware for Energy Monitoring and Control System (EMCS).\nb. Class: 200; Form: [ 2S][_____], accuracy: plus or minus 1.0 percent; Finish: Class II.\nc. Cover: Polycarbonate and lockable to prevent tampering and unauthorized removal.\nd. Kilowatt-hour Register: five digit electronic programmable type.\ne. Demand Register:\nf. Provide solid state.\ng. Meter reading multiplier: Indicate multiplier on the meter face.\nh. Demand interval length: programmed for[ 15][ 30][ 60] minutes with rolling demand up to six subintervals per interval.\ni. Socket: ANSI C12.7. Provide NEMA Type 3R, box-mounted socket, ringless, having[ manual circuit-closing bypass and having] jaws compatible with requirements of the meter. Provide manufacturers standard enclosure color or as approved by the Contracting Officer."
+  },
+  {
+   "ref": "2.30",
+   "part": 2,
+   "title": "METER BASE ONLY",
+   "text": "ANSI C12.7. Provide NEMA Type 3R, box-mounted socket, ringless, having jaws compatible with requirements of a class: 200 and Form: [ 2S][_____] self contained watthour meter. Provide gray plastic closing cover and bypass links. Provide manufacturers standard enclosure color unless otherwise indicated."
+  },
+  {
+   "ref": "2.31",
+   "part": 2,
+   "title": "SURGE PROTECTIVE DEVICES",
+   "text": "Provide parallel type surge protective devices (SPD) which comply with UL 1449 at the service entrance[, load centers] [, panelboards] [, MCC] [and] [_____]. Provide surge protectors in a NEMA [1][_____] enclosure in accordance with NEMA ICS 6. Do not install SPD inside a panelboard or switchboard enclosure. However, SPD may be installed in a separate compartment of a switchgear provided that it is supplied by a dedicated circuit breaker. SPD must have the same short-circuit current rating as the protected equipment and must not be installed at a point of system where the available fault current is in excess of that rating. Use Type 1 or Type 2 SPD and connect on the load side of a dedicated circuit breaker. Submit performance and characteristic curves.\nProvide the following modes of protection:\nFOR SINGLE PHASE AND THREE PHASE WYE CONNECTED SYSTEMS-\nPhase to phase ( L-L )\nEach phase to neutral ( L-N )\nNeutral to ground ( N-G )\nPhase to ground ( L-G )\nFOR DELTA CONNECTIONS-\nPhase to phase ( L-L )\nPhase to ground ( L-G )\nSPDs at the service entrance: provide with a minimum surge current rating of 80,000 amperes for L-L mode minimum and 40,000 amperes for other modes (L-N, L-G, and N-G)[ and downstream SPDs rated 40,000 amperes for L-L mode minimum and 20,000 amperes for other modes (L-N, L-G, and N-G)].\nProvide SPDs in accordance with NFPA 780 for the lightning protection system.\nMaximum L-N, and N-G Voltage Protection Rating:\n700V for 120V, single phase system\n1,000V for 120/240V, single phase system\n700V for 120/240V, three phase system\n700V for 208Y/120V, three phase system\n1,200V for 480Y/277V, three phase system\nMaximum L-G Protection Rating:\n700V for 120V, single phase system\n1,000V for 120/240V, single phase system\n700V for 120/240V, three phase system\n700V for 208Y/120V, three phase system\n1,200V for 480Y/277V, three phase system\nMaximum L-L Voltage Protection Rating:\n1,200V for 120/240V, three phase system\n1,200V for 208Y/120V, three phase system\n1,800V for 480Y/277V, three phase system\nProvide SPDs.\nMaximum L-N, L-G, and N-G Voltage Protection Rating:\n700V for 120V, single phase system\n700V for 120/240V, single phase system\n700V for 208Y/120V, three phase system\n1,200V for 480Y/277V, three phase system\nMaximum L-L Voltage Protection Rating:\n1,200V for 120/240V, single phase system\n1,200V for 208Y/120V, three phase system\n1,800V for 480Y/277V, three phase system\nThe minimum MCOV (Maximum Continuous Operating Voltage) rating for L-N and L-G modes of operation: 120 percent of nominal voltage for 240 volts and below; 115 percent of nominal voltage above 240 volts to 480 volts.\nProvide EMI/RFI filtering in accordance with UL 1283 for each mode with the capability to attenuate high frequency noise. Minimum attenuation: 20db."
+  },
+  {
+   "ref": "2.31.1",
+   "part": 2,
+   "title": "Warranty",
+   "text": "Provide not less than a 5-year warranty and include unlimited free replacements of the unit if destroyed by lightning or other transients during the warranty period."
+  },
+  {
+   "ref": "2.32",
+   "part": 2,
+   "title": "FACTORY APPLIED FINISH",
+   "text": "Provide factory-applied finish on electrical equipment in accordance with the following:\na. NEMA 250 corrosion-resistance test and the additional requirements as specified herein.\nb. Interior and exterior steel surfaces of equipment enclosures: thoroughly cleaned followed by a rust-inhibitive phosphatizing or equivalent treatment prior to painting.\nc. Exterior surfaces: free from holes, seams, dents, weld marks, loose scale or other imperfections.\nd. Interior surfaces: receive not less than one coat of corrosion-resisting paint in accordance with the manufacturer's standard practice.\ne. Exterior surfaces: primed, filled where necessary, and given not less than two coats baked enamel with semigloss finish.\nf. Equipment located indoors: ANSI Light Gray[, and equipment located outdoors: ANSI[ Light Gray][ Dark Gray]].\ng. Provide manufacturer's coatings for touch-up work and as specified in paragraph FIELD APPLIED PAINTING."
+  },
+  {
+   "ref": "2.33",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.33.1",
+   "part": 2,
+   "title": "Transformer Factory Tests",
+   "text": "Submittal: include routine NEMA ST 20 transformer test results on each transformer and also provide the results of NEMA \"design\" and \"prototype\" tests that were made on transformers electrically and mechanically equal to those specified."
+  },
+  {
+   "ref": "2.34",
+   "part": 2,
+   "title": "COORDINATED POWER SYSTEM PROTECTION",
+   "text": "Prepare analyses as specified in Section 26 05 73 POWER SYSTEM STUDIES."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Electrical installations, including weatherproof and hazardous locations and ducts, plenums and other air-handling spaces: conform to requirements of NFPA 70[ and IEEE C2] and to requirements specified herein."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Underground Service",
+   "text": "Underground service conductors and associated conduit: continuous from service entrance equipment to outdoor power system connection."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Overhead Service",
+   "text": "Overhead service conductors into buildings: terminate at service entrance fittings or weatherhead outside building. Overhead service conductors and support bracket for overhead conductors are included in Section 33 71 01 OVERHEAD TRANSMISSION AND DISTRIBUTION."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Hazardous Locations",
+   "text": "Perform work in hazardous locations, as defined by NFPA 70, in strict accordance with NFPA 70 for particular \"Class,\" \"Division,\" and \"Group\" of hazardous locations involved. Provide conduit and cable seals where required by NFPA 70. Provide conduit with tapered threads."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "Service Entrance Identification",
+   "text": "Service entrance disconnect devices, switches, and enclosures: labeled and identified as such."
+  },
+  {
+   "ref": "3.1.4.1",
+   "part": 3,
+   "title": "Labels",
+   "text": "Wherever work results in service entrance disconnect devices in more than one enclosure, as permitted by NFPA 70 , label each enclosure, new and existing, as one of several enclosures containing service entrance disconnect devices. Label, at minimum: indicate number of service disconnect devices housed by enclosure and indicate total number of enclosures that contain service disconnect devices. Provide laminated plastic labels conforming to paragraph FIELD FABRICATED NAMEPLATES. Use lettering of at least 6.35 mm(0.25 inch) in height, and engrave on black-on-white matte finish. Service entrance disconnect devices in more than one enclosure: provided only as permitted by NFPA 70."
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Wiring Methods",
+   "text": "Provide insulated conductors installed in rigid steel conduit, IMC, rigid nonmetallic conduit, or EMT, except where specifically indicated or specified otherwise or required by NFPA 70 to be installed otherwise. Grounding conductor: separate from electrical system neutral conductor. Provide insulated green equipment grounding conductor for circuit(s) installed in conduit and raceways.[ Shared neutral, or multi-wire branch circuits, are not permitted with arc-fault circuit interrupters.] Minimum conduit size: 13 mm(1/2 inch) in diameter for low voltage lighting and power circuits. Vertical distribution in multiple story buildings: made with metal conduit in fire-rated shafts, with metal conduit extending through shafts for minimum distance of 150 mm(6 inches). Firestop conduit which penetrates fire-rated walls, fire-rated partitions, or fire-rated floors in accordance with Section 07 84 00 FIRESTOPPING."
+  },
+  {
+   "ref": "3.1.5.1",
+   "part": 3,
+   "title": "Pull Wire",
+   "text": "Install pull wires in empty conduits. Pull wire: plastic having minimum 890-N(200-pound) force tensile strength. Leave minimum 915 mm(36 inches) of slack at each end of pull wire."
+  },
+  {
+   "ref": "3.1.5.2",
+   "part": 3,
+   "title": "Metal-Clad Cable",
+   "text": "Install in accordance with NFPA 70, Type MC cable. MC Cable is also allowed for branch circuits in the following locations:\na. New construction in exposed locations.\nb. Renovations in exposed locations.\nc. Concealed in renovations in existing areas where walls and ceilings are not disturbed.\nd. Cable trays.\nMC Cable is prohibited in the following locations:\na. Feeder circuits other than feeder circuits for aerial messengers between buildings.\nb. Embedded or direct buried locations.\nc. Concealed locations, except as allowed above."
+  },
+  {
+   "ref": "3.1.5.3",
+   "part": 3,
+   "title": "Armored Cable",
+   "text": "Install in accordance with NFPA 70, Type AC cable."
+  },
+  {
+   "ref": "3.1.5.4",
+   "part": 3,
+   "title": "Flat Conductor Cable",
+   "text": "Install in accordance with NFPA 70, Type FCC cable."
+  },
+  {
+   "ref": "3.1.6",
+   "part": 3,
+   "title": "Conduit Installation",
+   "text": "Unless indicated otherwise, conceal conduit under floor slabs and within finished walls, ceilings, and floors. Keep conduit minimum 150 mm(6 inches) away from parallel runs of flues and steam or hot water pipes. Install conduit parallel with or at right angles to ceilings, walls, and structural members where located above accessible ceilings and where conduit will be visible after completion of project.[ Run conduits[ in crawl space][ under floor slab] as if exposed.]"
+  },
+  {
+   "ref": "3.1.6.1",
+   "part": 3,
+   "title": "Restrictions Applicable to Aluminum Conduit",
+   "text": "a. Do not install underground or encase in concrete or masonry.\nb. Do not use brass or bronze fittings.\nc. Do not use when the enclosed conductors must be shielded from the effects of High-altitude Electromagnetic Pulse (HEMP)."
+  },
+  {
+   "ref": "3.1.6.2",
+   "part": 3,
+   "title": "Restrictions Applicable to EMT",
+   "text": "a. Do not install underground.\nb. Do not encase in concrete, mortar, grout, or other cementitious materials.\nc. Do not use in areas subject to physical damage including but not limited to equipment rooms where moving or replacing equipment could physically damage the EMT.\nd. Do not use in hazardous areas.\ne. Do not use outdoors.\nf. Do not use in fire pump rooms.\ng. Do not use when the enclosed conductors must be shielded from the effects of High-altitude Electromagnetic Pulse (HEMP)."
+  },
+  {
+   "ref": "3.1.6.3",
+   "part": 3,
+   "title": "Restrictions Applicable to Nonmetallic Conduit",
+   "text": "a. PVC Schedule 40.\nb. Do not use where subject to physical damage, including but not limited to, mechanical equipment rooms, electrical equipment rooms, fire pump rooms, and where restrictions are applying to both PVC Schedule 40 and PVC Schedule 80.\nc. Do not use above grade, except where allowed in this section for rising through floor slab or indicated otherwise.\nd. PVC Schedule 80.\ne. Do not use where subject to physical damage, including but not limited to, hospitals, power plant, missile magazines, and other such areas.\nf. Do not use in hazardous (classified) areas.\ng. Do not use in penetrating fire-rated walls or partitions, or fire-rated floors."
+  },
+  {
+   "ref": "3.1.6.4",
+   "part": 3,
+   "title": "Restrictions Applicable to Flexible Conduit",
+   "text": "Use only as specified in paragraph FLEXIBLE CONNECTIONS. Do not use when the enclosed conductors must be shielded from the effects of High-altitude Electromagnetic Pulse (HEMP)."
+  },
+  {
+   "ref": "3.1.6.5",
+   "part": 3,
+   "title": "Underground Conduit",
+   "text": "Plastic-coated rigid steel; plastic-coated steel IMC; PVC, Type EPC-40[; or fiberglass. Convert nonmetallic conduit, other than PVC Schedule 40 or 80, to plastic-coated rigid, or IMC, steel conduit before rising through floor slab.] Plastic coating: extend minimum 150 mm(6 inches) above floor."
+  },
+  {
+   "ref": "3.1.6.6",
+   "part": 3,
+   "title": "Conduit Interior to Buildings for 400 Hz Circuits",
+   "text": "Aluminum or nonmetallic. Where 400-Hz circuit runs underground or through concrete, provide PVC Schedule[ 40][ 80] conduit."
+  },
+  {
+   "ref": "3.1.6.7",
+   "part": 3,
+   "title": "Conduit for Circuits Rated Greater Than 600 Volts",
+   "text": "Rigid metal conduit or IMC only."
+  },
+  {
+   "ref": "3.1.6.8",
+   "part": 3,
+   "title": "Conduit Installed Under Floor Slabs",
+   "text": "Conduit run under floor slab: located a minimum of [305][_____] mm([12][_____] inches) below the vapor barrier. Seal around conduits at penetrations thru vapor barrier. Use NECA NEIS 1 Table 2a (Minimum Raceway Spacing) to determine under floor slab conduit spacing unless greater spacing is required elsewhere in this section."
+  },
+  {
+   "ref": "3.1.6.9",
+   "part": 3,
+   "title": "Conduit Through Floor Slabs",
+   "text": "Where conduits rise through floor slabs, do not allow curved portion of bends to be visible above finished slab. Where conduit rises through slab-on grade, seal all electrical penetrations to address radon mitigation and prevent infiltration of air, insects, and vermin."
+  },
+  {
+   "ref": "3.1.6.10",
+   "part": 3,
+   "title": "Conduit Installed in Concrete Floor Slabs or Concrete Walls",
+   "text": "[Rigid steel; steel IMC; fiberglass, or PVC, Type EPC-40.][PVC, Type EPC-40, unless indicated otherwise. ]Locate so as not to adversely affect structural strength of slabs. Install conduit within middle one-third of concrete slab.[ Do not stack conduits.][ Do not stack conduits more than two diameters high with minimum vertical separation of [_____] mm(inches).] Space conduits horizontally not closer than three diameters, except at cabinet locations. Curved portions of bends must not be visible above finish slab. Increase slab thickness as necessary to provide minimum 25 mm(one inch) cover over conduit. Where embedded conduits cross building expansion joints, provide suitable watertight expansion/deflection fittings and bonding jumpers. Expansion/deflection fittings must allow horizontal and vertical movement of raceway. Conduit larger than 27 mm(one inch) trade size: installed parallel with or at right angles to main reinforcement; when at right angles to reinforcement, install conduit close to one of supports of slab.[ Where nonmetallic conduit is used, convert raceway to plastic coated rigid steel or plastic coated steel IMC before rising above floor, unless specifically indicated.]"
+  },
+  {
+   "ref": "3.1.6.11",
+   "part": 3,
+   "title": "Stub-Ups",
+   "text": "Provide conduits stubbed up through concrete floor for connection to free-standing equipment with adjustable top or coupling threaded inside for plugs, set flush with finished floor. Extend conductors to equipment in rigid steel conduit, except that flexible metal conduit may be used 150 mm(6 inches) above floor. Where no equipment connections are made, install screwdriver-operated threaded flush plugs in conduit end."
+  },
+  {
+   "ref": "3.1.6.12",
+   "part": 3,
+   "title": "Conduit Support",
+   "text": "Support conduit by pipe straps, wall brackets, threaded rod conduit hangers, or ceiling trapeze. Plastic cable ties are not acceptable. Fasten by wood screws to wood; by toggle bolts on hollow masonry units; by concrete inserts or expansion bolts on concrete or brick; and by machine screws, welded threaded studs, or spring-tension clamps on steel work. Threaded C-clamps may be used on rigid steel conduit only. Do not weld conduits or pipe straps to steel structures. Do not exceed one-fourth proof test load for load applied to fasteners. Provide vibration resistant and shock-resistant fasteners attached to concrete ceiling. Do not cut main reinforcing bars for any holes cut to depth of more than 40 mm(1 1/2 inches) in reinforced concrete beams or to depth of more than 20 mm(3/4 inch) in concrete joints. Fill unused holes. In partitions of light steel construction, use sheet metal screws. In suspended-ceiling construction, run conduit above ceiling. Do not support conduit by ceiling support system. Conduit and box systems: supported independently of both (a) tie wires supporting ceiling grid system, and (b) ceiling grid system into which ceiling panels are placed. Do not share supporting means between electrical raceways and mechanical piping or ducts. Identify independent conduit support in both fire and non-fire rated assemblies in accordance with NFPA 70. Coordinate installation with above-ceiling mechanical systems to assure maximum accessibility to all systems. Spring-steel fasteners may be used for lighting branch circuit conduit supports in suspended ceilings in dry locations.[ Support exposed risers in wire shafts of multistory buildings by U-clamp hangers at each floor level and at 3050 mm(10 foot) maximum intervals.] Where conduit crosses building expansion joints, provide suitable[ watertight] expansion fitting that maintains conduit electrical continuity by bonding jumpers or other means. For conduits greater than 63 mm(2 1/2 inches) inside diameter, provide supports to resist forces of 0.5 times the equipment weight in any direction and 1.5 times the equipment weight in the downward direction."
+  },
+  {
+   "ref": "3.1.6.13",
+   "part": 3,
+   "title": "Directional Changes in Conduit Runs",
+   "text": "Make changes in direction of runs with symmetrical bends or cast-metal fittings. Make field-made bends and offsets with hickey or conduit-bending machine. Do not install crushed or deformed conduits. Avoid trapped conduits. Prevent plaster, dirt, or trash from lodging in conduits, boxes, fittings, and equipment during construction. Free clogged conduits of obstructions."
+  },
+  {
+   "ref": "3.1.6.14",
+   "part": 3,
+   "title": "Locknuts and Bushings",
+   "text": "Fasten conduits to sheet metal boxes and cabinets with two locknuts where required by NFPA 70, where insulated bushings are used, and where bushings cannot be brought into firm contact with the box; otherwise, use at least minimum single locknut and bushing. Provide locknuts with sharp edges for digging into wall of metal enclosures. Install bushings on ends of conduits, and provide insulating type where required by NFPA 70."
+  },
+  {
+   "ref": "3.1.6.15",
+   "part": 3,
+   "title": "Flexible Connections",
+   "text": "Provide flexible steel conduit between 915 and 1830 mm(3 and 6 feet) in length for recessed and semirecessed lighting fixtures[; for equipment subject to vibration, noise transmission, or movement; and for motors]. Install flexible conduit to allow 20 percent slack. Minimum flexible steel conduit size: 13 mm(1/2 inch) diameter. Provide liquid tight flexible conduit in wet and damp locations[ and in fire pump rooms] for equipment subject to vibration, noise transmission, movement or motors. Provide separate ground conductor across flexible connections. Plastic cable ties are not acceptable as a support method."
+  },
+  {
+   "ref": "3.1.7",
+   "part": 3,
+   "title": "Busway Installation",
+   "text": "Comply at minimum with NFPA 70. Install busways parallel with or at right angles to ceilings, walls, and structural members. Support busways at 1525 mm(5 foot) maximum intervals, and brace to prevent lateral movement. Provide fixed type hinges on risers; spring-type are unacceptable. Provide flanges where busway makes penetrations through walls and floors, and seal to maintain smoke and fire ratings. Provide waterproof curb where busway riser passes through floor. Seal gaps with fire-rated foam and caulk. Provide expansion joints, but only where bus duct crosses building expansion joints. Provide supports to resist forces of 0.5 times the equipment weight in any direction and 1.5 times the equipment weight in the downward direction."
+  },
+  {
+   "ref": "3.1.8",
+   "part": 3,
+   "title": "Cable Tray Installation",
+   "text": "Install and ground in accordance with NFPA 70. Install cable trays parallel with or at right angles to ceilings, walls, and structural members. Cable tray and tray supports must not partially nor completely obstruct access to the room. Support[ in accordance with NEMA VE 1 and with manufacturer recommendations but at not more than [1830][_____] mm([6][_____] foot) intervals][ as indicated].[ Coat contact surfaces of aluminum connections with an antioxidant compound prior to assembly.] Adjacent cable tray sections: bonded together by connector plates of an identical type as the cable tray sections. For grounding of cable tray system provide 35 mm^2(No. 2 AWG) bare copper wire throughout cable tray system, and bond to each section, except use 50 mm^2(No. 1/0 AWG) aluminum wire if cable tray is aluminum. Terminate cable trays 255 mm(10 inches) from both sides of smoke and fire partitions. Install conductors run through smoke and fire partitions in 103 mm(4 inch) rigid steel conduits with grounding bushings, extending 305 mm(12 inches) beyond each side of partitions. Seal conduit on both ends to maintain smoke and fire ratings of partitions. Firestop penetrations in accordance with Section 07 84 00, FIRESTOPPING. Provide supports to resist forces of 0.5 times the equipment weight in any direction and 1.5 times the equipment weight in the downward direction."
+  },
+  {
+   "ref": "3.1.9",
+   "part": 3,
+   "title": "Boxes, Outlets, and Supports",
+   "text": "Provide boxes in wiring and raceway systems wherever required for pulling of wires, making connections, and mounting of devices or fixtures. Boxes for metallic raceways: cast-metal, hub-type when located in wet locations, when surface mounted on outside of exterior surfaces,[ when surface mounted on interior walls exposed up to 2135 mm(7 feet) above floors and walkways,][ or when installed in hazardous areas] and when specifically indicated. Boxes in other locations: sheet steel, except that aluminum boxes may be used with aluminum conduit, and nonmetallic boxes may be used with nonmetallic[ sheathed cable] conduit system. Provide each box with volume required by NFPA 70 for number of conductors enclosed in box. Boxes for mounting lighting fixtures: minimum 100 mm(4 inches) square, or octagonal, except that smaller boxes may be installed as required by fixture configurations, as approved. Boxes for use in masonry-block or tile walls: square-cornered, tile-type, or standard boxes having square-cornered, tile-type covers. Provide gaskets for cast-metal boxes installed in wet locations and boxes installed flush with outside of exterior surfaces. Provide separate boxes for flush or recessed fixtures when required by fixture terminal operating temperature; provide readily removable fixtures for access to boxes unless ceiling access panels are provided. Support boxes and pendants for surface-mounted fixtures on suspended ceilings independently of ceiling supports. Fasten boxes and supports with wood screws on wood, with bolts and expansion shields on concrete or brick, with toggle bolts on hollow masonry units, and with machine screws or welded studs on steel.[ Threaded studs driven in by powder charge and provided with lock washers and nuts[ or nail-type nylon anchors] may be used in lieu of wood screws, expansion shields, or machine screws.] In open overhead spaces, cast boxes threaded to raceways need not be separately supported except where used for fixture support; support sheet metal boxes directly from building structure or by bar hangers. Where bar hangers are used, attach bar to raceways on opposite sides of box, and support raceway with approved-type fastener maximum 610 mm(24 inches) from box. When penetrating reinforced concrete members, avoid cutting reinforcing steel."
+  },
+  {
+   "ref": "3.1.9.1",
+   "part": 3,
+   "title": "Boxes",
+   "text": "Boxes for use with raceway systems: minimum 40 mm(1 1/2 inches) deep, except where shallower boxes required by structural conditions are approved. Boxes for other than lighting fixture outlets: minimum 100 mm(4 inches) square, except that 100 by 50 mm(4 by 2 inch) boxes may be used where only one raceway enters outlet."
+  },
+  {
+   "ref": "3.1.9.2",
+   "part": 3,
+   "title": "Pull Boxes",
+   "text": "Construct of at least minimum size required by NFPA 70[ of code-gauge aluminum or galvanized sheet steel,][ and][ compatible with nonmetallic raceway systems,] except where cast-metal boxes are required in locations specified herein. Provide boxes with screw-fastened covers. Where several feeders pass through common pull box, tag feeders to indicate clearly electrical characteristics, circuit number, and panel designation."
+  },
+  {
+   "ref": "3.1.9.3",
+   "part": 3,
+   "title": "Extension Rings",
+   "text": "Extension rings are not permitted for new construction. Use only on existing boxes in concealed conduit systems where wall is furred out for new finish.[ Extension rings are permitted for ICT and security systems.]"
+  },
+  {
+   "ref": "3.1.10",
+   "part": 3,
+   "title": "Mounting Heights",
+   "text": "Mount panelboards,[ enclosed] circuit breakers,[ motor controller] and disconnecting switches so height of center of grip of the operating handle of the switch or circuit breaker at its highest position is maximum 2007 mm(79 inches) above floor or working platform or as allowed in Section 404.8 in accordance with NFPA 70. Mount lighting switches[ and handicapped telecommunications stations][ 1220 mm(48 inches) above finished floor]. Mount receptacles[ and telecommunications outlets] 460 mm(18 inches) above finished floor[, unless otherwise indicated].[ Wall-mounted telecommunications outlets: mounted at height[ 1525 mm(60 inches) above finished floor][ indicated].][ Mount other devices as indicated.][ Measure mounting heights of wiring devices and outlets[ in non-hazardous areas ]to center of device or outlet.][ Measure mounting heights of receptacle outlet boxes in the[ hazardous area][_____] to the bottom of the outlet box.]"
+  },
+  {
+   "ref": "3.1.11",
+   "part": 3,
+   "title": "Nonmetallic Sheathed Cable Installation",
+   "text": "Where possible, install cables concealed behind ceiling or wall finish. Thread cables through holes bored on approximate centerline of wood members; notching of end surfaces is not permitted. Provide sleeves through concrete or masonry for threading cables. Install exposed cables parallel to or at right angles to walls or structural members. Protect exposed nonmetallic sheathed cables less than 1220 mm(4 feet) above floors from mechanical injury by installation in conduit or tubing. When cable is used in metal stud construction, insert plastic stud grommets in studs at each point through which cable passes, prior to installation of cable."
+  },
+  {
+   "ref": "3.1.12",
+   "part": 3,
+   "title": "Mineral Insulated, Metal Sheathed (Type MI) Cable Installation",
+   "text": "Mineral-insulated, metal-sheathed cable system, Type MI, may be used in lieu of exposed conduit and wiring. Conductor sizes: not less than those indicated for the conduit installation. Fasten cables within 305 mm(12 inches) of each turn or offset and at 830 mm(33 inches) maximum intervals. Make cable terminations in accordance with NFPA 70 and cable manufacturer's recommendations. Terminate single-conductor cables of a circuit, having capacities of more than 50 amperes, in a single box or cabinet opening. Color code individual conductors in all outlets and cabinets."
+  },
+  {
+   "ref": "3.1.13",
+   "part": 3,
+   "title": "Conductor Identification",
+   "text": "Provide conductor identification within each enclosure where tap, splice, or termination is made. For conductors 10 mm^2(No. 6 AWG) and smaller diameter, provide color coding by factory-applied, color-impregnated insulation. For conductors 25 mm^2(No. 4 AWG) and larger diameter, provide color coding by plastic-coated, self-sticking markers; colored nylon cable ties and plates; or heat shrink-type sleeves. Identify control circuit terminations in accordance with[ Section [_____], [_____]][ Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC][ manufacturer's recommendations].[ Provide telecommunications system conductor identification as specified in Section 27 10 00 BUILDING TELECOMMUNICATIONS CABLING SYSTEMS.]"
+  },
+  {
+   "ref": "3.1.13.1",
+   "part": 3,
+   "title": "Marking Strips",
+   "text": "Provide marking strips for identification of power distribution, control, data, and communications cables in accordance with the following:\na. Provide white or other light-colored plastic marking strips, fastened by screws to each terminal block, for wire designations.\nb. Use permanent ink for the wire numbers\nc. Provide reversible marking strips to permit marking both sides, or provide two marking strips with each block.\nd. Size marking strips to accommodate the two sets of wire numbers.\ne. Assign a device designation in accordance with NEMA ICS 1 to each device to which a connection is made. Mark each device terminal to which a connection is made with a distinct terminal marking corresponding to the wire designation used on the Contractor's schematic and connection diagrams.\nf. The wire (terminal point) designations used on the Contractor's wiring diagrams and printed on terminal block marking strips may be according to the Contractor's standard practice; however, provide additional wire and cable designations for identification of remote (external) circuits for the Government's wire designations.\ng. Prints of the marking strips drawings submitted for approval will be so marked and returned to the Contractor for addition of the designations to the terminal strips and tracings, along with any rearrangement of points required."
+  },
+  {
+   "ref": "3.1.14",
+   "part": 3,
+   "title": "Splices",
+   "text": "Make splices in accessible locations. Make splices in conductors 6 mm^2(No. 10 AWG) and smaller diameter with insulated, pressure-type connector. Make splices in conductors 10 mm^2(No. 8 AWG) and larger diameter with solderless connector, and cover with insulation material equivalent to conductor insulation."
+  },
+  {
+   "ref": "3.1.14.1",
+   "part": 3,
+   "title": "Splices of Aluminum Conductors",
+   "text": "Make with solderless circumferential compression-type, aluminum-bodied connectors UL listed for AL/CU. Remove surface oxides from aluminum conductors by wire brushing and immediately apply oxide-inhibiting joint compound and insert in connector. After joint is made, wipe away excess joint compound, and insulate splice."
+  },
+  {
+   "ref": "3.1.15",
+   "part": 3,
+   "title": "Terminating Aluminum Conductors",
+   "text": ""
+  },
+  {
+   "ref": "3.1.15.1",
+   "part": 3,
+   "title": "Termination to Copper Bus",
+   "text": "Terminate aluminum conductors to copper bus either by: (a) inline splicing a copper pigtail, of ampacity at least that of aluminum conductor, or (b) utilizing circumferential, compression-type, aluminum-bodied terminal lug UL listed for AL/CU, and steel Belleville cadmium-plated hardened steel spring washers, flat washers, bolts, and nuts. Carefully install Belleville spring washers with crown up toward nut or bolt head, with concave side of Belleville bearing on heavy-duty, wide series flat washer of larger diameter than Belleville. Tighten nuts sufficiently to flatten Belleville, and leave in position. Lubricate hardware with joint compound prior to making connection. Wire brush and apply joint compound to conductor prior to inserting in lug."
+  },
+  {
+   "ref": "3.1.15.2",
+   "part": 3,
+   "title": "Termination to Aluminum Bus",
+   "text": "Terminate aluminum conductors to aluminum bus by using aluminum nuts, bolts, washers, and compression lugs. Wire brush and apply joint compound to conductor prior to inserting in lug. Lubricate hardware with joint compound prior to making connection. When bus contact surface is unplated, scratch-brush and coat with joint compound, without grit."
+  },
+  {
+   "ref": "3.1.16",
+   "part": 3,
+   "title": "Covers and Device Plates",
+   "text": "Install with edges in continuous contact with finished wall surfaces without use of mats or similar devices. Plaster fillings are not permitted. Install plates with alignment tolerance of 0.58 mm(1/16 inch). Use of sectional-type device plates are not permitted. Provide gasket for plates installed in wet locations."
+  },
+  {
+   "ref": "3.1.16.1",
+   "part": 3,
+   "title": "Circuit Identification",
+   "text": "Indicate the electrical source(s) for the conductors supplying the receptacles [and][or] light switches at a given cover/device plate using a 'Panel-Circuit Number' naming convention (e.g., L1-23 for a circuit supplied from Panel L1, Pole Number 23). Labels must be [black][_____] on a white field. Labels must be digitally printed; handwritten lables are unacceptable. Stenciled lettering must be provided using[ thermal ink transfer process][ laser printer] [_____]."
+  },
+  {
+   "ref": "3.1.17",
+   "part": 3,
+   "title": "Electrical Penetrations",
+   "text": "Seal openings around electrical penetrations through fire resistance-rated walls, partitions, floors, or ceilings in accordance with Section 07 84 00 FIRESTOPPING."
+  },
+  {
+   "ref": "3.1.18",
+   "part": 3,
+   "title": "Grounding and Bonding",
+   "text": "Provide in accordance with NFPA 70[ and NFPA 780]. Ground exposed, non-current-carrying metallic parts of electrical equipment,[ access flooring support system,] metallic raceway systems, grounding conductor in metallic and nonmetallic raceways, telecommunications system grounds, [grounding conductor of nonmetallic sheathed cables, ]and neutral conductor of wiring systems.[ Make ground connection at main service equipment, and extend grounding conductor to point of entrance of metallic water service. Make connection to water pipe by suitable ground clamp or lug connection to plugged tee. If flanged pipes are encountered, make connection with lug bolted to street side of flanged connection. Supplement metallic water service grounding system with additional made electrode in compliance with NFPA 70.][ Make ground connection to driven ground rods on exterior of building. Bond additional driven rods together with a minimum of 25 mm^2(4 AWG) soft bare copper wire buried to a depth of at least 300 mm(12 inches) .][ Interconnect all grounding media in or on the structure to provide a common ground potential. This includes lightning protection, electrical service, telecommunications system grounds, as well as underground metallic piping systems. Make interconnection to the gas line on the customer's side of the meter. Use main size lightning conductors for interconnecting these grounding systems to the lightning protection system.] Where ground fault protection is employed, ensure that connection of ground and neutral does not interfere with correct operation of fault protection."
+  },
+  {
+   "ref": "3.1.18.1",
+   "part": 3,
+   "title": "Ground Rods",
+   "text": "Provide ground rods and measure the resistance to ground using the fall-of-potential method described in IEEE 81 . Do not exceed 25 ohms under normally dry conditions for the maximum resistance of a driven ground. If this resistance cannot be obtained, provide [_____] additional rods, spaced on center. Spacing for additional rods must be a minimum of 3 meters(10 feet)[, or if sectional type rods are used, [_____] additional sections may be coupled and driven with the first rod].[ In high-ground-resistance, UL listed chemically charged ground rods may be used.] If the resultant resistance exceeds 25 ohms measured not less than 48 hours after rainfall, notify the Contracting Officer who will decide on the number of ground rods to add."
+  },
+  {
+   "ref": "3.1.18.2",
+   "part": 3,
+   "title": "Grounding Connections",
+   "text": "Make grounding connections which are buried or otherwise normally inaccessible,[ excepting specifically those connections for which access for periodic testing is required,] by exothermic weld or high compression connector.\na. Make exothermic welds strictly in accordance with the weld manufacturer's written recommendations. Welds which are \"puffed up\" or which show convex surfaces indicating improper cleaning are not acceptable. Mechanical connectors are not required at exothermic welds.\nb. Make high compression connections using a hydraulic or electric compression tool to provide the correct circumferential pressure. Provide tools and dies as recommended by the manufacturer. Use an embossing die code or other standard method to provide visible indication that a connector has been adequately compressed on the ground wire."
+  },
+  {
+   "ref": "3.1.18.3",
+   "part": 3,
+   "title": "Ground Bus",
+   "text": "Provide a copper ground bus in the electrical equipment rooms as indicated. Noncurrent-carrying metal parts of[ transformer neutrals and other electrical][ electrical] equipment: effectively grounded by bonding to the ground bus. Bond the ground bus to both the entrance ground, and to a ground rod or rods as specified above having the upper ends terminating approximately 100 mm(4 inches) above the floor. Make connections and splices of the brazed, welded, bolted, or pressure-connector type, except use pressure connectors or bolted connections for connections to removable equipment.[ For raised floor equipment rooms in computer and data processing centers, provide a minimum of four, one at each corner, ground buses connected to the building grounding system. Use bolted connections in lieu of thermoweld, so they can be changed as required by additions and alterations.]"
+  },
+  {
+   "ref": "3.1.18.4",
+   "part": 3,
+   "title": "Resistance",
+   "text": "Maximum resistance-to-ground of grounding system: do not exceed [5][_____] ohms under dry conditions. Where resistance obtained exceeds [5][_____] ohms, contact Contracting Officer for further instructions."
+  },
+  {
+   "ref": "3.1.19",
+   "part": 3,
+   "title": "Equipment Connections",
+   "text": "Provide power wiring and connections to motors and equipment. Except as otherwise specifically noted or specified, automatic control wiring, control devices, and protective devices within the control circuitry are not included in this section of the specifications and are provided under the section specifying the associated equipment."
+  },
+  {
+   "ref": "3.1.20",
+   "part": 3,
+   "title": "Elevator",
+   "text": "Provide circuit to line terminals of elevator controller, and disconnect switch on line side of controller, outlet for control power, outlet receptacle and work light at midheight of elevator shaft, and work light and outlet receptacle in elevator pit."
+  },
+  {
+   "ref": "3.1.21",
+   "part": 3,
+   "title": "Government-Furnished Equipment",
+   "text": "Contractor[ rough-in for Government-furnished equipment][ make connections to Government-furnished equipment] to make equipment operate as intended, including providing miscellaneous items such as plugs, receptacles, wire, cable, conduit, flexible conduit, and outlet boxes or fittings."
+  },
+  {
+   "ref": "3.1.22",
+   "part": 3,
+   "title": "Repair of Existing Work",
+   "text": "Perform repair of existing work[, demolition, and modification of existing electrical distribution systems] as follows:"
+  },
+  {
+   "ref": "3.1.22.1",
+   "part": 3,
+   "title": "Workmanship",
+   "text": "Lay out work in advance. Exercise care where cutting, channeling, chasing, or drilling of floors, walls, partitions, ceilings, or other surfaces is necessary for proper installation, support, or anchorage of conduit, raceways, or other electrical work. Repair damage to buildings, piping, and equipment using skilled craftsmen of trades involved."
+  },
+  {
+   "ref": "3.1.22.2",
+   "part": 3,
+   "title": "Existing Concealed Wiring to be Removed",
+   "text": "Disconnect existing concealed wiring to be removed from its source. Remove conductors; cut conduit flush with floor, underside of floor, and through walls; and seal openings."
+  },
+  {
+   "ref": "3.1.22.3",
+   "part": 3,
+   "title": "Removal of Existing Electrical Distribution System",
+   "text": "Removal of existing electrical distribution system equipment includes equipment's associated wiring, including conductors, cables, exposed conduit, surface metal raceways, boxes, and fittings,[ back to equipment's power source] as indicated."
+  },
+  {
+   "ref": "3.1.22.4",
+   "part": 3,
+   "title": "Continuation of Service",
+   "text": "Maintain continuity of existing circuits of equipment to remain. Maintain existing circuits of equipment energized. Restore circuits wiring and power which are to remain but were disturbed during demolition back to original condition."
+  },
+  {
+   "ref": "3.1.23",
+   "part": 3,
+   "title": "Watthour Meters",
+   "text": "ANSI C12.1."
+  },
+  {
+   "ref": "3.1.24",
+   "part": 3,
+   "title": "Surge Protective Devices",
+   "text": "Connect the surge protective devices in parallel to the power source, keeping the conductors as short and straight as practically possible. Maximum allowed lead length is 900 mm(3 feet) avoiding 90 degree bends. Do not locate surge protective devices inside a panelboard or switchboard enclosure."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "FIELD FABRICATED NAMEPLATE MOUNTING",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets. Provide nameplate on all equipment in access controlled spaces and areas."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "WARNING SIGN MOUNTING",
+   "text": "Provide the number of signs required to be readable from each accessible side. Space the signs in accordance with NFPA 70E."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "Paint electrical equipment as required to match finish of adjacent surfaces or to meet the indicated or specified safety criteria.[ Painting: as specified in Section 09 90 00 ARCHITECTURAL PAINTS AND COATINGS.][ Where field painting of enclosures for panelboards, load centers or the like is specified to match adjacent surfaces, to correct damage to the manufacturer's factory applied coatings, or to meet the indicated or specified safety criteria, provide manufacturer's recommended coatings and apply in accordance to manufacturer's instructions.]"
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Furnish test equipment and personnel and submit written copies of test results. Give Contracting Officer [5][_____] working days notice prior to[ each] [_____] test[s]. Where applicable, test electrical equipment in accordance with NETA ATS."
+  },
+  {
+   "ref": "3.5.1",
+   "part": 3,
+   "title": "Devices Subject to Manual Operation",
+   "text": "Operate each device subject to manual operation at least five times, demonstrating satisfactory operation each time."
+  },
+  {
+   "ref": "3.5.2",
+   "part": 3,
+   "title": "600-Volt Wiring Test",
+   "text": "Test wiring rated 600 volt and less to verify that no short circuits or accidental grounds exist. Perform insulation resistance tests on wiring 16 mm^2(No. 6 AWG) and larger diameter using instrument which applies voltage of 1,000 volts DC for 600 volt rated wiring and 500 volts DC for 300 volt rated wiring in accordance with NETA ATS to provide direct reading of resistance. All existing wiring to be reused must also be tested."
+  },
+  {
+   "ref": "3.5.3",
+   "part": 3,
+   "title": "Transformer Tests",
+   "text": "Perform the standard[ and optional] tests in accordance with the Inspection and Test Procedures for transformers, dry type, air-cooled, 600 volt and below; as specified in NETA ATS. Measure primary and secondary voltages for proper tap settings. Tests need not be performed by a recognized independent testing firm or independent electrical consulting firm."
+  },
+  {
+   "ref": "3.5.4",
+   "part": 3,
+   "title": "Ground-Fault Receptacle Test",
+   "text": "Test ground-fault receptacles with a \"load\" (such as a plug in light) to verify that the \"line\" and \"load\" leads are not reversed. Press the TEST button and then the RESET button to verify by LED status that the device is a self-test model as specified in UL 943."
+  },
+  {
+   "ref": "3.5.5",
+   "part": 3,
+   "title": "Arc-Fault Receptacle Test",
+   "text": "Test arc-fault receptacles with a \"load\" (such as a plug in light) to verify that the \"line\" and \"load\" leads are not reversed. Press the TEST button and then the RESET button to verify by LED status that the device is a self-test model as specified in UL 1699."
+  },
+  {
+   "ref": "3.5.6",
+   "part": 3,
+   "title": "Grounding System Test",
+   "text": "Test grounding system to ensure continuity, and that resistance to ground is not excessive. Test each ground rod for resistance to ground before making connections to rod; tie grounding system together and test for resistance to ground. Make resistance measurements in dry weather, not earlier than 48 hours after rainfall. Submit written results of each test to Contracting Officer, and indicate location of rods as well as resistance and soil conditions at time measurements were made."
+  },
+  {
+   "ref": "3.5.7",
+   "part": 3,
+   "title": "Watthour Meter",
+   "text": "a. Visual and mechanical inspection\nb. Examine for broken parts, shipping damage, and tightness of connections.\nc. Verify that meter type, scales, and connections are in accordance with approved shop drawings.\nd. Electrical tests\ne. Determine accuracy of meter.\nf. Calibrate watthour meters to one-half percent.\ng. Verify that correct multiplier has been placed on face of meter, where applicable."
+  },
+  {
+   "ref": "3.5.8",
+   "part": 3,
+   "title": "Phase Rotation Test",
+   "text": "Perform phase rotation test to ensure proper rotation of service power prior to operation of new or reinstalled equipment using a phase rotation meter. Follow the meter manual directions performing the test."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Panelboards",
+   "government_approval": true,
+   "paragraph_ref": "2.13"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Transformers",
+   "government_approval": true,
+   "paragraph_ref": "2.16"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Busway",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Cable Trays",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Motor Control Centers",
+   "government_approval": true,
+   "paragraph_ref": "2.21"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Wireways",
+   "government_approval": true,
+   "paragraph_ref": "2.28"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Load Centers for Housing Units",
+   "government_approval": true,
+   "paragraph_ref": "2.14"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Marking Strips Drawings",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Switches",
+   "government_approval": true,
+   "paragraph_ref": "2.10"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Receptacles",
+   "government_approval": true,
+   "paragraph_ref": "2.12"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Circuit Breakers",
+   "government_approval": true,
+   "paragraph_ref": "2.13"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Fuses",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Residential Load Center Circuit Breakers",
+   "government_approval": true,
+   "paragraph_ref": "2.14"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Housing Unit Load Center Circuit Breakers",
+   "government_approval": true,
+   "paragraph_ref": "2.14"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Enclosed Circuit Breakers",
+   "government_approval": true,
+   "paragraph_ref": "2.15"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Transformers",
+   "government_approval": true,
+   "paragraph_ref": "2.16"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Motor Controllers",
+   "government_approval": true,
+   "paragraph_ref": "2.18"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Combination Motor Controllers",
+   "government_approval": true,
+   "paragraph_ref": "2.21"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Load Centers for Housing Units",
+   "government_approval": true,
+   "paragraph_ref": "2.14"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Manual Motor Starters",
+   "government_approval": true,
+   "paragraph_ref": "2.19"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Residential Load Centers",
+   "government_approval": true,
+   "paragraph_ref": "2.14"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Metering",
+   "government_approval": true,
+   "paragraph_ref": "2.29"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Meter Base Only",
+   "government_approval": true,
+   "paragraph_ref": "2.30"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "CATV Outlets",
+   "government_approval": true,
+   "paragraph_ref": "2.23"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Secondary Bonding Busbar",
+   "government_approval": true,
+   "paragraph_ref": "2.23"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Surge Protective Devices",
+   "government_approval": true,
+   "paragraph_ref": "2.31"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Trays",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Cable Tray Design",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "600-volt Wiring Test",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Grounding System Test",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Transformer Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Ground-fault Receptacle Test",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Arc-fault Receptacle Test",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Fuses",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Transformer Factory Tests",
+   "government_approval": false,
+   "paragraph_ref": "2.33"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Electrical Systems, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Metering, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "2.29"
+  }
+ ]
+}
