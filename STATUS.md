@@ -8,7 +8,7 @@
   Final held-out eval must use `--workers 6` (nemotron ~1.5–8 min per case; 180 cases).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
 - At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e.
+- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e, ../kaya-wp-p.
 - At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
 
 ## Clock
@@ -39,8 +39,9 @@
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
 | WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-E | fixing after review 1 FAIL (due 20:15) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
-| WP-P, F, G, H | queued (order P, F, G, H) | | |
+| WP-E | re-review (5e5c5cb): fixes done, #9 dev 1.0 n=8 incl. 2 new traps | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
+| WP-P | running (~19:00) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
+| WP-F, G, H | queued (order F, G, H) | | |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
