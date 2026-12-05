@@ -18,7 +18,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT" || exit 1
 
 SESSION="${KAYA_TMUX_SESSION:-kaya}"
-DEADLINE_UTC="${KAYA_WATCH_DEADLINE:-2026-12-06T13:30:00Z}"   # 19:00 IST Sunday: people take over after this
+DEADLINE_UTC="${KAYA_WATCH_DEADLINE:-2026-12-06T15:00:00Z}"   # 20:30 IST Sunday (hand-off 14:30 UTC): people take over after this
 CHECK_EVERY=300            # seconds between checks
 IDLE_CHECKS=2              # unchanged checks in a row before Claude counts as idle (2 x 5 min = 10 min)
 NUDGE_GAP=1200             # at least 20 minutes between two nudges
