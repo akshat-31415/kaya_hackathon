@@ -1,12 +1,13 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:52 · **Phase:** P1, G1 review FAIL #1 → WP-0 fixing (due 18:30)
-- **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
-  P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
+- **UTC:** 2026-12-05 18:27 · **Phase:** P2
+- **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
+  review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
+  Pilot dev re-gate on nemotron running in background (runs/orch_pilot_eval.log, tag ORCH).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
 - At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d.
+- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e.
 - At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
 
 ## Clock
@@ -21,12 +22,14 @@
   Cloud main = gemini-3.6-flash, light = gemini-3.5-flash-lite, backup = NVIDIA nemotron-3.5-super-vl-120b-a12b.
   OpenRouter/Groq keys not set (chain = Gemini → NVIDIA). Tavily OK; DuckDuckGo returned no results.
   Ollama now installed with qwen3:4b (preflight ran before; 9B not pulled; RAM 14 GiB, ~10 GiB available).
-- G1: pending (21:40). G2: per WP (P2 until Sun 08:00). G3 freeze: 11:30. G4 hand-off: 14:30.
+- **G1 (18:24 UTC): PASSED** after review 1 FAIL + fixes; re-review FAIL only on 2 leakage-check number gaps (eval tool,
+  0 hits on real held-out) → merged, follow-up assigned to WP-0. Held-out check_all vs main: HO1 100/0 errors, HO2 80/0.
+- Next gates: G2: per WP (P2 until Sun 08:00). G3 freeze: 11:30. G4 hand-off: 14:30.
 
 ## Work packages
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
-| WP-0 | review (892f491) | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Review 1 FAIL (4 blocking: leakage check misses names/money; case strings in prompts incl. held-out section id; tag cap bypass via failover; invented-entities metric ~always 0). Fixes sent 17:52 |
+| WP-0 | merged 18:24 (ada5d24) + follow-up e57ad43 (18:23) | wp-0 | done; main 11/100 | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Review 1 FAIL (4 blocking: leakage check misses names/money; case strings in prompts incl. held-out section id; tag cap bypass via failover; invented-entities metric ~always 0). Fixes sent 17:52 |
 | WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
 | WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
@@ -35,7 +38,8 @@
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
 | WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
-| WP-P, E, F, G, H | queued (P2; order E, P, F, G, H by plan 9 priority) | | |
+| WP-E | running (~18:25) | wp-e | sonnet; cap 80; ≤40 searches |
+| WP-P, F, G, H | queued (order P, F, G, H) | | |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
@@ -69,3 +73,13 @@
 14. WP-0 ran the leakage check itself (allowed as a script) and renamed one dev-key parameter that collided with
     UFGS boilerplate in a held-out case; it loosened the check (round numbers, SD codes, P10/50/90, snake_case).
     The G1 review judges whether that loosening is safe.
+15. **Gemini 3.6 Flash free tier = 20 requests/day/model** on this project (429 body, 18:22 UTC; exhausted until 08:00).
+    Cloud `main` switched to NVIDIA nemotron-3.5-super-vl-120b-a12b (chain[0]); Gemini Flash second with rpd 20; light
+    stays gemini-3.5-flash-lite (limit unknown). The headline held-out scoreboard will be measured on nemotron (plan 14
+    rows 42/43: one model per scoreboard row, labelled). Cut rule 1 not triggered: nemotron's daily limit is unknown and
+    51+ calls succeeded; re-evaluate if NVIDIA starts returning 429s. If people can add an OPENROUTER_API_KEY or
+    GROQ_API_KEY to .env, api_check can add them as further backups (team decision, not required).
+16. Final cloud held-out eval no longer depends on the 08:00 reset (nemotron) → it may start once specialists freeze;
+    keep 08:00–12:30 as the window but start Tier 1 earlier if all Tier 1 are merged.
+17. Only the orchestrator runs evals/leakage_check.py (hit reports name held-out strings). WP-0 dropped 4 dev key items
+    that collided with common UFGS numbers in held-out cases; accepted (dev-side change only).
