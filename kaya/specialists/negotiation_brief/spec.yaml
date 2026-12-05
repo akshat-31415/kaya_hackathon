@@ -1,0 +1,20 @@
+id: negotiation_brief
+number: 20
+name: Negotiation brief
+tier: 3
+wp: WP-A
+status: beta
+version: 0.1.0
+description: >
+  Prepares negotiation points from a bid leveling result. Call it after bid_leveling. Returns, per bidder, asks, leverage points and evidence ids.
+input_model: kaya.specialists.negotiation_brief.models:Input
+result_model: kaya.specialists.negotiation_brief.models:Result
+prompt: prompt.md
+tools: []
+model_role: light
+effort: low
+max_tokens: 16000
+max_turns: 6
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: [bid_leveling]
