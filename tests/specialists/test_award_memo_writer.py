@@ -93,3 +93,16 @@ def test_pipeline_trap_no_recommendation(fake_llm, state_dir):
     env = _run(case, state_dir)
     assert env["status"] == "needs_review" and env["usage"]["llm_calls"] == 0
     assert scorer.score(case, env)["primary"] == 1.0
+
+
+def test_item_keys_do_not_count_as_numbers():
+    assert numbers_in("Item ups-item03-1ab2cd is excluded, price 5,000.00") == [5000.0]
+    assert unsupported_numbers("Confirm ups-item03-1ab2cd.", set(), 3) == []
+
+
+def test_derived_numbers_are_differences_of_totals():
+    from kaya.specialists.award_memo_writer.numbers import derived_numbers
+
+    lev = {"leveled_totals": [{"bidder": "A", "total": 110.5}, {"bidder": "B", "total": 100.0}],
+           "base_totals": [{"bidder": "A", "total": 100.0}, {"bidder": "B", "total": 100.0}]}
+    assert derived_numbers(lev) == {10.5, 0.0}

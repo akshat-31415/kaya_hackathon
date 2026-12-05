@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import normalize
 from kaya.specialists.award_memo_writer.facts import FactBook
-from kaya.specialists.award_memo_writer.numbers import allowed_numbers, unsupported_numbers
+from kaya.specialists.award_memo_writer.numbers import allowed_numbers, derived_numbers, unsupported_numbers
 from kaya.specialists.negotiation_brief.models import BidderBrief, Input, Result
 
 MAX_BIDDERS_PER_CALL = 6
@@ -154,7 +154,8 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
         return final
     book: FactBook = ctx.facts["book"]
     per: dict[str, list[str]] = ctx.facts["per"]
-    allowed = allowed_numbers(inp.model_dump(mode="json")) | allowed_numbers({"facts": book.facts_text()})
+    allowed = (allowed_numbers(inp.model_dump(mode="json")) | allowed_numbers({"facts": book.facts_text()})
+               | derived_numbers(inp.bid_leveling.model_dump(mode="json")))
     n = len(inp.bid_leveling.bidders)
     by_name = {normalize(b): b for b in inp.bid_leveling.bidders}
     briefs: dict[str, BidderBrief] = {}

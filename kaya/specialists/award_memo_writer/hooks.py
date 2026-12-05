@@ -38,9 +38,11 @@ class MemoDraft(BaseModel):
 TASK = (
     "Write the award memo for the recommended bidder from the facts above.\n"
     "- Markdown with a title and short sections: Recommendation, Basis (price after leveling), Scope adjustments, "
-    "Risks, Next steps. Plain, specific sentences.\n"
-    "- Every number (amounts, counts) must be copied exactly as it appears in the facts; never calculate or round a "
-    "number, never write a number that is not in the facts. Do not write dates.\n"
+    "Risks, Next steps. Plain, specific sentences, in your own words (do not paste facts verbatim). A table of all "
+    "bids with base and leveled totals is added automatically; do not write one.\n"
+    "- Every number (amounts, counts) must be copied exactly as it appears in the facts; never calculate, subtract, "
+    "add, round or convert a number (no differences, no percentages), never write a number that is not in the facts. "
+    "Do not write dates.\n"
     "- Name only the bidders and items that appear in the facts. Do not claim anything the facts do not state "
     "(no experience, quality or schedule claims).\n"
     "- `reasons`: 3 to 5 reasons for the recommendation, each citing the ids of the facts it rests on.\n"
@@ -69,19 +71,11 @@ def build_book(inp: Input) -> tuple[FactBook, str, list[str]]:
     for rank, b in enumerate(ranking, start=1):
         book.add_fact(f"{b} ranks {rank} of {len(ranking)} by leveled total: {money(totals[b])} "
                       f"(base total {money(base.get(b))}).", [line_of[b]] + ([base_line[b]] if b in base_line else []))
-    if len(ranking) >= 2 and best in totals:
-        other = next(b for b in ranking if b != best)
-        gap = abs(totals[other] - totals[best])
-        book.add_fact(f"The leveled total of {best} differs from {other} by {money(gap)} "
-                      f"({'lower' if totals[best] <= totals[other] else 'higher'}); computed difference.",
-                      [line_of[best], line_of[other]])
-    desc = {}
-    for row in r.matrix:
-        desc[row.item_key] = row.item_key
     for i, a in enumerate(r.adjustments):
         ln = book.add_line(f"adjustments[{i}]", a.model_dump())
-        if a.bidder == best:
-            book.add_fact(f"Scope adjustment added to {best}: {money(a.amount)} for item {a.item_key} ({a.basis}).", [ln])
+        who = "the recommended bidder" if a.bidder == best else "a competing bidder"
+        book.add_fact(f"Scope adjustment added to {a.bidder} ({who}): {money(a.amount)} for item {a.item_key} "
+                      f"({a.basis}).", [ln])
     for i, ex in enumerate(r.exclusions):
         for j, it in enumerate(ex.items):
             ln = book.add_line(f"exclusions[{i}].items[{j}]", it.model_dump())
@@ -96,6 +90,19 @@ def build_book(inp: Input) -> tuple[FactBook, str, list[str]]:
     for i, s in enumerate(r.recommendation.reasons):
         book.add_fact(f"Reason given in the comparison: {s}", [rec_line])
     return book, best, ranking
+
+
+def comparison_table(inp: Input) -> str:
+    """A Markdown table of every bid with base total, leveled total and rank (all values from the input)."""
+    r = inp.bid_leveling
+    base = {t.bidder: t.total for t in r.base_totals}
+    lev = {t.bidder: t.total for t in r.leveled_totals}
+    ranked = sorted((b for b in lev if lev[b] is not None), key=lambda b: (lev[b], b))
+    rank = {b: i for i, b in enumerate(ranked, start=1)}
+    rows = ["## Price comparison", "", "| Bidder | Base total | Leveled total | Rank |", "| --- | --- | --- | --- |"]
+    for b in r.bidders:
+        rows.append(f"| {b} | {money(base.get(b))} | {money(lev.get(b))} | {rank.get(b, 'not ranked')} |")
+    return "\n".join(rows)
 
 
 def prequal_paragraph(inp: Input) -> str:
@@ -165,13 +172,14 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
     best: str = ctx.facts["best"]
     draft: MemoDraft = ctx.facts["draft"]
     r = inp.bid_leveling
-    allowed = allowed_numbers(inp.model_dump(mode="json")) | allowed_numbers({"facts": book.facts_text()})
+    allowed = allowed_numbers(inp.model_dump(mode="json"))  # the card: numbers must appear in the inputs
     n = len(r.bidders)
     memo = _clean_lines(draft.memo_markdown, allowed, n, ctx)
     head = f"**Recommended bidder: {best}**"
     pre = prequal_paragraph(inp)
     if normalize(best) not in normalize(memo):
         memo = head + "\n\n" + memo
+    memo += "\n\n" + comparison_table(inp)
     if pre:
         memo += "\n\n" + pre
     reasons, findings = [], []
