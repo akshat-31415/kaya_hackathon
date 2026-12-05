@@ -40,3 +40,18 @@ def test_p50_uses_latest_survey_only():
 def test_no_survey_uses_median_of_centers():
     r = core.build_range([row("generator", low=50, high=60, kind="vendor_claim"), row("generator", mid=104.3, kind="anecdote")])
     assert r.p50 == 79.7 and r.widened  # (55 + 104.3) / 2 = 79.65
+
+
+def test_outcome_statuses():
+    from kaya.specialists.lead_time_predictor import logic
+    rows = [NS(row=1, category="switchgear", low_weeks=None, mid_weeks=44.0, high_weeks=None, as_of="2025-Q2",
+               kind="survey_average", source_url="u1", quote="q1"),
+            NS(row=2, category="power_systems_and_switchgear_industry_norm", low_weeks=70.0, mid_weeks=None,
+               high_weeks=90.0, as_of="2025-04-10", kind="range", source_url="u2", quote="q2"),
+            NS(row=3, category="generator", low_weeks=None, mid_weeks=100.0, high_weeks=None, as_of="2026-10-15",
+               kind="anecdote", source_url="u3", quote="q3")]
+    ok = logic.compute({"item": {"description": "a lineup"}, "category": "switchgear"}, rows, None)
+    assert ok.status == "ok" and ok.result["p10_weeks"] <= 44.0 <= ok.result["p90_weeks"] and len(ok.evidence) == 2
+    assert logic.compute({"item": {"description": "x"}}, rows, "generator").status == "needs_review"
+    assert logic.compute({"item": {"description": "quantum busbar"}}, rows, None).status == "not_found"
+    assert logic.compute({"item": {"description": "quantum busbar"}}, rows, "none").status == "not_found"

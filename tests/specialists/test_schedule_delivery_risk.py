@@ -84,3 +84,22 @@ def test_dev_cases_match_independent_answer_keys():
         assert {r.item_key for r in risks[:len(key["critical_items"])]} == set(key["critical_items"])
         checked += 1
     assert checked >= 4
+
+
+def test_logic_on_dev_cases():
+    import json
+    from pathlib import Path
+    from kaya.specialists.schedule_delivery_risk import logic
+    root = Path(__file__).resolve().parents[2] / "evals" / "dev" / "schedule_delivery_risk"
+    for cj in sorted(root.glob("*/case.json")):
+        case = json.loads(cj.read_text())
+        text = (cj.parent / "docs" / "schedule.csv").read_text()
+        out = logic.analyse(case["input"], text)
+        if case["answer_key"]["expected_status"] != "ok":
+            assert out.status == "needs_review" and out.question
+            continue
+        assert out.status == "ok"
+        top5 = [i["item_key"] for i in out.result["at_risk"][:5]]
+        assert set(case["answer_key"]["critical_items"]) <= set(top5)
+        got = {m["activity_id"]: m["impact_days"] for m in out.result["milestone_impacts"]}
+        assert got == case["answer_key"]["milestone_impacts"]
