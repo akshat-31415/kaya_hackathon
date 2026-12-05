@@ -1,8 +1,8 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:30 · **Phase:** P1
-- **UTC 17:45.** Next action: wait for WP-DATA (≈20:30) and WP-0 (G1 21:40) → review subagent → merge → G1 →
+- **UTC:** 2026-12-05 17:45 · **Phase:** P1
+- **Next action:** wait for WP-DATA (≈20:30) and WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m, ../kaya-wp-data.
 
@@ -18,7 +18,7 @@
   Cloud main = gemini-3.6-flash, light = gemini-3.5-flash-lite, backup = NVIDIA nemotron-3.5-super-vl-120b-a12b.
   OpenRouter/Groq keys not set (chain = Gemini → NVIDIA). Tavily OK; DuckDuckGo returned no results.
   Ollama now installed with qwen3:4b (preflight ran before; 9B not pulled; RAM 14 GiB, ~10 GiB available).
-- G1: pending. G2: per WP. G3: 09:30. G4: 12:30.
+- G1: pending (21:40). G2: per WP (P2 until Sun 08:00). G3 freeze: 11:30. G4 hand-off: 14:30.
 
 ## Work packages
 | WP | State | Branch | Notes |
@@ -27,7 +27,7 @@
 | WP-0M | done 17:31 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
 | WP-HO1 | running (17:40) | main checkout, evals/heldout only | sonnet; 100 Tier 1 cases; no LLM calls; validates vs wp-0m models, re-validates vs main after G1; due Sun 00:30 |
 | WP-DATA | running (17:27) | wp-data | sonnet; cap 20 main (should need none) |
-| WP-HO1, A, B, C, P, HO2, F, D, E, G, H | queued (P2) | | |
+| WP-A, B, C, P, HO2, F, D, E, G, H | queued (P2) | | |
 
 ## Quota
 - Gemini main RPD unknown (api_check rpd null) → assume 1,000 per plan 12.3 until a 429 tells us otherwise.
@@ -47,6 +47,6 @@
    `scripts/keep_building.sh` default deadline moved 13:30 → 15:00 UTC by atomic replace. The watchdog process
    already running (started before the change) keeps its old 13:30 cut-off: no auto-nudges 13:30–14:30 unless people
    restart it. P2 dev work still draws on day-1 quota until 08:00.
+8. WP-0/WP-0M/WP-DATA briefs went out before the schedule change; their P1 deadlines are unchanged (G1 21:40).
 9. `evals/ANSWER_KEYS.md` (a652c49): answer_key field names for all 30 specialists, shared by dev (WP) and held-out
    (HO) builders so scorers work on both; `eval_env` per case for lead-time leave-one-source-out. Sent to WP-0 and HO1.
-8. WP-0/WP-0M/WP-DATA briefs went out before the schedule change; their P1 deadlines are unchanged (G1 21:40).
