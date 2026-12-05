@@ -1,0 +1,645 @@
+{
+ "section_number": "26 56 00",
+ "title": "EXTERIOR LIGHTING",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nALLIANCE FOR TELECOMMUNICATIONS INDUSTRY SOLUTIONS (ATIS)\nATIS ANSI O5.1 (2017) Wood Poles -- Specifications & Dimensions\nAMERICAN ASSOCIATION OF STATE HIGHWAY AND TRANSPORTATION OFFICIALS (AASHTO)\nAASHTO LTS (2013; Errata 2013) Standard Specifications for Structural Supports for Highway Signs, Luminaires and Traffic Signals\nAMERICAN SOCIETY OF CIVIL ENGINEERS (ASCE)\nASCE 7-16 (2022) Minimum Design Loads and Associated Criteria for Buildings and Other Structures\nAMERICAN WOOD PROTECTION ASSOCIATION (AWPA)\nAWPA U1 (2025) Use Category System: User Specification for Treated Wood\nASTM INTERNATIONAL (ASTM)\nASTM A123/A123M (2024) Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products\nASTM A153/A153M (2023) Standard Specification for Zinc Coating (Hot-Dip) on Iron and Steel Hardware\nASTM B108/B108M (2025) Standard Specification for Aluminum-Alloy Permanent Mold Castings\nASTM B117 (2025) Standard Practice for Operating Salt Spray (Fog) Apparatus\nASTM C1089 (2019; R 2025) Standard Specification for Spun Cast Prestressed Concrete Poles\nASTM G154 (2023) Standard Practice for Operating Fluorescent Ultraviolet (UV) Lamp Apparatus for Exposure of Materials\nCALIFORNIA ENERGY COMMISSION (CEC)\nCEC Title 24 (2016) Building Energy Efficiency Standards For Residential and Nonresidential Buildings\nEUROPEAN UNION (EU)\nDirective 2011/65/EU (2011) Restriction of the Use of Certain Hazardous Substances in Electrical and Electronic Equipment\nILLUMINATING ENGINEERING SOCIETY (IES)\nANSI/IES LM-79 (2019) Approved Method: Electrical and Photometric Measurements of Solid State Lighting Products\nANSI/IES LM-80 (2020) Approved Method: Measuring Luminous Flux and Color Maintenance of LED Packages, Arrays and Modules\nANSI/IES LP-11 (2020) Lighting Practice: Environmental Considerations for Outdoor Lighting\nANSI/IES LS-1 (2020) Lighting Science: Nomenclature and Definitions for Illuminating Engineering\nANSI/IES RP-8 (2018; Addenda 1 2020; Errata 1-2 2021) Recommended Practice for Design and Maintenance of Roadway and Parking Facility Lighting\nANSI/IES TM-15 (2020) Technical Memorandum: Luminaire Classification System for Outdoor Luminaires\nANSI/IES TM-21 (2021) Technical Memorandum: Projecting Long-TermLuminous, Photon, and Radiant Flux Maintenance of LED Light Sources\nIES Lighting Library IES Lighting Library\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 100 (2000; Archived) The Authoritative Dictionary of IEEE Standards Terms\nIEEE C62.41.2 (2002) Recommended Practice on Characterization of Surges in Low-Voltage (1000 V and Less) AC Power Circuits\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C136.3 (2020) Roadway and Area Lighting Equipment - Luminaire Attachments\nANSI C136.13 (2020) Roadway and Area Lighting Equipment - Metal Brackets for Wood Poles\nANSI C136.21 (2014) American National Standard for Roadway and Area Lighting Equipment - Vertical Tenons Used with Post-Top-Mounted Luminaires\nANSI C136.41 (2013) Roadway and Area Lighting Equipment-Dimming Control Between an External Locking Type Photocontrol and Ballast or Driver\nNEMA 250 (2020) Enclosures for Electrical Equipment (1000 Volts Maximum)\nNEMA ANSLG C78.377 (2024) Electric Lamps— Specifications for the Chromaticity of Solid State Lighting Products\nNEMA C82.77-10 (2020) Harmonic Emission Limits - Related Power Quality Requirements\nNEMA C136.10 (2023) American National Standard for Roadway and Area Lighting Equipment-Locking-Type Photocontrol Devices and Mating Receptacles--Physical and Electrical Interchangeability and Testing\nNEMA C136.20 (2012; R 2021) Roadway and Area Lighting Equipment - Fiber Reinforced Composite (FRC) Lighting Poles\nNEMA C136.31 (2023) Roadway and Area Lighting Equipment - Luminaire Vibration\nNEMA ICS 2 (2000; R 2020) Industrial Control and Systems Controllers, Contactors, and Overload Relays Rated 600 V\nNEMA ICS 6 (1993; R 2016) Industrial Control and Systems: Enclosures\nNEMA IEC 60529 (2004) Degrees of Protection Provided by Enclosures (IP Code)\nNEMA SSL 1 (2016) Electronic Drivers for LED Devices, Arrays, or Systems\nNEMA SSL 3 (2011) High-Power White LED Binning for General Illumination\nNEMA WD 7 (2011; R 2016; R 2021) Occupancy Motion Sensors Standard\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nU.S. DEPARTMENT OF AGRICULTURE (USDA)\nRUS Bull 1728F-700 (2011) Specification for Wood Poles, Stubs, and Anchor Logs\nU.S. NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (NARA)\n47 CFR 15 Radio Frequency Devices\nUL SOLUTIONS (UL)\nUL 773 (2016; Reprint Jul 2020) UL Standard for Safety Plug-In, Locking Type Photocontrols for Use with Area Lighting\nUL 773A (2016; Reprint Jan 2024) UL Standard for Safety Nonindustrial Photoelectric Switches for Lighting Control\nUL 916 (2015; Reprint Oct 2021) UL Standard for Safety Energy Management Equipment\nUL 924 (2016; Reprint Feb 2025) UL Standard for Safety Emergency Lighting and Power Equipment\nUL 1310 (2018; Reprint Jun 2022) UL Standard for Safety Class 2 Power Units\nUL 1598 (2021; Reprint Jan 2024) UL Standard for Safety Luminaires\nUL 8750 (2020; Reprint Aug 2024) UL Standard for Safety Light Emitting Diode (LED) Equipment for Use in Lighting Products"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Materials not considered to be luminaires, luminaire accessories, or lighting equipment are specified in Section(s) [33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION] [33 71 01 OVERHEAD TRANSMISSION AND DISTRIBUTION]. Luminaires and accessories installed in interior of buildings or attached to the exterior of a building are specified in Section 26 51 00 INTERIOR LIGHTING. Cybersecurity requirements are specified in Section 25 05 11.[_____] CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS. Commissioning requirements are specified in Section 01 91 00.15 BUILDING COMMISSIONING."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "a. Unless otherwise specified or indicated, electrical and electronics terms used in these specifications and on the drawings must be as defined in IEEE 100 and ANSI/IES LS-1.\nb. For LED luminaire light sources, \"Useful Life\" is the operating hours before reaching 70 percent of the initial rated lumen output (L70) with no catastrophic failures under normal operating conditions. This is also known as 70 percent \"Rated Lumen Maintenance Life\" as defined in ANSI/IES LM-80.\nc. For LED luminaires, \"Luminaire Efficacy\" (LE) is the appropriate measure of energy efficiency, measured in lumens/watt. This is gathered from LM-79 data for the luminaire, in which absolute photometry is used to measure the lumen output of the luminaire as one entity, not the source separately and then the source and housing together.\nd. Total Harmonic Distortion (THD) is the Root Mean Square (RMS) of all the harmonic components divided by the total fundamental current."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nLuminaire Drawings; G, [_____]\nPole Drawings; G, [_____]\nControl System One-Line Diagram; G, [_____]\nSequence of Operation for Exterior Lighting Control System; G, [_____]\nSD-03 Product Data\nLuminaires; G, [_____]\nLight Sources; G, [_____]\nLED Drivers; G, [_____]\nLuminaire Warranty; G, [_____]\nLighting Controls Warranty; G, [_____]\nPole Warranty; G, [_____]\nDimming Panel; G, [_____]\nMotion Sensors; G, [_____]\nPhotosensors; G, [_____]\nTime Clock; G, [_____]\nLighting Contactor; G, [_____]\nPoles; G, [_____]\nBrackets\nObstruction Marker Luminaires; G, [_____]\nSD-04 Samples\nLuminaire Samples; G, [_____]\nSD-05 Design Data\nLuminaire Design Data; G, [_____]\nPhotometric Plan; G, [_____]\nSD-06 Test Reports\nANSI/IES LM-79 Test Report; G, [_____]\nANSI/IES LM-80 Test Report; G, [_____]\nANSI/IES TM-21 Test Report; G, [_____]\nPressure Treated Wood Pole Quality; G, [_____]\nTests for Fiberglass Poles; G, [_____]\nSD-08 Manufacturer's Instructions\nPoles\nSD-10 Operation and Maintenance Data\nLighting System, Data Package 5; G, [_____]\nExterior Lighting Control System, Data Package 5; G, [_____]\nMaintenance Staff Training Plan; G, [_____]\nEnd-User Training Plan; G, [_____]"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": "Data, drawings, and reports must employ the terminology, classifications and methods prescribed by the IES Lighting Library as applicable, for the lighting system specified."
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Drawing Requirements",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1.1",
+   "part": 1,
+   "title": "Luminaire Drawings",
+   "text": "Include dimensions,[ effective projected area (EPA), weight,] accessories, and installation and construction details. Photometric data, including CRI, CCT, TM-15-11 BUG rating, LED driver type,[ aiming diagram,] zonal lumen data, and candlepower distribution data per LM-79 must accompany shop drawings."
+  },
+  {
+   "ref": "1.5.1.2",
+   "part": 1,
+   "title": "Pole Drawings",
+   "text": "Include dimensions, wind load determined in accordance with [AASHTO LTS][ASCE 7-16], pole deflection, pole class, and other applicable information.[ For concrete poles, include: section and details to indicate quantities and position of prestressing steel, spiral steel, inserts, and through holes; initial prestressing steel tension; and concrete strengths at release and at 28 days.]"
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Luminaire Design Data",
+   "text": "a. Provide distribution data according to IES classification type as defined in IES Lighting Library and ANSI/IES RP-8.\nb. B.U.G. rating for the installed position as defined by ANSI/IES TM-15 and shielding as defined by ANSI/IES RP-8 .\nc. Provide safety certification and file number for the luminaire family. Include listing, labeling and identification in accordance with NFPA 70 (NEC). Applicable testing bodies are determined by the US Occupational Safety Health Administration (OSHA) as Nationally Recognized Testing Laboratories (NRTL) and include: CSA (Canadian Standards Association), ETL (Edison Testing Laboratory), and UL (Underwriters Laboratories).\nd. Provide long term lumen maintenance projections for each LED luminaire in accordance with ANSI/IES TM-21 . Data used for projections must be obtained from testing in accordance with ANSI/IES LM-80.\ne. Provide wind loading calculations for luminaires mounted on poles. Weight and effective projected area (EPA) of luminaires and mounting brackets must not exceed maximum rating of pole as installed in particular wind zone area."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "ANSI/IES LM-79 Test Report",
+   "text": "Submit test report on manufacturer's standard production model of specified luminaire. Testing must be performed at the same operating drive current as specified luminaire. Include all applicable and required data as outlined under \"14.0 Test Report\" in ANSI/IES LM-79."
+  },
+  {
+   "ref": "1.5.4",
+   "part": 1,
+   "title": "ANSI/IES LM-80 Test Report",
+   "text": "Submit report on manufacturer's standard production LED light source (package, array, or module) of specified luminaire. Testing must be performed at the same operating drive current as specified luminaire. Include all applicable and required data as outlined under \"8.0 Test Report\" in ANSI/IES LM-80."
+  },
+  {
+   "ref": "1.5.5",
+   "part": 1,
+   "title": "ANSI/IES TM-21 Test Report",
+   "text": "Submit test report on manufacturer's standard production LED light source (package, array or module) of specified luminaire. Testing must be performed at the same operating drive current as specified luminaire. Include all applicable and required data, as well as required interpolation information as outlined under \"7.0 Report\" in ANSI/IES TM-21."
+  },
+  {
+   "ref": "1.5.6",
+   "part": 1,
+   "title": "Photometric Plan",
+   "text": "For [roadways][parking lots][intersections][_____] include computer-generated photometric analysis of the \"designed to\" values in accordance with [ANSI/IES RP-8][ANSI/IES LP-11] for the \"end of useful life\" of the luminaire installation using a light loss factor of 0.81. Provide photometric plans that meet criteria in the Basis of Design in the project plans. Include the following in the submittal:\na. Horizontal illuminance measurements at finished grade, taken at a maximum grid size of 3050 mm(10 feet) by 3050 mm(10 feet).\nb. Vertical illuminance measurements at 1500 mm(5 feet) above finished grade at all sidewalks and crosswalks, taken at a maximum of 3050 mm(10 feet).\nc. Minimum and maximum lux(footcandle) levels.\nd. Average maintained lux(footcandle) level.\ne. Maximum to minimum ratio for horizontal illuminance only.\nf. Average maintained luminance in candela per square meter."
+  },
+  {
+   "ref": "1.5.7",
+   "part": 1,
+   "title": "Test Laboratories",
+   "text": "Test laboratories for the ANSI/IES LM-79 and ANSI/IES LM-80 test reports must be one of the following:\na. National Voluntary Laboratory Accreditation Program (NVLAP) accredited for solid-state lighting testing as part of the Energy-Efficient Lighting Products laboratory accreditation program.\nb. One of the qualified labs listed on the Department of Energy - Energy Efficiency & Renewable Energy, Solid-State Lighting web site.\nc. One of the EPA-Recognized Laboratories listed at for LM-80 testing."
+  },
+  {
+   "ref": "1.5.8",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "Equipment, materials, installation, and workmanship must be in accordance with the mandatory provisions of NFPA 70 unless more stringent requirements are specified or indicated. Provide luminaires and assembled components that are approved by and bear the label of UL for the applicable location and conditions unless otherwise specified."
+  },
+  {
+   "ref": "1.5.9",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship. Products must have been in satisfactory commercial or industrial use for six months prior to bid opening. The six-month period must include applications of equipment and materials under similar circumstances and of similar size. The product must have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the six-month period. Where two or more items of the same class of equipment are required, these items must be products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section."
+  },
+  {
+   "ref": "1.5.9.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a six-month field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished."
+  },
+  {
+   "ref": "1.5.9.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Do not use products manufactured more than six months prior to date of delivery to site, unless specified otherwise."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING OF POLES",
+   "text": ""
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "Support all equipment items by service organizations which are reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract."
+  },
+  {
+   "ref": "1.7.1",
+   "part": 1,
+   "title": "Luminaire Warranty",
+   "text": "Provide and transfer to the government the original LED luminaire manufacturers standard commercial warranty for each different luminaire manufacturer used in the project.\na. Provide a written five year minimum replacement warranty for material, luminaire finish, and workmanship. Provide written warranty document that contains all warranty processing information needed, including customer service point of contact, whether or not a return authorization number is required, return shipping information, and closest return location to the luminaire location.\nb. Finish warranty must include failure and substantial deterioration such as blistering, cracking, peeling, chalking, or fading.\nc. Material warranty must include:\nd. All LED drivers and integral control equipment.\ne. Replacement when more than 15 percent of LED sources in any lightbar or subassembly(s) are defective, non-starting, or operating below 70 percent of specified lumen output.\nf. Warranty period must begin in accordance with the manufacturer's standard warranty starting date.\ng. Provide replacements that are promptly shipped, without charge, to the using Government facility point of contact and that are identical to or an improvement upon the original equipment. All replacements must include testing of new components and installation."
+  },
+  {
+   "ref": "1.7.2",
+   "part": 1,
+   "title": "Lighting Controls Warranty",
+   "text": "Provide and transfer to the government the original lighting controls manufacturers standard commercial warranty for each different lighting controls manufacturer used in the project. Warranty coverage must begin from date of final system commissioning or three months from date of delivery, whichever is the earliest. Warranty service must be performed by a factory-trained engineer or technician.\na. Unless otherwise noted, provide a written five year minimum warranty on the complete system for all systems with factory commissioning. Provide warranty that covers 100 percent of the cost of any replacement parts and services required over the five years which are directly attributable to the product failure. Failures include, but are not limited to, the following:\nb. Software: Failure of input/output to execute switching or dimming commands.\nc. Damage of electronic components due to transient voltage surges.\nd. Failure of control devices, including but not limited to photosensors and motion sensors.\ne. Provide a written five year minimum warranty on all input devices against defect in workmanship or materials provided by device manufacturer.\nf. Provide a written five year minimum warranty on all control components attached to luminaires against defect in workmanship or materials."
+  },
+  {
+   "ref": "1.7.3",
+   "part": 1,
+   "title": "Pole Warranty",
+   "text": "Provide and transfer to the government the original pole manufacturers standard commercial warranty for each different pole manufacturer used in the project. Warranty coverage must begin from date of final system commissioning or three months from date of delivery, whichever is the earliest. Provide a written [3] [one] year minimum replacement warranty for material, luminaire finish, and workmanship. Warranty service must be performed by a factory-trained engineer or technician."
+  },
+  {
+   "ref": "1.8",
+   "part": 1,
+   "title": "OPERATION AND MAINTENANCE MANUALS",
+   "text": ""
+  },
+  {
+   "ref": "1.8.1",
+   "part": 1,
+   "title": "Lighting System",
+   "text": "Provide operation and maintenance manuals for the lighting system in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA that provide basic data relating to the design, operation, and maintenance of the lighting system. Additional O&M Manual requirements for the Army are provided in Section 01 78 24.00 10 FACILITY DATA REQUIREMENTS. Additional requirements for the Navy are provided in Section 01 78 24.00 20 FACILITY DATA WORKBOOK (FDW). Include the following:\na. Manufacturers' operating and maintenance manuals.\nb. Luminaire shop drawings for modified and custom luminaires.\nc. Luminaire Manufacturers' standard commercial warranty information as specified in paragraph LUMINAIRE WARRANTY."
+  },
+  {
+   "ref": "1.8.2",
+   "part": 1,
+   "title": "Exterior Lighting Control System",
+   "text": "Provide operation and maintenance manuals for the exterior lighting control system in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA that provide basic data relating to the design, operation, and maintenance of the exterior lighting control system. Include the following:\na. Control System One-Line Diagram\nb. Product data for all devices, including installation and programming instructions.\nc. Training materials, such as videos or in-depth manuals, that cover basic operation of the lighting control system and instructions on modifying the control system. Training materials must include calibration, adjustment, troubleshooting, maintenance, repair, and replacement.\nd. Motion sensor coverage layout."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "PRODUCT COORDINATION",
+   "text": ""
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "LUMINAIRES",
+   "text": "UL 1598, NEMA C82.77-10. Provide luminaires as indicated in the luminaire schedule and XL plates or details on project plans, complete with light source, wattage, and lumen output indicated. All luminaires of the same type must be provided by the same manufacturer. Luminaires must be specifically designed for use with the LED driver and light source provided."
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Luminaire Samples",
+   "text": "Submit one sample of each luminaire type [_____], complete with light source and LED driver rated for 120 V operation, and 2 meters(6 feet) pigtail with 3-prong Edison plug. Sample will be returned to the Contractor for installation in the project work."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Luminaires",
+   "text": "UL 8750, ANSI/IES LM-79, ANSI/IES LM-80. For all luminaires, provide:\na. Complete system with LED drivers and light sources.\nb. Housing constructed of non-corrosive materials. All new aluminum housings must be anodized or powder-coated. All new steel housings must be treated to be corrosion resistant.\nc. ANSI/IES TM-21, ANSI/IES LM-80. Minimum L70 lumen maintenance value of 50,000 hours unless otherwise indicated in the luminaire schedule. Luminaire drive current value must be identical to that provided by test data for luminaire in question.\nd. Minimum efficacy as specified in the luminaire schedule. Theoretical models of initial lamp lumens per watt are not acceptable. If efficacy values are not listed in the luminaire schedule, provide luminaires that meet the following minimum values:\ne. Product rated for operation within an ambient temperature range of minus 30 degrees C(minus 22 degrees F) to[ 40 degrees C(104 degrees F)][ 50 degrees C(122 degrees F)].\nf. UL listed for wet locations.[ Optical compartment for LED luminaires must be sealed and rated a minimum of IP65 per NEMA IEC 60529.]\ng. IES Lighting Library. Light distribution and NEMA field angle classifications as indicated in luminaire schedule on project plans.\nh. Housing finish that is baked-on enamel, anodized, or baked-on powder coat paint. Finish must be capable of surviving ASTM B117 salt fog environment testing for 2500 hours minimum without blistering or peeling.\ni. LED driver and light source package, array, or module are accessible for service or replacement without removal or destruction of luminaire.\nj. ANSI/IES TM-15. Does not exceed the BUG ratings as listed in the luminaire schedule. If BUG ratings are not listed in the luminaire schedule, provide luminaires that meet the following minimum values for each application and mounting conditions:\nk. Fully assembled and electrically tested prior to shipment from factory.\nl. Finish color is as indicated in the luminaire schedule or detail on the project plans.\nm. Lenses constructed of [clear][frosted] tempered glass or UV-resistant acrylic.[ Provide polycarbonate vandal-resistant lenses.]\nn. All factory electrical connections are made using crimp, locking, or latching style connectors. Twist-style wire nuts are not acceptable.\no. NEMA C136.31. Comply with 3G vibration testing.\np. Luminaire arm bolts constructed from 304 stainless steel or zinc-plated steel.\nq. Wiring compartment on pole-mounted, street and area luminaires is accessible without the use of hand tools to manipulate small screws, bolts, or hardware.\nr. Incorporate modular electrical connections, and construct luminaires to allow replacement of all or any part of the optics, heat sinks, LED drivers, surge suppressors and other electrical components using only a simple tool, such as a manual or cordless electric screwdriver.\ns. ANSI C136.3. For all roadway and area luminaires, provide products with an integral tilt adjustment of plus or minus 5 degrees to allow the unit to be leveled."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Obstruction Marker Luminaires",
+   "text": "Provide obstruction marker luminaires for facilities as required by the FAA and in accordance with Section 26 56 20 AIRFIELD AND HELIPORT LIGHTING AND VISUAL NAVIGATION AIDS."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "LIGHT SOURCES",
+   "text": "NEMA ANSLG C78.377, NEMA SSL 3. Provide type, lumen rating, and wattage as indicated in luminaire schedule on project plans."
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "LED Light Sources",
+   "text": "Provide LED light sources that meet the following requirements:\na. NEMA ANSLG C78.377. Emit white light and have a nominal Correlated Color Temperature (CCT) of [3000][2700][3500][4000] Kelvin.\nb. Minimum Color Rendering Index (CRI) of [80][70].\nc. Directive 2011/65/EU. Restriction of Hazardous Substances (RoHS) compliant.\nd. Light source color consistency by utilizing a binning tolerance within a 4-step McAdam ellipse."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "LED DRIVERS",
+   "text": "NEMA SSL 1, UL 1310. Provide LED Drivers that are electronic, UL Class 1 or Class 2, constant-current type and meet the following requirements:\na. The combined LED driver and LED light source system is greater than or equal to the minimum luminaire efficacy values as listed in the luminaire schedule provided.\nb. Operate at a voltage of [120-277][120][277] volts at 50/60 hertz, with input voltage fluctuations of plus or minus 10 percent.\nc. Power Factor (PF) greater than or equal to 0.90 at full input power and across specified dimming range.\nd. Maximum Total Harmonic Distortion (THD) less than or equal to 20 percent at full input power and across specified dimming range.\ne. Operates for at least 50,000 hours at maximum case temperature and 90 percent non-condensing relative humidity.\nf. Meets the \"Elevated\" (10kV/10kA) requirements per IEEE C62.41.2 -2002. Manufacturer must indicate whether failure of the electrical immunity system can possibly result in disconnect of power to luminaire. Provide surge protection that is integral to the LED driver.\ng. Contains integral thermal protection that reduces the output power to protect the driver and light source from damage if the case temperature approaches or exceeds the driver's maximum operating temperature.\nh. Complies with the requirements of the Federal Communications Commission (FCC) rules and regulations, Title 47 CFR part 15, Non-Consumer (Class A) for EMI/RFI (conducted and radiated).\ni. Class A sound rating for all drivers mounted under a covered structure, such as a canopy, or where otherwise appropriate.\nj. Directive 2011/65/EU. Restriction of Hazardous Substances (RoHS) compliant.\nk. UL listed for wet locations typical of exterior installations.\nl. [Dimmable, and compatible with a standard dimming control circuit of 0 - 10V][Non-dimmable].\nm. Rated to operate between ambient temperatures of minus 30 degrees C(minus 22 degrees F) and 40 degrees C(104 degrees F)[ 50 degrees C(122 degrees F)]."
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Remote LED Drivers",
+   "text": "Provide remote LED Drivers that are [UL listed for wet locations typical of exterior installations][located in an IP68 direct burial enclosure listed for wet location]."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "LIGHTING CONTROLS",
+   "text": "[Provide a control system interface within each luminaire that is compatible with the energy management or control system used by the utility department in charge of the project area for control of site lighting. ]Provide network certification for all networked lighting control systems and devices in accordance with the requirements of Section 25 05 11.[_____] CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS."
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "System",
+   "text": "Provide exterior lighting control system that operates the exterior lighting system as described in the exterior lighting control strategies in the project plans. Submit Sequence of Operation for Exterior Lighting Control System describing the operation of the proposed exterior lighting control system and devices. Sequence of Operation must provide the strategies identified in the exterior lighting control strategies."
+  },
+  {
+   "ref": "2.5.1.1",
+   "part": 2,
+   "title": "Relay Panel",
+   "text": "Enclose panel hardware in a [surface][flush]-mounted, NEMA [1][3R][4], painted, steel enclosure with lockable access door and ventilation openings. Internal low-voltage compartment must be separated from line-voltage compartment of enclosure with only low-voltage compartment accessible upon opening of door. Provide additional remote cabinets that communicate back to main control panel as required. Provide relay panel that meets the following criteria:\na. Input voltage of [120][277][120-277] at 50/60 Hz, with internal low voltage power supply as required.\nb. UL 924. [8][16][32][_____] single-pole latching relays rated at [20][30] amps, [120-277][120][277] volts. Provide provision for relays to close upon power failure. Provide relays designed for 10 years of use at full rated load.\nc. Relay control module operates at 24 VDC and is rated to control a minimum of [8][16][32][_____] relays."
+  },
+  {
+   "ref": "2.5.1.2",
+   "part": 2,
+   "title": "Dimming Panel",
+   "text": "UL 916, 47 CFR 15[, CEC Title 24]. Provide dimming panel that is designed as a [a standalone][an automated control system interface] type. Provide panel that meets the following criteria:\na. Consists of a single NEMA [1][3R][4] [flush][surface]-mounted enclosure with two separate interior sections; one for Class 1 (branch circuit) and one for Class 2 (low voltage) wiring.\nb. Panel enclosure is constructed of [16][14] gauge cold-rolled steel with baked-on enamel finish.\nc. Class 1 section contains the load side of all relays and the incoming branch circuit wiring.\nd. Class 2 section contains a 24 VDC control power transformer, relays, relay control modules, and control wiring[, and [BACnet compatibility in accordance with Section 23 09 23.02 BACNET DIRECT DIGITAL CONTROL FOR HVAC AND OTHER BUILDING CONTROL SYSTEMS] [LONworks compatibility in accordance with Section 23 09 23.01 LONWORKS DIRECT DIGITAL CONTROL FOR HVAC AND OTHER BUILDING CONTROL SYSTEMS] field-programmable application controller for panels connected to the facility automated control system].\ne. Contains inputs for signals from photosensors, time clocks, and motion sensors.\nf. Capable of 0-10V dimming."
+  },
+  {
+   "ref": "2.5.1.3",
+   "part": 2,
+   "title": "Networked Lighting Control System",
+   "text": "Provide a networked exterior lighting control system that meets the following requirements:\na. [Wired network][Wireless mesh network][Powerline carrier] system.\nb. ANSI C136.41. [Communicates via gateway with [_____] nodes per gateway and a maximum of [_____] meters(feet) between gateways.] [Gateway-less system with wireless node compatible with 7-pin dimming receptacle. Wireless node must have a communication frequency of [_____][kHz][MHz][GHz] and must be located no greater than [_____] meters(feet) apart.]\nc. Capable of [0-10V][DALI] dimming.\nd. Capable of astronomic time clock functions, programmable luminaire grouping, [motion detection][programmable motion detection grouping], light source monitoring, LED driver monitoring, energy monitoring in kilowatt-hours, [remote monitoring with read-only access][remote control and programming with read and write access]."
+  },
+  {
+   "ref": "2.5.1.4",
+   "part": 2,
+   "title": "Gateway",
+   "text": "Provide gateway in accordance with Section 25 10 10 UTILITY MONITORING AND CONTROL SYSTEM (UMCS) FRONT END AND INTEGRATION. Provide hardware and software to enable the BAS to monitor, control, display, and record data for use in processing reports. Provide [BACnet communication interface in accordance with Section 23 09 23.02 BACNET DIRECT DIGITAL CONTROL FOR HVAC AND OTHER BUILDING CONTROL SYSTEMS][LONworks communication interface in accordance with Section 23 09 23.01 LONWORKS DIRECT DIGITAL CONTROL FOR HVAC AND OTHER BUILDING CONTROL SYSTEMS][_____] that enables remote control and monitoring of lighting from a workstation according to read access points and write access points listed in the paragraph NETWORKED LIGHTING CONTROL SYSTEM. Control features and monitoring points displayed locally at lighting panel must be available through the Gateway. Provide Gateway that meets the following requirements:\na. Microprocessor-based communications device that perform bi-directional protocol translation.\nb. Support full bi-directional communication and translation.\nc. Contain its own microprocessor, RAM, battery, communication ports, and power supply.\nd. Support an additional 5 percent points for future expansion."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Devices",
+   "text": ""
+  },
+  {
+   "ref": "2.5.2.1",
+   "part": 2,
+   "title": "Time Clock",
+   "text": "NEMA ICS 6. House time clock in a surface-mounted, lockable NEMA [1][3R] enclosure constructed of painted steel or plastic polymer. Provide electronic type time clock that meets the following criteria:\na. [24 hour][7 day][astronomic] programming function, providing a total of 56 [_____] on/off set points.\nb. [12 hour AM/PM][24 hour] type digital clock display format.\nc. Power outage back-up for switch utilizing [a capacitor][alkaline batteries][lithium battery] which provides coverage for a minimum of [seven days][three years][eight years].\nd. Capable of controlling a minimum of [1][2][4][_____] channels or loads.\ne. Contacts are rated for [30] [_____] amps at 120-277 VAC resistive load in a [SPST][DPST][SPDT][DPST] [normally open (NO)][normally closed (NC)] configuration.\nf. Contains [function that allows automatic control to be skipped on certain selected days of the week][manual bypass or remote override control][daylight savings time automatic adjustment][EEPROM memory module][momentary function for output contacts][ability for photosensor input]."
+  },
+  {
+   "ref": "2.5.2.2",
+   "part": 2,
+   "title": "Photosensors",
+   "text": "UL 773, UL 773A. Provide Photosensors that meet the following requirements:\na. Hermetically sealed, [cadmium sulfide][silicon diode] light sensor type, rated at [_____] watts, [_____] volts, 50/60 Hz with single-pole, [single][double]-throw contacts.\nb. Turns ON at 10 to 30 lux(1 to 3 footcandles) and turns OFF at 30 to 150 lux(3 to 15 footcandles).\nc. Designed to fail to the ON position.\nd. Housing is constructed of [polycarbonate][die cast aluminum][UV stabilized polypropylene], rated to operate within a temperature range of minus 40 to 70 degrees C(minus 40 to 158 degrees F).\ne. Time delay that prevents accidental switching from transient light sources.\nf. Directional lens in front of the cell to prevent fixed light sources from creating a turnoff condition.\ng. Designed for 20-year service to match life expectancy of long-life LED fixtures and exceed 15,000 operations at full load. Provide photosensors with zero-cross technology to withstand severe in-rush current and extend relay life.\nh. [Fixed][Swivel] base type housing with 12.7 mm(1/2 in) threaded base for mounting to a junction box or conduit.\ni. NEMA C136.10. Twist-lock receptacle type. Provide with solid brass prongs and voltage markings and color coding on exterior of housing.\nj. Provide photosensors with metal oxide varistor (MOV) type surge protection."
+  },
+  {
+   "ref": "2.5.2.3",
+   "part": 2,
+   "title": "Motion Sensors",
+   "text": "NEMA WD 7, UL 773A. Provide sensors that meet the following requirements:\na. Operating voltage of [12-24][120-277][120][277] volts.\nb. [Passive infrared][Microwave][Dual technology passive infrared/microwave] type sensors with [270][_____] degree coverage.\nc. Time delay that can be adjusted from 15 seconds to 15 minutes.\nd. Default state is \"Fail to ON position.\"\ne. Sensors installed integral to the luminaire must be provided by the luminaire manufacturer.\nf. Sensor contains an integral light level sensor that does not allow luminaires to operate during daylight hours\ng. [Equipped with a threaded base for mounting to a weatherproof junction box][Mounted directly to luminaire].\nh. Operates in conjunction with bi-level controllers that reduce the connected lighting power by 50 percent."
+  },
+  {
+   "ref": "2.5.2.4",
+   "part": 2,
+   "title": "Lighting Contactor",
+   "text": "NEMA ICS 2. Provide a [mechanically][electrically]-held lighting contactor [housed in a NEMA [1][3R][4][_____] enclosure conforming to NEMA ICS 6]. Contactor must have [2][4][6][_____] poles, configured as [normally open (NO)][normally closed (NC)]. Contacts must be rated [600] [_____] volts, [30][_____] amperes for a resistive load. Coil operating voltage must be [24][120][277][_____] volts. Contactor must have silver cadmium oxide double-break contacts [and coil clearing contacts for mechanically held contactors] and must require no arcing contacts.[ Provide contactor with hand-off-automatic [on-off] selector switch.][ Provide contactor as specified above along with [disconnect switch][circuit breaker] in integral NEMA [1][3R][_____] enclosure with flange-mounted handle to satisfy requirement for a \"combination lighting contactor\" when specified.]"
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "POLES",
+   "text": "[AASHTO LTS][ASCE 7-16]. Provide round [straight][tapered] poles designed for wind loading of [161][_____] km/hr([100][_____] miles per hour) while supporting luminaires and all other appurtenances indicated. The effective projected areas (EPA) of luminaires and appurtenances used in calculations must be specific for the actual products provided on each pole. Provide poles that are[ embedded][ anchor]-base type designed for use with[ underground][ overhead] supply conductors.[ Poles[, other than wood poles,] must have oval-shaped hand hole having a minimum clear opening of 80 by 130 mm(3 by 5 inches). Secure hand hole covers by stainless steel captive screws.][ Provide metal poles with an internal grounding connection accessible from the hand hole near the bottom of each pole. Install a means of wire disconnection accessible from the hand hole.] Do not install square poles. Provide poles from a Manufacturer with a standard provision for protecting the finish during shipment and installation. Do not install scratched, stained, chipped, or dented poles."
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "Brackets and Supports",
+   "text": "ANSI C136.3, ANSI C136.13, and ANSI C136.21. Provide pole brackets that are not less than 31.75 mm(1 1/4 inch) [ galvanized steel pipe][ aluminum] secured to pole. Slip-fitter or pipe-threaded brackets may be used, but brackets must be coordinated to luminaires provided, and brackets for use with one type of luminaire must be identical. Brackets for pole-mounted street lights must correctly position luminaire no lower than mounting height indicated. Mount brackets not less than 7320 mm(24 feet) above street. Provide special mountings or brackets as indicated and of metal which will not promote galvanic reaction with luminaire head."
+  },
+  {
+   "ref": "2.6.2",
+   "part": 2,
+   "title": "Pole Foundations",
+   "text": "Provide anchor bolts consisting of a steel rod with a minimum yield strength of 344.5 MPa(50,000 psi); the top 305 mm(12 inches) of the rod must be galvanized in accordance with ASTM A153/A153M. Concrete must be as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE and Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "EQUIPMENT IDENTIFICATION",
+   "text": ""
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "Manufacturer's Nameplate",
+   "text": "Each item of equipment must have a nameplate bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+  },
+  {
+   "ref": "2.7.2",
+   "part": 2,
+   "title": "Labels",
+   "text": "UL 1598. Luminaires must be clearly marked for operation of specific light sources and drivers according to proper light source type. Note the following luminaire characteristics in the format \"Use Only _____\":\na. Correlated color temperature (CCT) and color rendering index (CRI) for all luminaires.\nb. Driver and dimming protocol.\nMarkings related to light source type must be clear and located to be readily visible to service personnel, but unseen from normal viewing angles when light sources are in place. LED drivers must have clear markings indicating dimming type and indicate proper terminals for the various outputs."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "FACTORY APPLIED FINISH",
+   "text": "NEMA 250. Provide all luminaires and lighting equipment with factory-applied painting system that as a minimum meets requirements of corrosion-resistance testing."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": ""
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Luminaires",
+   "text": "Install all luminaires in accordance with the luminaire manufacturer's written instructions. Install all luminaires at locations and heights as indicated on the project plans. Level all luminaires in accordance to manufacturer's written instructions.[ Aim all luminaires in accordance with aiming diagram.]"
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "LED Drivers",
+   "text": "Provide LED drivers integral to luminaire as constructed by the manufacturer."
+  },
+  {
+   "ref": "3.1.2.1",
+   "part": 3,
+   "title": "Remote LED Drivers",
+   "text": "Locate Remote LED Drivers within the maximum distance allowed to reduce voltage drop. Do not locate remote LED drivers further from the light source than specified by the manufacturer. Locate remote LED drivers in dry, well-ventilated, and accessible location, or in accessible IP68-rated enclosure. Provide separate compartments for Class 2 wiring connections and for Class 1 wiring connections. Separation must be barrier-type within the same box or separate boxes with close connector conduit fittings. Field connections must be inside housing or junction box or secured by a quick disconnect wire connector suitable for wet-location. Remote LED drivers must be electronically grounded in accordance with NFPA 70."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Field-Applied Painting",
+   "text": "Provide field applied painting for luminaire type [_____]. Paint lighting equipment as required to match finish of adjacent surfaces or to meet the indicated or specified safety criteria. Provide painting as specified in Section 09 90 00 ARCHITECTURAL PAINTS AND COATINGS."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "Pole Setting",
+   "text": "[Set pole to depth as indicated. ][Poles in straight runs must be in a straight line. Dig holes large enough to permit the proper use of tampers to the full depth of the hole. Place backfill in the hole in 150 mm(6 inch) maximum layers and thoroughly tamp. Place surplus earth around the pole in a conical shape and pack tightly to drain water away.]"
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Lighting Controls",
+   "text": "Refer to Section 25 05 11.[_____] CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS for additional lighting control installation requirements."
+  },
+  {
+   "ref": "3.1.5.1",
+   "part": 3,
+   "title": "Photosensors",
+   "text": "Aim photosensor according to manufacturer's recommendations.[ Mount sensor on or beside each luminaire when switch is provided in cast weatherproof aluminum housing with swivel arm.][ Set adjustable window slide for [_____] lux(footcandles) photosensor turn-on.]"
+  },
+  {
+   "ref": "3.1.5.2",
+   "part": 3,
+   "title": "Motion Sensors",
+   "text": "Locate sensors in accordance with the manufacturer's recommendation. Locate sensors to achieve coverage of areas as indicated on project plans. Coverage patterns must be derated as recommended by manufacturer based on mounting height of sensor and any obstructions such as trees. Do not use gross rated coverage in manufacturer's product literature."
+  },
+  {
+   "ref": "3.1.6",
+   "part": 3,
+   "title": "Grounding",
+   "text": "Ground noncurrent-carrying parts of equipment including[ metal poles,] luminaires, mounting arms, brackets, and metallic enclosures as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION. Where copper grounding conductor is connected to a metal other than copper, provide specially treated or lined connectors suitable for this purpose."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Tests",
+   "text": "Upon completion of installation, verify that equipment is properly installed, connected, and adjusted. Perform initial operational test, consisting of the entire system energized for 72 consecutive hours without any failures of any kind occurring in the system. All circuits must test clear of faults, grounds, and open circuits."
+  },
+  {
+   "ref": "3.2.1.1",
+   "part": 3,
+   "title": "Lighting Control Verification Test",
+   "text": "Verify lighting control system and devices operate according to approved sequence of operations. Verification tests are to be completed after commissioning."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "CLOSEOUT ACTIVITIES",
+   "text": ""
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Training",
+   "text": "Provide on-site training to the Owner's personnel in the operation and maintenance of lighting and lighting control system. Provide training that includes calibration, adjustment, troubleshooting, maintenance, repair, and replacement."
+  },
+  {
+   "ref": "3.3.1.1",
+   "part": 3,
+   "title": "Maintenance Staff Training",
+   "text": "Submit a Maintenance Staff Training Plan at least 30 calendar days prior to training session that describes training procedures for Owner's personnel in the operation and maintenance of lighting and lighting control system. Provide on-site training which demonstrate full system functionality, assigning schedules, calibration adjustments for light levels and sensor sensitivity, integration procedures for connecting to third-party devices, and manual override including information on appropriate use. Provide protocols for troubleshooting, maintenance, repair, and replacement, and literature on available system updates and process for implementing updates."
+  },
+  {
+   "ref": "3.3.1.2",
+   "part": 3,
+   "title": "End-User Training",
+   "text": "Submit a End-User Training Plan at least 30 calendar days prior to training session that describes training procedures for end-users on the lighting control system. Provide demonstration for each type of user interface. Provide users with the curfew schedule as currently commissioned, including conditional programming based on astronomic time clock functionality. Provide users with the correct contact information for maintenance personnel who will be available to address any lighting control issues."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Luminaire Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Pole Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Control System One-Line Diagram",
+   "government_approval": true,
+   "paragraph_ref": "1.8"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Sequence of Operation for Exterior Lighting Control System",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Luminaires",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Light Sources",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "LED Drivers",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Luminaire Warranty",
+   "government_approval": true,
+   "paragraph_ref": "1.7"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Lighting Controls Warranty",
+   "government_approval": true,
+   "paragraph_ref": "1.7"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Pole Warranty",
+   "government_approval": true,
+   "paragraph_ref": "1.7"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Dimming Panel",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Motion Sensors",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Photosensors",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Time Clock",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Lighting Contactor",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Poles",
+   "government_approval": true,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Brackets",
+   "government_approval": false,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Obstruction Marker Luminaires",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-04",
+   "sd_title": "Samples",
+   "description": "Luminaire Samples",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Luminaire Design Data",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Photometric Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "ANSI/IES LM-79 Test Report",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "ANSI/IES LM-80 Test Report",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "ANSI/IES TM-21 Test Report",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Pressure Treated Wood Pole Quality",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Tests for Fiberglass Poles",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-08",
+   "sd_title": "Manufacturer's Instructions",
+   "description": "Poles",
+   "government_approval": false,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Lighting System, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.8"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Exterior Lighting Control System, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.8"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Maintenance Staff Training Plan",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "End-User Training Plan",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  }
+ ]
+}

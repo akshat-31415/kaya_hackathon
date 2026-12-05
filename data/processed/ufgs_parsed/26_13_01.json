@@ -1,0 +1,311 @@
+{
+ "section_number": "26 13 01",
+ "title": "PAD-MOUNTED DEAD-FRONT AIR INSULATED SWITCHGEAR",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nASTM INTERNATIONAL (ASTM)\nASTM A240/A240M (2025a) Standard Specification for Chromium and Chromium-Nickel Stainless Steel Plate, Sheet, and Strip for Pressure Vessels and for General Applications\nASTM D1535 (2014; R 2018) Standard Practice for Specifying Color by the Munsell System\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 386 (2016) Separable Insulated Connector Systems for Power Distribution Systems Rated 2.5 kV through 35 kV\nIEEE 495 (2007) Guide for Testing Faulted Circuit Indicators\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C37.74 (2014) Standard Requirements for Subsurface, Vault, and Pad-Mounted Load-Interrupter Switchgear and Fused Load-Interrupter Switchgear for Alternating Current Systems Up to 38 kV\nIEEE C37.75 (2023) Standard for Pad-Mounted, Pole-Mounted, and Submersible Switchgear Enclosures and Associated Control Enclosures - Coastal and Non-Coastal Environmental Integrity\nIEEE C62.11 (2020) Standard for Metal-Oxide Surge Arresters for Alternating Current Power Circuits (>1kV)\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 70B (2026) Standard for Electrical Equipment Maintenance\nUL SOLUTIONS (UL)\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 08 00 APPARATUS INSPECTION AND TESTING, applies to this section, with the additions and modifications specified herein.\nSection 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS, applies to this section, with the additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": ""
+  },
+  {
+   "ref": "1.3.1",
+   "part": 1,
+   "title": "Switched Way",
+   "text": "A switched way is considered a three-phase circuit entrance to the bus through a switch."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nSwitchgear Drawings; G, [_____]\nSD-03 Product Data\nFuse Time-Current Characteristic Curves; G, [_____]\nAir Insulated Pad-mounted Switchgear; G, [_____]\nInsulated High-Voltage Connectors; G, [_____]\nSurge Arresters; G, [_____]\nSD-06 Test Reports\nAcceptance Checks and Tests; G, [_____]\nSD-07 Certificates\nPaint Coating System; G, [_____]\nSD-09 Manufacturer's Field Reports\nSwitchgear Design and Production Tests; G, [_____]\nSD-10 Operation and Maintenance Data\nAir Insulated Pad-Mounted Switchgear Operation and Maintenance, Data Package 5; G, [_____]"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Switchgear Drawings",
+   "text": "Furnish drawings that include, but are not limited to, the following:\na. Overall dimensions, weights, plan view, and front view\nb. Ratings\nc. Single-line diagram."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Paint Coating System",
+   "text": "Submit IEEE C37.75 paint coating system performance requirement tests."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Fuse Time-Current Characteristic Curves",
+   "text": "Provide time-current characteristic curves in PDF format and in electronic format suitable for import or updating into the [ETAP][EasyPower][SKM PowerTools for Windows][_____] computer program."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "Air Insulated Pad-mounted Switchgear Operation and Maintenance Data",
+   "text": "Submit Operation and Maintenance Manuals in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "AIR INSULATED PAD-MOUNTED SWITCHGEAR",
+   "text": "IEEE C37.74. Submit manufacturer's information on switches and each component, device, and accessory provided with the equipment."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Ratings and Test Requirements",
+   "text": "Provide switchgear with a nominal voltage rating of [14.4][25] kV and the following corresponding ratings:\nProvide switched ways rated for the required continuous and load interrupting current."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Switchgear Construction",
+   "text": "Provide switchgear with the following construction and configuration:\na. Switch contacts and cable entrance terminations contained in an enclosed, steel compartment.\nb. Configured with[ load interrupting][ and][ fused] switched ways as indicated.\nc. Accessible terminations suitable for cables entering from below.\nd. Switch contact positions for switched ways visible through viewing windows in the switchgear termination compartment.\ne. Each switched way with two position switch; Open, Closed and provisions for grounding."
+  },
+  {
+   "ref": "2.1.2.1",
+   "part": 2,
+   "title": "Pad-mounting Provisions",
+   "text": "Provide enclosed switchgear suitable for installation on a concrete pad, including the following:\na. Fabricate switchgear[ enclosure and] enclosure base of ASTM A240/A240Mtype 304 or 304L stainless steel.\nb. Enclosure base includes any part of the switchgear enclosure that is within 75 mm(3 inches) of concrete pad.\nc. Paint enclosure including base ASTM D1535 [Munsell 7GY3.29/1.5 green][Munsell 8.3G6.1/0.5 light gray (ANSI No. 61)] [_____].\nd. Comply with IEEE C37.75 for the paint coating system regardless of equipment material."
+  },
+  {
+   "ref": "2.1.2.2",
+   "part": 2,
+   "title": "Pad/Vault-mounting Provisions",
+   "text": "[Provide enclosed switchgear suitable for installation on a concrete pad or fiberglass box pad, including the following:][Provide enclosed switchgear on a concrete vault, as indicated, including the following:]\na. Fabricate switchgear[ enclosure and] enclosure base of ASTM A240/A240M type 304 or 304L stainless steel.\nb. Enclosure base includes any part of the switchgear enclosure that is within 75 mm(3 inches) of concrete pad.\nc. Paint enclosure including base ASTM D1535 [Munsell 7GY3.29/1.5 green][Munsell 8.3G6.1/0.5 light gray (ANSI No. 61)] [_____].\nd. Comply with IEEE C37.75 for the paint coating system regardless of equipment material."
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Load Interrupting Switched Ways",
+   "text": "Provide the following for load interrupter switched ways:\na. Three-pole group operated switching.\nb. Interrupter switches operated by means of an externally accessible switch-operating hub.\nc. Switch-operating hub located within a recessed stainless steel pocket mounted on the side of the pad-mounted gear enclosure.\nd. Padlockable stainless steel access cover and hood on the switch-operating-hub pocket to protect the padlock shackle from tampering.\ne. Stops on the switch-operating hub to prevent overtravel.\nf. Labels in the switch-operating-hub pocket to indicate switch position.\ng. Folding switch-operating handle for each interrupter switch."
+  },
+  {
+   "ref": "2.1.4",
+   "part": 2,
+   "title": "Fused Ways",
+   "text": "Provide the following:\na. Fuse mountings enclosed in an inner steel compartment.\nb. Each fuse mounting installed as an integral part of a fuse handling mechanism that does not allow access to the fuse until the elbow for that fuse has been disconnected and a mechanical interlock to the fuse-access panel has been actuated.\nc. The opening into the component compartment covered by the fuse-access panel in both the open and closed positions to prevent access to high voltage.\nd. Blown-fuse indicators for fused ways visible through viewing windows in the termination compartment."
+  },
+  {
+   "ref": "2.1.4.1",
+   "part": 2,
+   "title": "Fuses",
+   "text": "Provide fuses in accordance with the following:\na. Fuse ratings as indicated on the drawings.\nb. Helically coiled fuses if rated 10 amperes or larger.\nc. Solid-material power fuses capable of detecting and interrupting all faults under all realistic conditions of circuitry, with line-to-line or line-to-ground voltage across the fuse, and capable of handling the full range of transient recovery voltage severity associated with these faults.\nd. All arcing accompanying operation of the fuse contained within the fuse, and all arc products and gases evolved effectively contained within the exhaust control device during fuse operation.\ne. Fusible elements nonaging and nondamagable with melting time-current characteristics that are permanently accurate to within a maximum tolerance of 10 percent in terms of current.\nf. Equipped with a blown-fuse indicator that provides visible evidence of fuse operation while installed in the fuse mounting."
+  },
+  {
+   "ref": "2.1.5",
+   "part": 2,
+   "title": "Key Interlock",
+   "text": "Provide key interlock system as indicated on the drawings."
+  },
+  {
+   "ref": "2.1.6",
+   "part": 2,
+   "title": "Dead-Front High-Voltage Bushings",
+   "text": "IEEE 386.[ 15 kV, 95 kV BIL][25 kV, 125 kV BIL]. Provide 600 ampere one-piece deadbreak apparatus bushings for each switched way. Provide connectors with 200 ampere bushing interface.\na. Parking stands: Provide a parking stand near each dead-front bushing.[ Provide insulated standoff bushings for parking of energized load-break connectors on each parking stand.]"
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "INSULATED HIGH-VOLTAGE CONNECTORS",
+   "text": "IEEE 386. Provide corresponding connector for each switched way; provide connectors with a grounding eye and test point.\na. 600 Ampere deadbreak connector ratings: Voltage: [15 kV, 95 kV BIL][25 kV, 125 kV BIL]. Short time rating: 25,000 rms symmetrical amperes. Provide 200 ampere bushing interface[ for surge arresters][ as indicated]."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "SURGE ARRESTERS",
+   "text": "IEEE C62.11, rated[[ 3][ 6][ 9][ 10][ 12][ 15][ 18][_____] kV][ as indicated], fully shielded, dead-front, metal-oxide-varistor, elbow type with resistance-graded gap, suitable for plugging into inserts. Provide arresters on switched ways as indicated."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "GROUNDING PROVISIONS",
+   "text": "Provide a ground-connection pad in each termination compartment.[ Provide a continuous copper ground bus across the full width of each termination compartment for fuses.]\na. Provide[ [one][_____] set[s] of three grounding elbows][ and][ [one][_____] set[s] of three feed-thru inserts]. [Grounding elbows][ and ][feed-thru inserts]. Deliver to the Contracting Officer.\nb. Provide[ [one][_____] set[s] of three grounding elbows][ and][ [one][_____] set[s] of three grounded standoff bushings]. [Grounding elbows][ and ][grounded standoff bushings]. Deliver to the Contracting Officer.\nc. Provide [ [one][_____] ground ball stud[s] on the ground bus.]"
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "FAULTED CIRCUIT INDICATORS",
+   "text": "Install one set of faulted circuit indicators on the test points of each set of separable insulated connectors. Faulted circuit indicators must comply with IEEE 495. Indicators must be self powered, and must have automatic trip with mechanical flag indication upon overcurrent followed by loss of system voltage. Indicators must be compact, sealed corrosion resistant construction with provision for hotstick installation and operation."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "Switchgear Design and Production Tests",
+   "text": "Furnish reports which include results of design and production tests performed according to IEEE C37.74. Perform production tests by the manufacturer on each switchgear assembly to ensure that design performance is maintained in production."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Conform to IEEE C2, NFPA 70, and to the requirements specified herein."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "GROUNDING",
+   "text": "Conform to NFPA 70 and IEEE C2, except provide grounding systems with a resistance to solid earth ground not exceeding [5][25][_____] ohms. The provision of the contract covering \"Changes\" applies when work is directed to obtain the specified ground resistance in addition to that indicated or specified."
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Grounding Electrodes",
+   "text": "Provide driven ground rods as specified in [Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION][_____][ at each corner of switchgear pad][ as indicated]."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Switchgear Grounding",
+   "text": "Connect #4/0 bare copper conductor ground loop, not less than 610 mm(24 inches) below grade, to the upper end of the ground rods by exothermic welds or compression connectors. Provide #4/0 bare copper conductors connecting the switchgear grounding provisions to two different ground rods."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Connections",
+   "text": "Make joints in grounding conductors and ground loop by exothermic weld or compression connector. Install exothermic welds and compression connectors as specified in Section [33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION][_____]."
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Grounding and Bonding Equipment",
+   "text": "Conform to UL 467, except as indicated or specified otherwise."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "FOUNDATION FOR EQUIPMENT AND ASSEMBLIES",
+   "text": "Mount switch[ on concrete slab][ on concrete box pad][ on fiberglass pad][ on fiberglass box pad][ on concrete vault][ as shown on the drawings], including the following:\na. Provide box pad with a minimum depth of[ 813 mm(32 inches)][ 915 mm(36 inches)][_____].\nb. Show vault size on the drawings.\nc. Provide slab of size at least 300 mm(12 inches) thick, reinforced with a 152 by 152 - MW19 by MW19(6 by 6 - W2.9 by W2.9) mesh, placed uniformly 100 mm(4 inches) from the top of the slab.\nd. Place [Slab][Box pad] on a 150 mm(6 inch) thick, well-compacted gravel base.\ne. Install [top of concrete slab approximately 100 mm(4 inches) above finished grade. Provide edges above grade with 15 mm(1/2 inch) chamfer.]\nf. Provide [slab] [box pad] of adequate size to project at least 200 mm(8 inches) beyond equipment.\ng. For installations that use a box pad or vault, train the incoming cables around the box or vault prior to terminating at the switchgear.\nStub up conduits, with bushings, 50 mm(2 inches) into cable wells in the concrete pad. Coordinate dimensions of cable wells with switch cable training areas. Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.4.1",
+   "part": 3,
+   "title": "Performance of Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations, NFPA 70B, NETA ATS, and referenced ANSI standards. Submit reports, including acceptance criteria and limits for each test in accordance with NETA ATS \"Test Values\".\nInclude the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS ."
+  },
+  {
+   "ref": "3.4.1.1",
+   "part": 3,
+   "title": "Switchgear",
+   "text": "a. Visual and Mechanical Inspection\nb. Compare equipment nameplate information with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Check for proper anchorage, alignment, required area clearances, and grounding.\ne. Perform mechanical operator tests in accordance with manufacturer's instructions.\nf. Inspect all indicating devices for proper operation.\ng. Test interlock systems for proper operation and sequencing.\nh. Electrical Tests\ni. Perform contact-resistance tests.\nj. Perform insulation-resistance tests.\nk. Perform an over-potential test on each switched way pole with the switched way in the closed position in accordance with the manufacturer's instructions."
+  },
+  {
+   "ref": "3.4.1.2",
+   "part": 3,
+   "title": "Grounding System",
+   "text": "a. Visual and Mechanical Inspection\nb. Inspect ground system for compliance with contract plans and specifications.\nc. Electrical Tests\nd. Perform ground impedance measurements utilizing the fall-of-potential method. On systems consisting of interconnected ground rods, perform tests after interconnections are complete. On systems consisting of a single ground rod perform tests before any wire is connected. Take measurements in normally dry weather, not less than 48 hours after rainfall. Use a portable ground resistance tester in accordance with manufacturer's instructions to test each ground or group of grounds. Use an instrument equipped with a meter reading directly in ohms or fractions thereof to indicate the ground value of the ground rod or grounding systems under test.\ne. Submit the measured ground resistance of each ground rod and grounding system, indicating the location of the rod and grounding system. Include the test method and test setup (i.e., pin location) used to determine ground resistance and soil conditions at the time the measurements were made."
+  },
+  {
+   "ref": "3.4.2",
+   "part": 3,
+   "title": "Follow-Up Verification",
+   "text": "Upon completion of acceptance checks and tests, show by demonstration in service that devices are in good operating condition and properly performing the intended function. Perform each item not less than three times to demonstrate its function. As an exception to requirements stated elsewhere in the contract, notify the Contracting Officer 5 working days in advance of the dates and times for checks and tests."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "[Where field painting of enclosures is required to correct damage to the manufacturer's factory applied coatings, provide manufacturer's recommended coatings and apply in accordance with manufacturer's instructions.] [Apply field painting as specified in Section 09 90 00 PAINTS AND COATINGS.]"
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Switchgear Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Fuse Time-Current Characteristic Curves",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Air Insulated Pad-mounted Switchgear",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Insulated High-Voltage Connectors",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Surge Arresters",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.4"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Paint Coating System",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Switchgear Design and Production Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Air Insulated Pad-Mounted Switchgear Operation and Maintenance, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  }
+ ]
+}

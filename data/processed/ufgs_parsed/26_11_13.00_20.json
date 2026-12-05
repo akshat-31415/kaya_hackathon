@@ -1,0 +1,912 @@
+{
+ "section_number": "26 11 13.00 20",
+ "title": "PRIMARY UNIT SUBSTATION",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nASTM INTERNATIONAL (ASTM)\nASTM A123/A123M (2024) Standard Specification for Zinc (Hot-Dip Galvanized) Coatings on Iron and Steel Products\nASTM A153/A153M (2023) Standard Specification for Zinc Coating (Hot-Dip) on Iron and Steel Hardware\nASTM A240/A240M (2025a) Standard Specification for Chromium and Chromium-Nickel Stainless Steel Plate, Sheet, and Strip for Pressure Vessels and for General Applications\nASTM A653/A653M (2025a) Standard Specification for Steel Sheet, Zinc-Coated (Galvanized) or Zinc-Iron Alloy-Coated (Galvannealed) by the Hot-Dip Process\nASTM A780/A780M (2020) Standard Practice for Repair of Damaged and Uncoated Areas of Hot-Dip Galvanized Coatings\nASTM D117 (2018) Standard Guide for Sampling, Test Methods, and Specifications for Electrical Insulating Liquids\nASTM D1535 (2014; R 2018) Standard Practice for Specifying Color by the Munsell System\nASTM D2472 (2000; R 2014) Standard Specification for Sulphur Hexafluoride\nASTM D3487 (2016; E 2017) Standard Specification for Mineral Insulating Oil Used in Electrical Apparatus\nASTM D6871 (2017) Standard Specification for Natural (Vegetable Oil) Ester Fluids Used in Electrical Apparatus\nELECTRONIC COMPONENTS INDUSTRY ASSOCIATION (ECIA)\nECIA EIA/ECA 310-E (2005) Cabinets, Racks, Panels, and Associated Equipment\nFM GLOBAL (FM)\nFM APP GUIDE (updated on-line) Approval Guide https://www.approvalguide.com/\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 1613 (2023) Environmental and Testing Requirements for Devices with Communications Functions used with Electric Power Apparatus\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C37.04 (2018; Erta 2019; Corr 2021) Ratings and Requirements for AC High-Voltage Circuit Breakers with Rated Maximum Voltage Above 1000 V Corrigendum 1\nIEEE C37.06 (2009) Standard for AC High-Voltage Circuit Breakers Rated on a Symmetrical Current Basis - Preferred Ratings and Related Required Capabilities for Voltage Above 1000 V\nIEEE C37.2 (2022) Standard for Electrical Power System Device Function Numbers, Acronyms and Contact Designations\nIEEE C37.20.2A (2020) Metal-Clad Switchgear Amendment 1: Control and Secondary Circuits and Devices, and All Wiring\nIEEE C37.20.3 (2013) Standard for Metal-Enclosed Interrupter Switchgear\nIEEE C37.41 (2024) Design Tests for High-Voltage (>1000 V) Fuses and Accessories\nIEEE C37.46 (2010) Standard for High Voltage Expulsion and Current-Limiting Type Power Class Fuses and Fuse Disconnecting Switches\nIEEE C37.74 (2014) Standard Requirements for Subsurface, Vault, and Pad-Mounted Load-Interrupter Switchgear and Fused Load-Interrupter Switchgear for Alternating Current Systems Up to 38 kV\nIEEE C37.90 (2005; R 2011) Standard for Relays and Relay Systems Associated With Electric Power Apparatus\nIEEE C37.94 (2021) IEEE Standard for N times 64 kbps Optical Fiber interfaces between Teleprotection and Multiplexer Equipment\nIEEE C37.118 (2021) Standard for Synchrophasor Measurements for Power Systems\nIEEE C37.121 (2012) American National Standard for Switchgear-Unit Substations - Requirements\nIEEE C57.12.00 (2021) General Requirements for Liquid-Immersed Distribution, Power, and Regulating Transformers\nIEEE C57.12.28 (2023) Standard for Pad-Mounted Equipment - Enclosure Integrity\nIEEE C57.12.80 (2024) Standard Terminology for Power and Distribution Transformers\nIEEE C57.12.90 (2021) Test Code for Liquid-Immersed Distribution, Power, and Regulating Transformers\nIEEE C57.13 (2016) Standard Requirements for Instrument Transformers\nIEEE C57.96 (2013) Guide for Loading Dry-Type Distribution and Power Transformers\nIEEE C57.98 (2011) Guide for Transformer Impulse Tests\nIEEE C62.11 (2020) Standard for Metal-Oxide Surge Arresters for Alternating Current Power Circuits (>1kV)\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nINTERNATIONAL ELECTROTECHNICAL COMMISSION (IEC)\nIEC 60068-2-27 (2008; ED 4.0) Environmental Testing - Part 2-27: Tests - Test Ea and Guidance: Shock\nIEC 60255-21-3 (1993; ED 1.0) Electrical Relays - Part 21: Vibration, Shock, Bump And Seismic Tests On Measuring Relays And Protection Equipment - Section 3: Seismic Tests\nIEC 61000-4-5 (2017) Electromagnetic Compatibility (EMC) - Part 4-5: Testing and Measurement Techniques - Surge Immunity Test\nIEC 61000-6-2 (2021) Electromagnetic compatibility (EMC) - Part 6-2: Generic standards - Immunity standard for industrial environments\nIEC 61010 (2021) Overview - Standard for Safety Requirements for Electrical Equipment\nIEC 61800-3 (2022; Corr 1 2025) Adjustable speed electrical power drive systems - Part 3: EMC requirements and specific test methods for PDS and machine tools\nIEC 61850 (2021) Communication networks and systems for power utility automation\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA C12.4 (1984; R 2011) Registers - Mechanical Demand\nNEMA LI 1 (1998; R 2011) Industrial Laminating Thermosetting Products\nNEMA ST 20 (2014) Dry-Type Transformers for General Applications\nNEMA TS-2 (2021) Traffic Controller Assemblies with NTCIP Requirements - Version 03.08\nNEMA/ANSI C12.10 (2011; R 2021) Physical Aspects of Watthour Meters - Safety Standard\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT (OECD)\nOECD Test 203 (1992) Fish Acute Toxicity Test\nTELECOMMUNICATIONS INDUSTRY ASSOCIATION (TIA)\nTIA-232 (1997f; R 2012) Interface Between Data Terminal Equipment and Data Circuit-Terminating Equipment Employing Serial Binary Data Interchange\nTIA-485 (1998a; R 2012) Electrical Characteristics of Generators and Receivers for Use in Balanced Digital Multipoint Systems\nU.S. ENVIRONMENTAL PROTECTION AGENCY (EPA)\nEPA 712-C-98-075 (1998) Fate, Transport and Transformation Test Guidelines - OPPTS 835.3100- \"Aerobic Aquatic Biodegradation\"\nEPA 821-R-02-012 (2002) Methods for Measuring the Acute Toxicity of Effluents and Receiving Waters to Freshwater and Marine Organisms\nUL SOLUTIONS (UL)\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment\nUL 1437 (2025) Electrical Analog Instruments - Panel Board Types"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 08 00 APPARATUS INSPECTION AND TESTING and Section 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS applies to this section, with the additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSubmit in accordance with paragraph COORDINATED SUBMITTAL REVIEWS herein."
+  },
+  {
+   "ref": "1.3.1",
+   "part": 1,
+   "title": "Coordinated Submittal Reviews",
+   "text": "a. Submit transformer submittals to Code [DC44, Atlantic][074, Southern] Division, Naval Facilities Engineering Systems Command for approval. In addition, submit one set of the remaining substation components for surveillance.\nb. Submit remaining substation component submittals to Engineer of Record for approval. In addition, submit one set of transformer submittals for review and to insure alignment of equipment and coordination for interconnections."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Battery Power Calculations",
+   "text": "Submit capacity calculations for battery charger and batteries. Calculation must verify that battery capacity exceeds station d.c. power requirements."
+  },
+  {
+   "ref": "1.4.2",
+   "part": 1,
+   "title": "Unit Substation Drawings",
+   "text": "Drawings must include, but are not limited to, the following:\na. An outline drawing with front, top, and side views\nb. Ampere ratings of bus bars\nc. Maximum short-circuit bracing\nd. Nameplate data\ne. Provisions for future extension[ and future forced air equipment]\nf. Circuit breaker[ and switch] type(s), interrupting ratings, and trip devices including available settings\ng. Elementary diagrams and wiring diagrams with terminals identified and indicating prewired interconnections between items of equipment and the interconnection between the items\nh. One-line diagram, including switch(es),[ circuit breakers,][ current transformers, meters,] and fuses\ni. Manufacturer's instruction manuals and published time-current curves (on full size 279 by 431 mm(11 by 17 inches) logarithmic paper) of the[ fuse in the load interrupter switch,][ main secondary breaker,][ largest secondary feeder device]; transformer thermal and magnetic damage information; and transformer inrush current information (magnetic inrush point). These must be used by the designer of record to verify fuse size and to[ provide breaker settings that will] ensure protection and coordination are achieved."
+  },
+  {
+   "ref": "1.4.3",
+   "part": 1,
+   "title": "Transformer Drawings",
+   "text": "Drawings must include, but are not limited to the following:\na. An outline drawing, with top, front, and side views\nb. ANSI nameplate data"
+  },
+  {
+   "ref": "1.4.4",
+   "part": 1,
+   "title": "Calibration Schedule",
+   "text": "a. Provide a calibration schedule including the anticipated dates when equipment requiring coordination and protection will be installed, the anticipated date when the Contractor will submit a formal request for settings, and the anticipated date when the manufacturer's technical representative will perform settings and calibrate equipment.\nb. Submit the calibration schedule, via the Contracting Officer to:"
+  },
+  {
+   "ref": "1.4.5",
+   "part": 1,
+   "title": "Formal Request for Settings",
+   "text": "a. Where settings will be provided by the Government to achieve protection and coordination via relays and protective devices, submit a formal request for settings [30][_____] days in advance of the date that settings will be needed, to allow the Contracting Officer to forward a copy of approved shop drawings to NAVFAC SE; Code 162; Director, Utilities Engineering Division.\nb. The equipment requiring protection and coordination must be installed prior to making this request.\nc. Include approved shop drawings, manufacturer's instructions to set the protective devices, and manufacturer's time-current curves.\nd. Submit the formal request for settings, via the Contracting Officer to: NAVFAC SE; Code 162; Director, Utilities Engineering Division."
+  },
+  {
+   "ref": "1.4.6",
+   "part": 1,
+   "title": "Calibration Test Reports",
+   "text": "Submit test results on protective relays via the Contracting Officer to NAVFAC SE; Code 162; Director, Utilities Engineering Division.\nSubmit operation and maintenance data in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA."
+  },
+  {
+   "ref": "1.4.7",
+   "part": 1,
+   "title": "DC One-Line Diagram",
+   "text": "Submit one-line diagram showing all DC components, interconnecting wiring and over current protective devices."
+  },
+  {
+   "ref": "1.4.8",
+   "part": 1,
+   "title": "DC Panel Schedules",
+   "text": "Submit panel schedules for each DC panelboard. Schedule must indicate panel ratings, mounting configuration and over current protective device sizes."
+  },
+  {
+   "ref": "1.4.9",
+   "part": 1,
+   "title": "SCADA Interconnection Diagram",
+   "text": "Provide a connection diagram for the Supervisory control and data acquisition (SCADA) system. The diagram must show all components along with the required conduit and wire sizes."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Additions to Operation and Maintenance Data",
+   "text": "In addition to requirements of Data Package 5, include the following on the actual primary unit substations provided.\na. An instruction manual with pertinent items and information highlighted\nb. An outline drawing, including front view and sectional views with items and devices identified\nc. Prices for spare parts and supply list\nd. Routine and field acceptance test reports\ne. Time-Current-Characteristic (TCC) curves of fuses[ and circuit breakers]\nf. Information on metering\ng. Actual nameplate diagram\nh. Date of purchase"
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "PRODUCT COORDINATION",
+   "text": "Products and materials not considered to be secondary unit substations and related accessories are specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION, and Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "PRIMARY UNIT SUBSTATIONS",
+   "text": "IEEE C37.121, [single-ended ][double-ended ]arrangement, consisting of [one][two] incoming sections, [one][two] transformer sections, [one][two] transition sections, the number of auxiliary sections, bus-tie sections, and outgoing sections indicated.[ Substation must be designed for indoor service.][ Substation must be designed for outdoor service with ventilation openings and gasketing provided to ensure a weatherproof assembly under rain, snow, sleet, sand/dust storms, and hurricane conditions.] External doors must have provisions for padlocking."
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Incoming Sections",
+   "text": "[The][Each] incoming section must consist of[ a metal-clad switchgear section][ a metal-enclosed switch section][ an air filled terminal chamber] for connecting the incoming circuit [directly] [through a [circuit breaker] [[fused] [nonfused] load interrupter switch] ]to the transformer. If required for proper connection and alignment, include a transition section with the incoming section. Connection between [circuit breaker][interrupter switch] and transformer must be insulated copper bus or insulated copper cable mounted on porcelain insulators spaced no more than 610 mm(2 feet) apart."
+  },
+  {
+   "ref": "2.2.1.1",
+   "part": 2,
+   "title": "Conductor Termination",
+   "text": "Conductor terminations must be designed for terminating [one][two][_____] single conductor cables per phase and must be arranged for conduits entering from [below][above]. Provide cable terminations of the [modular molded rubber][porcelain insulator] type as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "2.2.1.2",
+   "part": 2,
+   "title": "[Vacuum][ or ][SF6] Circuit Breaker as Main Protective Device",
+   "text": "The [vacuum][ or ][SF6] circuit breaker must be an electrically-operated, three-pole, circuit interrupting device rated for [_____] amperes continuous at [_____] kV and [_____] kV BIL. Breaker must be designed for service on a [_____] kV system with a short-circuit capacity of not less than [_____] [amperes symmetrical][MVA]. Rating must be based on IEEE C37.04 and IEEE C37.06. Circuit breaker must be drawout-mounted with position indicator, operation counter, auxiliary switches, and primary and secondary disconnect devices. Circuit breaker must be operated by an electrically charged, mechanically and electrically trip-free, stored-energy operating mechanism. Provide for manual charging of the mechanism. Circuit breaker control voltage must be [[_____] Vdc][[_____] Vac].[ SF6 circuit breakers must be shipped factory filled with SF6 gas conforming to ASTM D2472.]\na. Contacts: Silver-plated, multi-finger, positive pressure, self-aligning type for main drawout contacts.\nb. Each drawout breaker must be provided with three-position operation. The connected position and the test/disconnect position must be clearly identified by an indicator on the circuit breaker front panel.\nc. Connected position: Contacts are fully engaged. Breaker must be tripped before it can be racked into or out of this position.\nd. Test/disconnect position: Position must allow for complete testing and operation of the breaker without energizing the primary circuit.\ne. Withdrawn (removed) positions: Places breaker completely out of compartment, ready for removal."
+  },
+  {
+   "ref": "2.2.1.3",
+   "part": 2,
+   "title": "Load Interrupter Switch as Main Protective Device",
+   "text": "IEEE C37.20.3. Provide a three-pole, single-throw, deadfront, metal-enclosed, load interrupter switch with manual stored energy operator. Switch must be[ fused, with fuses mounted on a single frame][ non-fused][ in series with [vacuum][ or ][SF6] interrupters] and designed for easy inspection[ and fuse replacement].[ SF6 gas must conform to ASTM D2472.] The switch must be operated by a manually charged spring stored energy mechanism which must simultaneously disconnect or connect ungrounded conductors. The moveable blade of the switch must be deenergized when in the open position. The mechanism must enable the switch to close against a fault equal to the momentary rating of the switch without affecting its continuous current carrying or load interrupting ability. A ground bus must extend the width of the switch enclosure and must be bolted directly thereto. Connect frame of unit to ground bus. The door must have an inspection window to allow full view of the position of the three switch blades through the closed door. Switch ratings must be:\na. [_____] kV, [_____] kV BIL for service on a [_____] kV system with a fault close rating of not less than [_____] amperes asymmetrical.\nb. The switch must be capable of carrying continuously or interrupting [_____] amperes with a momentary rating of [_____] amperes at [_____] kV.\nc. Switch must have provision for padlocking in the open and closed positions.\nd. Fuses must be current limiting type rated[ [_____] amperes continuous, and [_____] [amperes interrupting capacity].][ approximately [_____] percent of the transformer full-load rating and in accordance with the fuse manufacturer's recommendation.]"
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Primary Transition Section",
+   "text": "Provide transition section for insulated copper [cable][bus-bar] connections to the transformer primary terminals. Support [bus][cable] connections between high-voltage [switch][breaker] and transformer primary by porcelain insulators[ spaced no more than 610 mm(2 feet) apart]. Size and brace [bus][cable] to withstand the specified available fault."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Transformer Sections",
+   "text": "IEEE C57.12.00. [Less-flammable [bio-degradable ]liquid-insulated] [Oil-insulated], two winding, 60 hertz, 65 degrees C rise above a 30 degrees C average ambient, self-cooled type."
+  },
+  {
+   "ref": "2.2.3.1",
+   "part": 2,
+   "title": "Transformer Ratings",
+   "text": "a. Transformer must be rated [_____] kVA, [_____] kV BIL primary, [_____] kV BIL secondary.\nb. Transformer voltage ratings: [_____] V - [_____] V.[ For GrdY - GrdY transformers, provide transformer with five-legged core design for third harmonic suppression.]\nc. Provide four 2.5 percent full capacity taps, two above and two below rated primary voltage. Provide tap changer, with external, pad-lockable, manual type operating handle, for changing tap setting when the transformer is de-energized.\nd. Minimum tested impedance must not be less than [_____] percent at 85 degrees C.\ne. Audible sound levels must comply with the following:\nf. Diagrammatic stainless steel or laser-etched anodized aluminum nameplate.\ng. Transformer must include ground pads, lifting lugs and provisions for jacking under base. The transformer base construction must be suitable for using rollers or skidding in any direction. Provide transformer top with an access handhole. The transformer must have an insulated low-voltage neutral bushing with lugs for ground cable, and with removable ground strap.\nh. Transformer must have the following accessories:\ni. Liquid-level indicator\nj. Pressure-vacuum gage\nk. Liquid temperature indicator\nl. Drain and filter valves\nm. Pressure relief device\nn. Auxiliary cooling equipment and controls\no. Transformer must have provisions for future addition of automatically controlled fans for forced-air-cooling.\np. Transformer must be forced-air-cooled. Forced-air-cooling fans must have[ automatic temperature control relay][ winding temperature indicator with sequence contacts].\nq. Transformer Monitoring System\nr. Provide a Transformer Monitoring System (TMS) capable of monitoring primary and secondary voltage, primary and secondary current, winding temperature, transformer fluid temperature, transformer liquid level, transformer sudden pressure, gas in transformer fluid, water in transformer fluid, [Load Tap changer position and Load Tap changer liquid level] as a minimum. The transformer monitoring system must have an LCD display capable of displaying measured values, calculated values, I/O statuses, device status and configuration programming of the system. The TMS must be capable of communicating employing a TIA-485-A interface and utilizing DNP level 3 or Modbus protocols. The TMS must have an event monitor capable of logging up to eight events with a minimum of 32 Mbytes of data storage. The TMS must have a minimum of eight programmable output relays and four analog outputs."
+  },
+  {
+   "ref": "2.2.3.2",
+   "part": 2,
+   "title": "Specified Transformer Efficiency",
+   "text": "Provide transformer efficiency calculations utilizing the actual no-load and load loss values obtained during the routine tests performed on the actual transformer(s) prepared for this project. Reference no-load losses (NLL) at 20 degrees C. Reference load losses (LL) at 55 degrees C and at 50 percent of the nameplate load. The transformer is not acceptable if the calculated transformer efficiency is less than the efficiency indicated in the \"kVA / Efficiency\" table below. The table is based on requirements contained within 10 CFR 431, Subpart K. Submit certification, including supporting calculations, from the manufacturer indicating conformance."
+  },
+  {
+   "ref": "2.2.3.3",
+   "part": 2,
+   "title": "Insulating Liquid",
+   "text": "a. Less-flammable transformer liquids: Must meet the requirements of ASTM D6871, NFPA 70 and be approved by the FM APP GUIDE for Less or Non-Flammable Liquid Insulated Transformers. Provide identification of transformer as \"non-PCB\" and \"manufacturer's name and type of fluid\" on the nameplate.\nb. Provide a fluid that is a biodegradable, electrical insulating, and cooling liquid classified by UL and approved by FM as \"less flammable\" with the following properties:\nc. Aquatic biodegradation: EPA 712-C-98-075, 99 percent.\nd. Trout toxicity: The fluid must have passed OECD Test 203 following the methods of EPA 821-R-02-012 and be determined to be non-toxic.\ne. Mineral oil: ASTM D3487, Type II, tested in accordance with ASTM D117. Provide identification of transformer as \"non-PCB\" and \"Type II mineral oil\" on the nameplate."
+  },
+  {
+   "ref": "2.2.3.3.1",
+   "part": 2,
+   "title": "Liquid-Filled Transformer Nameplates",
+   "text": "Provide nameplate information in accordance with IEEE C57.12.00 and as modified or supplemented by this section."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Secondary Transition[ and Auxiliary] Section(s)",
+   "text": "The secondary transition[ and auxiliary] section(s) must have a hinged front panel, a [_____]-ampere, three-phase, [three][four]-wire[ insulated] main bus and connections, a ground bus, necessary terminal blocks, wiring and control buses, control power transformer, and cable supports.[ In the auxiliary section provide a [_____]-V battery complete with rack and standard accessories, and a battery charger, static type, [without voltage regulation][with automatic charger control], complete with ammeter, voltmeter, and rheostat.]"
+  },
+  {
+   "ref": "2.2.4.1",
+   "part": 2,
+   "title": "Control Power Transformers",
+   "text": "Transformers must be designed for continuous operation at rated kVA 24 hours a day, 365 days a year with normal life expectancy as defined in IEEE C57.96. [Dry-type][Oil insulated], two-winding type, 115 degrees C rise above 40 degrees C maximum ambient designed for mounting in switchgear cubicle or drawer. Transformer must be sized as required to serve the connected load and must have a voltage rating of [_____] kV [three-phase][single-phase], primary, and [120/208] [277/480] [120/240] [120] [_____] V secondary, 60 Hz. Insulation level must be [5KV, 60KV BIL] [15KV, 95KV BIL] [34.5KV, 150KV BIL] [_____]."
+  },
+  {
+   "ref": "2.2.4.2",
+   "part": 2,
+   "title": "Primary Protection",
+   "text": "Provide drawout-mounted, primary current limiting fuses rated for the specified transformer size and the available short-circuit current."
+  },
+  {
+   "ref": "2.2.4.3",
+   "part": 2,
+   "title": "Secondary Protection",
+   "text": "Provide molded-case circuit breakers or molded-case switch sized as required, mounted in same compartment with transformer and primary fuses to serve the indicated loads."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Metal-Clad Switchgear Outgoing Section",
+   "text": "IEEE C37.20.2A for metal-clad medium-voltage [vacuum][SF6] circuit breaker type, insulated for [5][15] kV for use on [_____] kV system. Each steel unit forming part of the switchgear structure must be self-contained and must house [one-high][two-high] breaker or instrument compartments, and a full height center and rear compartment for the buses and outgoing cable connections. For two-high breaker units, provide a removable metal barrier to separate the two cable circuits. Equip individual circuit-breaker compartments with drawout contacts, rails, disconnecting mechanism, and a cell interlock to prevent moving the removable element into or out of the \"connected\" position while the circuit breaker is closed. Provide a steel door for each breaker compartment. Enclosures must be designed for [indoor][outdoor] location and must conform to the Category [A][B] requirements of Table A1 of Appendix A to IEEE C37.20.2A. Design the structure to allow for future additions. Provide laminated plastic nameplates for each relay, switch, meter, device, and cubicle to identify its function. Provide permanent labels for wiring and terminals corresponding to the designations on approved shop drawings. Mount nameplates on each circuit breaker compartment door.\na. Phase buses and connections: Mount bus structure on insulated supports of high-impact, non-tracking, high-quality insulating material and brace bus to withstand the mechanical forces exerted during short-circuit conditions when connected directly to a source having maximum of [_____] amperes rms symmetrical available. Bus bars must be rated [_____] amperes and must be high conductivity copper having silver plated joints. Make bus bar connections from main buses to the incoming circuit breaker studs. Equip outgoing circuit breaker studs with mechanical clamp type cable connectors for the size of cables shown. Provide cable supports for outgoing cables. Wire secondary circuits, including heater circuits, to terminal blocks. Terminal blocks must be readily accessible for making external connections as required.\nb. Ground bus: Provide a copper ground bus sized for full short-circuit capacity. Secure ground bus to each vertical structure and extend ground bus the entire length of switchgear. Include provisions for making the station ground connections.\nc. DC bus: Provide an insulated copper bus or wire extending the entire length of switchgear. Bus must be rated 100 amperes at 125 Vdc. Wire must be No. 6 AWG minimum.\nd. Each breaker compartment must have provision for mounting up to four sets of ANSI rated current transformers, two on line side and two on load side of each breaker."
+  },
+  {
+   "ref": "2.2.5.1",
+   "part": 2,
+   "title": "Circuit Breaker",
+   "text": "Each [vacuum][SF6] circuit breaker must be an electrically operated, three-pole, circuit interrupting device rated as indicated at maximum voltage of [_____] kV and [_____] kV BIL. Breaker must be designed for service on a [_____] kV system with a short-circuit capacity of not less than [_____] [amperes symmetrical][MVA]. Rating must be based on IEEE C37.04 and IEEE C37.06. Breaker frame size must be as indicated. Provide draw-out mounted circuit breakers with position indicators, operation counter, auxiliary switches, and primary and secondary disconnect devices. Circuit breaker must be operated by an electrically charged, mechanically and electrically trip-free, stored-energy operating mechanism. Provide for manual charging of the mechanism and for slow closing of the contacts for inspection or adjustment. Circuit breaker control voltage must be [_____] Vdc.\na. Contacts: Silver-plated, multi-finger, positive pressure, self-aligning type for main drawout contacts.\nb. Each drawout breaker must be provided with three-position operation. The connected position and the test/disconnect position must be clearly identified by an indicator on the circuit breaker front panel.\nc. Connected position: Contacts are fully engaged. Breaker must be tripped before it can be racked into or out of this position.\nd. Test/disconnect position: Position must allow for complete testing and operation of the breaker without energizing the primary circuit.\ne. Withdrawn (removed) positions: Places breaker completely out of compartment, ready for removal."
+  },
+  {
+   "ref": "2.2.5.2",
+   "part": 2,
+   "title": "Space Only Compartments",
+   "text": "Provide fully equipped with busing, control switch, indicating lights, and drawout breaker mounting and connecting straps to accommodate future breakers. Provide compartments with doors."
+  },
+  {
+   "ref": "2.2.5.3",
+   "part": 2,
+   "title": "Breaker Lifter",
+   "text": "Provide a portable lifter rated for lifting and lowering circuit breakers from two-high cubicles. Portable lifter must have swivel casters in front for ease of movement."
+  },
+  {
+   "ref": "2.2.5.4",
+   "part": 2,
+   "title": "Remote Racking Device",
+   "text": "Provide an electrically operated remote racking device for installing and removing circuit breakers. The RRD must mount on the circuit breaker compartment door by insertion of mounting pin into the RRD support bushing in the circuit breaker compartment. The RRD output shaft must be capable of activating the racking shaft through a racking port in the circuit breaker compartment door and operate with the door closed or open. Provide a remote operator control with a lanyard type cord that allows the operator to move a minimum of 15 meters(50 feet) from the circuit breaker compartment. Include four hours of training for the correct use and operation of RRD."
+  },
+  {
+   "ref": "2.2.6",
+   "part": 2,
+   "title": "Protective Relays, Metering, and Control Devices",
+   "text": "Relays must conform to IEEE C37.90. Protective relays must be microprocessor-based, enclosed in rack-mountable cases with indicating targets and provisions for testing in place by use of test switches. Test switches to fit each type of relay in the equipment must be provided. Controls, relays, and protective functions must be provided completely assembled and wired.\nAll Facility Related Controls Systems (FRCS), which includes at a minimum protective relays and the PAC/RTAC, must meet current Control Systems Platform Enclave/Navy Utilities Monitoring Control Systems (CSPE/NUMCS) Authority to Operate (ATO) requirements.\nThe following general requirements apply to all protective relays and meters:\na. All protective relays must be of same manufacturer except for lockout relays.\nb. Meters must display positive power flow when actual primary power flows to switchgear from source circuits identified on drawings.\nc. Meters must display positive power flow when actual primary power flows from switchgear to load circuits identified on drawings.\nd. For directional overcurrent relays (Device 67) must be wired with trip direction away from switchgear bus (exporting power) unless otherwise shown.\ne. Current Transformer Mounting and Polarity Marks: Position current transformers in cubicle such that primary current into protected zone results in secondary current into protective relay or meter's polarity terminal.\nf. Current transformer secondary circuits must be wired using 12 AWG minimum, tinned high-stranded SIS wire unless otherwise shown.\ng. Voltage transformer secondary circuits must be wired using 14 AWG minimum, tinned high-stranded SIS wire unless otherwise shown.\nh. Control circuits must be wired using 14 AWG minimum, tinned high-stranded SIS wire unless otherwise shown.\ni. Microprocessor based relays must have connectorized rear terminal blocks. Connectorized terminal blocks must be arranged by input and output type (i.e. separate terminal blocks for voltage and current inputs).\nj. Provide logic in relay for trip coil monitoring."
+  },
+  {
+   "ref": "2.2.6.1",
+   "part": 2,
+   "title": "Line Current Differential Relays (MFR1)",
+   "text": "a. Product Description: IEEE C37.90 Microprocessor-based line differential protection relay, IEEE Device numbers as specified herein.\nb. Mounting: Rack-mounted in protective relay rack.\nc. Output Contacts: Provide output contacts rated for 30 amperes making current, 6 amperes continuous current at 70 degree C. Contacts must not be rated less than 48 volts DC.\nd. Provide one high-speed, high-current contact to trip circuit breaker.\ne. Provide output contact with its own test switch. Wire test switch in series with output contact.\nf. Alarm Contact: Provide alarm contact wired in series with relay test switch. Wire alarm to signal supervisory control and data acquisition system (SCADA) upon following conditions.\ng. Relay failure.\nh. Battery voltage monitor. Provide dual level substation battery voltage monitor with following adjustable parameters.\ni. Low level warning adjustable from 15 to 300 volts DC.\nj. High level warning adjustable from 15 to 300 volts DC.\nk. Low level failure adjustable from 15 to 300 volts DC.\nl. High level failure adjustable from 15 to 300 volts DC.\nm. Peak to peak AC ripple detection adjustable from 1 to 300 volts AC.\nn. Substation battery ground detection, adjustable.\no. Control and Status Inputs:\np. Provide status input from a contact on circuit breaker. Contact must be open when breaker is OPEN and closed when breaker is CLOSED.\nq. Current Inputs: Provide individual inputs from current transformers for protected circuit. Route current from current transformer to shorting terminal blocks, from shorting terminal blocks to shorting relay test switches, and from test switches to relay. Current input ratings must be as follows.\nr. Nominal current must be 5 amperes to match current transformer secondary ratings.\ns. Continuous current must be 15 amperes, linear to 100 amperes symmetrical.\nt. Burden must not exceed 0.30 VA at 5 amperes and 3.0 VA at 15 amperes.\nu. Voltage Inputs: Provide three-phase, four-wire voltage inputs from potential transformer circuits shown. Route voltage circuits through non-shorting relay test switches to relay. Voltage input ratings must be as follows.\nv. Nominal voltage must be 120 volts phase to phase to match potential transformer secondary ratings.\nw. Continuous voltage rating must be 300 volts.\nx. Burden must not exceed 0.10 VA.\ny. Protective Functions: Provide following adjustable protection functions and settings.\nz. Line Current Differential (87L)\n{. Phase Instantaneous Overcurrent (50P)\n|. Residual Ground Instantaneous Overcurrent (50G)\n}. Phase Time Overcurrent (51P)\n~. Loss Of Potential (60LOP)\n. Directional Overcurrent (67)\n. Residual Ground Time Overcurrent (51G)\n. Breaker Failure Protection\n. Breaker Wear Monitor\n. Station DC Battery Monitor\n. IRIG-B. The relay must include an interface port for a demodulated IRIG-B time synchronization input signal. The relays must generate a time synchronizing signal to provide a synchronizing signal to other relays.\n. Line Differential Channels: The relays must come equipped with IEEE C37.94 modulated 1300nm single-mode fiber-optic interfaces with type ST connectors.\n. Communications Protocols: The relay must come equipped with the following protocols, whether used by application or not. Refer to paragraph SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA) of this Section for supervisory, control, and data acquisition requirements.\n. Protocols must include ASCII, Compressed ASCII, DNP3.0, IEC 61850, IEEE C37.118 Synchrophasor data, Telnet, FTP, and Mirrored Bits.\n. Digital Relay-to-Relay Communications. The relay must include send and receive logic elements and provide analog and virtual terminal service in two communications ports for dedicated relay-to-relay communication.\n. IEC 61850 Ethernet Communications. The relay must provide IEC 61850-compliant communications. The IEC 61850 capability must include GOOSE messaging and defined logical node data points.\n. Communications Ports: Provide ports as follows.\n. Front TIA-232 serial port for uploading and downloading settings, event reports, and data via laptop computer.\n. Port 2 must be serial TIA-232 port supporting Mirrored Bits protocol for transfer tripping and must support IRIG-B signals.\n. Port 3 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU.\n. Port 4 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU.\n. Port 5 must be dual redundant 100Base-FX multimode fiber ports for Ethernet communications. Ports must operate in failover mode. Ports must support FTP file transfer protocol, IEC 61850 protocol, IEC 61850 GOOSE messaging, and DNP 3.0 protocol with up to three DNP sessions."
+  },
+  {
+   "ref": "2.2.6.2",
+   "part": 2,
+   "title": "Directional Overcurrent Relays (MFR2)",
+   "text": "a. Product Description: IEEE C37.90 Microprocessor-based feeder protection relay configured to provide directional comparison blocking. IEEE Device numbers as specified herein.\nb. Mounting: Rack-mounted in protective relay rack for protective relays.\nc. Output Contacts: Provide output contacts rated for 30 amperes making current, 6 amperes continuous current at 70 degree C. Contacts must not be rated less than 48 volts DC.\nd. Provide one high-speed, high-current contact to trip circuit breaker.\ne. Provide output contact with its own test switch. Wire test switch in series with output contact. Refer to \"PROTECTIVE RELAY AND METERING TEST SWITCHES\" in this Section.\nf. Alarm Contact: Provide alarm contact wired in series with relay test switch. Wire alarm to signal supervisory control and data acquisition system (SCADA) upon following conditions.\ng. Relay failure.\nh. Battery voltage monitor. Provide dual level substation battery voltage monitor with following adjustable parameters.\ni. Low level warning adjustable from 15 to 300 volts DC.\nj. High level warning adjustable from 15 to 300 volts DC.\nk. Low level failure adjustable from 15 to 300 volts DC.\nl. High level failure adjustable from 15 to 300 volts DC.\nm. Peak to peak AC ripple detection adjustable from 1 to 300 volts AC.\nn. Substation battery ground detection, adjustable.\no. Control and Status Inputs:\np. Provide status input from a contact on circuit breaker. Contact must be open when breaker is OPEN and closed when breaker is CLOSED.\nq. Current Inputs: Provide individual inputs from current transformers for protected circuit. Route current from current transformer to shorting terminal blocks, from shorting terminal blocks to shorting relay test switches, and from test switches to relay. Current input ratings must be as follows.\nr. Nominal current must be 5 amperes to match current transformer secondary ratings.\ns. Continuous current must be 15 amperes, linear to 100 amperes symmetrical.\nt. Burden must not exceed 0.30 VA at 5 amperes and 3.0 VA at 15 amperes.\nu. Voltage Inputs: Provide three-phase, four-wire voltage inputs from potential transformer circuits shown. Route voltage circuits through non-shorting relay test switches to relay. Voltage input ratings must be as follows.\nv. Nominal voltage must be 120 volts phase to phase to match potential transformer secondary ratings.\nw. Continuous voltage rating must be 300 volts.\nx. Burden must not exceed 0.10 VA.\ny. Protective Functions: Provide following adjustable protection functions and settings.\nz. Phase Instantaneous Overcurrent (50P)\n{. Ground (Residual) Instantaneous Overcurrent (50G)\n|. Neutral Instantaneous Overcurrent (50N)\n}. Phase Time Overcurrent (51P)\n~. Ground (Residual) Time Overcurrent (51G)\n. Neutral Time Overcurrent (51N)\n. Loss of Potential (60LOP)\n. Directional Phase Time Overcurrent (67P)\n. Directional Ground (Residual) Time Overcurrent (67G)\n. Directional Neutral Time Overcurrent (67N)\n. Breaker Failure Protection\n. Breaker Wear Monitor\n. Loss of Potential (60LOP)\n. Station DC Battery Monitor\n. IRIG-B. The relay must include an interface port for a demodulated IRIG-B time synchronization input signal. The relays must generate a time synchronizing signal to provide a synchronizing signal to other relays.\n. Communications Protocols: The relay must come equipped with following protocols, whether used by application or not. Refer to paragraph SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA) of this Section for supervisory, control, and data acquisition requirements.\n. Protocols must include ASCII, Compressed ASCII, DNP3.0, IEC 61850, IEEE C37.118 Synchrophasor data, Telnet, FTP, and Mirrored Bits.\n. Digital Relay-to-Relay Communications. The relay must include send and receive logic elements and provide analog and virtual terminal service in two communications ports for dedicated relay-to-relay communication.\n. IEC 61850 Ethernet Communications. The relay must provide IEC 61850-compliant communications. The IEC 61850 capability must include GOOSE messaging and defined logical node data points.\n. Communications Ports: Provide ports as follows.\n. Front TIA-232 serial port for uploading and downloading settings, event reports, and data via laptop computer.\n. Port 1 must be dual redundant 100Base-FX multimode fiber ports for Ethernet communications. Ports must operate in failover mode. Ports must support FTP file transfer protocol, IEC 61850 protocol, IEC 61850 GOOSE messaging, and DNP 3.0 protocol with up to three DNP sessions.\n. Port 2 must be serial fiber port supporting Mirrored Bits protocol for directional comparison blocking.\n. Port 3 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU.\n. Port 4 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU.\n. Operator Interface\n. Provide relays with front panel layout including color touch-screen human machine interface, circuit breaker control buttons, and indicators. Touch-screen must be minimum of 800 by 480 pixels and must be not less than 5 inches in diagonal."
+  },
+  {
+   "ref": "2.2.6.3",
+   "part": 2,
+   "title": "Non-directional Overcurrent Relays (MFR3)",
+   "text": "a. Product Description: IEEE C37.90 Microprocessor-based feeder protection relay, IEEE Device numbers as specified herein.\nb. Mounting: Flush mounted device, installed on 480 mm(19 inch) mounting plates for 480 mm(19 inch) equipment rack.\nc. Output Contacts: Provide output contacts rated for 30 amperes making current, 6 amperes continuous current at 70 degree C. Contacts must not be rated less than 48 volts DC.\nd. Provide one high-speed, high-current contact to trip circuit breaker.\ne. Provide output contact with its own test switch. Wire test switch in series with output contact. Refer to PROTECTIVE RELAY AND METERING TEST SWITCHES in this Section.\nf. Alarm Contact: Provide alarm contact wired in series with relay test switch. Wire alarm to signal supervisory control and data acquisition system (SCADA) upon following conditions.\ng. Relay failure.\nh. Battery voltage monitor. Provide dual level substation battery voltage monitor with following adjustable parameters.\ni. Low level warning adjustable from 15 to 300 volts DC.\nj. High level warning adjustable from 15 to 300 volts DC.\nk. Low level failure adjustable from 15 to 300 volts DC.\nl. High level failure adjustable from 15 to 300 volts DC.\nm. Peak to peak AC ripple detection adjustable from 1 to 300 volts AC.\nn. Substation battery ground detection, adjustable.\no. Control and Status Inputs:\np. Provide status input from a contact on circuit breaker. Contact must be open when breaker is OPEN and closed when breaker is CLOSED.\nq. Current Inputs: Provide individual inputs from current transformers for protected circuit. Route current from current transformer to shorting terminal blocks, from shorting terminal blocks to shorting relay test switches, and from test switches to relay. Current input ratings must be as follows.\nr. Nominal current must be 5 amperes to match current transformer secondary ratings.\ns. Continuous current must be 15 amperes, linear to 100 amperes symmetrical.\nt. Burden must not exceed 0.30 VA at 5 amperes and 3.0 VA at 15 amperes.\nu. Voltage Inputs: Provide three-phase, four-wire voltage inputs from potential transformer circuits shown. Route voltage circuits through non-shorting relay test switches to relay. Voltage input ratings must be as follows.\nv. Nominal voltage must be 120 volts phase to phase to match potential transformer secondary ratings.\nw. Continuous voltage rating must be 300 volts.\nx. Burden must not exceed 0.10 VA.\ny. Protective Functions: Provide following adjustable protection functions and settings.\nz. Phase Instantaneous Overcurrent (50P)\n{. Ground (Residual) Instantaneous Overcurrent (50G)\n|. Neutral Instantaneous Overcurrent (50N)\n}. Negative-Sequence Overcurrent (50Q)\n~. Phase Time Overcurrent (51P)\n. Ground (Residual) Time Overcurrent (51G)\n. Neutral Time Overcurrent (51N)\n. Station DC Battery Monitor\n. IRIG-B. The relay must include an interface port for a demodulated IRIG-B time synchronization input signal. The relays must generate a time synchronizing signal to provide a synchronizing signal to other relays.\n. Communications Protocols: The relay must come equipped with following protocols, whether used by application or not. Refer to paragraph SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA) of this Section for supervisory, control, and data acquisition requirements.\n. Protocols must include ASCII, Compressed ASCII, DNP3.0, IEC 61850, IEEE C37.118 Synchrophasor data, Telnet, FTP, and Mirrored Bits.\n. Digital Relay-to-Relay Communications. The relay must include send and receive logic elements and provide analog and virtual terminal service in two communications ports for dedicated relay-to-relay communication.\n. IEC 61850 Ethernet Communications. The relay must provide IEC 61850-compliant communications. The IEC 61850 capability must include GOOSE messaging and defined logical node data points.\n. Communications Ports: Provide ports as follows.\n. Front TIA-232 serial port for uploading and downloading settings, event reports, and data via laptop computer.\n. Port 1 must be dual redundant 100Base-FX multimode fiber ports for Ethernet communications. Ports must operate in failover mode. Ports must support FTP file transfer protocol, IEC 61850 protocol, IEC 61850 GOOSE messaging, and DNP 3.0 protocol with up to three DNP sessions.\n. Port 2 must be serial fiber port supporting Mirrored Bits protocol for transfer tripping.\n. Port 3 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU.\n. Port 4 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU."
+  },
+  {
+   "ref": "2.2.6.4",
+   "part": 2,
+   "title": "Transformer Differential Relays (MFR4)",
+   "text": "Provide high-speed, microprocessor based transformer differential relays. Relays must be configurable for single-phase and three-phase protection. Bus configurations having more than 6 terminals require additional relays to protect all busses. The relays must utilize mirrored bits communications for transfer trip functions.\na. Product Description: IEEE C37.90 Microprocessor-based bus differential protection relay, IEEE Device number 87B.\nb. Mounting: Flush mounted device, installed on 480 mm(19 inch) mounting plates for 480 mm(19 inch) equipment rack.\nc. Output Contacts: Provide output contacts rated for 30 amperes making current, 6 amperes continuous current at 70 degrees C. Contacts must not be rated less than 48 volts DC.\nd. Provide one contact to trip lock-out relay on bus differential trip function. Wire test switch in series with this output contact.\ne. Provide multiple contacts to function as back-up overcurrent protective devices (IEEE 50/51) for sources and loads on protected bus. Circuit breakers on protected bus must have their own output contacts and relay test switches. Wire test switch in series with output contacts. Refer to PROTECTIVE RELAY AND METERING TEST SWITCHES in this Section.\nf. Alarm Contact: Provide alarm contact wired in series with relay test switch. Wire alarm to signal supervisory control and data acquisition system (SCADA) upon following conditions.\ng. Current transformer open.\nh. Relay failure.\ni. Battery voltage monitor. Provide dual level substation battery voltage monitor with following adjustable parameters.\nj. Low level warning adjustable from 15 to 300 volts DC.\nk. High level warning adjustable from 15 to 300 volts DC.\nl. Low level failure adjustable from 15 to 300 volts DC.\nm. High level failure adjustable from 15 to 300 volts DC.\nn. Peak to peak AC ripple detection adjustable from 1 to 300 volts AC.\no. Substation battery ground detection, adjustable.\np. Control and Status Inputs:\nq. Provide status input of lockout relay and wire to indicate trip condition.\nr. Provide status input from contact on circuit breakers on protected bus. Contacts must be open when breaker is OPEN and closed when breaker is CLOSED.\ns. Current Inputs: Provide individual inputs from current transformers for circuit breakers on protected buses. Route current from current transformers to shorting terminal blocks, from shorting terminal blocks to shorting relay test switches, and from test switches to relay. Paralleling current transformers is prohibited. Current input ratings must be as follows.\nt. Nominal current must be 5 amperes to match current transformer secondary ratings.\nu. Continuous current must be 15 amperes, linear to 100 amperes symmetrical.\nv. Burden must not exceed 0.30 VA at 5 amperes and 3.0 VA at 15 amperes.\nw. Protective Functions:\nx. Six or more low-impedance current differential circuits per phase (zone of protection).\ny. Relay must have high sensitivity for internal faults and low sensitivity for external faults.\nz. Open and short circuit current transformer detection and alarm.\n{. Breaker failure detection.\n|. Instantaneous overcurrent protection (Device 50) for protected circuit breakers.\n}. Time-overcurrent protection (Device 51) for protected circuit breakers.\n~. End-zone protection for faults between open circuit breaker and CT.\n. IRIG-B. The relay must include an interface port for a demodulated IRIG-B time synchronization input signal. The relays must generate a time synchronizing signal to provide a synchronizing signal to other relays.\n. Communications Protocols: The relay must come equipped with following protocols, whether used by application or not. Refer to SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA) of this Section for supervisory, control, and data acquisition requirements.\n. Protocols must include ASCII, Compressed ASCII, DNP3.0, IEC 61850, Telnet, FTP, and Mirrored Bits.\n. Digital Relay-to-Relay Communications. The relay must include send and receive logic elements and provide analog and virtual terminal service in two communications ports for dedicated relay-to-relay communication.\n. IEC 61850 Ethernet Communications. The relay must provide IEC 61850-compliant communications. The IEC 61850 capability must include GOOSE messaging and defined logical node data points.\n. Communications Ports: Provide ports as follows.\n. Front TIA-232 serial port for uploading and downloading settings, event reports, and data via laptop computer.\n. Port 1 must be serial TIA-232 port supporting SEL ASCII, Compressed ASCII, and Settings File Transfer, SEL Fast Meter with Configuration, Fast Operate, Fast SER, Enhanced MIRRORED BITS Communications, and DNP3 Level 2 Slave Plus Dial-out.\n. Port 2 must be serial TIA-232 port supporting SEL ASCII, Compressed ASCII, and Settings File Transfer, SEL Fast Meter with Configuration, Fast Operate, Fast SER, Enhanced MIRRORED BITS Communications, and DNP3 Level 2 Slave Plus Dial-out.\n. Port 3 must be serial TIA-232 port supporting SEL ASCII, Compressed ASCII, and Settings File Transfer, SEL Fast Meter with Configuration, Fast Operate, Fast SER, Enhanced MIRRORED BITS Communications, and DNP3 Level 2 Slave Plus Dial-out.\n. Port 4 not used.\n. Port 5 must be dual redundant 100 Base-FX multimode fiber ports for Ethernet communications. Ports must operate in failover mode. Ports must support FTP file transfer protocol, IEC 61850 protocol, IEC 61850 GOOSE messaging, and DNP 3.0 protocol with up to three DNP sessions."
+  },
+  {
+   "ref": "2.2.6.5",
+   "part": 2,
+   "title": "Synchronism Check Relays (MFR5)",
+   "text": "a. Product Description: IEEE C37.90 Microprocessor-based feeder protection relay, IEEE Device numbers as specified herein.\nb. Mounting: Flush mounted device, installed on 480 mm(19 inch) mounting plates for 480 mm(19 inch) equipment rack.\nc. Output Contacts: Provide output contacts rated for 30 amperes making current, 6 amperes continuous current at 70 deg C. Contacts must not be rated less than 48 volts DC.\nd. Provide one high-speed, high-current contact to trip circuit breaker.\ne. Provide output contact with its own test switch. Wire test switch in series with output contact. Refer to PROTECTIVE RELAY AND METERING TEST SWITCHES in this Section.\nf. Alarm Contact: Provide alarm contact wired in series with relay test switch. Wire alarm to signal supervisory control and data acquisition system (SCADA) upon following conditions.\ng. Relay failure.\nh. Battery voltage monitor. Provide dual level substation battery voltage monitor with following adjustable parameters.\ni. Low level warning adjustable from 15 to 300 volts DC.\nj. High level warning adjustable from 15 to 300 volts DC.\nk. Low level failure adjustable from 15 to 300 volts DC.\nl. High level failure adjustable from 15 to 300 volts DC.\nm. Peak to peak AC ripple detection adjustable from 1 to 300 volts AC.\nn. Substation battery ground detection, adjustable.\no. Control and Status Inputs:\np. Provide status input from a contact on circuit breaker. Contact must be open when breaker is OPEN and closed when breaker is CLOSED.\nq. Current Inputs: Provide individual inputs from current transformers for protected circuit. Route current from current transformer to shorting terminal blocks, from shorting terminal blocks to shorting relay test switches, and from test switches to relay. Current input ratings must be as follows.\nr. Nominal current must be 5 amperes to match current transformer secondary ratings.\ns. Continuous current must be 15 amperes, linear to 100 amperes symmetrical.\nt. Burden must not exceed 0.30 VA at 5 amperes and 3.0 VA at 15 amperes.\nu. Voltage Inputs: Provide three-phase, four-wire voltage inputs from potential transformer circuits shown. Route voltage circuits through non-shorting relay test switches to relay. Voltage input ratings must be as follows.\nv. Nominal voltage must be 120 volts phase to phase to match potential transformer secondary ratings.\nw. Continuous voltage rating must be 300 volts.\nx. Burden must not exceed 0.10 VA.\ny. Protective Functions: Provide following adjustable protection functions and settings.\nz. Sync-check, IEEE C37.2 device designation 25\n{. Breaker Failure Protection\n|. Breaker Wear Monitor\n}. Undervoltage IEEE C37.2 device designation 27\n~. Overvoltage IEEE C37.2 device designation 59\n. Loss of Potential, IEEE C37.2 device designation 60LOP\n. Station DC Battery Monitor\n. IRIG-B. The relay must include an interface port for a demodulated IRIG-B time synchronization input signal. The relays must generate a time synchronizing signal to provide a synchronizing signal to other relays.\n. Communications Protocols: The relay must come equipped with following protocols, whether used by application or not. Refer to paragraph SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA) of this Section for supervisory, control, and data acquisition requirements.\n. Protocols must include ASCII, Compressed ASCII, DNP3.0, IEC 61850, IEEE C37.118 Synchrophasor data, Telnet, FTP, and Mirrored Bits.\n. Digital Relay-to-Relay Communications. The relay must include send and receive logic elements and provide analog and virtual terminal service in two communications ports for dedicated relay-to-relay communication.\n. IEC 61850 Ethernet Communications. The relay must provide IEC 61850-compliant communications. The IEC 61850 capability must include GOOSE messaging and defined logical node data points.\n. Communications Ports: Provide ports as follows.\n. Front TIA-232 serial port for uploading and downloading settings, event reports, and data via laptop computer.\n. Port 1 must be dual redundant 100 Base-FX multimode fiber ports for Ethernet communications. Ports must operate in failover mode. Ports must support FTP file transfer protocol, IEC 61850 protocol, IEC 61850 GOOSE messaging, and DNP 3.0 protocol with up to three DNP sessions.\n. Port 2 must be serial fiber port supporting Mirrored Bits protocol for transfer tripping.\n. Port 3 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU.\n. Port 4 must be serial TIA-232 port supporting ASCII, DNP, MOD, EVMSG, and PMU."
+  },
+  {
+   "ref": "2.2.6.6",
+   "part": 2,
+   "title": "Bus Differential Relays (MFR6)",
+   "text": "Provide high-speed, microprocessor based bus differential relays. Relays must be configurable for single-phase and three-phase protection. Bus configurations having more than 6 terminals require additional relays to protect all busses. The relays must utilize mirrored bits communications for transfer trip functions.\na. Product Description: IEEE C37.90 Microprocessor-based bus differential protection relay, IEEE Device number 87B.\nb. Mounting: 480 mm(19 inch) rack mounted device in equipment rack.\nc. Output Contacts: Provide output contacts rated for 30 amperes making current, 6 amperes continuous current at 70 degree C. Contacts must not be rated less than 48 volts DC.\nd. Provide one contact to trip lock-out relay on bus differential trip function. Wire test switch in series with this output contact.\ne. Provide multiple contacts to function as back-up overcurrent protective devices (IEEE 50/51) for sources and loads on protected bus. Circuit breakers on protected bus must have their own output contacts and relay test switches. Wire test switch in series with output contacts. Refer to PROTECTIVE RELAY AND METERING TEST SWITCHES in this Section.\nf. Alarm Contact: Provide alarm contact wired in series with relay test switch. Wire alarm to signal supervisory control and data acquisition system (SCADA) upon following conditions.\ng. Current transformer open.\nh. Relay failure.\ni. Battery voltage monitor. Provide dual level substation battery voltage monitor with following adjustable parameters.\nj. Low level warning adjustable from 15 to 300 volts DC.\nk. High level warning adjustable from 15 to 300 volts DC.\nl. Low level failure adjustable from 15 to 300 volts DC.\nm. High level failure adjustable from 15 to 300 volts DC.\nn. Peak to peak AC ripple detection adjustable from 1 to 300 volts AC.\no. Substation battery ground detection, adjustable.\np. Control and Status Inputs:\nq. Provide status input of lockout relay and wire to indicate trip condition.\nr. Provide status input from contact on circuit breakers on protected bus. Contacts must be open when breaker is OPEN and closed when breaker is CLOSED.\ns. Current Inputs: Provide individual inputs from current transformers for circuit breakers on protected buses. Route current from current transformers to shorting terminal blocks, from shorting terminal blocks to shorting relay test switches, and from test switches to relay. Paralleling current transformers is prohibited. Current input ratings must be as follows.\nt. Nominal current must be 5 amperes to match current transformer secondary ratings.\nu. Continuous current must be 15 amperes, linear to 100 amperes symmetrical.\nv. Burden must not exceed 0.30 VA at 5 amperes and 3.0 VA at 15 amperes.\nw. Protective Functions:\nx. Six or more low-impedance current differential circuits per phase (zone of protection).\ny. Relay must have high sensitivity for internal faults and low sensitivity for external faults.\nz. Open and short circuit current transformer detection and alarm.\n{. Breaker failure detection.\n|. Instantaneous overcurrent protection (Device 50) for protected circuit breakers.\n}. Time-overcurrent protection (Device 51) for protected circuit breakers.\n~. End-zone protection for faults between open circuit breaker and CT.\n. IRIG-B. The relay must include an interface port for a demodulated IRIG-B time synchronization input signal. The relays must generate a time synchronizing signal to provide a synchronizing signal to other relays.\n. Communications Protocols: The relay must come equipped with following protocols, whether used by application or not. Refer to paragraph SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA) of this Section for supervisory, control, and data acquisition requirements.\n. Protocols must include ASCII, Compressed ASCII, DNP3.0, IEC 61850, Telnet, FTP, and Mirrored Bits.\n. Digital Relay-to-Relay Communications. The relay must include send and receive logic elements and provide analog and virtual terminal service in two communications ports for dedicated relay-to-relay communication.\n. IEC 61850 Ethernet Communications. The relay must provide IEC 61850-compliant communications. The IEC 61850 capability must include GOOSE messaging and defined logical node data points.\n. Communications Ports: Provide ports as follows.\n. Front TIA-232 serial port for uploading and downloading settings, event reports, and data via laptop computer.\n. Port 1 must be serial TIA-232 port supporting SEL ASCII, Compressed ASCII, and Settings File Transfer, SEL Fast Meter with Configuration, Fast Operate, Fast SER, Enhanced MIRRORED BITS Communications, and DNP3 Level 2 Slave Plus Dial-out.\n. Port 2 must be serial TIA-232 port supporting SEL ASCII, Compressed ASCII, and Settings File Transfer, SEL Fast Meter with Configuration, Fast Operate, Fast SER, Enhanced MIRRORED BITS Communications, and DNP3 Level 2 Slave Plus Dial-out.\n. Port 3 must be serial TIA-232 port supporting SEL ASCII, Compressed ASCII, and Settings File Transfer, SEL Fast Meter with Configuration, Fast Operate, Fast SER, Enhanced MIRRORED BITS Communications, and DNP3 Level 2 Slave Plus Dial-out.\n. Port 4 not used.\n. Port 5 must be dual redundant 100Base-FX multimode fiber ports for Ethernet communications. Ports must operate in failover mode. Ports must support FTP file transfer protocol, IEC 61850 protocol, IEC 61850 GOOSE messaging, and DNP 3.0 protocol with up to three DNP sessions."
+  },
+  {
+   "ref": "2.2.6.7",
+   "part": 2,
+   "title": "Lockout Relays (Device 86)",
+   "text": "Provide manually reset lock-out relays with light emitting diode (LED) indicators. Provide green LED to indicate a healthy trip coil circuit. Provide red LED to indicate a trip condition. Provide remote annunciation of the trip coil condition that warns the SCADA operator when trip circuit continuity is lost. Provide a minimum of 8 spare contacts on each relay. Relay must be wired to trip the all circuit breakers in the protected zone and must block all tripped circuit breakers from being reclosed until the relay is manually reset."
+  },
+  {
+   "ref": "2.2.6.8",
+   "part": 2,
+   "title": "Auxiliary Control Relays",
+   "text": "Provide as required to implement protective functions and interlocking as indicated. Auxiliary relays must have contacts rated to carry 30 amperes for one minute and 12 amperes continuously. Coils must be a long-life design with a projected service life of 40 years.\na. Auxiliary relays used for tripping circuit breakers must be multicontact, high-speed relays operating in one-half cycle or less.\nb. Auxiliary relays for functions other than tripping circuit breakers must be normal-speed relays operating in two cycles or less.\nc. Auxiliary timing relays must be electro-pneumatic relays with contacts rated for at least the load they are controlling."
+  },
+  {
+   "ref": "2.2.6.9",
+   "part": 2,
+   "title": "Instrument Control Switches",
+   "text": "Provide rotary cam-operated type with positive means of indicating contact positions. Switches must have silver-to-silver contacts enclosed in a protective cover which can be removed to inspect the contacts.\na. Circuit breaker control switches must be Heavy-duty type rated for 600 volts, UL listed and CSA certified. Breaker control Switches must have a miniature pistol-grip type handle and a mechanical target to indicate the last operating position of the switch. Switches must be hard-wired directly to the related circuit breaker for manual control. Switches must have spring return action, 3 position with spring return to center, with the adequate number of contacts for the required operation and SCADA monitoring.\nb. Red and green position indication LED lights must be either installed immediately above each circuit breaker switch position or incorporated into the switch itself.\nc. Circuit breaker control switches must include the following positions: 1) \"TRIP\"; 2)\"NAT\" (normal after trip)/\"NAC\" (normal after close); 3) \"CLOSE\". The control switches must have a minimum of two trip contacts with one trip contact per deck. Switch contacts must have a minimum current rating of 30 amperes for one minute and 12 amperes continuously."
+  },
+  {
+   "ref": "2.2.6.10",
+   "part": 2,
+   "title": "Protective Relay and Metering Test Switches",
+   "text": "a. Product Description: Semi-flush mounted knife blade test switches for protective relays with following features:\nb. Clear cover. Must allow switches to be in open position when cover is on.\nc. Every relay analog and digital input and output must pass through a test switch.\nd. Every current transformer circuit must pass through a shorting test switch.\ne. Every trip circuit must have a red switch.\nf. All switches must be black in color except for red trip circuit switch.\ng. All switches must be wired such that source (current transformer, voltage transformer, and other output and input) is wired to bottom terminals. The relay terminals must be wired to top of test switch.\nh. Power to protective relay must be wired through a relay test switch or wired from a dedicated disconnecting means in cubicle to relay."
+  },
+  {
+   "ref": "2.2.6.11",
+   "part": 2,
+   "title": "Pilot and Indicating Lights",
+   "text": "Provide light emitting diode type indicating lights. Lights must be red when the circuit breaker is in the \"CLOSED\" position and must be green when the circuit breaker is in the \"OPEN\" position. Light color must be visible from a distance not less than the full length of the switchgear and must be visible at a 175 degree viewing angle. Match control voltage."
+  },
+  {
+   "ref": "2.2.6.12",
+   "part": 2,
+   "title": "Instruments",
+   "text": "a. AC wattmeters: Transformer rated for 120-volt input, 60 Hz, three-phase, four-wire, with scale range coordinated to the ratios of the associated current transformers and potential transformers.[ Provide external dropping resistors.]\nb. Frequency meters: Rated for 120-volt input, 60 Hz nominal frequency, [_____] to [_____] Hz scale range.\nc. Synchroscope: Transformer rated at 120-volt input, 60 Hz, with slow-fast scale.\nd. Power-factor meters: Transformer rated 5-ampere, [120][208]-volt input, [_____] scale range for use on [three][four]-wire, three-phase circuits. The accuracy must be plus or minus 0.01.\ne. DC ammeters: [Self-contained][Shunt-rated], [0 to [_____] ampere][[_____] to 0 to [_____] ampere] scale range.\nf. DC voltmeters: Self-contained, [0 to [_____] volt][[_____] to 0 volt] scale range. Furnish resistors, if required, with the voltmeter."
+  },
+  {
+   "ref": "2.2.6.13",
+   "part": 2,
+   "title": "Electronic Watthour Meter",
+   "text": "Provide a switchboard style electronic programmable watthour meter, semi-drawout, semi-flush mounted, [in the outgoing section][as indicated]. Meter must either be programmed at the factory or must be programmed in the field. When field programming is performed, turn field programming device over to the Contracting Officer at completion of project. Meter must be coordinated to system requirements.\na. Design: Provide meter designed for use on a 3-phase, 4-wire, [___/___] volt system with 3 current transformers. Include necessary KYZ pulse initiation hardware for Energy Monitoring and Control System (EMCS)[ as specified in Section 23 09 00 INSTRUMENTATION AND CONTROL FOR HVAC].\nb. Coordination: Provide meter coordinated with ratios of current transformers and transformer secondary voltage.\nc. Class: [_____]. Form: [_____]. Accuracy: plus or minus 1.0 percent. Finish: Class II.\nd. Kilowatt-hour Register: 5 digit electronic programmable type.\ne. Demand Register:\nf. Provide solid state.\ng. Meter reading multiplier:\nh. Demand interval length: must be programmed for [15][30][60] minutes with rolling demand up to six subintervals per interval.\ni. Meter fusing: Provide a fuse block mounted in the metering compartment containing one fuse per phase to protect the voltage input to the watthour meter. Size fuses as recommended by the meter manufacturer.\nj. Special Programming Instructions: [_____]."
+  },
+  {
+   "ref": "2.2.6.14",
+   "part": 2,
+   "title": "Electro-mechanical Watthour Meters",
+   "text": "NEMA/ANSI C12.10. Kilowatt-hour meters must be transformer rated, polyphase, 60 Hz, semiflush mounted, drawout or semidrawout switchboard meters for use on a four-wire wye, three-phase system. Kilowatt-hour meters must be[ two and one-half][ three]-stator.[ Totalizing kilowatt-hour meters must be four-stator, two-circuit. For totalizing meters, provide devices and equipment required to provide single point metering of real power and reactive power from two inputs as indicated.] Each meter must have a five-dial pointer type register and must be secondary reading. Register ratio must be selected to provide a meter reading multiplier of even hundreds after applying the product of the current transformer ratio and the potential transformer ratio. Indicate the meter reading multiplier on the meter face. The kilowatt-hour meter must have a [sweep hand][cumulative] type KW demand register with 15-minute interval conforming to NEMA C12.4."
+  },
+  {
+   "ref": "2.2.6.15",
+   "part": 2,
+   "title": "Electric Strip-Chart Recording AC Wattmeter",
+   "text": "UL 1437 for [surface][semiflush] mounting. Chart speed must be [_____] mm([_____] inches) per [hour][minute] and chart drive motor must be rated [240][120][120/240] V, 60 Hz. The instrument must have a full scale accuracy of one percent."
+  },
+  {
+   "ref": "2.2.6.16",
+   "part": 2,
+   "title": "Instrument Transformers",
+   "text": "IEEE C57.13, as applicable.\na. Current transformers: Transformers must be [multi-ratio][ or ][single ratio] as indicated, 60 Hz, and coordinated to the rating of the associated switchgear, relays, meters, and instruments.\nb. Provide shorting blocks to create an intermediate contact point between the meter and the load where it is safe to make wiring alterations. The shorting blocks must be wired such that the negative leads of the current transformers are connected to the same node and tied to ground.\nc. Potential transformers: Transformers must be drawout type, 60 Hz, with voltage ratings and ratios coordinated to the ratings of the associated switchgear, relays, meters, and instruments. Potential transformers must be with [one fuse][two fuses] in the primary. Fuses must be current limiting and sized as recommended by the potential transformer manufacturer."
+  },
+  {
+   "ref": "2.2.6.17",
+   "part": 2,
+   "title": "Pilot and Indicating Lights",
+   "text": "Provide transformer, resistor, or diode type."
+  },
+  {
+   "ref": "2.2.7",
+   "part": 2,
+   "title": "Station Batteries and Charger",
+   "text": "Provide station batteries and charger, suitable for the requirements of the switchgear and [vacuum][SF6] circuit breakers. Batteries must be [_____] V, 60 cells, lead-acid, [pasted plate type][ or ][sealed, totally absorbed electrolyte type].\na. Pasted plate type batteries: Positive plates must be of the manchester type and negative plates must have a life equal to or greater than the positive plates. Battery containers must be heat and impact resistant clear plastic with electrolyte level lines permanently marked on all four sides. A permanent leakproof seal must be provided between cover and container and around cell posts. Sprayproof vent plugs must be provided in covers. Sufficient sediment space must be provided so that the battery will not have to be cleaned out during its normal life. High porosity separators to provide correct spacing between plates must be provided. Capacity must be calculated by switchgear manufacturer and approved by Contracting Officer before acceptance.\nb. Sealed batteries: Provide batteries with leakproof, spillproof electrolyte utilizing highly absorbent material to separate the positive and negative plates. Battery jars must be hermetically sealed with welded seams. Batteries must be maintenance-free and must not require water to be added. Capacity must be calculated by switchgear manufacturer and approved by Contracting Officer before acceptance.\nc. Battery charger must be full-wave rectifier type, utilizing silicon semiconductor devices. Charger must maintain a float charge of 2.15 V per cell and an equalizing charge of 2.33 V per cell. An equalizing charge timer must be provided which operates automatically after an AC power failure of 5 seconds or more. Timer must be adjustable for any time period up to 24 hours. Timer must also be capable of being actuated manually. Adjustable float and equalizing voltage potentiometers must be provided. Charger voltage must be maintained within plus or minus 1/2 percent from no load to full load with AC line variations of plus or minus 10 percent and frequency variations of plus or minus 5 percent. DC voltmeter and ammeter with a minimum 90 mm(3 1/2 inch) scale and 2 percent accuracy of full scale must be provided. Output current must be limited to 115 percent of rated output current, even down to short circuit of the DC output terminals. Solid state circuit must have AC and DC transient voltage terminals. AC and DC magnetic circuit breakers must be provided. Circuit breakers must not be overloaded or actuated under any external circuit condition, including recharge of a fully discharged battery and short circuit of the output terminals. Charger must be capable of continuous operation at rated current at an ambient temperature of 40 degrees C. Output DC current capacity must match the requirements of the batteries provided. Provide alarm outputs [Individual Form C contacts] [Single summary Form C contact] as follows:\nd. AC power failure.\ne. DC ground detection.\nf. High DC voltage.\ng. Low DC voltage.\nh. Charger failure.\ni. Battery discharging.\nj. End of discharge.\nk. DC current limit.\nl. Common summary alarm.\nm. Secure battery rack such that it can not overturn or be disrupted by lateral forces accompanying a seismic disturbance. Provide steel, three-step racks, painted with two coats of acid resistant paint for mounting batteries. Provide lead-plated copper inter-rack connectors and cell numbers with each rack."
+  },
+  {
+   "ref": "2.2.8",
+   "part": 2,
+   "title": "Metal-Enclosed Interrupter Switchgear Outgoing Section",
+   "text": "IEEE C37.20.3 for metal-enclosed [air] [vacuum] [SF6] load interrupter type switches, insulated for [5][15][27][_____] kV for use on [_____] kV system. The metal-enclosed switchgear assembly must consist of individual, factory-assembled, freestanding modular units, each with provisions for bolt-together installation. Modules must have uniform dimensions, constructed of rigidly braced 14-gage steel with a durable corrosion-resistant finish. Units must include a removable front panel, capable of being locked, for access to cable connections and fusing, internal venting for air circulation, lifting/mounting provisions and centralized, front facing controls[ with mimic bus line diagram] and identification nameplates. Modules must allow incoming/outgoing cable entry from the bottom, sides or rear with adequate access for training and connection of cable using lugs and indoor terminations. Modular units must include necessary provisions for future expansion with removable end covers and extendable high-conductivity copper main and ground bus interconnections. Main bus must be fully insulated and mounted on insulated supports of high-impact, non-tracking, high-quality insulating material. Bus must be braced to withstand the mechanical forces exerted during short-circuit conditions when connected directly to a source having maximum of [_____] amperes rms symmetrical available. Phase bus bars must be rated [_____] amperes. Ground bus must be sized for full short-circuit capacity and must include provisions for external ground connections. Enclosures must be designed for [indoor][outdoor] location and must conform to Category [A][B] requirements of Table A1 of Appendix A to IEEE C37.20.3. Provide permanent labels for wiring and terminals corresponding to the designations on approved shop drawings. A safety glass window must be provided in the door panel in front of each interrupter switch to observe its position."
+  },
+  {
+   "ref": "2.2.8.1",
+   "part": 2,
+   "title": "Air-Insulated Load Interrupter Switches",
+   "text": "Load interrupter switches must be three-pole, gang-operated, [fused][non-fused], arranged with hinge end of switch on load side to provide for \"dead blade.\"[ Fuses must be located on hinge side of switch.] Switch handles must be non-removable, operable from front of cubicle. Switch must be equipped with stored-energy, quick-make and quick-break device to operate the switch independent of the handle or power operator speed. Load interrupter switches must be rated at [600][1200] amperes continuous, 61 kA momentary, 38 kA short-time fault closing. Switches must be [manual handle operated \"close\" and \"open\"][manual handle operated \"close\" and remote operated \"open\" by electrical release device][power operated \"close\" and \"open\" utilizing motor charged closing spring mechanism and electrical release device]."
+  },
+  {
+   "ref": "2.2.8.2",
+   "part": 2,
+   "title": "SF6-Insulated Load Interrupter Switches",
+   "text": "SF6 filled, puffer-type load interrupter switches must be [fused][ or ][non-fused] as indicated. Switches must incorporate self-aligning, copper-silver plated, wiping-type contacts. SF6 puffer interrupters to minimize arcing during operation; and an internal absorbent to neutralize arc by-products. Switch contacts must be enclosed and sealed in maintenance-free, SF6 filled, molded epoxy insulated case, surrounded by dead-front metallic barriers. Switch operation must be controlled by permanently lubricated quick-make, quick-break spring operator with solid linkage connection to contact operating shaft. Switch operator must be mounted in separate dead-front compartment with access for addition of remote or automatic accessories, and must include removable operating handle with storage provision, positive position indicators, and padlock provisions. SF6 gas must conform to ASTM D2472.[ Fused load interrupter switches must be provided with clip-style, mounted air-insulated current limiting fuses and molded epoxy interphase barriers. Provide neon voltage indicators for blown fuse indication.] Load interrupter switch must be rated [_____] continuous, [_____] kA momentary, [_____] kA short-time fault closing."
+  },
+  {
+   "ref": "2.2.8.3",
+   "part": 2,
+   "title": "Vacuum-Insulated Load Interrupter Switches",
+   "text": "Circuit interrupting device must be [fused][non-fused], fixed mounted, [manually][electrically] operated, and must be quick-make, quick-break with speed of operation independent of the operator. Electrically operated device must be [120 Vac][125 Vdc]. Spring charging mechanism must not rely on chains or cables.[ Motor operator assembly must be a separate device, isolated from high voltage and coupled through a direct drive shaft.] Circuit interrupter must consist of automatic visible blade disconnects in series with vacuum interrupters. Arc interruption must take place within the envelope of the vacuum interrupter. Upon opening, contacts in the vacuum interrupter must separate 12 to 18 milliseconds before disconnect blades open. Total circuit interrupt opening time must not exceed 3.0 cycles after the trip coil is energized at 85 to 100 percent of rated control voltage. Upon closing, disconnect blades must close 9 to 12 milliseconds before contact is made in the vacuum interrupter. Local interrupter switch must be rated [_____] continuous, [_____] kA momentary, [_____] kA short-time fault closing."
+  },
+  {
+   "ref": "2.2.8.4",
+   "part": 2,
+   "title": "Fuses",
+   "text": "IEEE C37.41 and IEEE C37.46 as applicable. High-voltage fuses and non-disconnecting fuse mountings must be accessible only through a separate door mechanically interlocked with the load break switch, to ensure the switch is in the open position when fuses are accessible. Switch must be designed with full height fuse access doors and must have a solid barrier covering the area of the main cross bus and line side of the switch. Metal screen barriers are not acceptable. No energized parts must be within normal reach of the opened doorway. Four single full length interphase barriers must isolate the three phases of the switch from each other and from the enclosures. Fuses must be [current limiting type of self-contained design to limit available fault current stresses on the system and must have interrupting capacity [as indicated][of [_____] amperes symmetrical rms].][boric acid type with provisions for refill units complete with muffler exhaust. Furnish three spare fuse refill units for each switch and fuse assembly.] Fuses must be affixed in position with provisions for removal and replacement from the front of the gear without the use of special tools."
+  },
+  {
+   "ref": "2.2.9",
+   "part": 2,
+   "title": "Insulated Barriers",
+   "text": "Where insulated barriers are required by reference standards, provide barriers in accordance with NEMA LI 1, Type GPO-3, 6.35 mm(0.25 inch) minimum thickness."
+  },
+  {
+   "ref": "2.2.10",
+   "part": 2,
+   "title": "SF6 Refill Cylinders",
+   "text": "Provide two SF6 refill cylinders, with a minimum of 2.724 kg(6 pounds) of SF6 in each. Include regulator, valves, and hose for connection to the fill valve of the switch."
+  },
+  {
+   "ref": "2.2.11",
+   "part": 2,
+   "title": "Corrosion Protection",
+   "text": "Bases frames, and channels of unit substation must be corrosion resistant and must be fabricated of stainless steel[ or galvanized steel]. Base must include any part of unit substation that is within 75 mm(3 inches) of concrete pad. Paint unit substation, including bases, light gray No. 61 or No. 49.[ Paint coating system must comply with IEEE C57.12.28 regardless of base and substation material.] The color notation is specified in ASTM D1535 ."
+  },
+  {
+   "ref": "2.2.11.1",
+   "part": 2,
+   "title": "Stainless Steel",
+   "text": "Type 304 or 304L."
+  },
+  {
+   "ref": "2.2.11.2",
+   "part": 2,
+   "title": "Galvanized Steel",
+   "text": "ASTM A123/A123M, ASTM A653/A653M G90 coating, and ASTM A153/A153M, as applicable. Galvanize after fabrication where practicable."
+  },
+  {
+   "ref": "2.2.12",
+   "part": 2,
+   "title": "Terminal Boards",
+   "text": "Provide with engraved plastic terminal strips and screw type terminals for external wiring between components and for internal wiring between removable assemblies. Terminal boards associated with current transformers must be short-circuiting type. Terminate conductors for current transformers with ring-tongue lugs. Terminal board identification must be identical in similar units. External wiring must be color coded consistently for similar terminal boards."
+  },
+  {
+   "ref": "2.2.13",
+   "part": 2,
+   "title": "Wire Marking",
+   "text": "Mark control and metering conductors at each end. Provide factory-installed white plastic tubing heat stamped with black block type letters on factory-installed wiring. On field-installed wiring, provide multiple white preprinted polyvinyl chloride (PVC) sleeves, heat stamped with black block type letters. Each sleeve must contain multiple characters, must be elliptically shaped to fit the wire securely, and must be keyed, or otherwise arranged, in such a manner to ensure alignment with adjacent sleeves. Provide specific wire markings using the appropriate combination of individual sleeves. Wire markers for factory installed conductors must indicate wire designations corresponding to the schematic drawings. Wire markers on field installed conductors must indicate the device or equipment, including specific terminal number to which the remote end of the wire is attached, as well as the terminal number to which the wire is directly attached (near end/far end marking)."
+  },
+  {
+   "ref": "2.2.14",
+   "part": 2,
+   "title": "Surge Arresters",
+   "text": "Provide one surge arrester for each conductor on circuits where indicated. Surge arresters must conform to IEEE C62.11 for [station class][class indicated] and must be rated [_____] kV."
+  },
+  {
+   "ref": "2.2.15",
+   "part": 2,
+   "title": "Neutral Grounding Resistors",
+   "text": "Neutral grounding resistors must be in accordance with IEEE-32. The resistive elements must be low temperature coefficient, resistor grade stainless steel of sufficient mass to withstand the rated current and prescribed duty. The resistors must be mounted in corrosion resistant support frames, using stainless-steel hardware. The entire resistor assembly must be mounted on insulators rated for the system voltage.\nResistor terminals and interconnections between resistor units must be stainless-steel using stainless steel hardware including lock washers. Connections between resistors and bushings or current transformers must be solid copper copper cables.\nProvide NEMA 4X enclosure, type 304 or 316 stainless steel with gray powder coat finish.\na. System Voltage: [4,160V] [12,470V] [13,200V] [13,800V] [_____].\nb. Line-To-Neutral Voltage: [2,400V] [7,200V] [7,620V] [8,000V] [_____].\nc. Initial Current: [10] [50] [100A] [200A] [400A] [600A] [_____]\nd. Duty Cycle: [Continuous] [60] [_____] seconds.\ne. Resistance: [_____] Ohms."
+  },
+  {
+   "ref": "2.2.16",
+   "part": 2,
+   "title": "Automatic Load Tap Changers",
+   "text": "Provide automatic Vacuum Reactance Load Tap Changer (VRLTC) on-load tap-changer in the load end of the low-voltage winding. The automatic tap-changing equipment must provide sixteen 5/8-percent taps above rated voltage and sixteen 5/8-percent taps below rated voltage. Accessories must include draining valve, pressure relief device, oil level indicator with analog output for transformer monitoring system, vent for oil filling, oil temperature gauge with analog output for transformer monitoring system, and provisions for upper oil valve. Three-phase, 60 hz, [_____] volt power must be provided for the motor. Single-phase, 60 hz, [_____] volt power must be provided for the heater. Single-phase, 60 hz, [_____] volt power must be provided for controls.\na. Insulating liquid must be Less-flammable liquid-insulated, ASTM D3487, type II, tested in accordance with ASTM D117. Provide identification as \"Non-PCB\" and oil type on nameplate.\nb. Tap-changer tank, flanges, lifting provisions, and hardware must be fabricated of ASTM A240/A240M type 304, 304L or 316 stainless steel. Paint coating system must comply with IEEE C57.12.28."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Equipment Test Schedule",
+   "text": "The Government [reserves the right to][will] witness tests. Provide equipment test schedules for tests to be performed at the manufacturer's test facility. Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date. Notify Contracting Officer 15 calendar days in advance of changes to scheduled date.\na. Test Instrument Calibration\nb. The manufacturer must have a calibration program which assures that all applicable test instruments are maintained within rated accuracy.\nc. The accuracy must be directly traceable to the National Institute of Standards and Technology.\nd. Instrument calibration frequency schedule must not exceed 12 months for both test floor instruments and leased specialty equipment.\ne. Dated calibration labels must be visible on all test equipment.\nf. Calibrating standard must be of higher accuracy than that of the instrument tested.\ng. Keep up-to-date records that indicate dates and test results of instruments calibrated or tested. For instruments calibrated by the manufacturer on a routine basis, in lieu of third party calibration, include the following:\nh. Maintain up-to-date instrument calibration instructions and procedures for each test instrument.\ni. Identify the third party/laboratory calibrated instrument to verify that calibrating standard is met."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "Integral Assembly Test",
+   "text": "Switchgear and substation transformer must be tested as an integral assembly at the transformer manufacturer's test facility. Once acceptance of test results is received, ship switchgear and substation."
+  },
+  {
+   "ref": "2.3.3",
+   "part": 2,
+   "title": "Switchgear Design Tests",
+   "text": "IEEE C37.20.2A or IEEE C37.20.3 as applicable. Furnish documentation showing the results of design tests on a product of the same series and rating as that provided by this specification. Required tests must be as follows:\na. Design Test\nb. Dielectric test\nc. Rated continuous current test\nd. Short-time current withstand tests\ne. Short-circuit current withstand tests\nf. Mechanical endurance tests\ng. Flame-resistance tests\nh. Rod entry tests\ni. Rain test for outdoor MV switchgear"
+  },
+  {
+   "ref": "2.3.4",
+   "part": 2,
+   "title": "Switchgear Production Tests",
+   "text": "IEEE C37.20.2A or IEEE C37.20.3 as applicable. Furnish reports which include results of production tests performed on the actual equipment for this project. Required tests must be as follows:\na. Production Test\nb. Dielectric test\nc. Mechanical operation tests\nd. Grounding of instrument transformer case test\ne. Electrical operation and control-wiring tests\nf. Impulse withstand test."
+  },
+  {
+   "ref": "2.3.5",
+   "part": 2,
+   "title": "Load Interrupter Switch Design Tests",
+   "text": "IEEE C37.74 and IEEE C37.20.3. Furnish documentation showing the results of design tests on a product of the same series and rating as that provided by this specification. Required tests must be as follows:\na. Design Tests\nb. Dielectric:\nc. Low-frequency withstand\nd. Impulse withstand\ne. Continuous current\nf. Short-time current withstand (2 - second)\ng. Momentary current (10 cycles)\nh. Mechanical endurance\ni. Insulator supports\nj. Flame-resistance\nk. Tracking-resistance\nl. Bus-bar insulation\nm. Dielectric strength\nn. Flame-resistance\no. Paint qualification\np. Rain"
+  },
+  {
+   "ref": "2.3.6",
+   "part": 2,
+   "title": "Load Interrupter Switch Production Tests",
+   "text": "IEEE C37.74 as applicable, and IEEE C37.20.3. Furnish reports of production tests performed on the actual equipment for this project. Required tests must be as follows:\na. Production Tests\nb. Dielectric\nc. Mechanical operation\nd. Grounding of instrument transformer case\ne. Electrical operation and control wiring"
+  },
+  {
+   "ref": "2.3.7",
+   "part": 2,
+   "title": "Transformer Design Tests",
+   "text": "In accordance with IEEE C57.12.00 and IEEE C57.12.90. Additionally, IEEE C57.12.80, section 5.1.2 states that \"design tests are made only on representative apparatus of basically the same design.\" Submit design test reports (complete with test data, explanations, formulas, and results), in the same submittal package as the catalog data and drawings for[ each of] the specified transformer(s). Design tests must have been performed prior to the award of this contract.\na. Tests must be certified and signed by a registered professional engineer.\nb. Temperature rise: \"Basically the same design\" for the temperature rise test means a unit-substation transformer with the same coil construction (such as wire wound primary and sheet wound secondary), the same kVA, the same cooling type (ONAN), the same temperature rise rating, and the same insulating liquid as the transformer specified.\nc. Lightning impulse: \"Basically the same design\" for the lightning impulse dielectric test means a unit-substation transformer with the same BIL, the same coil construction (such as wire wound primary and sheet wound secondary), and a tap changer (if specified). Design lightning impulse tests must include both the primary and secondary windings of that transformer.\nd. IEEE C57.12.90 paragraph entitled \"Lightning Impulse Test Procedures\" and IEEE C57.98.\ne. State test voltage levels.\nf. Provide photographs of oscilloscope display waveforms or plots of digitized waveforms with test report.\ng. Lifting and moving devices: \"Basically the same design\" for the lifting and moving devices test means a transformer in the same weight range as the transformer specified.\nh. Pressure: \"Basically the same design\" for the pressure test means a unit-substation transformer with a tank volume within 30 percent of the tank volume of the transformer specified."
+  },
+  {
+   "ref": "2.3.8",
+   "part": 2,
+   "title": "Transformer Routine and Other Tests",
+   "text": "In accordance with IEEE C57.12.00 and IEEE C57.12.90. Routine and other tests must be performed by the manufacturer on[ each of] the actual transformer(s) prepared for this project to ensure that the design performance is maintained in production. Submit test reports, by serial number and receive approval before delivery of equipment to the project site. Required tests and testing sequence must be as follows:\na. Cold resistance measurements (provide reference temperature)\nb. Phase relation\nc. Ratio\nd. Insulation power-factor by manufacturer's recommended test method.\ne. No-load losses (NLL) and excitation current\nf. Load losses (LL) and impedance voltage\ng. Dielectric\nh. Impulse: Per IEEE C57.12.90 paragraph 10.3 entitled \"Lightning Impulse Test Procedures,\" and IEEE C57.98. Test the primary winding only.\ni. State test voltage levels\nj. Provide photographs of oscilloscope display waveforms or plots of digitized waveforms with test reports.[ As an alternative, photographs of oscilloscope display waveforms or plots of digitized waveforms may be hand-delivered at the factory witness test.]\nk. Applied voltage\nl. Induced voltage\nm. Leak"
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "HEATERS",
+   "text": "Provide 120-volt heaters in each switchgear section. Heaters must be of sufficient capacity to control moisture condensation in the compartments, and must be sized 250 watts minimum. Heaters must be controlled by a thermostat[ and humidistat] located inside each section. Thermostats must be industrial type, high limit, to maintain compartments within the range of 15 to 32 degrees C(60 to 90 degrees F).[ Humidistats must have a range of 30 percent to 60 percent relative humidity.] Provide transformer rated to carry 125 percent of heater full load rating. Transformers must have 220 degrees C insulation system with a temperature rise not exceeding 115 degrees C and must conform to NEMA ST 20. Provide din-rail mounted circuit breakers or fuse block in each switchgear assembly to serve the heaters in that switchgear assembly. The overcurrent protective devices serving the heaters must be in an accessible location with the circuit breaker racked in and the inner door closed. Energize electric heaters in switchgear assemblies while the equipment is in storage or in place prior to being placed in service. Provide method for easy connection of heater to external power source."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "SUPERVISORY CONTROL AND DATA ACQUISITION (SCADA)",
+   "text": "Provide SCADA system including programmable automation controller, substation ethernet switches, GPS clock, fiber optic cable, serial to fiber converters, power supplies, programming, settings, terminal blocks, SCADA interface, relay racks, and additional items shown on the Drawings.\nSCADA system must be installed integral to the primary substation, inside the prefabricated switchgear enclosure. The system must be fully assembled and all interconnections made at the factory. The system must be fully programmed, tested and demonstrated during the Factory Witness Tests. The substation manufacturer must make a laptop available during the testing. Program the laptop to interface with the SCADA system in the same way as the existing SCADA system will be programmed. Demonstrate the data retrieval and control functions including circuit breaker controls, metering, and synchrophasors.\nAll Facility Related Controls Systems (FRCS), which includes the SCADA System, must meet current Control Systems Platform Enclave/Navy Utilities Monitoring Control Systems (CSPE/NUMCS) Authority to Operate (ATO) requirements."
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "Programmable Automation Controller (PAC)",
+   "text": "a. Product Description: Microprocessor based, substation hardened, programmable automation controller.\nb. Mounting: 480 mm(19 inch) rack mounted.\nc. Power Supply: 125 volts DC.\nd. Ethernet Connections: Two 100 BASE-FX fiber optic connections.\ne. Input/Output (IO) Board: 8 Outputs, 24 Inputs rated for 125 volts DC.\nf. Provide web human machine interface (HMI) license.\ng. Client Protocols: SEL, DNP3, Modbus, IEEE C37.118 Synchrophasors.\nh. Server Protocols: SEL, DNP3, Modbus.\ni. Peer to Peer Protocols: Mirrored Bits.\nj. Rear Serial Ports: Twenty-four TIA-232 serial ports per programmable automation controller. Provide additional programmable automation controllers, each with 24 serial ports, where drawings show more than 24 serial connections into one programmable automation controller.\nk. Conformal Coating: Provide conformal coating for outdoor substations within 500 feet of salt water."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Human Machine Interface (HMI) Monitor",
+   "text": "Provide multi-touch monitor, complete with accessories including power cord, user manual, remote control, batteries, DVI-D cable, HDMI cable, Display Port cable, drivers, software, and instructions. Monitor must meet the following requirements:\na. Viewing Screen Size: 680 mm(27 inches) minimum; 810 mm(32 inches) maximum.\nb. Touch Type: Projected Capacitive Touch, with minimum 10 points of simultaneous touch.\nc. Inputs: HDMI, DVI-D, DisplayPort. Coordinate with the programmable automation controller.\nd. Resolution: 1080P (1920 x 1080) minimum.\ne. Power Supply: 125VAC. Include separate DC to AC power inverter, compatible with the HMI display. Inverter must not distort displayed content, must not reduce display life, and must not void display warranty.\nf. Operating Temperature: 5-40 degrees C(41-104 degrees F).\ng. Operating Humidity: 10-90 percent.\nh. Operation: HMI monitor will function as a display and touch-screen type input device only and must not have on-board programming requirements and must not introduce more than 0.25 second delay in commands sent to the programmable automation controller."
+  },
+  {
+   "ref": "2.5.3",
+   "part": 2,
+   "title": "Substation Ethernet Switches",
+   "text": "a. Product Description: Managed, substation hardened Ethernet switch.\nb. Environmental Requirements: Meet requirements for harsh environments including IEEE 1613 Class 2 (electric utility substations), IEC 61850 (electric utility substations), IEC 61800-3 (variable speed drive systems), IEC 61000-6-2 (generic industrial), and NEMA TS-2 (traffic control equipment).\nc. Switch must operate in an environment from minus 40 degrees C to plus 85 degrees C without fans.\nd. Switch must have conformal coated circuit boards when installed within 500 feet of saltwater.\ne. Switch must be certified for Class 1, Division 2 hazardous locations.\nf. Power Supply: Fully integrated, redundant power supplies rated for 88 to 300 volts DC. Provide screw terminals.\ng. Encryption: SSH/SSL 128-bit minimum.\nh. Passwords: Provide multi-level user passwords. Provide passwords to the government.\ni. Port Security: MAC based port security to enable and disable ports. Provide network access control 802.1x.\nj. Ports: Provide single mode gigabit 1000LX SFP uplink ports. Provide 100BASE-FX multimode fiber ports and copper RJ45 Ethernet ports as shown and in accordance with connected device manufacturer's connection requirements."
+  },
+  {
+   "ref": "2.5.4",
+   "part": 2,
+   "title": "GPS Clock",
+   "text": "a. Product Description: Global positioning satellite clock.\nb. High Accuracy: The IRIG-B demodulated output must be within minus 100 nanoseconds to plus 100 nanoseconds (average) of UTC time.\nc. Holdover Accuracy: The clock must have an accuracy of minus 0.08 ppm to plus 0.08 ppm for 20 minutes (over entire operating temperature range) while clock is not locked to GPS satellite reference.\nd. Time Outputs: Clock must have a minimum of one modulated IRIG-B output and six demodulated IRIG-B outputs programmable to IRIG-B, 1 PPS, or 1k PPS. Demodulated time outputs must be capable of being programmed for UTC or local time. The clock must provide IRIG-B connection capability and ASCII time output at one serial port. Provide fiber-optic serial port.\ne. IEEE Extended Control Functions: IRIG-B outputs must be capable of adding extended control functions specified by IEEE C37.118.\nf. Daylight Time: The clock must have automatic daylight-saving time advance/return with presets for North America, Europe, and custom DST-setting capability.\ng. Alarm Contact: The alarm contact must indicate diagnostic self-test failure and be programmable to include loss-of-satellite lock, power supply, and processor as an alarm condition.\nh. Display: Front-panel LEDs must display UTC or local day and time as well as clock operational status.\ni. Settings: Settings must be accomplished through use of easily accessible control (DIP) switches.\nj. Software: No proprietary software must be required to communicate with clock. Standard PC-compatible ASCII terminal emulation programs must be sufficient to establish communication, provide commands and settings, and download data.\nk. Computer Clock-Setting Software: The clock must support capability to provide date and time to a PC or computer via a communications link using accessory software.\nl. Security: Password security must be provided to control clock access. Security features must include a 12-character password length, requiring old password entry before changing to a new password, never showing password on communications ports, and providing a lockout for failed password-entry attempts.\nm. Mounting: The clock must be wall-mounted as indicated.\nn. Power Supply: The clock must have a power supply with an operating range of 18 to 300 Vdc and 85 to 264 Vac.\no. Operating Temperature: The clock must have an operating range of minus 40 degrees C to plus 80 degrees C with rated accuracy.\np. Robust Hardware: The clock must meet and be tested for EMI, RFI, shock, vibration, and environmental compliance per IEEE C37.90, IEC 60255-21-3, IEC 61000-4-5, and IEC 60068-2-27.\nq. Safety: The clock must be CE-compliance marked, meeting IEC 61010 standard.\nr. Warranty: The clock must have a minimum warranty period of 10 years."
+  },
+  {
+   "ref": "2.5.5",
+   "part": 2,
+   "title": "IRIG-B Distribution Module",
+   "text": "Provide IRIG-B distribution module with input connector coordinated with the GPS satellite clock and output connector ports coordinated with the digital clocks and other IRIG-B devices connected to the system. Provide quantity of distribution modules required to connect all IRIG-B devices plus an additional 4 output ports."
+  },
+  {
+   "ref": "2.5.6",
+   "part": 2,
+   "title": "Digital Clocks",
+   "text": "Provide surface-mounted, digital clocks with IRIG-B inputs. Display numbers must be not less than 75 mm(3 inches) in height and must be GREEN in color. Enclosure must be less than 50 mm(2 inches) deep, measured from the face of the clock to the back of the enclosure. Provide complete with filtered power supply adapter, rated for input of 125 VDC. Coordinate output rating of the power supply adapter to the clock power input voltage and connection requirements. Coordinate IRIG-B input with the IRIG-B output of the IRIG-B distribution module."
+  },
+  {
+   "ref": "2.5.7",
+   "part": 2,
+   "title": "Fiber Optic Cable",
+   "text": "Comply with Section 33 82 00 TELECOMMUNICATIONS OUTSIDE PLANT (OSP)."
+  },
+  {
+   "ref": "2.5.8",
+   "part": 2,
+   "title": "Source Programming Requirement",
+   "text": "a. Program programmable automation controller, protective relays, meters, switches, GPS clock, and other programmable devices prior to scheduling Factory Witness Tests. Programming must include all logical inputs, outputs, ports, protocols, and other such settings required to achieve a fully usable, SCADA-ready application.\nb. Furnish and upload all setting files."
+  },
+  {
+   "ref": "2.5.9",
+   "part": 2,
+   "title": "Relay Racks",
+   "text": "a. Product Description: Equipment enclosures for mounting protective relays, HMI, network switches, GPS clock, relay test switches, bus differential relays, and lock-out relays.\nb. Construction: Main frames and bases of 11 Gage ASTM A240/A240M Type 316 stainless steel. Side and top panels 14 Gage corrosion resistant steel. Rack holes according to ECIA EIA/ECA 310-E Standard with universal spacing. Rack holes threaded for 10-32 fasteners. Provide full length and width rear doors. Front must be filled with modular, removable steel panels. Arrange panels to accommodate relay heights and widths. Provide panels in unused spaces. Fasteners must be ASTM A240/A240M Type 316 stainless steel.\nc. Equipment Arrangement: Arrange relays and test switches so that the topmost button or switch is no higher than 1800 mm(72 inches) above finished floor.\nd. Cabling Arrangement: Arrange cables in horizontal and vertical runs parallel and perpendicular to structural members and panels. Fasten cable bundles to steel frame and panels using bolt-on, nylon clamps."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "FIELD FABRICATED NAMEPLATES",
+   "text": "Provide laminated plastic nameplates for each primary unit substation equipment enclosure, relay, switch, and device; as specified in this section or as indicated on the drawings. Each nameplate inscription must identify the function and, when applicable, the position. Nameplates must be melamine plastic, 3 mm(0.125 inch) thick, white with [black][_____] center core. Surface must be matte finish. Corners must be square. Accurately align lettering and engrave into the core. Minimum size of nameplates must be 25 by 65 mm(one by 2 1/2 inches). Lettering must be a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Electrical installations must conform to IEEE C2, NFPA 70, and to the requirements specified herein."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "GROUNDING",
+   "text": "NFPA 70 and IEEE C2, except that grounds and grounding systems must have a resistance to solid earth ground not exceeding 5 ohms."
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Grounding Electrodes",
+   "text": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION. Connect ground conductors to the upper end of the ground rods by exothermic welds or compression connectors. Provide compression connectors at equipment ends of ground conductors."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Substation Grounding",
+   "text": "Provide bare copper cable not smaller than No. 4/0 AWG, not less than 610 mm(24 inches) below grade connecting to the indicated ground rods. Substation transformer neutral connections must not be smaller than No. 1/0 AWG. When work, in addition to that indicated or specified, is directed to obtain the specified ground resistance, the provision of the contract covering \"Changes\" must apply.[ Fence and equipment connections must not be smaller than No. 4 AWG. Ground fence at each gate post and corner post and at intervals not exceeding 3050 mm(10 feet) . Bond each gate section to the fence post through a 3 by 25 mm(1/8 by one inch) flexible braided copper strap and clamps.]"
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Connections",
+   "text": "Make joints in grounding conductors and loops by exothermic weld or compression connector. Exothermic welds and compression connectors must be installed as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION, paragraph regarding GROUNDING."
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Ground Cable Crossing Expansion Joints in Structures and Pavements",
+   "text": "Protect from damage by means of approved devices or methods of installation to allow the necessary slack in the cable across the joint to permit movement. Provide stranded or other approved flexible copper cable across such separations."
+  },
+  {
+   "ref": "3.2.5",
+   "part": 3,
+   "title": "Grounding and Bonding Equipment",
+   "text": "UL 467, except as indicated or specified otherwise."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "INSTALLATION OF EQUIPMENT AND ASSEMBLIES",
+   "text": "Install and connect unit substations furnished under this section as indicated on project drawings, the approved shop drawings, and as specified herein."
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Medium-Voltage Switchgear and Load Interrupter Switches",
+   "text": "IEEE C37.20.2A and IEEE C37.20.3 as applicable."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Meters and Instrument Transformers",
+   "text": "ANSI C12.1."
+  },
+  {
+   "ref": "3.3.3",
+   "part": 3,
+   "title": "Galvanizing Repair",
+   "text": "Repair damage to galvanized coatings caused by handling, transporting, cutting, welding, or bolting. Make repairs in accordance with ASTM A780/A780M, zinc rich paint. Do not heat surfaces that repair paint has been applied to."
+  },
+  {
+   "ref": "3.3.4",
+   "part": 3,
+   "title": "Field Fabricated Nameplates",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FOUNDATION FOR EQUIPMENT AND ASSEMBLIES",
+   "text": ""
+  },
+  {
+   "ref": "3.4.1",
+   "part": 3,
+   "title": "Exterior Location",
+   "text": "Mount [substation][ and ][switchgear] on concrete slab. Unless otherwise indicated, the slab must be at least 200 mm(8 inches) thick, reinforced with a 152 by 152 - MW19 by MW19(6 by 6 - W2.9 by W2.9) mesh, placed uniformly 100 mm(4 inches) from the top of the slab. Slab must be placed on a 150 mm(6 inch) thick, well-compacted gravel base. Top of concrete slab must be approximately 100 mm(4 inches) above finished grade. Edges above grade must have 15 mm(1/2 inch) chamfer. Slab must be of adequate size to project at least 200 mm(8 inches) beyond equipment, except that front of slab must be large enough to serve as a platform to withdraw breakers or to operate two-high breaker lifters. Provide conduit turnups and cable entrance space required by the equipment to be mounted[ and as indicated]. Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant. Cut off and bush conduits 75 mm(3 inches) above slab surface. Concrete work must be as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.4.2",
+   "part": 3,
+   "title": "Interior Location",
+   "text": "Mount [substation][ and ][switchgear] on concrete slab. Unless Otherwise indicated, the slab must be at least 100 mm(4 inches) thick. Top of concrete slab must be approximately 100 mm(4 inches) above finished floor. Edges above floor must have 15 mm(1/2 inch) chamfer. Slab must be of adequate size to project at least 200 mm(8 inches) beyond the equipment, except that front of slab must be large enough to serve as a platform to withdraw breakers or to operate two-high breaker lifters. Provide conduit turnups and cable entrance space required by the equipment to be mounted. Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant. Cut off and bush conduits 75 mm(3 inches) above slab surface. Concrete work must be as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.5.1",
+   "part": 3,
+   "title": "Performance of Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS.[ The [_____] Division, Naval Facilities Engineering Systems Command will witness formal tests after receipt of written certification that preliminary tests have been completed and that system is ready for final test and inspection.]"
+  },
+  {
+   "ref": "3.5.1.1",
+   "part": 3,
+   "title": "Interrupter Switch(es)",
+   "text": "a. Visual and Mechanical Inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Confirm correct application of manufacturer's recommended lubricants.\ne. Verify appropriate anchorage and required area clearances.\nf. Verify appropriate equipment grounding.\ng. Verify correct blade alignment, blade penetration, travel stops, and mechanical operation.\nh. Verify that fuse sizes and types correspond to approved shop drawings.\ni. Verify that each fuse holder has adequate mechanical support.\nj. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method. Thermographic surveying [is not][is] required.\nk. Test interlocking systems for correct operation and sequencing.\nl. Verify correct phase barrier materials and installation.\nm. Compare switch blade clearances with industry standards.\nn. Inspect all indicating devices for correct operation\no. Electrical Tests\np. Perform insulation-resistance tests.\nq. Perform over-potential tests.\nr. Measure contact-resistance across each switch blade[ and fuse holder].\ns. Measure fuse resistance.\nt. Verify heater operation."
+  },
+  {
+   "ref": "3.5.1.2",
+   "part": 3,
+   "title": "Medium-Voltage Circuit Breakers (Vacuum)",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Confirm correct application of manufacturer's recommended lubricants.\ne. Inspect anchorage, alignment, and grounding.\nf. Perform all mechanical operational tests on both the circuit breaker and its operating mechanism.\ng. Measure critical distances such as contact gap as recommended by manufacturer.\nh. Verify tightness of accessible bolted connections by calibrated torque-wrench method. Thermographic survey [is not][is] required.\ni. Record as-found and as-left operation counter readings.\nj. Electrical Tests\nk. Perform a contact-resistance test.\nl. Verify trip, close, trip-free, and antipump function.\nm. Trip circuit breaker by operation of each protective device.\nn. Perform insulation-resistance tests.\no. Perform vacuum bottle integrity (overpotential) test across each bottle with the breaker in the open position in strict accordance with manufacturer's instructions. Do not exceed maximum voltage stipulated for this test."
+  },
+  {
+   "ref": "3.5.1.3",
+   "part": 3,
+   "title": "Medium-Voltage Circuit Breakers (SF6)",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Confirm correct application of manufacturer's recommended lubricants.\ne. Inspect anchorage and grounding.\nf. Inspect and verify adjustments of mechanism in accordance with manufacturer's instructions.\ng. Inspect and service air compressor in accordance with manufacturer's instructions.\nh. Test for gas leaks in accordance with manufacturer's instructions.\ni. Verify correct operation of all air and SF6 gas pressure alarms and cutouts.\nj. Slow close/open breaker and check for binding.\nk. Perform time-travel analysis.\nl. Verify tightness of accessible bolted connections by calibrated torque-wrench method. Thermographic survey [is not][is] required.\nm. Record as-found and as-left operation counter readings.\nn. Electrical Tests\no. Measure contact resistances.\np. Perform insulation-resistance tests.\nq. Verify trip, close, trip-free, and antipump functions.\nr. Trip circuit breaker by operation of each protective device."
+  },
+  {
+   "ref": "3.5.1.4",
+   "part": 3,
+   "title": "Transformers (Liquid-Filled)",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition. Check for damaged or cracked insulators and leaks.\nd. Verify that cooling fans operate correctly and that fan motors have correct overcurrent protection.\ne. Verify operation of all alarm, control, and trip circuits from temperature and level indicators, pressure relief device, and fault pressure relay.\nf. Verify tightness of accessible bolted electrical connection by calibrated torque-wrench method. Thermographic survey [is not][is] required.\ng. Verify correct liquid level in transformer tank.\nh. Perform specific inspections and mechanical tests as recommended by manufacturer.\ni. Verify correct equipment grounding.\nj. Verify that positive gas pressure is maintained on gas blanketed transformers.\nk. Electrical Tests\nl. Perform insulation-resistance tests.\nm. Perform turns-ratio tests.\nn. Perform insulation power-factor/dissipation-factor tests on windings.\no. Sample insulating liquid. Sample must be tested for:\np. Dielectric breakdown voltage\nq. Acid neutralization number\nr. Specific gravity\ns. Interfacial tension\nt. Color\nu. Visual condition\nv. Parts per million water\nw. Measure dissipation factor or power factor.\nx. Perform dissolved gas analysis (DGA).\ny. Test for presence of PCB.\nz. Verify that tap-changer is set at specified ratio.\n{. Verify proper secondary voltage phase-to-phase and phase-to-neutral after energization and prior to loading."
+  },
+  {
+   "ref": "3.5.1.5",
+   "part": 3,
+   "title": "Switchgear Assemblies",
+   "text": "a. Visual and Mechanical Inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical, electrical, and mechanical condition.\nd. Confirm correct application of manufacturer's recommended lubricants.\ne. Verify appropriate anchorage, required area clearances, and correct alignment.\nf. Inspect all doors, panels, and sections for paint, dents, scratches, fit, and missing hardware.\ng. Verify that[ fuse and] circuit breaker sizes and types correspond to approved shop drawings.\nh. Verify that current and potential transformer ratios correspond to approved shop drawings.\ni. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method. Thermographic survey [is not][is] required.\nj. Confirm correct operation and sequencing of electrical and mechanical interlock systems.\nk. Clean switchgear.\nl. Inspect insulators for evidence of physical damage or contaminated surfaces.\nm. Verify correct barrier[ and shutter] installation[ and operation].\nn. Exercise all active components.\no. Inspect all mechanical indicating devices for correct operation.\np. Verify that vents are clear.\nq. Test operation, alignment, and penetration of instrument transformer withdrawal disconnects.\nr. Inspect control power transformers.\ns. Electrical Tests\nt. Perform insulation-resistance tests on each bus section.\nu. Perform overpotential tests.\nv. Perform insulation-resistance test on control wiring; Do not perform this test on wiring connected to solid-state components.\nw. Perform control wiring performance test.\nx. Perform primary current injection tests on the entire current circuit in each section of assembly.\ny. Perform phasing check on double-ended switchgear to ensure correct bus phasing from each source.\nz. Verify operation of heaters."
+  },
+  {
+   "ref": "3.5.1.6",
+   "part": 3,
+   "title": "Instrument Transformers",
+   "text": "a. Visual and Mechanical Inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Verify correct connection.\ne. Verify that adequate clearances exist between primary and secondary circuit.\nf. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method. Thermographic survey [is not][is] required.\ng. Verify that all required grounding and shorting connections provide good contact.\nh. Verify correct operation of transformer with drawout mechanism and grounding operation. Removal of instruments must be performed in a manner that the secondary circuits of energized current transformers are not opened.\ni. Verify correct primary and secondary fuse sizes for potential transformers.\nj. Electrical Tests - Current Transformers\nk. Perform insulation-resistance tests.\nl. Perform polarity tests.\nm. Perform ratio-verification tests.\nn. Perform excitation test on transformers used for relaying applications.\no. Measure circuit burden at transformer terminals and determine the total burden.\np. When applicable, perform insulation resistance and dielectric withstand tests on the primary winding with secondary grounded.\nq. CAUTION: Changes of connection, insertion, and removal of instruments, relays, and meters must be performed in such a manner that the secondary circuits of energized current transformers are not opened momentarily.\nr. Electrical Tests - Voltage (Potential) Transformers\ns. Perform insulation-resistance tests.\nt. Perform a polarity test on each transformer to verify the polarity marks or H1 - X1 relationships as applicable\nu. Perform a turns ratio test on all tap positions , if applicable.\nv. Measure potential circuit burdens at transformer terminals and determine the total burden.\nw. Measure circuit burden at transformer terminals and determine the total burden."
+  },
+  {
+   "ref": "3.5.1.7",
+   "part": 3,
+   "title": "Battery Systems",
+   "text": "a. Visual and mechanical inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method. Thermographic survey [is not][is] required.\ne. Measure electrolyte specific gravity and temperature and visually check fill level.\nf. Verify adequacy of battery support racks, mounting, anchorage, and clearances.\ng. Electrical tests\nh. Set charger float and equalizing voltage levels.\ni. Verify all charger functions and alarms.\nj. Measure each cell voltage and total battery voltage with charger energized and in float mode of operation.\nk. Perform a capacity load test."
+  },
+  {
+   "ref": "3.5.1.8",
+   "part": 3,
+   "title": "Metering and Instrumentation",
+   "text": "a. Visual and Mechanical Inspection\nb. Compare equipment nameplate data with specifications and approved shop drawings.\nc. Inspect physical and mechanical condition.\nd. Verify tightness of electrical connections.\ne. Electrical Tests\nf. Determine accuracy of meters at 25, 50, 75, and 100 percent of full scale.\ng. Calibrate watthour meters according to manufacturer's published data.\nh. Verify all instrument multipliers.\ni. Electrically confirm that current transformer and voltage transformer secondary circuits are intact."
+  },
+  {
+   "ref": "3.5.1.9",
+   "part": 3,
+   "title": "Grounding System",
+   "text": "a. Visual and Mechanical Inspection\nb. Inspect ground system for compliance with contract plans and specifications.\nc. Electrical Tests\nd. Perform ground-impedance measurements utilizing the fall-of-potential method. On systems consisting of interconnected ground rods, perform tests after interconnections are complete. On systems consisting of a single ground rod perform tests before any wire is connected. Take measurements in normally dry weather, not less than 48 hours after rainfall. Use a portable ground testing megger in accordance with manufacturer's instructions to test each ground or group of grounds. The instrument must be equipped with a meter reading directly in ohms or fractions thereof to indicate the ground value of the ground rod or grounding systems under test.\ne. Submit the measured ground resistance of each ground rod and grounding system, indicating the location of the rod and grounding system. Include the test method and test setup (i.e., pin location) used to determine ground resistance and soil conditions at the time the measurements were made."
+  },
+  {
+   "ref": "3.5.2",
+   "part": 3,
+   "title": "Field Dielectric Tests",
+   "text": "Perform field dielectric tests on medium-voltage switchgear according to IEEE C37.20.2A or IEEE C37.20.3 as applicable."
+  },
+  {
+   "ref": "3.5.3",
+   "part": 3,
+   "title": "Follow-Up Verification",
+   "text": "Upon completion of acceptance checks, settings, and tests, the Contractor must show by demonstration in service that circuits and devices are in good operating condition and properly performing the intended function. Circuit breakers must be tripped by operation of each protective device. Test must require each item to perform its function not less than three times. As an exception to requirements stated elsewhere in the contract, notify the Contracting Officer [5][10] working days in advance of the dates and times for checks, settings, and tests[, to allow the Contracting Officer to notify NAVFAC SE Code 0742; Electrical Engineering Division and Code 162; Director, Utilities Engineering Division]."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "TRAINING",
+   "text": "Conduct a training course for the operating staff as designated by the Contracting Officer. The training period will consist of a total of [_____] hours of normal working time and must start after the system is functionally completed but prior to final acceptance tests. The course instruction must cover pertinent points involved in operating, starting, stopping, servicing the equipment, as well as all major elements of the operation and maintenance manuals. Additionally, the course instructions must demonstrate all routine maintenance operations.\na. Submit [6][_____] copies of operation and maintenance manuals, within [7][_____] calendar days following the completion of tests and including assembly, installation, operation and maintenance instructions, spare parts data which provides supplier name, current cost, catalog order number, and a recommended list of spare parts to be stocked.\nb. Manuals must also include data outlining detailed procedures for system startup and operation, and a troubleshooting guide which lists possible operational problems and corrective action to be taken. A brief description of all equipment, basic operating features, and routine maintenance requirements must also be included. Documents must be bound in a binder marked or identified on the spine and front cover. A table of contents page must be included and marked with pertinent contract information and contents of the manual. Tabs must be provided to separate different types of documents, such as catalog ordering information, drawings, instructions, and spare-parts data. Index sheets must be provided for each section of the manual when warranted by the quantity of documents included under separate tabs or dividers.\nc. Submit a digital video recording of the entire training session and three additional copies of the instructions manual within 30 days following the approval of the manuals."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "MANUFACTURER'S FIELD SERVICE",
+   "text": ""
+  },
+  {
+   "ref": "3.7.1",
+   "part": 3,
+   "title": "Installation Engineer",
+   "text": "After delivery of the equipment, furnish one or more field engineers, regularly employed by the equipment manufacturer to supervise the installation of the equipment, assist in the performance of the on site tests, initial operation, and instruct personnel as to the operational and maintenance features of the equipment. Submit a detailed description of the Contractor's proposed procedures for on site tests."
+  },
+  {
+   "ref": "3.7.2",
+   "part": 3,
+   "title": "Pre-Energization Services",
+   "text": "Calibration, testing, adjustment, and placing into service of the installation must be accomplished by a manufacturer's product field service engineer or independent testing company with a minimum of two years of current product experience. No part of the electrical system must be energized until all station grounding components have been tested and demonstrated to comply with the specified requirements. The following services must be performed on the equipment listed below. These services must be performed subsequent to testing but prior to the initial energization. The equipment must be inspected to insure that installation is in compliance with the recommendations of the manufacturer and as shown on the detail drawings. Terminations of conductors at station buses and at major equipment must be inspected to ensure the adequacy of connections. Bare and insulated conductors between such terminations must be inspected to detect possible damage caused during installation. If factory tests were not performed on completed assemblies, tests must be performed after the installation of completed assemblies. Components must be inspected for damage during installation or shipment and to verify that packaging materials have been removed. Components capable of being both manually and electrically operated must be operated manually prior to the first electrical operation. Components capable of being calibrated, adjusted, and tested must be calibrated, adjusted, and tested in accordance with the instructions of the equipment manufacturer."
+  },
+  {
+   "ref": "3.8",
+   "part": 3,
+   "title": "ACCEPTANCE",
+   "text": "Final acceptance of the facility will not be given until the Contractor has successfully completed all tests and after all defects in installation material or operation have been corrected."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Unit Substation Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Transformer Drawings [ (to Code [DC44] [074])]",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "DC One-Line Diagram",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "DC Panel Schedules",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "SCADA Interconnection Diagram",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Primary Unit Substations [ Excluding Transformer Data]",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Transformer [ (to Code [DC44] [074])]",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Capacity Calculations for Battery Charger and Batteries",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Calibration Test Reports",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks and Tests specified by paragraph FIELD QUALITY CONTROL",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Dielectric Tests Report",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Switchgear Design Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Switchgear Production Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Load Interrupter Switch Design Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Load Interrupter Switch Production Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Transformer Design Tests [ to Code [DC44] [074]]",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Routine and Other Tests [ (to Code [DC44] [074])]",
+   "government_approval": true,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Primary Unit Substations, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Transformer, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Calibration Schedule",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Formal Request for Settings",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-11",
+   "sd_title": "Closeout Submittals",
+   "description": "Equipment Test Schedule [ (to Code [DC44] [074])]",
+   "government_approval": true,
+   "paragraph_ref": null
+  }
+ ]
+}

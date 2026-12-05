@@ -1,0 +1,849 @@
+{
+ "section_number": "26 27 29",
+ "title": "MARINA ELECTRICAL WORK",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nASTM INTERNATIONAL (ASTM)\nASTM B1 (2013) Standard Specification for Hard-Drawn Copper Wire\nASTM B8 (2023) Standard Specification for Concentric-Lay-Stranded Copper Conductors, Hard, Medium-Hard, or Soft\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nNATIONAL ELECTRICAL CONTRACTORS ASSOCIATION (NECA)\nNECA NEIS 1 (2015) Standard for Good Workmanship in Electrical Construction\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA ICS 6 (1993; R 2016) Industrial Control and Systems: Enclosures\nNEMA KS 1 (2013) Enclosed and Miscellaneous Distribution Equipment Switches (600 V Maximum)\nNEMA RN 1 (2018) Polyvinyl-Chloride (PVC) Externally Coated Galvanized Rigid Steel Conduit and Intermediate Metal Conduit\nNEMA ST 20 (2014) Dry-Type Transformers for General Applications\nNEMA TC 2 (2020) Standard for Electrical Polyvinyl Chloride (PVC) Conduit\nNEMA TC 14 (2002) Standard for Reinforced Thermosetting Resin Conduit (RTRC) and Fittings\nNEMA WD 1 (1999; R 2020) Standard for General Color Requirements for Wiring Devices\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 303 (2026) Fire Protection Standards for Marinas and Boatyards\nUL SOLUTIONS (UL)\nUL 50 (2024) UL Standard for Safety Enclosures for Electrical Equipment, Non-Environmental Considerations\nUL 67 (2018; Reprint Aug 2025) UL Standard for Safety Panelboards\nUL 83 (2017; Reprint Oct 2025) UL Standard for Safety Thermoplastic-Insulated Wires and Cables\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment\nUL 486A-486B (2025) UL Standard for Safety Wire Connectors\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures\nUL 498 (2017; Reprint Jun 2024) UL Standard for Safety Attachment Plugs and Receptacles\nUL 510 (2020; Dec 2022) UL Standard for Safety Polyvinyl Chloride, Polyethylene and Rubber Insulating Tape\nUL 514B (2012; Reprint Mar 2024) UL Standard for Safety Conduit, Tubing and Cable Fittings\nUL 514C (2014; Reprint Apr 2024) UL Standard for Safety Nonmetallic Outlet Boxes, Flush-Device Boxes, and Covers\nUL 651 (2011; Reprint Apr 2026) UL Standard for Safety Schedule 40, 80, Type EB and A Rigid PVC Conduit and Fittings\nUL 869A (2026) UL Standard for Safety Reference Standard for Service Equipment\nUL 870 (2016; Reprint Nov 2023) UL Standard for Safety Wireways, Auxiliary Gutters, and Associated Fittings\nUL 943 (2016; Reprint Aug 2025) UL Standard for Safety Ground-Fault Circuit-Interrupters\nUL 1203 (2023; Reprint May 2024) UL Standard for Safety Explosion-Proof and Dust-Ignition-Proof Electrical Equipment for Use in Hazardous (Classified) Locations"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "26 20 00 INTERIOR DISTRIBUTION SYSTEM, applies to this section with additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nPanelboards; G, [_____]\nTransformers; G, [_____]\nWireways; G, [_____]\nSD-03 Product Data\nReceptacles\nEnclosed Circuit Breakers; G, [_____]\nDisconnect Switches; G, [_____]\nConduit and Fittings (each type)\nPower Pedestal; G, [_____]\nGrounding and Bonding Equipment\nDevice Plates\nWires and Cables\nOutlet Boxes and Covers\nTransformers; G, [_____]\nSplice and Termination Components\nWireways\nCabinets, Junction Boxes, and Pull Boxes\nMounting Straps\nConduit Support\nMarine Signal Lantern; G, [_____]\nSolar Power Station; G, [_____]\nSD-06 Test Reports\nTransformer Tests; G, [_____]\n600-volt Wiring Test; G, [_____]\nGrounding System Test; G, [_____]\nSolar Power Station Test; G, [_____]\nSubmit test results for approval in report format.\nSD-07 Certificates\nSolar Power Station; G, [_____]\nSubmit coordination data as specified in paragraph SOLAR POWER STATION."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Grounding System Tests",
+   "text": "Submittal must include written results of each test and indicate location of rods as well as resistance and soil conditions at the time measurements were made."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "MATERIALS AND EQUIPMENT",
+   "text": "Materials, equipment, and devices must, as a minimum, meet requirements of UL where UL standards are established for those items, and requirements of NFPA 70 and NFPA 303."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "CONDUIT AND FITTINGS",
+   "text": "[Rigid nonmetallic conduit][Plastic-coated rigid steel conduit] conforming to the following:"
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Rigid Nonmetallic Conduit",
+   "text": "PVC Type EPC-80[ and EPC-40] in accordance with NEMA TC 2, or fiberglass conduit in accordance with NEMA TC 14 ."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Plastic-Coated Rigid Steel Conduit",
+   "text": "NEMA RN 1, Type 40 one millimeter thick(40 mils thick)."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Fittings for Metal Conduit and Liquidtight Flexible Metal Conduit",
+   "text": "UL 514B. Ferrous fittings must be cadmium or zinc coated in accordance with UL 514B."
+  },
+  {
+   "ref": "2.2.3.1",
+   "part": 2,
+   "title": "Fittings for Rigid Metal Conduit",
+   "text": "Threaded type. Split couplings unacceptable."
+  },
+  {
+   "ref": "2.2.3.2",
+   "part": 2,
+   "title": "Fittings for Use in Hazardous Locations",
+   "text": "UL 1203."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Fittings for Rigid Nonmetallic Conduit",
+   "text": "UL 514B and UL 651."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Expansion Joints",
+   "text": "Provide conduit expansion joints having 150 mm(6 inch) expansion at each expansion joint in the pier and in each conduit run exceeding 75 meters(250 feet). Provide expansion joints having 50 mm(2 inch) expansion in each conduit run of less than 75 meters(250 feet)."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "POWER PEDESTAL",
+   "text": "A complete factory-assembled and prewired unit specifically constructed for marine applications. Power center must be a [two][ or ][four] outlet [pedestal][surface] mounted type having a separate circuit breaker for each outlet. Circuit breaker size must be the same size as outlet to which it is connected. Power outlets must be single, locking and grounding type, size and voltage as indicated. Power center enclosure must be stainless steel, fiberglass, or foamed thermoplastic with polyurethane coating. Each individual outlet and circuit breaker enclosure must have a separate gasketed weatherproof cover. Entire exterior surface of power center must be nonmetallic design for exposure to saltwater environment.[ Provide photo controlled LED station light.][ Provide with [one] [_____] telephone outlet[s].]"
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Warning Sign",
+   "text": "Provide permanently mounted waterproof warning sign at each power center. Sign must have red letters on a white background with letters no less than 6 mm(.25 inch) in height. Sign must be worded as follows:"
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "OUTLET BOXES AND COVERS",
+   "text": "UL 514C."
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Outlet Boxes in Hazardous Locations",
+   "text": "UL 1203. Suitable for wet locations."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "CABINETS, JUNCTION BOXES, AND PULL BOXES",
+   "text": "Volume greater than 3280 mL(200 cubic inches), UL 50, NEMA 4X [nonmetallic][ or ][stainless steel]."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "WIRES AND CABLES",
+   "text": "Must meet applicable requirements of NFPA 70 and UL for type of insulation, jacket, and conductor specified or indicated. Do not provide wires and cables manufactured more than 12 months prior to date of delivery to site."
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "Conductors",
+   "text": "No. 8 AWG and larger diameter must be stranded; No. 10 AWG and smaller must be solid, except that conductors for remote control, alarm, and signal circuits, Classes 1, 2, and 3, must be stranded. Conductors must be copper. Conductor sizes and ampacities shown are based on copper."
+  },
+  {
+   "ref": "2.6.1.1",
+   "part": 2,
+   "title": "Minimum Conductor Sizes",
+   "text": "Minimum size for branch circuits must be No. 12 AWG; for Class 1 remote-control and signal circuits, No. 14 AWG; for Class 2 low-energy, remote-control and signal circuits, No. 18 AWG; and for Class 3 low-energy, remote-control, alarm, and signal circuits, No. 22 AWG."
+  },
+  {
+   "ref": "2.6.2",
+   "part": 2,
+   "title": "Color Coding",
+   "text": "Provide for service, feeder, branch, control, and signaling circuit conductors. Color must be green for grounding conductors and white for neutrals; except where neutrals of more than one system are installed in same raceway or box, other neutral must be white with colored, except green, stripe. Color of ungrounded conductors in different voltage systems must be as follows:\na. 120/208 volt, three phase:\nb. Phase A - black\nc. Phase B - red\nd. Phase C - blue\ne. 277/480 volt, three phase:\nf. Phase A - brown\ng. Phase B - orange\nh. Phase C - yellow\ni. 120/240 volt, single phase: red and black\nj. On three-phase, four-wire delta system, high leg must be orange, as required by NFPA 70."
+  },
+  {
+   "ref": "2.6.3",
+   "part": 2,
+   "title": "Insulation",
+   "text": "Unless otherwise required by NFPA 70, power and lighting wires must be 600-volt, Type THWN, XHHW, [or RHW, ]except that grounding wire may be Type TW; remote-control and signal circuits must be Type TW, THW, or TF. Conductors must conform to UL 83. Where lighting fixtures require 90-degree C conductors, provide only conductors with 90-degree C insulation or better."
+  },
+  {
+   "ref": "2.6.4",
+   "part": 2,
+   "title": "Bonding Conductors",
+   "text": "ASTM B1, solid bare copper wire for sizes No. 8 AWG and smaller diameter; ASTM B8, Class B, stranded bare copper wire for sizes No. 6 AWG and larger diameter."
+  },
+  {
+   "ref": "2.6.5",
+   "part": 2,
+   "title": "Splice and Termination Components",
+   "text": "UL 486A-486B, for wire connectors, and UL 510 for insulating tapes. Connectors for No. 10 AWG and smaller diameter wires must be insulated, pressure type in accordance with UL 486A-486B, twist-on splicing connector. Provide solderless terminal lugs on stranded conductors."
+  },
+  {
+   "ref": "2.6.5.1",
+   "part": 2,
+   "title": "Watertight Pin Connectors",
+   "text": "Connectors must be rated 600 volts, and individual pins must have ampere rating equal to or greater than the cable to which they are joined. Connectors must be molded-to-cable, quick-disconnect, polarized type having full male shroud so that when male and female assemblies are joined the shroud must provide a completely sealed connection. Connector material must be neoprene resistant to oil, dust, acids, and sunlight and must be watertight."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "DEVICE PLATES",
+   "text": "Provide UL listed, one-piece device plates for outlets to suit the devices installed. Plates must be nylon or lexan, minimum 2.54 mm(0.10 inch) wall thickness. Plates must be same color as receptacle with which they are mounted. Screws must be stainless steel machine type with countersunk heads in color to match finish of plate. Use of sectional-type device plates will not be permitted. Plates must be gasketed and UL listed for wet locations."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "DISCONNECT SWITCHES",
+   "text": "NEMA KS 1. Switches serving as motor-disconnect means must be horsepower rated. Provide heavy duty-type switches where indicated, where switches are rated greater than 240 volts, and for double-throw switches. Provide switches in NEMA 4X [nonmetallic][ or ][stainless steel] enclosure in accordance with NEMA ICS 6."
+  },
+  {
+   "ref": "2.9",
+   "part": 2,
+   "title": "RECEPTACLES",
+   "text": "UL 498 and NEMA WD 1, heavy-duty, grounding type. Bodies must be of [brown] [ivory] thermosetting plastic supported on a metal mounting strap. Provide screw type, side wired wiring terminals. Connect grounding pole to mounting strap."
+  },
+  {
+   "ref": "2.9.1",
+   "part": 2,
+   "title": "Duplex Receptacles",
+   "text": "Receptacles must be 20 amperes, 125 volts, specification grade."
+  },
+  {
+   "ref": "2.9.2",
+   "part": 2,
+   "title": "Weatherproof Receptacles",
+   "text": "Provide in nonmetallic box with gasketed, weatherproof, nonmetallic cover plate and gasketed cap over each receptacle opening. Provide caps with a spring-hinged flap. Provide UL listed receptacle for use in wet locations."
+  },
+  {
+   "ref": "2.9.3",
+   "part": 2,
+   "title": "Ground-Fault Protection of Equipment (GFPE) and Ground-Fault Circuit Interrupter (GFCI) Receptacles",
+   "text": "UL 943. Receptacles providing shore power must have individual GFPE set to open at currents not exceeding 30 milliamperes.\nGFCI protection for personnel, duplex type for mounting in standard outlet box. Device must be capable of detecting current leak of 5 milliamperes or greater and tripping in accordance with UL 943 for Class A GFCI devices."
+  },
+  {
+   "ref": "2.9.4",
+   "part": 2,
+   "title": "Special-Purpose Receptacles",
+   "text": "Receptacles serving [_____] are special purpose.[ Provide in ratings indicated.][ NEMA [_____] configuration, rated [_____] amperes, [_____] volts.][ Furnish one matching plug with each receptacle.]"
+  },
+  {
+   "ref": "2.10",
+   "part": 2,
+   "title": "PLUGS",
+   "text": "Provide heavy-duty, rubber-covered[ three,][ four,][ or][ five]-wire cord of required size, install plugs thereon, and attach to equipment. Provide UL listed plugs with receptacles, complete with grounding blades. Where equipment is not available, turn in plugs and cord assemblies to the Government."
+  },
+  {
+   "ref": "2.10.1",
+   "part": 2,
+   "title": "Weatherproof Cord and Plug Assemblies",
+   "text": "Furnish [one] [_____] cord and plug assembly[ies] consisting of a [30-ampere, 125-volt twist-lock plug on one end, a 8 meter(25 foot) length of three conductor, No. 10 type STO cord, and two 20-ampere, 125-volt twist-lock receptacles on the other end][ and ][furnish [one] [_____] cord and plug assembly[ies] consisting of a 20-ampere, 125-volt twist-lock plug on one end, a 8 meter(25 foot) length of three conductor, No. 12 type STO cord and a 20-ampere twist-lock receptacle on the other end.] Plugs must be compatible with power center outlets."
+  },
+  {
+   "ref": "2.11",
+   "part": 2,
+   "title": "PANELBOARDS",
+   "text": "UL 67 and UL 50 having a short-circuit current rating of [10,000] [_____] amperes symmetrical minimum. Panelboards for use as service disconnecting means must additionally conform to UL 869A. Panelboards must be circuit breaker equipped. Design must be such that individual breakers can be removed without disturbing adjacent units or without loosening or removing supplemental insulation supplied as means of obtaining clearances as required by UL. Where \"space only\" is indicated, make provisions for future installation of breakers. Key panelboard locks the same. Directories must indicate load served by each circuit in panelboard and main source of service to panelboard, such as Panel PA served from Panel MDP. Type directories and mount in holder behind transparent protective covering. When panelboards are used as a service disconnecting means, conform to UL 869A"
+  },
+  {
+   "ref": "2.11.1",
+   "part": 2,
+   "title": "Panelboard Buses",
+   "text": "Copper. Support bus bars on bases independent of circuit breakers. Design main buses and back pans so that breakers may be changed without machining, drilling, or tapping. Provide isolated neutral bus in each panel for connection of circuit neutral conductors. Provide separate ground bus identified as equipment grounding bus in accordance with UL 67 for connecting grounding conductors; bond to steel cabinet."
+  },
+  {
+   "ref": "2.11.2",
+   "part": 2,
+   "title": "Circuit Breakers",
+   "text": "UL 489 thermal magnetic type having a minimum short-circuit current rating equal to the short-circuit rating of the panelboard in which the circuit breaker will be mounted. Breaker terminals must be UL listed as suitable for type of conductor provided. Circuit breakers must be bolt-on type. Din-rail mounted and half-width circuit breakers are not acceptable. Plug-in circuit breakers and series rated circuit breakers are unacceptable."
+  },
+  {
+   "ref": "2.11.2.1",
+   "part": 2,
+   "title": "Multipole Breakers",
+   "text": "Provide common trip type with single operating handle. Breaker design must be such that overload in one pole automatically causes all poles to open. Maintain phase sequence throughout each panel so that any three adjacent breaker poles are connected to Phases A, B, and C respectively."
+  },
+  {
+   "ref": "2.11.2.2",
+   "part": 2,
+   "title": "Circuit Breaker With GFCI",
+   "text": "UL 943 and NFPA 70. Provide with push-to-test button, visible indication of tripped condition, and ability to detect and trip on current imbalance of 6 milliamperes or greater in accordance with UL 943 for Class A GFCI devices."
+  },
+  {
+   "ref": "2.11.3",
+   "part": 2,
+   "title": "Panelboard Enclosure",
+   "text": "NEMA 4X [nonmetallic][ or ][stainless steel]. Hardware must be stainless steel."
+  },
+  {
+   "ref": "2.12",
+   "part": 2,
+   "title": "ENCLOSED CIRCUIT BREAKERS",
+   "text": "UL 489. Individual molded case circuit breakers with short-circuit current rating of [10,000] [_____] amperes symmetrical minimum. Circuit breakers must be bolt-on type. Plug-in circuit breakers and series rated circuit breakers are not acceptable. Enclosure must be NEMA 4X [nonmetallic][ or ][stainless steel] type.[ Provide solid neutral.]"
+  },
+  {
+   "ref": "2.13",
+   "part": 2,
+   "title": "TRANSFORMERS",
+   "text": "NEMA ST 20, general purpose, dry-type, self-cooled, [unventilated] [sealed]. Provide transformers in NEMA [3R] [stainless steel] [_____] enclosure. Transformer must have 220 degrees C insulation system for transformers 15 kVA and greater and must have 180 degrees C insulation for transformers rated 10 kVA and less, with temperature rise not exceeding [150] [115] [80] degrees C under full-rated load in maximum ambient of 40 degrees C.[ Transformer of 150 degrees C temperature rise must be capable of carrying continuously 100 percent of nameplate kVA without exceeding insulation rating.][ Transformer of 115 degrees C temperature rise must be capable of carrying continuously 115 percent of nameplate kVA without exceeding insulation rating.][ Transformer of 80 degrees C temperature rise must be capable of carrying continuously 130 percent of nameplate kVA without exceeding insulation rating.][ Transformers must be quiet type with maximum sound level of 3 decibels less than NEMA standard level for transformer ratings indicated.]\nSubmit manufacturer factory test reports with transformers provided."
+  },
+  {
+   "ref": "2.14",
+   "part": 2,
+   "title": "TELEPHONE SYSTEM",
+   "text": "Provide system of telephone wire-supporting structures, including conduits with pull wires, terminal boxes, outlet and junction boxes, [and ]other accessories for telephone outlets[, and telephone cabinets]."
+  },
+  {
+   "ref": "2.14.1",
+   "part": 2,
+   "title": "Outlet Boxes",
+   "text": "Standard type, as specified herein, [[_____] mm(inches) by [_____] mm(inches)]. Mount at height [indicated][specified for telephone outlet receptacles]."
+  },
+  {
+   "ref": "2.14.2",
+   "part": 2,
+   "title": "Cover Plates",
+   "text": "Blank cover with same finish specified for receptacle and switch cover plates."
+  },
+  {
+   "ref": "2.14.3",
+   "part": 2,
+   "title": "Conduit Sizing",
+   "text": "Conduit for single outlets must be minimum of 21 mm(3/4 inch) and for multiple outlets minimum of 27 mm(one inch) ."
+  },
+  {
+   "ref": "2.14.4",
+   "part": 2,
+   "title": "Terminal Cabinets",
+   "text": "NEMA 4X [nonmetallic][ or ][stainless steel] with backboard. Hardware must be stainless steel."
+  },
+  {
+   "ref": "2.15",
+   "part": 2,
+   "title": "MOUNTING STRAPS",
+   "text": "[Fiberglass][ or ][PVC coated steel], two-hole type designed for rigid steel conduit support. PVC coating must be between 0.5 and one mm(20 and 40 mil) thickness."
+  },
+  {
+   "ref": "2.16",
+   "part": 2,
+   "title": "GROUNDING AND BONDING EQUIPMENT",
+   "text": "UL 467. Ground rods must be copper-clad steel, with minimum diameter of 19 mm(3/4 inch) and minimum length of 3050 mm(10 feet)."
+  },
+  {
+   "ref": "2.16.1",
+   "part": 2,
+   "title": "Grounding Connections",
+   "text": "Make grounding connections which are buried or otherwise normally inaccessible,[ excepting specifically those connection for which access for periodic testing is required,] by exothermic weld or high compression connector.\na. Make exothermic welds strictly in accordance with the weld manufacturer's written recommendations. Welds which are \"puffed up\" or which show convex surfaces indicating improper cleaning are not acceptable. Mechanical connectors are not required at exothermic welds.\nb. Make high compression connections using a hydraulic or electric compression tool to provide the correct circumferential pressure. Provide tools and dies as recommended by the manufacturer. Use an embossing die code or other standard method to provide visible indication that a connector has been adequately compressed on the ground wire."
+  },
+  {
+   "ref": "2.16.2",
+   "part": 2,
+   "title": "Ground Rod Mounting Straps",
+   "text": "Provide mounting straps to support ground rods at fueling pier. Do not use dissimilar metals."
+  },
+  {
+   "ref": "2.16.3",
+   "part": 2,
+   "title": "Alligator Clips",
+   "text": "Heavy duty type, copper, insulated handles, rated 100 amperes and up to 250 volts for maximum No. 2 AWG."
+  },
+  {
+   "ref": "2.17",
+   "part": 2,
+   "title": "HAZARDOUS LOCATIONS",
+   "text": "Electrical materials, equipment, and devices for installation in hazardous locations must be specifically approved by UL or Factory Mutual Research Corporation (FM) for particular class, division, and group of hazardous locations involved. Equipment must be waterproof and suitable for marine environment."
+  },
+  {
+   "ref": "2.18",
+   "part": 2,
+   "title": "WIREWAYS",
+   "text": "UL 870. Material must be [nonmetallic] [or] [stainless steel], 16 gage for size[s] [63.5 by 63.5] [100 by 100] [150 by 150] mm,([2 1/2 by 2 1/2] [4 by 4] [6 by 6] inches,) 14 gage for size[s] [200 by 200] [300 by 300] mm([8 by 8] [12 by 12] inches). Provide in length [indicated] [required for the application] with gasketed [hinged] [screw] cover NEMA 4X enclosure in accordance with NEMA ICS 6."
+  },
+  {
+   "ref": "2.19",
+   "part": 2,
+   "title": "FIELD FABRICATED NAMEPLATES",
+   "text": "Provide field fabricated nameplates in accordance with the following:\na. ASTM D709.\nb. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings.\nc. Each nameplate inscription: identify the function and, when applicable, the position.\nd. Nameplates: melamine plastic, 3 mm(0.125 inch) thick, white with [black] [_____] center core.\ne. Surface: matte finish. Corners: square. Accurately align lettering and engrave into the core.\nf. Minimum size of nameplates: 25 by 65 mm(one by 2.5 inches).\ng. Lettering size and style: a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.20",
+   "part": 2,
+   "title": "ARC FLASH WARNING LABEL",
+   "text": "Provide arc flash warning labels on electrical equipment likely to require examination, servicing, or maintenance while energized. Some typical types of equipment include pad-mounted transformers, switchgears, switchboards, panelboards, and disconnect switches. Place label on the outside of the enclosure warning of potential electrical arc flash hazards and appropriate PPE required. Provide label format as indicated."
+  },
+  {
+   "ref": "2.21",
+   "part": 2,
+   "title": "MARINE SIGNAL LANTERN",
+   "text": "Provide with nonmetallic base, [155-mm] [_____], [red] [_____] [acrylic] [UV stable polycarbonate] fresnel lens, LED light source, [solid state flasher,] [lamp changer,] [solar power station,] [1220 mm]([4 foot]) [_____] nonmetallic support pedestal, and photo control. The entire system must be watertight and approved for marine environment."
+  },
+  {
+   "ref": "2.21.1",
+   "part": 2,
+   "title": "Flasher",
+   "text": "Flasher must have a [_____]-second cycle period with [[_____]-second \"ON\" time] [Morse code letter \"[_____]\"] [_____]."
+  },
+  {
+   "ref": "2.21.2",
+   "part": 2,
+   "title": "Lamp Changer",
+   "text": "[120 volt ac, four place automatic lamp changer with LED lamps] [[6] [12]] volt dc, six place automatic lamp changer with [_____] ampere lamps. When lamps burn out, lamp changer must stop operation[ and power must turn off]."
+  },
+  {
+   "ref": "2.21.3",
+   "part": 2,
+   "title": "Ac to Dc Converter",
+   "text": "Converter must convert [120] [240] [_____] volts ac input into a [6] [12] volt dc output. Converter must be sized for the signal lantern specified."
+  },
+  {
+   "ref": "2.21.4",
+   "part": 2,
+   "title": "Solar Power Station",
+   "text": "Power station must consist of encased silicon solar energy cells, nonmetallic battery box with blocking diodes, rechargeable sealed batteries, and mounting brackets. The solar power station must be a complete unit supplied and coordinated by a single manufacturer, sized to provide adequate year-round power to fully operate the signal lantern specified at the exact geographic location of the signal lantern."
+  },
+  {
+   "ref": "2.22",
+   "part": 2,
+   "title": "PIER LIGHTING",
+   "text": "Provide as specified in Section 26 56 00 EXTERIOR LIGHTING."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Electrical installations must conform to requirements of NFPA 70 and to requirements specified herein."
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "Underground Service",
+   "text": "Underground service conductors and associated conduit must be continuous from service equipment to the power system connection."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Overhead Service",
+   "text": "Overhead service conductors must terminate at service equipment weatherhead. Overhead service conductors and support bracket for overhead conductors are included in Section 33 71 01 OVERHEAD TRANSMISSION AND DISTRIBUTION."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Hazardous Locations",
+   "text": "Perform work in hazardous locations, as defined by NFPA 70, in strict accordance with NFPA 70 for particular class, division, and group of hazardous locations involved. Provide conduit and cable seals where required by NFPA 70. Conduit must have tapered threads."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "Service Entrance Identification",
+   "text": "Label or identify service entrance disconnect devices, switches, and enclosures."
+  },
+  {
+   "ref": "3.1.4.1",
+   "part": 3,
+   "title": "Nameplates",
+   "text": "Where work results in service disconnect devices in more than one enclosure, as permitted by NFPA 70, label each enclosure, new and existing, as one of several enclosures containing service entrance disconnect devices. Label, at minimum, must indicate number of service disconnect devices housed by enclosure and must indicate total number of enclosures that contain service disconnect devices. Provide laminated nameplates with letters no less than 6 mm(0.25 inch) in height; and engrave on black-on-white matte finish. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Wiring Methods",
+   "text": "Provide insulated conductors installed in rigid conduit, except where specifically indicated or specified otherwise or required by NFPA 70 to be installed otherwise. Grounding conductor must be separate from electrical system neutral conductor. Provide insulated, green equipment grounding conductors for circuits installed in conduit and raceways. Minimum conduit size must be 16 mm(1/2 inch) in diameter for low-voltage lighting and power circuits."
+  },
+  {
+   "ref": "3.1.5.1",
+   "part": 3,
+   "title": "Plastic-Coated Galvanized Rigid Steel",
+   "text": "Use only for service entrance conduit and as required by NFPA for hazardous locations."
+  },
+  {
+   "ref": "3.1.5.2",
+   "part": 3,
+   "title": "PVC Schedule 40 and PVC Schedule 80",
+   "text": "a. Do not install PVC Schedule 40 in areas subject to physical damage.\nb. Do not install PVC Schedule 80 in areas subject to severe physical damage.\nc. Do not install in hazardous areas."
+  },
+  {
+   "ref": "3.1.5.3",
+   "part": 3,
+   "title": "Service Entrance Conduit, Overhead",
+   "text": "PVC, Type EPC-40, plastic-coated galvanized rigid steel from service entrance to service weatherhead."
+  },
+  {
+   "ref": "3.1.5.4",
+   "part": 3,
+   "title": "Service Entrance Conduit, Underground",
+   "text": "PVC, Type EPC-40, plastic-coated galvanized rigid steel. Encase underground portion in a minimum of 75 mm(3 inches) of concrete. Install a minimum of 460 mm(18 inches) below slab or grade."
+  },
+  {
+   "ref": "3.1.5.5",
+   "part": 3,
+   "title": "Liquidtight Flexible Metal Conduit",
+   "text": "Install in accordance with NFPA 70."
+  },
+  {
+   "ref": "3.1.5.6",
+   "part": 3,
+   "title": "Underground Conduit Other Than Service Entrance",
+   "text": "PVC, Type EPC-40, plastic-coated rigid steel, or fiberglass. Convert nonmetallic conduit, other than PVC Schedule 40 or 80, to plastic-coated rigid conduit before rising through pier deck. Plastic coating must extend minimum 150 mm(6 inches) above pier deck."
+  },
+  {
+   "ref": "3.1.6",
+   "part": 3,
+   "title": "Conduit Installation",
+   "text": "Run conduit [exposed on side of [wood][ and ][existing concrete] pier structures], [supported by hangers under pier structure] [concealed in new concrete pier structure]. Install conduit parallel with or at right angles to structural members."
+  },
+  {
+   "ref": "3.1.6.1",
+   "part": 3,
+   "title": "Conduit Support",
+   "text": "Support conduit by nonmetallic pipe straps, wall brackets, hangers, or trapeze. Fasten by stainless steel wood screws to wood and by concrete inserts or expansion bolts on concrete. Threaded C-clamps may be provided on rigid steel conduit only. Load applied to fasteners must not exceed one-fourth proof test load. Fasteners attached to concrete ceiling must be vibration resistant and shock resistant. Holes cut to depth of more than 40 mm(1 1/2 inches) in reinforced concrete beams or to depth of more than20 mm(3/4 inch) in concrete joints must not cut main reinforcing bars. Fill unused holes. Where conduit crosses expansion joints, provide suitable [watertight ]expansion fitting that maintains conduit electrical continuity by bonding jumpers or other means."
+  },
+  {
+   "ref": "3.1.6.2",
+   "part": 3,
+   "title": "Directional Changes in Conduit Runs",
+   "text": "Make changes in direction of runs with symmetrical bends or molded fittings. Make field-made bends and offsets with conduit-bending machine suitable for type of conduit used. Do not install crushed or deformed conduits. Avoid trapped conduits. Prevent dirt or trash from lodging in conduits, boxes, fittings, and equipment during construction. Free clogged conduits of obstructions."
+  },
+  {
+   "ref": "3.1.6.3",
+   "part": 3,
+   "title": "Expansion Joints",
+   "text": "Install as recommended by the manufacturer for the temperature conditions at time of installation."
+  },
+  {
+   "ref": "3.1.6.4",
+   "part": 3,
+   "title": "Pull Wire",
+   "text": "Install in empty conduits in which wire is to be installed by others. Pull wire must be plastic having minimum 890 N(200 pound) tensile strength. Leave minimum 300 mm(12 inches) of slack at each end of pull wire."
+  },
+  {
+   "ref": "3.1.6.5",
+   "part": 3,
+   "title": "Telephone and Signal System Conduits",
+   "text": "Install in accordance with specified requirements for conduit and with additional requirement that no length of run must exceed 45 meters(150 feet) for trade sizes 50 mm(2 inches) and smaller and must not contain more than two 1.57 rad(90 degree) bends or equivalent. Provide pull or junction boxes where necessary to comply with these requirements. Inside radii of bends in conduits 16 mm(one inch) trade size and larger must be minimum five times nominal diameter. Terminate conduit in terminal cabinet with two locknuts and plastic bushing."
+  },
+  {
+   "ref": "3.1.6.6",
+   "part": 3,
+   "title": "Conduit Installed in Concrete",
+   "text": "Locate so as not to adversely affect structural strength of slabs. Install conduit within middle one-third of concrete slab.[ Do not stack conduits.][ Do not stack conduits more than two diameters high with minimum vertical separation of [_____] millimeters(inches).] Space conduits horizontally minimum three diameters, except at cabinet locations. Curved portions of bends must not be visible above finish slab. Increase slab thickness as necessary to provide minimum 25 mm(one inch) cover over conduit. Where embedded conduits cross expansion joints, provide suitable watertight expansion fittings[ and bonding jumpers when using metallic conduits]. Conduit larger than 27 mm(one inch) trade size must be parallel with or at right angles to main reinforcement; when at right angles to reinforcement, conduit must be close to one of supports of slab."
+  },
+  {
+   "ref": "3.1.6.7",
+   "part": 3,
+   "title": "Locknuts and Bushings",
+   "text": "Fasten conduits to sheet metal boxes and cabinets with two locknuts where required by NFPA 70, where insulated bushings are provided, and where bushings cannot be brought into firm contact with the box; otherwise, provide minimum single locknut and bushing. Locknuts must have sharp edges for digging into wall of metal enclosures. Install bushings on ends of conduits, and provide insulating type where required by NFPA 70."
+  },
+  {
+   "ref": "3.1.6.8",
+   "part": 3,
+   "title": "Stub-Ups",
+   "text": "Provide conduits stubbed up through concrete structures for connection to freestanding equipment with adjustable top or coupling threaded inside for plugs, set flush with finished structure. Extend conductors to equipment in rigid conduit. Where no equipment connections are made, install screwdriver-operated threaded flush noncorroding plugs in conduit end."
+  },
+  {
+   "ref": "3.1.6.9",
+   "part": 3,
+   "title": "Conduit and Cable Connections",
+   "text": "Provide watertight connectors for conduit and cable connections to boxes and cabinets."
+  },
+  {
+   "ref": "3.1.7",
+   "part": 3,
+   "title": "Boxes, Outlets, and Supports",
+   "text": "Provide boxes in wiring or raceway systems wherever required for pulling of wires, making connections, and mounting of devices or fixtures. Boxes for metallic raceways must be stainless steel type 304, hub type, and when specifically indicated. Boxes in other locations must be nonmetallic boxes provided with nonmetallic conduit system. Each box must have volume required by NFPA 70 for number of conductors enclosed in a box. Provide gaskets for boxes. Provide separate boxes for flush or recessed fixtures when required by fixture terminal operating temperature. Fasten boxes and supports with wood screws on wood and with bolts and expansion shields on concrete.[ Threaded studs driven in by powder charge and provided with lockwashers and nuts[ or nail-type nylon anchors] may be provided in lieu of wood screws, expansion shields, or machine screws.] Support boxes directly from structure or by [nonmetallic][ or ][stainless steel] hangers. Where [nonmetallic] stainless steel bar hangers are provided, attach bar to raceways on opposite sides of box, and support raceway with approved-type fastener maximum 600 mm(24 inches) from box. When penetrating reinforced concrete members, avoid cutting reinforcing steel."
+  },
+  {
+   "ref": "3.1.7.1",
+   "part": 3,
+   "title": "Boxes",
+   "text": "Boxes for use with raceway systems must be minimum 38 mm(1 1/2 inches) deep, except where shallower boxes required by structural conditions are approved. Boxes must be minimum 100 mm(4 inches) square, except that100 by 50 mm(4 by 2 inch) boxes may be provided where only one raceway enters outlet. Telephone outlets must be minimum of 100 mm square by 38 mm(4 inches square by 1 1/2 inches) deep."
+  },
+  {
+   "ref": "3.1.7.2",
+   "part": 3,
+   "title": "Pull Boxes",
+   "text": "Construct of at least minimum size required by NFPA 70 compatible with nonmetallic raceway systems, except where stainless steel boxes are required in locations specified herein. Furnish boxes with screw-fastened covers. Where several feeders pass through common pull box, tag feeders to indicate clearly electrical characteristics, circuit number, and panel designation."
+  },
+  {
+   "ref": "3.1.8",
+   "part": 3,
+   "title": "Mounting Heights",
+   "text": "Mount panelboards, circuit breakers, and disconnecting switches so maximum height of operating handle is 1980 mm(78 inches above) finished structure. Mount receptacles a minimum of [460] [_____] mm([18] [_____] inches) above finished structure. In no case must entire or part of panelboards, boxes, cabinets, receptacles, and other electrical devices be mounted below the electrical datum plane as defined in NFPA 303. Measure mounting heights of wiring devices and outlets to center of device or outlet."
+  },
+  {
+   "ref": "3.1.9",
+   "part": 3,
+   "title": "Conductor Identification",
+   "text": "Provide within each enclosure where tap, splice, or termination is made. For conductor sizes No. 6 AWG and smaller diameter, color coding must be by factory-applied, color-impregnated insulation. For conductor sizes No. 4 AWG and larger diameter, color coding must be by plastic-coated, self-sticking markers; colored nylon cable ties and plates; or heat shrink-type sleeves. Identify control circuit terminations."
+  },
+  {
+   "ref": "3.1.10",
+   "part": 3,
+   "title": "Splices",
+   "text": "Make splices in accessible locations. Make splices in conductor sizes No. 10 AWG and smaller diameter with insulated, pressure-type connector. Make splices in conductor sizes No. 8 AWG and larger diameter with solderless connector, and cover with insulation material equivalent to conductor insulation."
+  },
+  {
+   "ref": "3.1.11",
+   "part": 3,
+   "title": "Covers and Device Plates",
+   "text": "Install gasketed plates with alignment tolerance of 1.6 mm(1/16 inch)."
+  },
+  {
+   "ref": "3.1.12",
+   "part": 3,
+   "title": "Grounding and Bonding",
+   "text": "NFPA 70. Ground-exposed, noncurrent-carrying metallic parts of electrical equipment, metallic raceway systems, grounding conductor in metallic and nonmetallic raceways, and neutral conductor of wiring systems.[ Make ground connection at main service equipment, and extend grounding conductor to point of entrance of metallic water service. Make connection to water pipe by suitable ground clamp or lug connection to plugged tee. When flanged pipes are encountered, make connection with lug bolted to street side of flanged connection. Supplement metallic water service grounding system with additional made electrode in compliance with NFPA 70.][ Make ground connection to driven ground rods.] Where ground-fault protection is employed, ensure that connection of ground and neutral does not interfere with correct operation of fault protection."
+  },
+  {
+   "ref": "3.1.12.1",
+   "part": 3,
+   "title": "Resistance",
+   "text": "Maximum resistance-to-ground of grounding system must not exceed [5] [_____] ohms under dry conditions. Where resistance obtained exceeds [5] [_____] ohms, contact Contracting Officer for further instructions."
+  },
+  {
+   "ref": "3.1.12.2",
+   "part": 3,
+   "title": "Telephone Service",
+   "text": "Provide main telephone service equipment ground consisting of separate No. 6 AWG ground wire in conduit between equipment backboard and readily accessible grounding connection. Equipment end of ground wire must consist of coiled length at least twice as long as terminal cabinet."
+  },
+  {
+   "ref": "3.1.13",
+   "part": 3,
+   "title": "Equipment Connections",
+   "text": "Provide power wiring for the connection of motors and control equipment under this section. Except as otherwise noted or specified, automatic control wiring, control devices, and protective devices within the control circuitry are not included in this section, but must be provided under the section specifying associated equipment."
+  },
+  {
+   "ref": "3.1.14",
+   "part": 3,
+   "title": "Government-Furnished Equipment",
+   "text": "Contractor [must rough-in for Government-furnished equipment][must make connections to Government-furnished equipment] to make equipment operate as intended, including providing miscellaneous items such as plugs, receptacles, wire, cable, conduit, and outlet boxes or fittings."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "REPAIR AND SERVICE OF EXISTING STRUCTURES AND EQUIPMENT",
+   "text": "Perform repair of existing structures and equipment[, demolition, and modification of existing electrical distribution systems] as follows:"
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Workmanship",
+   "text": "NECA NEIS 1. Lay out work in advance. Exercise care where cutting, channeling, chasing, or drilling of existing surfaces is necessary for proper installation, support, or anchorage of conduit, raceways, or other electrical work. Repair damage to structure, piping, and equipment using skilled craftsmen of trades involved."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Existing Concealed Wiring to be Removed",
+   "text": "Disconnect from its source. Remove conductors, cut exposed conduit flush with structure, and seal openings with material to match adjacent surfaces."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Existing Electrical Distribution System Removal",
+   "text": "Include removal of equipment's associated wiring, including conductors, cables, exposed conduit, boxes, fittings, anchors, supports, and other such items, [back to equipment's source][as indicated]. Fill holes in structure where electrical equipment is removed with material to match adjacent surface. Provide unused openings in remaining boxes, fittings, and equipment with watertight nonmetallic knockout seals."
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Continuation of Service",
+   "text": "Maintain continuity of service to existing circuits of equipment to remain. Existing circuits of equipment must remain energized. Circuits which are to remain but were disturbed during demolition must have circuits wiring and power restored back to original condition."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Furnish test equipment and personnel. Notify Contracting Officer [5] [_____] working days prior to [each] [_____] test[s]."
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Devices Subject to Manual Operation",
+   "text": "Operate each device subject to manual operation at least five times, demonstrating satisfactory operation each time."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Transformer Tests",
+   "text": "Perform tests classified as routine in accordance with NEMA ST 20 on each transformer."
+  },
+  {
+   "ref": "3.3.3",
+   "part": 3,
+   "title": "600-Volt Wiring Test",
+   "text": "Test wiring rated 600 volts and less to verify that no short circuits or accidental grounds exist. Perform insulation resistance tests on wiring No. 6 AWG and larger diameter using instrument which applies voltage of approximately 500 volts to provide direct reading of resistance. Minimum resistance must be 250,000 ohms."
+  },
+  {
+   "ref": "3.3.4",
+   "part": 3,
+   "title": "Grounding System Test",
+   "text": "Test grounding system to ensure continuity and resistance to ground is not excessive. Test each ground rod for resistance to ground before making connections to rod; tie grounding system together and test for resistance to ground. Make resistance measurements in dry weather, not earlier than 48 hours after rainfall. Submit written results of each test to Contracting Officer, and indicate location of rods as well as resistance and soil conditions at time measurements were made."
+  },
+  {
+   "ref": "3.3.5",
+   "part": 3,
+   "title": "Solar Power Station Test",
+   "text": "Test solar power station for proper operation in accordance with manufacturer's recommendation."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "SCHEDULE",
+   "text": "Some metric measurements in this section are based on mathematical conversion of inch-pound measurements, and not on metric measurement commonly agreed to by the manufacturers or other parties. The inch-pound and metric measurements are as follows:"
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Panelboards",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Transformers",
+   "government_approval": true,
+   "paragraph_ref": "2.13"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Wireways",
+   "government_approval": true,
+   "paragraph_ref": "2.18"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Receptacles",
+   "government_approval": false,
+   "paragraph_ref": "2.9"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Enclosed Circuit Breakers",
+   "government_approval": true,
+   "paragraph_ref": "2.12"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Disconnect Switches",
+   "government_approval": true,
+   "paragraph_ref": "2.8"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Conduit and Fittings (each type)",
+   "government_approval": false,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Power Pedestal",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Grounding and Bonding Equipment",
+   "government_approval": false,
+   "paragraph_ref": "2.16"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Device Plates",
+   "government_approval": false,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Wires and Cables",
+   "government_approval": false,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Outlet Boxes and Covers",
+   "government_approval": false,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Transformers",
+   "government_approval": true,
+   "paragraph_ref": "2.13"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Splice and Termination Components",
+   "government_approval": false,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Wireways",
+   "government_approval": false,
+   "paragraph_ref": "2.18"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cabinets, Junction Boxes, and Pull Boxes",
+   "government_approval": false,
+   "paragraph_ref": null
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Mounting Straps",
+   "government_approval": false,
+   "paragraph_ref": "2.15"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Conduit Support",
+   "government_approval": false,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Marine Signal Lantern",
+   "government_approval": true,
+   "paragraph_ref": "2.21"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Solar Power Station",
+   "government_approval": true,
+   "paragraph_ref": "2.21"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Transformer Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "600-volt Wiring Test",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Grounding System Test",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Solar Power Station Test",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Solar Power Station",
+   "government_approval": true,
+   "paragraph_ref": "2.21"
+  }
+ ]
+}
