@@ -8,6 +8,8 @@ A bid with no readable text (a scan, a blurred page) makes the run needs_review,
 """
 from __future__ import annotations
 
+import re
+
 from pydantic import BaseModel, Field
 
 from kaya.engine import ingest
@@ -19,6 +21,7 @@ from kaya.specialists.bid_exclusions_extractor.hooks import (bid_path, bidder_ev
 from kaya.specialists.bid_math_checker import core
 from kaya.specialists.bid_math_checker.models import Input, MathError, Result
 
+MAX_COPY_ROWS = 80  # beyond this many numeric lines the model is not asked to copy a table
 ARITHMETIC = {"extension", "sum", "unit_mismatch"}
 
 
@@ -105,7 +108,11 @@ def collect(inp: Input, ctx: RunContext) -> tuple[list[tuple[ingest.Document | N
         if len(good) == len(parsed):
             continue
         blank = parsed[0].unreadable_pages
-        if not good and not blank and is_readable(doc):  # text but no table the parser reads: the model copies lines
+        many_rows = sum(1 for ln in doc.full_text().splitlines() if re.search(r"\d", ln)) > MAX_COPY_ROWS
+        if many_rows and not good:
+            ctx.warn(f"{doc.title}: a long price table with a layout the reader does not support (for example several "
+                     "bidders side by side); it was not copied with the model")
+        if not good and not blank and not many_rows and is_readable(doc):  # no table the parser reads: the model copies
             llm = [pb for pb in _llm_parse(doc, ctx) if pb.lines]
             pairs += [(doc, pb) for pb in llm]
             if llm:
