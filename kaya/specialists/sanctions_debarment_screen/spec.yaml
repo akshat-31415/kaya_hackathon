@@ -1,0 +1,20 @@
+id: sanctions_debarment_screen
+number: 8
+name: Sanctions and debarment screen
+tier: 2
+wp: WP-D
+status: beta
+version: 0.1.0
+description: >
+  Screens company names against sanctions and debarment lists with fuzzy matching. Call it with names and optional countries. Returns matches with list, matched name, score, programs and country, plus the names that are clear.
+input_model: kaya.specialists.sanctions_debarment_screen.models:Input
+result_model: kaya.specialists.sanctions_debarment_screen.models:Result
+prompt: prompt.md
+tools: []
+model_role: main
+effort: medium
+max_tokens: 16000
+max_turns: 8
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []

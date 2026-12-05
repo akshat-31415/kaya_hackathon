@@ -1,0 +1,20 @@
+id: submittal_compliance
+number: 21
+name: Spec and submittal compliance
+tier: 1
+wp: WP-B
+status: beta
+version: 0.1.0
+description: >
+  Checks a submittal against specification requirements. Call it with requirements (or a spec document to extract them from) and the submittal documents. Returns per-requirement status complies, deviates, missing or not_applicable with spec and submitted values and citations, counts and a recommended action.
+input_model: kaya.specialists.submittal_compliance.models:Input
+result_model: kaya.specialists.submittal_compliance.models:Result
+prompt: prompt.md
+tools: [read_document, search_documents, get_table, calculator]
+model_role: main
+effort: high
+max_tokens: 16000
+max_turns: 12
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: [spec_requirements_extractor]
