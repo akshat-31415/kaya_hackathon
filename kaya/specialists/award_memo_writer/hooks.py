@@ -188,8 +188,10 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
             ctx.warn(f"a reason was removed because it contained numbers not in the inputs: {bad}")
             continue
         ev = book.evidence_ids(ctx, rd.fact_ids)
+        ok_now = ctx.verified_evidence_ids()
+        ev = [e for e in ev if e in ok_now]
         if not ev:
-            ctx.warn("a reason was removed because it cites no known fact")
+            ctx.warn("a reason was removed because it cites no known fact or no verifiable line of the input")
             continue
         f = ctx.finding(rd.text[:300], ev, 0.85, label="reason", entities=[best] if normalize(best) in normalize(rd.text) else [])
         findings.append(f)

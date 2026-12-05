@@ -10,6 +10,7 @@ only from those lines. A bid with an unreadable price table blocks the recommend
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass, field
 from typing import Literal
 
@@ -503,6 +504,30 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
     res = final.result
     if not isinstance(res, Result) or final.status == "failed":
         return final
+    ok = ctx.verified_evidence_ids()
+    dropped = 0
+    for ex in res.exclusions:
+        keep = [i for i in ex.items if i.evidence_id in ok]
+        dropped += len(ex.items) - len(keep)
+        ex.items = keep
+    for row in res.matrix:
+        for c in row.cells:
+            if c.evidence_id and c.evidence_id not in ok:
+                c.evidence_id = None
+    for e in res.math_errors:
+        if e.evidence_id and e.evidence_id not in ok:
+            e.evidence_id = None
+    if dropped:
+        ctx.warn(f"{dropped} statement(s) dropped because their quote could not be verified")
+    def _strip(text: str) -> str:  # remove citations of unverified evidence from reasons and risks: "[E1, E9]"
+        m = re.search(r" \[(E\d+(?:, E\d+)*)\]$", text)
+        if not m:
+            return text
+        kept = [e for e in m.group(1).split(", ") if e in ok]
+        return text[:m.start()] + (f" [{', '.join(kept)}]" if kept else "")
+    res.recommendation.reasons = [_strip(t) for t in res.recommendation.reasons]
+    res.recommendation.risks = [_strip(t) for t in res.recommendation.risks]
+    final.findings = [f for f in final.findings if any(e in ok for e in f.evidence_ids) or not f.evidence_ids]
     totals = {t.bidder: t.total for t in res.leveled_totals if t.total is not None}
     if res.recommendation.bidder and totals:
         lowest = min(totals, key=lambda b: totals[b])

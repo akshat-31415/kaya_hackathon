@@ -250,3 +250,17 @@ def bidder_evidence(ctx: RunContext, doc: ingest.Document, bidder: str) -> str |
             quote = u.text[start:m.end() + 20].strip()
             return ctx.add_evidence(doc.source_id, quote, u.locator, doc.title)
     return None
+
+
+def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
+    """Drop statements whose evidence the grounding check does not verify (and the findings that rest only on it)."""
+    res = final.result
+    if not isinstance(res, Result) or final.status == "failed":
+        return final
+    ok = ctx.verified_evidence_ids()
+    keep = [i for i in res.items if i.evidence_id in ok]
+    if len(keep) != len(res.items):
+        ctx.warn(f"{len(res.items) - len(keep)} statement(s) dropped because their quote could not be verified")
+        res.items = keep
+        final.findings = [f for f in final.findings if any(e in ok for e in f.evidence_ids)]
+    return final

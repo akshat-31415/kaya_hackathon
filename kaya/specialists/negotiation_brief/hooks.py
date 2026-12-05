@@ -175,7 +175,10 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
                     continue
                 ids = [f for f in p.fact_ids if f in book.facts]
                 ev = book.evidence_ids(ctx, ids or sorted(own)[:1])
+                ok_now = ctx.verified_evidence_ids()
+                ev = [e for e in ev if e in ok_now]
                 if not ev:
+                    ctx.warn(f"{name}: a point was removed because it cites no verifiable line of the input")
                     continue
                 getattr(brief, kind).append(p.text.strip())
                 for e in ev:

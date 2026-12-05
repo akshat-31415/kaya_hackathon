@@ -153,3 +153,17 @@ def run(inp: Input, ctx: RunContext) -> Final:
         return Final(result=result, status="needs_review", reason="no price lines could be read",
                      question="No price table could be read from the bids; please supply them in a readable form.")
     return Final(result=result, findings=findings, confidence=None if findings else 0.85)
+
+
+def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
+    """An error whose cited row cannot be verified keeps its (Python-computed) numbers but loses the citation."""
+    res = final.result
+    if not isinstance(res, Result) or final.status == "failed":
+        return final
+    ok = ctx.verified_evidence_ids()
+    bad = [e for e in res.errors if e.evidence_id and e.evidence_id not in ok]
+    for e in bad:
+        e.evidence_id = None
+    if bad:
+        ctx.warn(f"{len(bad)} error(s) lost their citation because the quoted row could not be verified")
+    return final
