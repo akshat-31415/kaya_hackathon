@@ -64,7 +64,7 @@ with a cloud profile (free Gemini API) and a private profile (local open-weight 
   `python -m kaya quota` shows usage.
 - Debug with the `FakeLLM` and the `light` model. Spend `main` calls on gate runs and on re-running failing cases.
 - Tavily gives 1,000 searches a month: rely on the cache and never search in a loop.
-- The local model is slow on this CPU-only laptop and shares its 16 GB of RAM. Only WP-P and the P3 private run use
+- The local model is slow on this CPU-only laptop and shares its 16 GB of RAM (14 GiB usable). Only WP-P and the P3 private run use
   it; let it unload when idle.
 
 ## Working together

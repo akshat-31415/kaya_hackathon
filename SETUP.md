@@ -75,7 +75,7 @@ account, create a separate Ubuntu user for the build and do every step there.
 ## 7. Start the build (2 min)
 ```bash
 tmux new -s kaya
-cd ~/kaya && claude --model opus --effort high
+cd ~/kaya && claude --model opus --effort medium
 ```
 If asked, log in with the team's Claude Pro account. Then paste this prompt:
 
@@ -84,7 +84,17 @@ If asked, log in with the team's Claude Pro account. Then paste this prompt:
 > STATUS.md. Keep STATUS.md current at every gate.
 
 Wait about 10–15 minutes, until `STATUS.md` appears and Claude is clearly working. Then press **Ctrl+B**, then **D**,
-to detach. You can close the terminal; the build keeps running. Don't use the same Claude account anywhere else until
+to detach, and start the restart watchdog in its own tmux session:
+```bash
+tmux new -d -s kaya-watch "bash scripts/keep_building.sh"
+```
+Every 5 minutes it checks the `kaya` session. If Claude has exited, it starts it again with the resume prompt below.
+If Claude has been idle for 10 minutes (a usage-limit pause looks like this), it types a "continue" message, at most
+every 20 minutes. It stops by itself once `HANDOFF.md` exists or at 19:00 IST Sunday. Log: `runs/keep_building.log`.
+Check it with `bash scripts/keep_building.sh --check`; stop it with `touch runs/STOP_WATCHDOG`.
+
+Start tmux from a normal terminal window, not VS Code's built-in terminal: tmux keeps the environment of the
+terminal that first started it, and VS Code's (a snap) breaks the shell inside tmux. You can close the terminal; the build keeps running. Don't use the same Claude account anywhere else until
 Sunday, because usage limits are shared.
 
 ## While it runs (optional)
@@ -92,7 +102,7 @@ Sunday, because usage limits are shared.
 - **If Claude has stopped** (a usage-limit message, a crash or a reboot):
   1. Wait for the reset time if one is shown.
   2. Run `tmux attach -t kaya` (or `tmux new -s kaya` after a reboot).
-  3. Run `claude --model opus --effort high` and paste:
+  3. Run `claude --model opus --effort medium` and paste:
      > Read CLAUDE.md, plan.md and STATUS.md, then continue from the next action in STATUS.md. Same rules: work
      > autonomously and don't ask me questions.
 - Don't edit files in the folder while the build runs.

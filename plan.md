@@ -106,7 +106,7 @@ the machine is in when they start.
    allowlist would stall the run, because subagents call `$KAYA_HOME/.venv/bin/python` by absolute path and work in
    worktrees. So agents **cannot sudo**: anything that needs root is a human step (section 14, row 1). Agents
    **never push**: people push at the end.
-7. In Claude Code, select **Opus 5.5** with **high** effort (section 4), open this folder, and paste:
+7. In Claude Code, select **Opus 5.5** with **medium** effort (section 4), open this folder, and paste:
    > Read CLAUDE.md and plan.md in full, then execute plan.md starting at phase P0. Work autonomously until
    > HANDOFF.md is written. Do not ask me questions: when blocked, follow plan.md sections 14 and 15 and record the
    > decision in STATUS.md. Keep STATUS.md current at every gate.
@@ -163,7 +163,7 @@ choice and the exact hardware in `docs/PRIVATE_DEPLOYMENT.md`. Example tags (the
 | CPU only, 16–31 GB RAM (**the build machine**) | about 9B, 4-bit | **`qwen3.5:9b`** (official library tag, Q4_K_M); if absent, `qwen3:8b`; `qwen3:4b` as the fast option |
 | Under 16 GB RAM, no GPU | not feasible here | WP-P ships the script and docs; the comparison says "not measured on this machine" |
 
-**Private on the build machine (decided).** The build laptop has no GPU and 16 GB of RAM, so a 4-bit model of about 9B
+**Private on the build machine (decided).** The build laptop has no GPU and 16 GB of RAM (Linux reports 14 GiB usable), so a 4-bit model of about 9B
 parameters is the largest that fits next to Claude Code (about 6 GB of weights plus 2–3 GB of KV cache at a
 16,384-token context). Use official `ollama.com/library` tags only (community fine-tunes have unclear provenance).
 Expect a CPU to process prompts at tens to low hundreds of tokens a second and to generate single-digit tokens a
@@ -249,7 +249,15 @@ with the URL and date recorded) so a buyer knows the cost at scale. Private-mode
 data. Confidential projects use the private profile; the README says this plainly.
 
 ### Build time: Claude Code itself
-- Orchestrator and subagents: **Opus 5.5, high effort** (`model: "opus"` on Agent calls), on the Claude Pro login.
+- The binding limit is the Claude Pro usage allowance, not model quality: a pause for a usage limit costs hours. So:
+  - **Orchestrator:** Opus 5.5, **medium** effort (the session is launched with `--model opus --effort medium`).
+  - **Opus** (`model: "opus"` on Agent calls) for WP-0 (the foundation everything depends on) and every review
+    subagent (12.4).
+  - **Sonnet 5.5** (`model: "sonnet"`) for every other WP: WP-DATA, WP-HO1/HO2, WP-A to WP-H, WP-P, WP-INT helpers and
+    WP-DOCS. If a WP fails review twice on Sonnet, re-brief it once on Opus before shipping it `beta`.
+  - If usage limits still stop the run repeatedly, cut parallel subagents to 2 (section 14, row 10).
+- A watchdog (`scripts/keep_building.sh`, started by people at launch) types "continue" into the session after a
+  usage-limit pause and restarts Claude Code if it exits. Treat such a message as the restart procedure in 12.6.
 - Claude Code never calls the specialists' providers directly except through `python -m kaya ...` runs.
 
 ### Tech stack
@@ -1190,7 +1198,9 @@ data, prompts or outputs leave it. They must work fully offline, stay close in a
 quickly, deploy with one command, and say what setup they ran on. The engine already has the private profile and the
 network guard (section 8, item 14). WP-P makes it real:
 1. **Model.** The build machine is CPU-only with 16 GB of RAM (check the newest `runs/preflight-*.txt`), so use
-   `qwen3.5:9b` from the official library (`qwen3:8b` if that tag is absent). Confirm it is tagged "tools". Then:
+   `qwen3.5:9b` from the official library (`qwen3:8b` if that tag is absent). Confirm it is tagged "tools".
+   Linux reports only 14 GiB on this laptop, and `qwen3:4b` is already pulled. Run the 9B only when `free -g` shows at
+   least 9 GB available; otherwise use `qwen3:4b` and say so in the report. Then:
    - `ollama pull` it;
    - `ollama create kaya-private -f config/Modelfile.private` with `num_ctx` 16384;
    - pull `qwen3:4b` as the fast option.
