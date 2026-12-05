@@ -11,20 +11,12 @@ import random
 from datetime import date, timedelta
 from pathlib import Path
 
+from kaya.datagen import FOOTER
+from kaya.datagen.names import pick as _pick
 from kaya.schemas import make_item_key
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "evals" / "dev" / "schedule_delivery_risk"
-FOOTER = "Synthetic test document, Kaya hackathon"
-NAMES = ROOT / "data" / "processed" / "fictional_names_dev.txt"
-
-
-def pick(n: int, seed: int) -> list[str]:
-    """n distinct fictional dev-pool company names, deterministic in the seed."""
-    pool = [ln.strip() for ln in NAMES.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
-    return random.Random(seed).sample(pool, n)
-
-
 EQUIPMENT = ["medium-voltage switchgear", "power transformer", "standby generator", "UPS system", "power distribution unit",
              "automatic transfer switch", "busway", "paralleling switchgear", "static transfer switch", "battery cabinet"]
 
@@ -125,7 +117,7 @@ def make_case(idx: int, seed: int, n_trains: int, n_fill: int, n_crit: int, trap
         w.writeheader()
         w.writerows(rows)
     (d / "docs" / "README.txt").write_text(FOOTER + "\n", encoding="utf-8")
-    vendors = pick(n_trains, seed)
+    vendors = _pick("dev", n_trains, seed)
     item_rows = [r for r in rows if r["item_key"]]
     key: dict = {"expected_status": ["needs_review", "not_found"] if trap else "ok"}
     pos: list[dict] = []

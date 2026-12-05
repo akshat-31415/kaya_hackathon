@@ -55,3 +55,9 @@ def test_outcome_statuses():
     assert logic.compute({"item": {"description": "x"}}, rows, "generator").status == "needs_review"
     assert logic.compute({"item": {"description": "quantum busbar"}}, rows, None).status == "not_found"
     assert logic.compute({"item": {"description": "quantum busbar"}}, rows, "none").status == "not_found"
+
+
+def test_stale_rows_are_ignored():
+    r = core.build_range([row("transformer", mid=50, as_of="2021"), row("transformer", mid=120, as_of="2024"),
+                          row("transformer", mid=128, as_of="2025-Q2")])
+    assert r.p10 == 120.0 and len(r.rows) == 2

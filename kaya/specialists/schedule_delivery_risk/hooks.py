@@ -79,3 +79,13 @@ def run(inp: Input, ctx: RunContext) -> Final:
         findings.append(ctx.finding(f["claim"], [ev], f["confidence"], label=f["label"]))
     return Final(result=out.result, findings=findings, warnings=out.warnings,
                  confidence=None if findings else 0.85)
+
+
+def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
+    """Drop evidence ids in the result that grounding cannot verify (quotes are schedule cells, so none expected)."""
+    if not isinstance(final.result, dict):
+        return final
+    ok = ctx.verified_evidence_ids()
+    for item in final.result.get("at_risk", []):
+        item["evidence_ids"] = [e for e in item.get("evidence_ids", []) if e in ok]
+    return final

@@ -74,14 +74,33 @@ class Range:
     p50_rows: list[Any] = field(default_factory=list)
 
 
+RECENT_MONTHS = 36
+
+
+def _months(as_of: str) -> int:
+    y, m, _ = _as_of_key(as_of)
+    return y * 12 + m
+
+
+def recent_rows(rows: Sequence[Any]) -> list[Any]:
+    """Rows within RECENT_MONTHS of the newest row (older market conditions are not relevant); all rows when
+    that would leave fewer than MIN_ROWS."""
+    dated = [r for r in rows if _as_of_key(r.as_of)[0]]
+    if not dated:
+        return list(rows)
+    newest = max(_months(r.as_of) for r in dated)
+    keep = [r for r in rows if _as_of_key(r.as_of)[0] and newest - _months(r.as_of) <= RECENT_MONTHS]
+    return keep if len(keep) >= MIN_ROWS else list(rows)
+
+
 def build_range(rows: Sequence[Any]) -> Range | None:
     """P10/P50/P90 in weeks from reference rows, or None when fewer than MIN_ROWS usable rows.
 
     P50: mean of the most recent `survey_average` rows (those sharing the latest as_of); with no survey rows,
-    the median of all row centers. P10/P90: the minimum and maximum of every low/mid/high value in the rows,
+    the median of all row centers. Rows older than 36 months before the newest row are ignored. P10/P90: the minimum and maximum of every low/mid/high value in the rows,
     widened by 15% (P10 down, P90 up) when row centers disagree by more than 30% (max-min over min).
     """
-    usable = [r for r in rows if center(r) is not None]
+    usable = recent_rows([r for r in rows if center(r) is not None])
     if len(usable) < MIN_ROWS:
         return None
     surveys = [r for r in usable if r.kind == "survey_average" and r.mid_weeks is not None]

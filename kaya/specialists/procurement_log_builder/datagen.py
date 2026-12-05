@@ -8,26 +8,20 @@ import json
 import random
 from datetime import date, timedelta
 from pathlib import Path
-from types import SimpleNamespace
 
+from kaya.lookups import leadtime
 from kaya.schemas import make_item_key
 from kaya.specialists.lead_time_predictor import core as lt
 from kaya.specialists.procurement_log_builder import core
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "evals" / "dev" / "procurement_log_builder"
-FOOTER = "Synthetic test document, Kaya hackathon"
+from kaya.datagen import FOOTER
 TODAY = "2026-12-05"
 
 
 def _ref_rows() -> list:
-    out = []
-    with open(ROOT / "data" / "processed" / "lead_time_reference.csv", encoding="utf-8", newline="") as fh:
-        for d in csv.DictReader(fh):
-            f = lambda k: float(d[k]) if d[k] else None  # noqa: E731
-            out.append(SimpleNamespace(category=d["category"], low_weeks=f("low_weeks"), mid_weeks=f("mid_weeks"),
-                                       high_weeks=f("high_weeks"), as_of=d["as_of"], kind=d["kind"]))
-    return out
+    return leadtime.load_rows()
 
 
 def _write(case: dict) -> None:
