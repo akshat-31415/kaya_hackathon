@@ -1,10 +1,11 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 18:27 · **Phase:** P2
+- **UTC:** 2026-12-05 18:45 · **Phase:** P2
 - **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
   review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
-  Pilot dev re-gate on nemotron running in background (runs/orch_pilot_eval.log, tag ORCH).
+  Pilot dev row 0.944 (n=3; 001 gemini-cached 0.923, 002 nemotron 0.909 in 504 s, 003 trap OK).
+  Final held-out eval must use `--workers 6` (nemotron ~1.5–8 min per case; 180 cases).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
 - At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
 - Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e.
@@ -88,3 +89,5 @@
     cloud call timeout 300 s (6b6b9bd). Pilot dev re-run: 001 answered from Gemini cache (0.923), 002 failed (nemotron
     timeout → Gemini 429), 003 trap OK → row 0.641 (models: gemini). Re-running 002 on nemotron; the pilot's headline
     row must be re-measured on nemotron only (rule 43).
+19. `python -m kaya eval --workers N` (d477497): parallel worker processes (eval_env isolated per process). Needed
+    because nemotron runs take minutes; 180 held-out cases sequential would take ~15 h.
