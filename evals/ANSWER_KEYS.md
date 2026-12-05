@@ -70,3 +70,7 @@ are allowed; these are required unless marked optional.
 - product_equivalents_finder: an alternative may have `model_aliases` (other spellings of the same model).
 - lead_time_predictor: the primary metric is coverage (published value inside P10–P90); a case whose status is
   acceptable but returns no range counts as not covered unless `expected_status` is a trap status.
+- procurement_log_builder (decided policy, since the card leaves it open): order_by = need_by − round_half_up(weeks×7)
+  days − submittal_review_days − shipping_days, for P50 and P90 lead times; `long_lead` = P50 lead time ≥ 26 weeks;
+  `status` = `late` if order_by_p50 < today, else `at_risk` if order_by_p90 < today, else `on_track`; `today` comes
+  from the Input's `today` field; days_of_float_today = order_by_p50 − today in days.
