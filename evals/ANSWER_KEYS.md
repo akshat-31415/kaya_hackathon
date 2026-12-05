@@ -56,3 +56,17 @@ are allowed; these are required unless marked optional.
 | delivery_document_matcher | `lines`: [{`doc_line`, `po_number`, `po_line`, `status`}] |
 | invoice_three_way_match | `discrepancy_kinds`: [kind], `approve` (bool) |
 | supplier_risk_monitor | `no_alerts_for`: [vendor] (fictional vendors), `rubric` (optional) |
+
+## Semantics (clarifications, binding for scorers)
+- Every case also has a top-level `trap` bool. Some non-trap keys accept `["ok", "needs_review"]` when the honest
+  answer can legitimately be either; the scorer then grades the content only when the status is `ok`.
+- Extra key fields may exist; scorers must not require them.
+- bid_leveling: `base_totals` are the sums of the bid lines (recomputed), not the bidder's stated total. `exclusions`
+  may include items with a `type` (exclusion, condition, alternate, ...). Items a bidder silently omits are listed
+  in the optional `not_mentioned_items` (no text to match); exclusion recall uses `exclusions` only.
+- schedule_delivery_risk: `critical_items` = items whose delay, applied alone, shifts a milestone. `milestone_impacts`
+  = milestone early-finish shift with all delays applied together.
+- price_escalation_analyzer: trap keys have `justified_pct` and `justified_amount` null.
+- product_equivalents_finder: an alternative may have `model_aliases` (other spellings of the same model).
+- lead_time_predictor: the primary metric is coverage (published value inside P10–P90); a case whose status is
+  acceptable but returns no range counts as not covered unless `expected_status` is a trap status.
