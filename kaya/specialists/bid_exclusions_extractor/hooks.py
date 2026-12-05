@@ -159,6 +159,11 @@ def drafts_from(cands: list[Cand], decisions: list[Decision], extra: list[Statem
     return out + list(extra), pos
 
 
+def bid_path(ctx: RunContext, ref) -> str:  # noqa: ANN001 (DocumentRef or dict)
+    """The bid file's path resolved for this run (a cached document may carry the path of an earlier run)."""
+    return str(ingest.resolve_path(ref, ctx.base_dir))
+
+
 def ingest_bid(ctx: RunContext, ref) -> ingest.Document:  # noqa: ANN001 (DocumentRef or dict)
     """Ingest a bid. For XLSX files, add the text the engine's reader leaves out: sheets with no row of two or more
     filled cells (single-column letters) and rows above a sheet's first table header. Those rows become units with a
@@ -169,7 +174,7 @@ def ingest_bid(ctx: RunContext, ref) -> ingest.Document:  # noqa: ANN001 (Docume
     import openpyxl
 
     try:
-        wb = openpyxl.load_workbook(doc.path, data_only=True, read_only=True)
+        wb = openpyxl.load_workbook(bid_path(ctx, ref), data_only=True, read_only=True)
     except Exception:  # noqa: BLE001 (a damaged workbook stays as the engine read it)
         return doc
     extra: list[ingest.Unit] = []
