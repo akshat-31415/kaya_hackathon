@@ -1,0 +1,134 @@
+"""Offline tests for the bid price parser and arithmetic checks (core of #17, reused by #15 and #16)."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+
+from evals.scorers import bid_math_checker as scorer
+from kaya.specialists.bid_math_checker import core
+
+CASES = Path(__file__).resolve().parents[2] / "evals" / "dev" / "bid_math_checker"
+
+
+def line(bidder, no, desc, qty, unit, up, ext=None, **kw):
+    return core.LineRec(bidder, no, desc, qty, unit, up, ext if ext is not None else round(qty * up, 2), **kw)
+
+
+def test_parse_number_and_units():
+    assert core.parse_number("$1,234.50") == 1234.5
+    assert core.parse_number("(12)") == -12.0
+    assert core.parse_number("Excluded") is None and core.parse_number("-") is None and core.parse_number("") is None
+    assert core.norm_unit("L.F.") == core.norm_unit("linear feet") == "linear foot"
+    assert core.norm_unit("EA") == core.norm_unit("each")
+
+
+def test_header_variants_and_total_row():
+    grid = core.Grid([["No.", "Scope Item", "Qty", "Unit", "Unit Price", "Total"],
+                      ["1", "Widget", "2", "EA", "10.00", "20.00"],
+                      ["2", "Service", "1", "LS", "Excluded", "Excluded"],
+                      ["", "Total Bid", "", "", "", "20.00"]], page=2)
+    lines, total, cols, _ = core.parse_grid(grid, "Acme")
+    assert [ln.line_no for ln in lines] == ["1", "2"]
+    assert lines[1].price_text == "Excluded" and lines[1].amount is None
+    assert total is not None and total.value == 20.0 and lines[0].locator == {"page": 2}
+
+
+def test_extension_sum_checks():
+    bid = core.ParsedBid("A", [line("A", "1", "x", 2, "EA", 10.0, 25.0), line("A", "2", "y", 1, "LS", 5.0)],
+                         core.TotalRec(35.0, {"page": 1}, "Total 35.00"))
+    errs = core.check_bid_lines([bid])
+    kinds = {(e.kind, e.line_no): (e.expected, e.found) for e in errs}
+    assert kinds[("extension", "1")] == (20.0, 25.0)
+    assert kinds[("sum", None)] == (30.0, 35.0)  # stated total against the sum of stated extensions
+
+
+def test_unit_price_governs_base_total():
+    b = core.ParsedBid("A", [line("A", "1", "x", 2, "EA", 10.0, 25.0)])
+    assert core.bid_total(b) == 20.0
+
+
+def _bids(prices, units=None):
+    out = []
+    for i, p in enumerate(prices):
+        u = (units or ["EA"] * len(prices))[i]
+        out.append(core.ParsedBid(f"B{i}", [line(f"B{i}", "1", "Switch panel", 1, u, p)]))
+    return out
+
+
+def test_outlier_needs_two_other_bidders_and_uses_median_of_others():
+    kinds = lambda bids: [e.kind for e in core.check_bid_lines(bids)]  # noqa: E731
+    assert kinds(_bids([100, 105, 98, 260])) == ["outlier"]
+    assert kinds(_bids([100, 105, 98, 195])) == []        # under 2x the median of the others
+    assert kinds(_bids([100, 105, 98, 40])) == ["outlier"]  # under 0.5x
+    assert kinds(_bids([100, 260])) == []                   # only one other bidder: no median
+
+
+def test_unit_mismatch_skips_outlier():
+    errs = core.check_bid_lines(_bids([100, 105, 98, 500], ["EA", "EA", "EA", "LF"]))
+    assert [e.kind for e in errs] == ["unit_mismatch"]
+
+
+def test_unbalanced_needs_offsetting_low_price_and_competitive_total():
+    def bid(name, p1, p2):
+        return core.ParsedBid(name, [line(name, "1", "Main equipment", 1, "LS", p1),
+                                     line(name, "2", "Mobilization", 1, "LS", p2)])
+    bids = [bid("A", 1000, 100), bid("B", 1010, 95), bid("C", 990, 105), bid("D", 400, 300)]
+    kinds = {(e.bidder, e.line_no): e.kind for e in core.check_bid_lines(bids)}
+    assert kinds == {("D", "1"): "outlier", ("D", "2"): "unbalanced"}
+
+
+def test_find_bidder():
+    assert core.find_bidder("Bid Proposal - Zed Works\nBidder: Zed Works\n") == "Zed Works"
+    assert core.find_bidder("Bid letter | Bidder: Yarn Co") == "Yarn Co"
+    assert core.find_bidder("nothing here") is None
+
+
+def _load(case_id):
+    d = CASES / case_id
+    if not (d / "case.json").exists():
+        pytest.skip("dev case not built")
+    case = json.loads((d / "case.json").read_text())
+    bids = [b for ref in case["input"]["bids"] for b in core.parse_bid_file(d / ref["path"])]
+    return case, bids
+
+
+def _env(errors, status="ok"):
+    return {"status": status, "result": {"errors": errors}}
+
+
+def _as_out(errs):
+    return [{"bidder": e.bidder, "line_no": e.line_no, "kind": e.kind} for e in core.check_bid_lines(errs)]
+
+
+def test_synthetic_dev_case_is_found_exactly():
+    case, bids = _load("bm_dev_002")
+    s = scorer.score(case, _env(_as_out(bids)))
+    assert s["metrics"]["fp"] == 0 and s["primary"] == 1.0, s
+
+
+def test_real_dev_case_finds_seeded_errors():
+    case, bids = _load("bm_dev_001")
+    s = scorer.score(case, _env(_as_out(bids)))
+    assert s["metrics"]["fn"] == 0 and s["metrics"]["fp"] == 0, s
+    assert s["metrics"]["ignored_unlisted_soft"] > 0  # genuine outliers in the real tab are not penalised
+
+
+def test_trap_page_is_unreadable():
+    case, bids = _load("bm_dev_003")
+    blind = [b for b in bids if not b.lines]
+    assert len(blind) == 1 and blind[0].unreadable_pages and "no price table could be read" in blind[0].warnings[0]
+
+
+def test_scorer_rules():
+    case = {"kind": "synthetic", "trap": False, "answer_key": {"expected_status": "ok",
+            "errors": [{"bidder": "A Co", "line_no": "02", "kind": "extension"}]}}
+    assert scorer.score(case, _env([{"bidder": "A Co", "line_no": "2", "kind": "extension"}]))["primary"] == 1.0
+    assert scorer.score(case, _env([], status="needs_review"))["primary"] == 0.0
+    both = scorer.score(case, _env([{"bidder": "A Co", "line_no": "2", "kind": "extension"},
+                                    {"bidder": "A Co", "line_no": "5", "kind": "extension"}]))
+    assert both["metrics"]["fp"] == 1 and both["primary"] == pytest.approx(2 / 3)
+    trap = {"trap": True, "answer_key": {"expected_status": ["needs_review"]}}
+    assert scorer.score(trap, _env([], status="needs_review"))["primary"] == 1.0
+    assert scorer.score(trap, _env([], status="ok"))["primary"] == 0.0

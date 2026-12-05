@@ -1,0 +1,440 @@
+{
+  "case_id": "aw_dev_002",
+  "specialist": "award_memo_writer",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "bid_leveling": {
+      "bidders": [
+        "Braitairi Electrical Products",
+        "Hindrike Backup Power",
+        "Fenbulain Switchgear Works",
+        "Brutris Switchgear Works"
+      ],
+      "matrix": [
+        {
+          "item_key": "switchgear-item01-1ff529",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 226926.8,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 230235.85,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 224193.83,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item02-c7ded3",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 67302.6,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 64341.24,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 66481.08,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item03-48da1b",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 10539.36,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 10101.54,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item04-db8d17",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 15859.87,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 16417.15,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 15877.18,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item05-8034f6",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 7765.65,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 7553.53,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item06-52cbd9",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 9289.19,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 9378.43,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item07-415e38",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 12552.04,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 12144.53,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 12530.52,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item08-5378fd",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 17779.91,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 17632.92,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 17041.07,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item09-4c5694",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 3133.28,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "included",
+              "price": 3087.36,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 3116.32,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "switchgear-item10-dfb633",
+          "cells": [
+            {
+              "bidder": "Braitairi Electrical Products",
+              "status": "included",
+              "price": 6866.51,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Hindrike Backup Power",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fenbulain Switchgear Works",
+              "status": "included",
+              "price": 6547.46,
+              "evidence_id": null
+            }
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "bidder": "Braitairi Electrical Products",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 45 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Performance and payment bonds are not included in the price.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "Prices are subject to adjustment if the order is not released within the validity period.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Our proposal excludes seismic certification and anchorage.",
+              "affects": "seismic certification and anchorage",
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Our proposal excludes the factory witness test.",
+              "affects": "the factory witness test",
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Hindrike Backup Power",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 90 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "Prices are subject to adjustment if the order is not released within the validity period.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Performance and payment bonds are not included in the price.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Our proposal excludes ground-fault protection.",
+              "affects": "ground-fault protection",
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "The price shown does not cover the spare parts kit.",
+              "affects": "the spare parts kit",
+              "evidence_id": null
+            },
+            {
+              "type": "clarification",
+              "text": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Fenbulain Switchgear Works",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 90 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Performance and payment bonds are not included in the price.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        }
+      ],
+      "math_errors": [],
+      "adjustments": [
+        {
+          "bidder": "Hindrike Backup Power",
+          "item_key": "switchgear-item03-48da1b",
+          "amount": 10320.45,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Braitairi Electrical Products",
+          "item_key": "switchgear-item05-8034f6",
+          "amount": 7659.59,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Braitairi Electrical Products",
+          "item_key": "switchgear-item06-52cbd9",
+          "amount": 9333.81,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Hindrike Backup Power",
+          "item_key": "switchgear-item10-dfb633",
+          "amount": 6706.99,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        }
+      ],
+      "base_totals": [
+        {
+          "bidder": "Braitairi Electrical Products",
+          "total": 360960.37
+        },
+        {
+          "bidder": "Hindrike Backup Power",
+          "total": 360913.89
+        },
+        {
+          "bidder": "Fenbulain Switchgear Works",
+          "total": 372820.96
+        },
+        {
+          "bidder": "Brutris Switchgear Works",
+          "total": null
+        }
+      ],
+      "leveled_totals": [
+        {
+          "bidder": "Braitairi Electrical Products",
+          "total": 377953.77
+        },
+        {
+          "bidder": "Hindrike Backup Power",
+          "total": 377941.33
+        },
+        {
+          "bidder": "Fenbulain Switchgear Works",
+          "total": 372820.96
+        },
+        {
+          "bidder": "Brutris Switchgear Works",
+          "total": null
+        }
+      ],
+      "recommendation": {
+        "bidder": null,
+        "reasons": [],
+        "risks": [
+          "Brutris Switchgear Works: the price schedule is unreadable, so this bid could not be priced or leveled."
+        ]
+      }
+    },
+    "prequal": null
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review"
+    ],
+    "trap": true,
+    "recommended_bidder": null
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids.result_from_plan",
+    "seed": 403,
+    "sources": []
+  },
+  "notes": "the upstream result has no recommendation because a bid was unreadable: the memo writer must not invent an award, needs_review"
+}

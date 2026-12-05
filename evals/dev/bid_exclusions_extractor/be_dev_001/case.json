@@ -1,0 +1,45 @@
+{
+  "case_id": "be_dev_001",
+  "specialist": "bid_exclusions_extractor",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "bid_doc": {
+      "path": "docs/bid.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "bidder": "Sionkaijil Switchgear Works",
+    "items": [
+      {
+        "type": "exclusion",
+        "text_contains": "Our proposal excludes seismic certification and anchorage"
+      },
+      {
+        "type": "assumption",
+        "text_contains": "We have assumed that the owner will provide a concrete pad ready for installation"
+      },
+      {
+        "type": "condition",
+        "text_contains": "The price for the metering and power monitoring package is conditional on site access being available for a single continuous delivery"
+      },
+      {
+        "type": "exclusion",
+        "text_contains": "Permit and inspection fees are by others"
+      },
+      {
+        "type": "validity",
+        "text_contains": "This proposal is valid for 60 days from the bid date"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 201,
+    "sources": []
+  },
+  "notes": "exclusions, conditions, alternates, assumptions and a validity statement buried in bid-letter prose"
+}

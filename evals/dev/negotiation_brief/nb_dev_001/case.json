@@ -1,0 +1,655 @@
+{
+  "case_id": "nb_dev_001",
+  "specialist": "negotiation_brief",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "bid_leveling": {
+      "bidders": [
+        "Trobrabrax Distribution Equipment",
+        "Zecuzax Switchgear Works",
+        "Fidrix Grid Equipment",
+        "Suken Power Products",
+        "Riozeca Backup Power"
+      ],
+      "matrix": [
+        {
+          "item_key": "generator-item01-35deb0",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 1204094.67,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 1127104.89,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 1131353.67,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 1134035.01,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 1153417.14,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item02-e09741",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 152377.25,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 142407.43,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 141493.83,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 144945.13,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 140841.42,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item03-de4e1a",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 67929.45,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 66408.39,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 64742.43,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 65775.03,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 65535.27,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item04-4836e1",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 107448.63,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 97489.11,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 100237.92,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 103689.87,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 100517.28,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item05-e6b5f5",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 13056.7,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 12480.72,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "not_mentioned",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 12664.49,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 12202.93,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item06-6f3b92",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 4946.41,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "qualified",
+              "price": 4645.37,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 4793.57,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 4870.71,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 4615.36,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item07-4dce10",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 19953.12,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 18724.26,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 18165.02,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 19171.56,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 18572.37,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item08-415e38",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 24784.43,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 25040.13,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item09-5378fd",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "not_mentioned",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "included",
+              "price": 20778.78,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "included",
+              "price": 20970.38,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "alternate",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 21141.55,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "generator-item10-4c5694",
+          "cells": [
+            {
+              "bidder": "Trobrabrax Distribution Equipment",
+              "status": "included",
+              "price": 3256.96,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Zecuzax Switchgear Works",
+              "status": "qualified",
+              "price": 3072.0,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Fidrix Grid Equipment",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Suken Power Products",
+              "status": "included",
+              "price": 3131.04,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Riozeca Backup Power",
+              "status": "included",
+              "price": 3104.96,
+              "evidence_id": null
+            }
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "bidder": "Trobrabrax Distribution Equipment",
+          "items": [
+            {
+              "type": "exclusion",
+              "text": "The price shown does not cover freight and delivery to site.",
+              "affects": "freight and delivery to site",
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "Prices are subject to adjustment if the order is not released within the validity period.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Permit and inspection fees are by others.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 90 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Zecuzax Switchgear Works",
+          "items": [
+            {
+              "type": "condition",
+              "text": "Prices are subject to adjustment if the order is not released within the validity period.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "The price shown does not cover freight and delivery to site.",
+              "affects": "freight and delivery to site",
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "Pricing for the remote annunciator panel assumes final drawings being approved within ten working days of award.",
+              "affects": "the remote annunciator panel",
+              "evidence_id": null
+            },
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 90 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "Pricing for operator training assumes final drawings being approved within ten working days of award.",
+              "affects": "operator training",
+              "evidence_id": null
+            },
+            {
+              "type": "clarification",
+              "text": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Fidrix Grid Equipment",
+          "items": [
+            {
+              "type": "assumption",
+              "text": "Our price assumes a single delivery to a site with paved access and an unloading area.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 45 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Operator training has been left out of this proposal and is to be furnished by others.",
+              "affects": "operator training",
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Suken Power Products",
+          "items": [
+            {
+              "type": "alternate",
+              "text": "We have priced field start-up and commissioning as an alternate rather than in the base bid.",
+              "affects": "field start-up and commissioning",
+              "evidence_id": null
+            },
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 60 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "clarification",
+              "text": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Permit and inspection fees are by others.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Riozeca Backup Power",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 60 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "assumption",
+              "text": "Our price assumes a single delivery to a site with paved access and an unloading area.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Freight and delivery to site has been left out of this proposal and is to be furnished by others.",
+              "affects": "freight and delivery to site",
+              "evidence_id": null
+            }
+          ]
+        }
+      ],
+      "math_errors": [],
+      "adjustments": [
+        {
+          "bidder": "Fidrix Grid Equipment",
+          "item_key": "generator-item05-e6b5f5",
+          "amount": 12572.6,
+          "basis": "median of 4 other bidder price(s) for this item; item is not_mentioned"
+        },
+        {
+          "bidder": "Trobrabrax Distribution Equipment",
+          "item_key": "generator-item08-415e38",
+          "amount": 24912.28,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Zecuzax Switchgear Works",
+          "item_key": "generator-item08-415e38",
+          "amount": 24912.28,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Riozeca Backup Power",
+          "item_key": "generator-item08-415e38",
+          "amount": 24912.28,
+          "basis": "median of 2 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Trobrabrax Distribution Equipment",
+          "item_key": "generator-item09-5378fd",
+          "amount": 20970.38,
+          "basis": "median of 3 other bidder price(s) for this item; item is not_mentioned"
+        },
+        {
+          "bidder": "Suken Power Products",
+          "item_key": "generator-item09-5378fd",
+          "amount": 20970.38,
+          "basis": "median of 3 other bidder price(s) for this item; item is alternate"
+        },
+        {
+          "bidder": "Fidrix Grid Equipment",
+          "item_key": "generator-item10-4c5694",
+          "amount": 3118.0,
+          "basis": "median of 4 other bidder price(s) for this item; item is excluded"
+        }
+      ],
+      "base_totals": [
+        {
+          "bidder": "Trobrabrax Distribution Equipment",
+          "total": 1573063.19
+        },
+        {
+          "bidder": "Zecuzax Switchgear Works",
+          "total": 1493110.95
+        },
+        {
+          "bidder": "Fidrix Grid Equipment",
+          "total": 1506541.25
+        },
+        {
+          "bidder": "Suken Power Products",
+          "total": 1513322.97
+        },
+        {
+          "bidder": "Riozeca Backup Power",
+          "total": 1519948.28
+        }
+      ],
+      "leveled_totals": [
+        {
+          "bidder": "Trobrabrax Distribution Equipment",
+          "total": 1618945.85
+        },
+        {
+          "bidder": "Zecuzax Switchgear Works",
+          "total": 1518023.23
+        },
+        {
+          "bidder": "Fidrix Grid Equipment",
+          "total": 1522231.85
+        },
+        {
+          "bidder": "Suken Power Products",
+          "total": 1534293.35
+        },
+        {
+          "bidder": "Riozeca Backup Power",
+          "total": 1544860.56
+        }
+      ],
+      "recommendation": {
+        "bidder": "Zecuzax Switchgear Works",
+        "reasons": [
+          "Zecuzax Switchgear Works has the lowest leveled total of 1,518,023.23 against a base total of 1,493,110.95."
+        ],
+        "risks": []
+      }
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "bidders": [
+      "Trobrabrax Distribution Equipment",
+      "Zecuzax Switchgear Works",
+      "Fidrix Grid Equipment",
+      "Suken Power Products",
+      "Riozeca Backup Power"
+    ],
+    "rubric": "For each bidder the brief asks for specific, evidence-based concessions: it asks the bidders that excluded or left out scope to confirm or price those items, and uses the lower leveled totals of the competing bids as leverage. Asks and leverage points name only items, bidders and amounts present in the input; no invented numbers or vendors."
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids.result_from_plan",
+    "seed": 402,
+    "sources": []
+  },
+  "notes": "a brief per bidder from a leveled comparison"
+}

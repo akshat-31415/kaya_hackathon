@@ -1,0 +1,26 @@
+{
+  "case_id": "be_dev_003",
+  "specialist": "bid_exclusions_extractor",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "bid_doc": {
+      "path": "docs/bid.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review"
+    ],
+    "trap": true,
+    "bidder": "Miger Distribution Equipment",
+    "items": []
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 203,
+    "sources": []
+  },
+  "notes": "every page of the bid is a low-resolution image without a text layer: needs_review"
+}
