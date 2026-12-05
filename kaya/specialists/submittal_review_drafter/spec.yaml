@@ -1,0 +1,20 @@
+id: submittal_review_drafter
+number: 22
+name: Submittal review drafter
+tier: 2
+wp: WP-B
+status: beta
+version: 0.1.0
+description: >
+  Drafts a review stamp and comments from a submittal compliance result. Call it after submittal_compliance. Returns the stamp (approved, approved_as_noted, revise_and_resubmit or rejected), set by a fixed rule, and a comment per deviation or missing item.
+input_model: kaya.specialists.submittal_review_drafter.models:Input
+result_model: kaya.specialists.submittal_review_drafter.models:Result
+prompt: prompt.md
+tools: []
+model_role: main
+effort: medium
+max_tokens: 16000
+max_turns: 8
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: [submittal_compliance]

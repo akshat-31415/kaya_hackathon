@@ -1,0 +1,20 @@
+id: country_of_origin_check
+number: 11
+name: Country-of-origin check
+tier: 3
+wp: WP-E
+status: beta
+version: 0.1.0
+description: >
+  Looks for a product's country of origin and any domestic-content claim in documents. Call it with the product and documents. Returns the origin and claim as quoted, or nothing when the documents do not say.
+input_model: kaya.specialists.country_of_origin_check.models:Input
+result_model: kaya.specialists.country_of_origin_check.models:Result
+prompt: prompt.md
+tools: [read_document, search_documents]
+model_role: light
+effort: low
+max_tokens: 16000
+max_turns: 6
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []
