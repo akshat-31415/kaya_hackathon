@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.item_record_linker.models:Input
 result_model: kaya.specialists.item_record_linker.models:Result
 prompt: prompt.md
-tools: [calculator]
+tools: []
 model_role: main
-effort: high
-max_tokens: 16000
-max_turns: 12
+effort: medium
+max_tokens: 3000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []
