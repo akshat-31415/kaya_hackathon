@@ -3,7 +3,7 @@ number: 11
 name: Country-of-origin check
 tier: 3
 wp: WP-E
-status: beta
+status: active
 version: 0.1.0
 description: >
   Looks for a product's country of origin and any domestic-content claim in documents. Call it with the product and documents. Returns the origin and claim as quoted, or nothing when the documents do not say.

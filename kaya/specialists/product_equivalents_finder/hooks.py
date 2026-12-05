@@ -170,6 +170,14 @@ def overall(checks: list[RequirementCheck], reqs: list[SpecRequirement]) -> str:
     return "partial"
 
 
+def _line_with(text: str, model: str) -> str:
+    """A short verbatim line of the unit text that contains the model number."""
+    for line in re.split(r"(?<=[.!?])\s+|\n", text):
+        if _norm_id(model) in _norm_id(line):
+            return line.strip()[:200]
+    return model
+
+
 def _values_for(model: str, ex: DocExtraction) -> dict[str, FoundValue]:
     """The value entries that apply to one model (an entry naming the model beats a shared one)."""
     out: dict[str, FoundValue] = {}
@@ -187,7 +195,7 @@ def _values_for(model: str, ex: DocExtraction) -> dict[str, FoundValue]:
 def _assemble_doc(inp: Input, doc: ingest.Document, ex: DocExtraction, ref: DocumentRef, ctx: RunContext,
                   ) -> list[tuple[Alternative, list[str], str]]:
     """Alternatives (with model evidence id and claim) from one extraction; unverifiable models are dropped."""
-    out = []
+    out, seen = [], set()
     spec_id = (_norm_id(inp.specified.manufacturer), _norm_id(inp.specified.model))
     text_norm = normalize(doc.full_text())
     for p in ex.products[:MAX_PRODUCTS_PER_DOC]:
@@ -197,13 +205,17 @@ def _assemble_doc(inp: Input, doc: ingest.Document, ex: DocExtraction, ref: Docu
             continue
         if inp.specified.model and (_norm_id(p.manufacturer), _norm_id(p.model)) == spec_id:
             continue  # the specified product itself is not an alternative
-        mid = ctx.add_evidence(doc.source_id, p.model_quote, unit.locator, doc.title)
+        if (src := (doc.source_id, _norm_id(p.model))) in seen:
+            continue  # the same model listed twice
+        seen.add(src)
+        quote = p.model_quote if _norm_id(p.model) in _norm_id(p.model_quote) else _line_with(unit.text, p.model)
+        mid = ctx.add_evidence(doc.source_id, quote, unit.locator, doc.title)
         by_req = _values_for(p.model, ex)
         checks = [_check_requirement(r, by_req.get(r.req_id), doc, ctx) for r in inp.requirements]
         maker = p.manufacturer if p.manufacturer and normalize(p.manufacturer) in text_norm else None
         alt = Alternative(manufacturer=maker or "not stated in source", model=p.model.strip(), source=ref,
                           per_requirement=checks, overall=overall(checks, inp.requirements))
-        out.append((alt, [mid] + [c.evidence_id for c in checks if c.evidence_id], p.model_quote))
+        out.append((alt, [mid] + [c.evidence_id for c in checks if c.evidence_id], quote))
     return out
 
 

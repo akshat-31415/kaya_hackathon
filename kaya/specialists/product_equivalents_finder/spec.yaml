@@ -3,7 +3,7 @@ number: 9
 name: Product discovery (equivalents)
 tier: 1
 wp: WP-E
-status: beta
+status: active
 version: 0.1.0
 description: >
   Finds products equivalent to a specified one against a list of requirements. Call it with the specified product, requirements, optional local data sheets, a count and whether to use the web. Returns alternatives whose model numbers appear in a source, with a per-requirement meets, falls_short or unknown status and an overall judgement.

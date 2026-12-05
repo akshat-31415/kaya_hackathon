@@ -160,3 +160,14 @@ def test_resolve_found_repairs_sloppy_model_output():
     assert resolve_found("kW", "750", None, "C750D6E\n750 (938)") == ("750", None)
     assert resolve_found("kW", "", None, "C750D6E\n750 (938)") == (None, None)  # ambiguous: no value
     assert resolve_found("kg", "40", None, "Weight: 40 lb") == ("40", "lb")
+
+
+def test_duplicate_models_collapse_and_model_quote_names_the_model(tmp_path, state_dir, fake_llm):
+    reqs = [_req(1, "motor power", "min", "1", "kW")]
+    chk = [{"req_id": "R1", "found_value": "2", "found_unit": "kW", "quote": "Motor power: 2 kW"}]
+    p = _prod("PX-100", [dict(c) for c in chk], quote="Weight: 40 kg")  # quote lacks the model number
+    q = _prod("PX-100", [dict(c) for c in chk], quote="Weight: 40 kg")
+    fake_llm.add(_extraction([p, q]), specialist="product_equivalents_finder", result_model="DocExtraction")
+    env = run_specialist("product_equivalents_finder", _case(tmp_path, reqs))
+    assert len(env.result["alternatives"]) == 1
+    assert env.status == "ok" and not any("removed" in w for w in env.warnings), env.warnings

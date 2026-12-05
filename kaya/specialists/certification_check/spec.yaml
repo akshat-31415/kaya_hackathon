@@ -3,7 +3,7 @@ number: 10
 name: Certification and listing check
 tier: 3
 wp: WP-E
-status: beta
+status: active
 version: 0.1.0
 description: >
   Checks whether claimed certifications or listings for a product are supported by documents. Call it with the product, the claims and documents. Returns each claim as confirmed, not_found or contradicted with a citation.
