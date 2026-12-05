@@ -37,7 +37,7 @@
 | WP-HO2 | built 17:43 (+ #22 mandatory-flag regen) | main checkout, evals/heldout only (_build_ho2) | 80 cases, check_all OK vs wp-0m. TODO after G1: re-run `evals/heldout/_build_ho2/check_all.py <main root>` |
 | WP-C | paused, awaiting G1 (b214d1c) | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
-| WP-B | review (0052ecd) | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
+| WP-B | fixing after review 1 FAIL (due 20:45): #21 numeric status fell back to the model; spec-only route no cheap path | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
 | WP-P | running (~18:50) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
@@ -100,3 +100,5 @@
 21. OCR added to ingest (61c6b08): PyMuPDF built-in Tesseract + public eng.traineddata (tessdata_fast, Apache-2.0,
     data/raw/ocr, sha256 in SOURCES.md). PNG scans → Document kind "scan" with page text; text-less PDF pages OCRed. Held-out
     sets contain PNG scans for #16, #21, #23, #27, #28, #29; without OCR those would all end needs_review. Works offline.
+22. #22 stamp: a non-mandatory missing item is minor → approved_as_noted (recorded in ANSWER_KEYS.md). Possible later
+    engine change: ingest exposes nested UFGS SUBMITTALS items as units (#2 currently cites a unit it appends itself).
