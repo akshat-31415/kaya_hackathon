@@ -145,7 +145,7 @@ def _fake_reader(plan):
     by_name = {b.name: b for b in plan.bidders}
 
     def respond(messages):
-        text = json.dumps(messages).replace("\\\\n", "\n")
+        text = json.dumps(messages).replace("\\\\n", "\n").replace("\\n", "\n")
         out = []
         for m in re.finditer(r'<bidder_lines bidder=\\"(.*?)\\" source_id=\\"(.*?)\\">(.*?)</bidder_lines>', text, re.S):
             name, sid, body = m.groups()
