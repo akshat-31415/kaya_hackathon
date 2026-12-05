@@ -19,8 +19,10 @@ private:
   num_ctx: 16384               # KAYA_PRIVATE_NUM_CTX
   keep_alive: "30m"
   think: false
+  max_llm_calls: 2             # per run, private profile (plan.md section 4); 0 disables the check
+  run_timeout_s: 1800          # run deadline floor in the private profile (CPU model: minutes per call)
 spec_requirements_extractor:  # paragraph batches per extraction call (input tokens, estimated as chars / 4)
   batch_tokens: 6000
-  batch_tokens_private: 2500
+  batch_tokens_private: 5000
   min_batch_tokens: 1000
   reserve_tokens: 3000

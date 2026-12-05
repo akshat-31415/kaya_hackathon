@@ -161,7 +161,12 @@ def run(inp: Input, ctx: RunContext) -> Final:
     budget = int(st["batch_tokens_private" if ctx.profile == "private" else "batch_tokens"])
     budget = min(budget, max(int(st["min_batch_tokens"]), config.max_input_tokens() - int(st["reserve_tokens"])))
     batches = _batches(paras, budget)
-    if len(batches) > MAX_BATCHES:  # keep the call count small: merge into at most MAX_BATCHES batches
+    skipped = 0
+    if ctx.profile == "private":  # private path: at most private.max_llm_calls calls; later paragraphs are reported, not guessed
+        cap = max(1, int(config.settings().get("private", {}).get("max_llm_calls", 2)))
+        skipped = sum(len(b) for b in batches[cap:])
+        batches = batches[:cap]
+    elif len(batches) > MAX_BATCHES:  # keep the call count small: merge into at most MAX_BATCHES batches
         per = -(-len(paras) // MAX_BATCHES)
         batches = [paras[i:i + per] for i in range(0, len(paras), per)]
     by_ref = {p["ref"]: p for p in paras}
@@ -189,7 +194,12 @@ def run(inp: Input, ctx: RunContext) -> Final:
             ctx.warn(f"one batch of {len(batch)} paragraphs returned no usable answer ({finish})")
             continue
         extracted += items
-    return _assemble(doc, by_ref, extracted, failed_batches, len(batches), ctx)
+    final = _assemble(doc, by_ref, extracted, failed_batches, len(batches), ctx)
+    if skipped:
+        ctx.warn(f"private profile: {skipped} paragraphs were not processed (call budget); use the cloud profile for the rest")
+        final.status, final.reason = "needs_review", f"{skipped} paragraphs were not processed in the private profile (call budget)"
+        final.question = "The section is longer than the private profile processes in one run; run it with the cloud profile or split it."
+    return final
 
 
 def _value_in_text(value: str, text: str) -> bool:
