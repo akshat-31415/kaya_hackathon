@@ -282,13 +282,18 @@ def _call_entry(e: dict, role: str, messages: list, tools: list | None, result_m
                 raise RunTimeout(str(lt))
             raise _Failover(str(lt), count_failure=False)
         t0 = time.monotonic()
-        effort_sent = effort if (effort and e.get("features", {}).get("reasoning_effort", True)
+        feats = e.get("features", {})
+        effort_sent = effort if (effort and feats.get("reasoning_effort", True)
                                  and e["provider"] != "ollama") else None
+        # per-provider adjustments from capabilities.json (e.g. a reasoning model that over-thinks at "high")
+        if effort_sent:
+            effort_sent = (feats.get("effort_map") or {}).get(effort_sent, effort_sent)
+        tokens_sent = int(max_tokens * float(feats.get("max_tokens_multiplier", 1)))
         try:
             if e["provider"] == "ollama":
                 resp = _ollama_request(e, messages, tools, result_model, max_tokens, deadline)
             else:
-                resp = _openai_request(e, messages, tools, result_model, effort_sent, max_tokens, deadline)
+                resp = _openai_request(e, messages, tools, result_model, effort_sent, tokens_sent, deadline)
         except _Retryable as r:
             _ledger_entry(e, role, specialist, 0, 0, time.monotonic() - t0, f"error: {r}")
             if r.kind == "rate":
@@ -366,7 +371,7 @@ def _client(e: dict):
         raise _Failover(f"{e.get('key_env')} is not set", count_failure=False)
     ck = (e["base_url"], e.get("key_env"))
     if ck not in _CLIENTS:
-        _CLIENTS[ck] = OpenAI(api_key=key, base_url=e["base_url"], max_retries=0, timeout=180)
+        _CLIENTS[ck] = OpenAI(api_key=key, base_url=e["base_url"], max_retries=0, timeout=300)
     return _CLIENTS[ck]
 
 
