@@ -14,7 +14,7 @@ from kaya.engine import ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import quote_matches
 from kaya.specialists.award_memo_writer.facts import FactBook
-from kaya.specialists.bid_exclusions_extractor.hooks import bidder_evidence, input_budget, is_readable
+from kaya.specialists.bid_exclusions_extractor.hooks import bidder_evidence, ingest_bid, input_budget, is_readable
 from kaya.specialists.bid_math_checker import core
 from kaya.specialists.bid_math_checker.models import Input, MathError, Result
 
@@ -97,7 +97,7 @@ def collect(inp: Input, ctx: RunContext) -> tuple[list[tuple[ingest.Document | N
     pairs: list[tuple[ingest.Document | None, core.ParsedBid]] = _from_input_lines(inp, ctx)
     unreadable: list[str] = []
     for ref in inp.bids:
-        doc = ctx.ingest(ref)
+        doc = ingest_bid(ctx, ref)
         parsed = core.parse_bid_file(doc.path, fallback_bidder=doc.title)
         good = [pb for pb in parsed if pb.lines]
         pairs += [(doc, pb) for pb in good]

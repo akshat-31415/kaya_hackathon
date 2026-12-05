@@ -20,8 +20,8 @@ from kaya.engine import ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import normalize
 from kaya.specialists.award_memo_writer.numbers import allowed_numbers, unsupported_numbers
-from kaya.specialists.bid_exclusions_extractor.hooks import (StatementDraft, assemble, bidder_evidence, input_budget,
-                                                             resolve_bidder)
+from kaya.specialists.bid_exclusions_extractor.hooks import (StatementDraft, assemble, bidder_evidence, ingest_bid,
+                                                             input_budget, resolve_bidder)
 from kaya.specialists.bid_exclusions_extractor.models import Result as ExclusionsResult
 from kaya.specialists.bid_leveling.leveling import PRICED_STATUSES, CellIn, level
 from kaya.specialists.bid_leveling.models import (Adjustment, BidderTotal, Cell, Input, MatrixRow, Recommendation,
@@ -364,7 +364,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
         states[pb.bidder] = BidState(doc, pb)
         docs_seen.add(doc.source_id if doc else "")
     for ref in inp.bids:  # bids with no readable price table still get their letter read
-        doc = ctx.ingest(ref)
+        doc = ingest_bid(ctx, ref)
         if doc.source_id not in docs_seen:
             name = resolve_bidder(doc, None) or doc.title
             states[name] = BidState(doc, core.ParsedBid(bidder=name), readable=False)

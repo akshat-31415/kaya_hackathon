@@ -107,3 +107,33 @@ def test_document_that_is_not_a_bid_needs_review(fake_llm, state_dir, tmp_path):
                  specialist="bid_exclusions_extractor", phase="final")
     env = run_specialist("bid_exclusions_extractor", {"bid_doc": {"path": str(f)}}, base_dir=tmp_path)
     assert env.status == "needs_review" and "does not look like a bid" in env.handoff.reason
+
+
+@needs_engine
+def test_single_column_xlsx_letter_is_read_and_cited(fake_llm, state_dir, tmp_path):
+    """The engine's xlsx reader skips sheets without a two-cell row; the bid reader adds that text itself."""
+    from openpyxl import Workbook
+
+    from kaya.engine.runner import run_specialist
+
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Cover Letter"
+    sent = "Our price excludes freight to the site and any crane or rigging work needed to set the equipment."
+    for para in ["Bidder: Orchid Works", "We are pleased to submit our proposal for the package described in the "
+                 "request and we confirm that we have reviewed the documents listed there.", sent,
+                 "This proposal is valid for 45 days from the bid date, after which prices may change."]:
+        ws.append([para])
+    ps = wb.create_sheet("Prices")
+    ps.append(["Item", "Description", "Qty", "Unit", "Unit Price", "Extended"])
+    ps.append([1, "Panel", 2, "EA", 10, 20])
+    f = tmp_path / "bid.xlsx"
+    wb.save(f)
+    fake_llm.add({"parsed": {"is_bid": True, "bidder": "Orchid Works", "statements": [
+        {"type": "exclusion", "affects": "freight", "quote": sent},
+        {"type": "validity", "affects": None, "quote": "This proposal is valid for 45 days from the bid date, after which prices may change."}]}},
+        specialist="bid_exclusions_extractor", phase="final")
+    env = run_specialist("bid_exclusions_extractor", {"bid_doc": {"path": str(f)}}, base_dir=tmp_path)
+    assert env.status == "ok", (env.handoff, env.warnings)
+    assert [i["type"] for i in env.result["items"]] == ["exclusion", "validity"]
+    assert env.evidence and all(e.verified for e in env.evidence) and env.result["bidder"] == "Orchid Works"

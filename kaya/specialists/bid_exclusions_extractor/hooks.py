@@ -9,6 +9,7 @@ assemble (Python, shared with bid_leveling): every quote must be found in the bi
 """
 from __future__ import annotations
 
+import dataclasses
 import re
 from typing import Literal
 
@@ -63,6 +64,38 @@ TASK = (
     "- Set `is_bid` to false if the document is not a bid, quotation or proposal from a company.\n"
     "Return JSON: {\"is_bid\": true, \"bidder\": ..., \"statements\": [...]}."
 )
+
+
+def ingest_bid(ctx: RunContext, ref) -> ingest.Document:  # noqa: ANN001 (DocumentRef or dict)
+    """Ingest a bid. For XLSX files, add the text the engine's reader leaves out: sheets with no row of two or more
+    filled cells (single-column letters) and rows above a sheet's first table header. Those rows become units with a
+    sheet name and character range as locator, so quotes from them can be cited and verified."""
+    doc = ctx.ingest(ref)
+    if doc.kind != "xlsx":
+        return doc
+    import openpyxl
+
+    try:
+        wb = openpyxl.load_workbook(doc.path, data_only=True, read_only=True)
+    except Exception:  # noqa: BLE001 (a damaged workbook stays as the engine read it)
+        return doc
+    extra: list[ingest.Unit] = []
+    for ws in wb.worksheets:
+        rows = [["" if c is None else str(c).strip() for c in r] for r in ws.iter_rows(values_only=True)]
+        hdr = next((i for i, r in enumerate(rows) if sum(1 for c in r if c) >= 2), None)
+        loose = rows if hdr is None else rows[:hdr]
+        pos = 0
+        for r in loose:
+            text = " | ".join(c for c in r if c)
+            if text and "Synthetic test document" not in text:
+                extra.append(ingest.Unit(locator={"sheet": ws.title, "char_start": pos, "char_end": pos + len(text)},
+                                         text=text, label=f"{ws.title} chars {pos}-{pos + len(text)}"))
+                pos += len(text) + 1
+    if not extra:
+        return doc
+    merged = dataclasses.replace(doc, units=list(doc.units) + extra)
+    ctx.add_document(merged)
+    return merged
 
 
 def body_text(doc: ingest.Document) -> str:
@@ -135,7 +168,7 @@ def assemble(doc: ingest.Document, drafts: list[StatementDraft], ctx: RunContext
 
 def prepare(inp: Input, ctx: RunContext) -> Final | dict:
     """Ingest the bid; short-circuit with needs_review when it has no readable text."""
-    doc = ctx.ingest(inp.bid_doc)
+    doc = ingest_bid(ctx, inp.bid_doc)
     if not is_readable(doc):
         return Final(result=Result(bidder=None, items=[]), status="needs_review",
                      reason="the bid has no readable text (it may be a scan or an image)",
