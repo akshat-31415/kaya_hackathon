@@ -113,7 +113,8 @@ the machine is in when they start.
 
 ### After the build (Sunday from 18:00 IST, about 2–3 hours)
 1. Read `HANDOFF.md`.
-2. Create a GitHub repo and push (`git remote add origin <url> && git push -u origin main --tags`).
+2. Push to the existing GitHub repo (`git push origin main --tags`) and make it public, or share it with the judges.
+   Agents never push; the build machine's clone already has `origin` set.
 3. Record the demo video (5 minutes or less) following `demo/VIDEO_SCRIPT.md`. It includes a private-mode segment
    recorded with networking switched off.
 4. Open `deck/deck.pptx`; add team names, affiliations and division on slide 1, and check the hardware line on the

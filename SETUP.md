@@ -14,9 +14,13 @@ following `plan.md`, until about **Sunday 18:00 IST**. Come back then for the la
 sudo apt update && sudo apt install -y python3 python3-venv python3-pip git curl unzip tmux
 claude --version || curl -fsSL https://claude.ai/install.sh | bash   # installs Claude Code if it is missing
 ```
-Copy the `kaya` folder to the laptop (for example `~/kaya`). Include the hidden `.git` folder, which holds the project
-history, but leave out `.venv`. From a USB stick, for example: `rsync -a --exclude .venv /media/$USER/<stick>/kaya ~/`.
-Then `cd ~/kaya && git log --oneline`; you should see the setup commits.
+Get the project from GitHub (accept the repo invite first if it's private):
+```bash
+git clone <repo-url> ~/kaya && cd ~/kaya && git log --oneline   # you should see the setup commits
+```
+If git asks for a password, use a GitHub personal access token (github.com → Settings → Developer settings →
+Personal access tokens). If you can't use GitHub, copy the folder instead, including the hidden `.git` folder but not
+`.venv`.
 
 ## 2. Free API keys (7 min)
 1. **Gemini** (main model): open https://aistudio.google.com/apikey, sign in, click **Create API key** and copy it.
@@ -95,9 +99,8 @@ Sunday, because usage limits are shared.
 
 ## Sunday from 18:00 IST: finish and submit (about 2 hours)
 1. Read what was built: `cat ~/kaya/HANDOFF.md`.
-2. Push to GitHub. Create an empty repo on github.com, then run
-   `git remote add origin <repo-url> && git push -u origin main --tags`. When asked for a password, use a GitHub
-   personal access token.
+2. Push the results to the same GitHub repo: `cd ~/kaya && git push origin main --tags` (use your personal access
+   token if asked for a password). Before submitting, make the repo public or give the judges access.
 3. Record the video (5 minutes or less) following `demo/VIDEO_SCRIPT.md`. Switch Wi-Fi off for the offline-mode
    part.
 4. Open `deck/deck.pptx` and add team names, affiliations and division on slide 1. Check the laptop's hardware line
