@@ -32,10 +32,35 @@ def _read_items(doc: ingest.Document, path: str) -> tuple[str, list[RawItem]]:
     return number, []
 
 
-def _quote(item: RawItem, doc: ingest.Document) -> tuple[str, Locator]:
-    """A verbatim quote for the item and where it is: the description itself, in the SUBMITTALS paragraph."""
+def _submittals_unit(doc: ingest.Document) -> ingest.Unit | None:
+    """The ingested unit of the Part 1 paragraph titled SUBMITTALS (its ref is the citable one)."""
+    if doc.kind != "sec":
+        return None
+    return next((u for u in doc.units if u.extra.get("kind") == "paragraph" and u.extra.get("part") == 1
+                 and (u.extra.get("title") or "").strip().upper() == "SUBMITTALS"), None)
+
+
+def _add_item_listing(doc: ingest.Document, ref: str, raw: list[RawItem]) -> None:
+    """Make the item list citable. The engine's paragraph text can omit items (the XML nests them where its reader
+    does not look), so the parsed list, verbatim from the XML, is added to the in-memory document as one more unit at
+    the SUBMITTALS paragraph's locator. Grounding then checks quotes against it like any other unit."""
+    if doc.meta.get("register_listing") == ref:
+        return
+    lines, last = [], None
+    for it in raw:
+        if (it.sd_type, it.sd_title) != last:
+            lines.append(f"{it.sd_type} {it.sd_title}")
+            last = (it.sd_type, it.sd_title)
+        lines.append(f"{it.description}; {it.classification}" if it.classification else it.description)
+    doc.units.append(ingest.Unit(locator={"section": ref}, text="\n".join(lines), label=f"{ref} item list",
+                                 extra={"part": 1, "title": "SUBMITTALS", "kind": "item"}))
+    doc.meta["register_listing"] = ref
+
+
+def _quote(item: RawItem, doc: ingest.Document, ref: str | None) -> tuple[str, Locator]:
+    """The description as the quote, located at the SUBMITTALS paragraph (page too for PDFs)."""
     if doc.kind == "sec":
-        return item.description, Locator(section=item.paragraph_ref)
+        return item.description, Locator(section=ref)
     return item.description, Locator(page=item.page, section=item.paragraph_ref)
 
 
@@ -55,15 +80,20 @@ def prepare(inp: Input, ctx: RunContext) -> Final:
         if not raw:
             empty.append(doc.title)
             continue
+        unit = _submittals_unit(doc)
+        sec_ref = unit.locator["section"] if unit is not None else (raw[0].paragraph_ref if doc.kind == "sec" else None)
+        if doc.kind == "sec" and sec_ref:
+            _add_item_listing(doc, sec_ref, raw)
         for it in raw:
-            quote, loc = _quote(it, doc)
+            quote, loc = _quote(it, doc, sec_ref)
+            ref_shown = sec_ref or it.paragraph_ref
             ev = ctx.add_evidence(doc.source_id, quote, loc, doc.title)
             item = SubmittalItem(item_id=f"SR-{len(submittals) + 1:03d}", spec_section=number,
-                                 paragraph_ref=it.paragraph_ref, description=it.description, sd_type=it.sd_type,
+                                 paragraph_ref=ref_shown, description=it.description, sd_type=it.sd_type,
                                  government_approval=it.government_approval, evidence_id=ev)
             submittals.append(item)
             g = " (Government approval)" if item.government_approval else ""
-            findings.append(ctx.finding(f"{number} {it.paragraph_ref}: {it.sd_type} {it.description}{g}", [ev],
+            findings.append(ctx.finding(f"{number} {ref_shown}: {it.sd_type} {it.description}{g}", [ev],
                                         CONFIDENCE, label=it.sd_type))
     result = Result(submittals=submittals)
     if not submittals:

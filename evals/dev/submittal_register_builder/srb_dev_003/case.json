@@ -1,0 +1,29 @@
+{
+  "case_id": "srb_dev_003",
+  "specialist": "submittal_register_builder",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "spec_docs": [
+      {
+        "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "submittals": []
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_register_builder.build_cases",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Trap: a manufacturer data sheet, not a specification section; there is no SUBMITTALS paragraph."
+}
