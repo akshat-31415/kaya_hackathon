@@ -50,6 +50,8 @@ def load_env() -> None:
     if _LOADED:
         return
     _LOADED = True
+    if os.environ.get("KAYA_NO_DOTENV") == "1":  # tests: never read the real .env
+        return
     try:
         from dotenv import load_dotenv
     except ImportError:  # python-dotenv is in requirements; tolerate its absence

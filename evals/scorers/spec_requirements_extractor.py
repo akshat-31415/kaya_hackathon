@@ -6,7 +6,9 @@ Primary metric = recall of key requirements x value accuracy, exactly as the car
   Matching is one-to-one, best parameter similarity first; when several output requirements at the same ref match the
   parameter, an equal value breaks the tie (it never creates a match on its own).
 - Value accuracy = share of recalled key requirements with a non-null key value whose output value equals it:
-  numbers compared after unit conversion (kaya.lookups.units) within 1%, or exactly when units are missing;
+  numbers in the same unit within 1%; numbers in another unit of the same dimension within 3% after conversion
+  (kaya.lookups.units), because specs print nominal dual units (e.g. 75 mm / 3 inches); different dimensions never
+  match;
   text values compared after normalisation (one contained in the other).
 - Status: a non-trap case that does not end `ok` scores 0 (needs_review is never correct on a non-trap case); a trap
   case scores 1 when the status is one of answer_key.expected_status, else 0.
@@ -23,6 +25,7 @@ from kaya.lookups import units
 
 PARAM_MIN = 50
 REL_TOL = 0.01
+REL_TOL_CONVERTED = 0.03
 
 
 def _ref(section_ref: str | None) -> str:
@@ -50,14 +53,16 @@ def value_matches(key_val: Any, key_unit: str | None, out_val: Any, out_unit: st
         if k is None or o is None:
             return False
         ku, ou = units.normalize_unit(key_unit), units.normalize_unit(out_unit)
+        tol = REL_TOL
         if ku and ou and ku != ou and units.same_dimension(ku, ou):
             try:
                 o = units.convert(o, ou, ku)
             except ValueError:
                 return False
+            tol = REL_TOL_CONVERTED
         elif ku and ou and ku != ou:
             return False
-        return abs(o - k) <= max(abs(k) * REL_TOL, 1e-9)
+        return abs(o - k) <= max(abs(k) * tol, 1e-9)
     a, b = normalize_value(key_val), normalize_value(out_val)
     return bool(a) and (a in b or b in a)
 
