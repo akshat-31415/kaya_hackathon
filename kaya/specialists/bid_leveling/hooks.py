@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass, field
+from statistics import median
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -146,6 +147,8 @@ def _scope_view(inp: Input) -> str:
 
 
 SUGGEST_MIN = 55
+RESCUE_MIN = 62     # an unclaimed priced line this similar to an item the model called not_mentioned is that item
+GLOBAL_MIN = 45     # second pass, also needs a price in line with the other bidders' prices for the item
 
 
 def suggest_matches(inp: Input, pb: core.ParsedBid) -> dict[str, tuple[str, int]]:
@@ -169,22 +172,19 @@ def suggest_matches(inp: Input, pb: core.ParsedBid) -> dict[str, tuple[str, int]
 
 
 def _bid_block(st: BidState, hints: dict[str, tuple[str, int]] | None = None) -> str:
+    """The prompt block of one bid: its price lines, the program's line guesses and the candidate sentences. The whole
+    letter is not sent: the candidates are every sentence with a cue word, which keeps the call short."""
     doc = st.doc
     assert doc is not None
-    multi = len({ln.bidder for ln in st.parsed.lines}) > 1 or any(ln.bidder != st.parsed.bidder for ln in st.parsed.lines)
-    if multi:
-        text = f'<document source_id="{doc.source_id}" title="{doc.title}">(bid tab; see price lines)</document>'
-    else:
-        text = ingest.render_for_llm(doc)
     lines = _lines_view(st.parsed) if st.parsed.lines else "(the price lines of this bid could not be read)"
     hint = ""
     if hints:
         hint = ("\n<suggested_matches note=\"a program's guess from description similarity; may be wrong\">\n"
                 + "\n".join(f"{k} -> line {no} (similarity {sc})" for k, (no, sc) in hints.items())
                 + "\n</suggested_matches>")
-    cands = f"\n{render_candidates(st.cands)}" if st.cands else ""
-    return (f"{text}\n<bidder_lines bidder=\"{st.parsed.bidder}\" source_id=\"{doc.source_id}\">\n{lines}{hint}"
-            f"{cands}\n</bidder_lines>")
+    cands = f"\n{render_candidates(st.cands)}" if st.cands else "\n<candidates>\n(none)\n</candidates>"
+    return (f"<bidder_lines bidder=\"{st.parsed.bidder}\" source_id=\"{doc.source_id}\" title=\"{doc.title}\">\n"
+            f"{lines}{hint}{cands}\n</bidder_lines>")
 
 
 def _groups(states: list[BidState], budget: int, inp: Input) -> list[list[BidState]]:
@@ -256,11 +256,52 @@ def _apply_draft(inp: Input, st: BidState, draft: BidDraft, scope_keys: list[str
             continue
         cands = [ln for ln in st.parsed.lines if ln.line_no not in claimed and (ln.amount or 0) > 0]
         best = max(cands, key=lambda ln: fuzz.token_set_ratio(normalize(desc[k]), normalize(ln.description)), default=None)
-        if best and fuzz.token_set_ratio(normalize(desc[k]), normalize(best.description)) >= 80:
+        if best and fuzz.token_set_ratio(normalize(desc[k]), normalize(best.description)) >= RESCUE_MIN:
             claimed.add(best.line_no)
             st.cells[k] = ("included", [best], None)
             ctx.warn(f"{st.parsed.bidder}: line {best.line_no} matches {k} closely; treated as included")
     return findings
+
+
+def global_rescue(inp: Input, states: dict[str, BidState], ctx: RunContext) -> None:
+    """Second pass over bids whose priced lines are still unclaimed while scope items are 'not_mentioned' with no
+    sentence about them: match by description (>= GLOBAL_MIN) and by price in line with what the other bidders
+    charge for the item. A priced line is part of the bid's price, so it must belong to some item."""
+    desc = {x.item_key: x.description for x in inp.package.scope_items}
+
+    def others(item: str, name: str) -> list[float]:
+        out = []
+        for n, st in states.items():
+            status, lines, _ = st.cells.get(item, ("", [], None))
+            if n != name and st.readable and status in PRICED_STATUSES and lines:
+                out.append(sum(ln.amount or 0.0 for ln in lines))
+        return out
+
+    for name, st in states.items():
+        if not st.readable:
+            continue
+        claimed = {ln.line_no for _, lines, _ in st.cells.values() for ln in lines}
+        free = [ln for ln in st.parsed.lines if ln.line_no not in claimed and (ln.amount or 0) > 0
+                and not ln.is_alternate]
+        open_items = [k for k, (status, lines, idx) in st.cells.items()
+                      if status == "not_mentioned" and not lines and idx is None]
+        pairs = []
+        for k in open_items:
+            ref = others(k, name)
+            med = median(ref) if ref else None
+            for ln in free:
+                score = int(fuzz.token_set_ratio(normalize(desc[k]), normalize(ln.description)))
+                if score >= GLOBAL_MIN and (med is None or 0.65 * med <= ln.amount <= 1.5 * med):
+                    pairs.append((score, k, ln))
+        used_items: set[str] = set()
+        used_lines: set[str] = set()
+        for score, k, ln in sorted(pairs, key=lambda t: (-t[0], t[1], t[2].line_no)):
+            if k in used_items or ln.line_no in used_lines:
+                continue
+            used_items.add(k)
+            used_lines.add(ln.line_no)
+            st.cells[k] = ("included", [ln], None)
+            ctx.warn(f"{name}: line {ln.line_no} matched to {k} by description and price (the model had not mapped it)")
 
 
 def _row_evidence(ctx: RunContext, st: BidState, ln: core.LineRec) -> str | None:
@@ -419,6 +460,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
         if better and normalize(better) != normalize(name) and name == (st.doc.title if st.doc else None):
             renamed[name] = better
         findings += _apply_draft(inp, st, d, scope_keys, ctx)
+    global_rescue(inp, states, ctx)
     for old, new in renamed.items():
         st = states.pop(old)
         st.parsed.bidder = new

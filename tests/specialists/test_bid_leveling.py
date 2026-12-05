@@ -147,7 +147,7 @@ def _fake_reader(plan):
     def respond(messages):
         text = json.dumps(messages).replace("\\\\n", "\n").replace("\\n", "\n")
         out = []
-        for m in re.finditer(r'<bidder_lines bidder=\\"(.*?)\\" source_id=\\"(.*?)\\">(.*?)</bidder_lines>', text, re.S):
+        for m in re.finditer(r'<bidder_lines bidder=\\"(.*?)\\" source_id=\\"(.*?)\\"[^>]*>(.*?)</bidder_lines>', text, re.S):
             name, sid, body = m.groups()
             bp = by_name.get(name)
             if bp is None:
@@ -265,3 +265,25 @@ def test_suggest_matches_is_one_to_one_and_skips_alternates():
                               core.LineRec("X", "3", "Alternate 1: operator training extra", 1, "LS", 5.0, 5.0)])
     got = suggest_matches(inp, pb)
     assert got["a"][0] == "1" and got["b"][0] == "2"
+
+
+@needs_engine
+def test_reader_that_calls_everything_not_mentioned_is_rescued_by_description_and_price(fake_llm, state_dir):
+    from kaya.engine.runner import run_specialist
+
+    plan, case = _plan_for_case("bl_dev_004")
+    for b in plan.bidders:
+        gen_bids.rows_for(plan, b)
+
+    def lazy(messages):
+        resp = _fake_reader(plan)(messages)
+        for bid in resp["parsed"]["bids"]:
+            for c in bid["cells"]:
+                c["line_nos"], c["status"] = [], "not_mentioned"
+        return resp
+
+    fake_llm.add({"parsed": {"reasons": [], "risks": []}}, specialist="bid_leveling", result_model="Narrative")
+    fake_llm.add(lazy, specialist="bid_leveling", result_model="BatchDraft")
+    env = run_specialist("bid_leveling", case["input"], base_dir=CASES / "bl_dev_004").model_dump(mode="json")
+    s = scorer.score(case, env)
+    assert s["metrics"]["leveled_within_2pct"] >= 0.8, (s, [w for w in env["warnings"] if "matched" in w][:5])
