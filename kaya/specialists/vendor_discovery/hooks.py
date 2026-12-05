@@ -101,9 +101,11 @@ def run(inp: Input, ctx: RunContext) -> Final:
                 and quote_in_text(p.quote, page.text)):
             ctx.warn(f"candidate {p.name!r} dropped: name or quote not found in the cited page")
             continue
+        surface = core.surface_name(p.name, p.quote)
         eid = web.cite(ctx, page, p.quote)
-        if not eid:
+        if not (eid and surface):
             continue
+        p.name = surface
         site = p.website if p.website and core.domain_of(p.website) and core.domain_of(p.website) in page.text.lower() \
             else (page.url if core.domain_of(page.url) and core.core_name(p.name).split()[0]
                   in (core.domain_of(page.url) or "") else None)

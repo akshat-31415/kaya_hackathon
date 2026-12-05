@@ -34,6 +34,21 @@ def name_in_text(name: str, text: str) -> bool:
     return f" {n} " in f" {norm(text)} "
 
 
+def surface_name(name: str, text: str) -> str | None:
+    """The vendor name as it is written in `text` (case-insensitive, punctuation as in the text), or None.
+
+    Matches the core name word by word and keeps a trailing legal suffix when the text has one, so the returned
+    string is a verbatim substring of the text and can be cited and checked without any normalisation.
+    """
+    toks = core_name(name).split()
+    if not toks or len(" ".join(toks)) < 3:
+        return None
+    suffix = "|".join(sorted(LEGAL_TAIL - {"the"}, key=len, reverse=True))
+    pat = r"(?<![A-Za-z0-9])" + r"[\W_]+".join(re.escape(t) for t in toks) + rf"(?:[\s,]+(?:{suffix})\b\.?)?"
+    m = re.search(pat, text, re.IGNORECASE)
+    return m.group(0).strip() if m else None
+
+
 def domain_of(url: str | None) -> str | None:
     """Registrable-looking domain of a URL ("https://www.a.example.co.uk/x" -> "example.co.uk"); None if unparsable."""
     if not url:

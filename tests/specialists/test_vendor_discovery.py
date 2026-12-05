@@ -77,3 +77,11 @@ def test_region_rank_boost():
     a = Candidate("A", None, "X", "", mentions=3)
     b = Candidate("B", None, "Y", "", mentions=1, region_hit=True)
     assert [c.name for c in core.rank([a, b], 2)] == ["B", "A"]
+
+
+def test_surface_name_is_verbatim_substring():
+    q = "Since 1947, Steel, LLC has a proven track record in Scottdale, GA."
+    assert core.surface_name("Steel LLC", q) == "Steel, LLC"
+    assert core.surface_name("Steel", q) == "Steel, LLC"
+    assert core.surface_name("ACME Power Inc.", "Contact Acme   Power for quotes.") == "Acme   Power"
+    assert core.surface_name("Zed Corp", q) is None

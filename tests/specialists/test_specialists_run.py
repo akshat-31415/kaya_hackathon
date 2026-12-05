@@ -126,3 +126,19 @@ def test_monitor_verified_alert_only(state_dir, monkeypatch, fake_llm):
     env = run_specialist("supplier_risk_monitor", {"vendors": ["Northwind Switchgear Works"], "since": "2026-01-01"})
     assert [a["event_type"] for a in env.result["alerts"]] == ["plant_outage"], env.warnings
     assert env.result["alerts"][0]["url"] == "https://example.test/n" and all(e.verified for e in env.evidence)
+
+
+# ---------------------------------------------------------------- #8 borderline adjudication
+
+BORDERLINE_NAME = "Xaimen Skyvrese Technology Co., Ltd."     # a seeded double typo of a listed entity (score 85-95)
+
+
+@pytest.mark.parametrize("verdict,status,n_matches", [("same", "ok", 1), ("different", "not_found", 0),
+                                                      ("unclear", "needs_review", 1)])
+def test_screen_borderline_goes_to_light_model(state_dir, fake_llm, verdict, status, n_matches):
+    fake_llm.add({"parsed": {"verdicts": [{"index": 0, "verdict": verdict, "reason": "r"}]}},
+                 specialist="sanctions_debarment_screen", result_model="Verdicts")
+    env = run_specialist("sanctions_debarment_screen", {"names": [BORDERLINE_NAME]})
+    assert env.status == status, (env.status, env.handoff, env.warnings)
+    assert len(env.result["matches"]) == n_matches
+    assert env.usage.llm_calls == 1
