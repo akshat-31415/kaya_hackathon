@@ -47,6 +47,7 @@ class Slip(BaseModel):
     line: str = Field(description="PO line")
     slip_days: int = Field(description="Days the promised date moved")
     vs_need_date_days: int | None = Field(default=None, description="Days promised date is after need date")
+    message_id: str | None = Field(default=None, description="Message in which the slip was announced")
 
 
 class ChaseEmail(BaseModel):

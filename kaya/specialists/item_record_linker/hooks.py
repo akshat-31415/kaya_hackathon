@@ -93,6 +93,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
     """Adjudicate grey pairs with one model call, then build clusters."""
     recs, doc, pairs = ctx.facts.pop("_recs"), ctx.facts.pop("_doc"), ctx.facts.pop("_pairs")
     by_id = {r.record_id: r for r in inp.records}
+    rec_of = {r.id: r for r in recs}
     row_of = {r.record_id: i for i, r in enumerate(inp.records, 1)}
     merges = [p for p in pairs if core.classify(p) == "merge"]
     asked = _dedupe_asked([p for p in pairs if core.classify(p) == "ask"], recs, merges)
@@ -110,7 +111,10 @@ def run(inp: Input, ctx: RunContext) -> Final:
             ctx.warn("the model gave no usable ruling; grey pairs are reported as ambiguous")
         for i, p in enumerate(asked, 1):
             r = rulings.get(i)
-            if r is not None and r.verdict == "same":
+            if r is not None and r.verdict == "same" and not core.corroborated(rec_of[p.a], rec_of[p.b]):
+                ambiguous.append(Ambiguous(record_ids=[p.a, p.b], reason="the records read alike but share no model "
+                                                                         "number, tag or rating"))
+            elif r is not None and r.verdict == "same":
                 merges.append(core.Pair(p.a, p.b, LLM_SAME_SCORE, f"model judged the records the same item: "
                                         f"{r.reason}".strip(), False))
             elif r is None or r.verdict == "unsure":

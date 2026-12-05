@@ -8,6 +8,8 @@ invoice) and say whether both describe the same physical item.
 - Same item requires the same product type, the same rating, and (when both state one) the same model number.
 - Different rating, different capacity, different voltage, different model number or a different product type means
   `different`, even if the manufacturer and most words match.
+- A shared product category alone is never enough. Besides the category, the two records must share at least one
+  identifying detail (model number, tag, rating, or a manufacturer together with a distinctive description).
 - A record that is only a generic category with no identifying detail on either side cannot be told apart from another
   with the same words: answer `unsure`, never guess.
 - If one record has less detail but nothing contradicts and the shared details clearly point at one item, answer

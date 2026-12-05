@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.expediting_tracker.models:Input
 result_model: kaya.specialists.expediting_tracker.models:Result
 prompt: prompt.md
-tools: [read_document, calculator]
+tools: []
 model_role: main
-effort: high
-max_tokens: 16000
-max_turns: 12
+effort: low
+max_tokens: 6000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

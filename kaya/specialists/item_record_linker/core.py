@@ -226,3 +226,8 @@ def make_item_key(members: list, recs_by_id: dict[str, Rec]) -> str:
         rating = f"{first.attributes.rating_value:g}{(first.attributes.rating_unit or '').lower()}"
     h = hashlib.sha1("|".join(sorted(m.record_id for m in members)).encode()).hexdigest()[:6]
     return "-".join(p for p in ["-".join(words), rating, h] if p)
+
+
+def corroborated(a: Rec, b: Rec) -> bool:
+    """True when the pair shares an identifier beyond wording: equal model, equal tag or an agreeing rating."""
+    return bool((a.model and a.model == b.model) or (a.tag and a.tag == b.tag) or rating_relation(a, b) == "equal")
