@@ -1,11 +1,13 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 17:25 · **Phase:** P1
+- **UTC:** 2026-12-05 17:52 · **Phase:** P1, G1 review FAIL #1 → WP-0 fixing (due 18:30)
 - **Next action:** wait for WP-0 (G1 21:40) → review subagent → merge → G1 →
   P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
-- At G1 merge: SendMessage WP-C (and HO1/HO2) that main has the engine.
+- At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
+- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d.
+- At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
@@ -24,15 +26,19 @@
 ## Work packages
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
-| WP-0 | running (17:28) | wp-0 | opus; cap 100 main; engine, MCP, CLI, evals, pilot |
+| WP-0 | review (892f491) | wp-0 | pilot dev 0.975 (n=3, gemini-3.6-flash), 178 tests offline pass (orchestrator re-ran), MCP smoke both profiles; main 7/100. Review 1 FAIL (4 blocking: leakage check misses names/money; case strings in prompts incl. held-out section id; tag cap bypass via failover; invented-entities metric ~always 0). Fixes sent 17:52 |
 | WP-0M | done ~17:15 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
-| WP-HO1 | running (~17:17) | main checkout, evals/heldout only | sonnet; 100 Tier 1 cases; no LLM calls; validates vs wp-0m models, re-validates vs main after G1; due Sun 00:30 |
+| WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
-| WP-HO2 | running (~17:27) | main checkout, evals/heldout only (_build_ho2) | sonnet; 80 Tier 2/3 cases; seeds 30000+; due Sun 02:00 |
-| WP-C | running (~17:30), pre-engine phase | wp-c | sonnet; cap 80; dev cases, scorers, CPM/date cores now; hooks/prompts after G1 (message it when G1 merges) |
-| WP-A, B, P, F, D, E, G, H | queued (P2, after G1) | | |
+| WP-HO2 | built 17:43 (+ #22 mandatory-flag regen) | main checkout, evals/heldout only (_build_ho2) | 80 cases, check_all OK vs wp-0m. TODO after G1: re-run `evals/heldout/_build_ho2/check_all.py <main root>` |
+| WP-C | paused, awaiting G1 (b214d1c) | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
+| WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
+| WP-B | running (~17:38), pre-engine phase | wp-b | sonnet; cap 80; message at G1 |
+| WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
+| WP-P, E, F, G, H | queued (P2; order E, P, F, G, H by plan 9 priority) | | |
 
 ## Quota
+- 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
 - Gemini main RPD unknown (api_check rpd null) → assume 1,000 per plan 12.3 until a 429 tells us otherwise.
 - Caps: WP-0 100, each specialist WP 80, HO1/HO2/P 20 each, WP-DATA 20.
 
@@ -55,3 +61,11 @@
    (HO) builders so scorers work on both; `eval_env` per case for lead-time leave-one-source-out. Sent to WP-0 and HO1.
 10. Slots used before G1 for engine-independent work: WP-HO2 and WP-C (pre-engine phase) start at ~17:30 so P2 has
     a head start; WP-C integrates hooks/prompts after G1.
+11. procurement_log_builder policy (long_lead = P50 ≥ 26 weeks; late/at_risk/on_track by P50/P90 order-by vs `today`)
+    adopted from WP-C into evals/ANSWER_KEYS.md and sent to HO2.
+12. Contract additions: #18 risk levels (high/medium/low vs terms_checklist), optional `mandatory` on #21 items (WP-B adds;
+    HO2 regenerates #22 cases with it), clean-result statuses for #8/#30.
+13. Queue order after A/B/C/D: WP-E (named T1 #9) before WP-P, F, G, H (plan 9 priority).
+14. WP-0 ran the leakage check itself (allowed as a script) and renamed one dev-key parameter that collided with
+    UFGS boilerplate in a held-out case; it loosened the check (round numbers, SD codes, P10/50/90, snake_case).
+    The G1 review judges whether that loosening is safe.

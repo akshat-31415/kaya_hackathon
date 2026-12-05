@@ -1,0 +1,3 @@
+{"fetched_at": "2026-01-01T00:00:00Z", "source_url": "https://example.invalid/bls", "series": {
+ "TEST001": {"title": "Test index A", "points": [{"period": "2024-02", "value": 110.5}, {"period": "2024-01", "value": 100.0}]},
+ "TEST002": {"title": "Test index B", "points": []}}}
