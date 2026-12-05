@@ -1,0 +1,20 @@
+id: equipment_schedule_extractor
+number: 3
+name: Equipment schedule extractor
+tier: 3
+wp: WP-H
+status: beta
+version: 0.1.0
+description: >
+  Reads an equipment schedule table from a PDF or XLSX. Call it with the schedule document. Returns a list of items with description, manufacturer, model, rating, quantity, tag and location.
+input_model: kaya.specialists.equipment_schedule_extractor.models:Input
+result_model: kaya.specialists.equipment_schedule_extractor.models:Result
+prompt: prompt.md
+tools: [read_document, get_table]
+model_role: light
+effort: low
+max_tokens: 16000
+max_turns: 6
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []

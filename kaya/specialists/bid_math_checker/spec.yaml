@@ -1,0 +1,20 @@
+id: bid_math_checker
+number: 17
+name: Bid math and anomaly checker
+tier: 2
+wp: WP-A
+status: beta
+version: 0.1.0
+description: >
+  Recomputes bid arithmetic and flags anomalies. Call it with bid documents or extracted bid lines. Returns errors of kind extension, sum, unit_mismatch, unbalanced or outlier with expected and found values.
+input_model: kaya.specialists.bid_math_checker.models:Input
+result_model: kaya.specialists.bid_math_checker.models:Result
+prompt: prompt.md
+tools: [read_document, get_table, calculator]
+model_role: main
+effort: medium
+max_tokens: 16000
+max_turns: 8
+timeout_s: 420
+confidence_threshold: 0.70
+consumes: []
