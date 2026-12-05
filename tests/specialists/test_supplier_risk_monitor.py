@@ -4,7 +4,7 @@ from __future__ import annotations
 from evals.scorers import supplier_risk_monitor as scorer
 from kaya.specialists.supplier_risk_monitor import core
 
-PAGE = "Acme Power Ltd announced on 5 June that its Ohio plant is closed after a fire at the facility."
+PAGE = "Posted 2026. Acme Power Ltd announced on 5 June that its Ohio plant is closed after a fire at the facility."
 QUOTE = "Acme Power Ltd announced on 5 June that its Ohio plant is closed"
 
 
@@ -16,6 +16,7 @@ def test_reject_reasons():
     assert not core.accept_alert("Zed Corp", "2026-06-05", "2026-01-01", QUOTE, PAGE)[0]          # vendor not on page
     assert not core.accept_alert("Acme Power Ltd", "2026-06-05", "2026-01-01", "made up sentence here that is long", PAGE)[0]
     assert not core.accept_alert("Acme Power Ltd", "2025-06-05", "2026-01-01", QUOTE, PAGE)[0]    # before since
+    assert not core.accept_alert("Acme Power Ltd", "2027-06-05", "2026-01-01", QUOTE, PAGE)[0]    # year not on the page
     assert not core.accept_alert("Acme Power Ltd", None, "2026-01-01", QUOTE, PAGE)[0]            # no date
     assert not core.accept_alert("Acme Power Ltd", "2026-06-05", "2026-01-01", "the plant is closed after a fire", PAGE)[0]
 

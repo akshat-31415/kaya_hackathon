@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.vendor_discovery.models:Input
 result_model: kaya.specialists.vendor_discovery.models:Result
 prompt: prompt.md
-tools: [web_search, web_fetch]
+tools: []
 model_role: main
 effort: high
-max_tokens: 16000
-max_turns: 12
+max_tokens: 8000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

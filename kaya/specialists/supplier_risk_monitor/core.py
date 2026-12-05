@@ -36,4 +36,6 @@ def accept_alert(vendor: str, event_date: str | None, since: str, quote: str, pa
         return False, "the quote does not name the vendor"
     if not on_or_after(event_date, since):
         return False, "event date missing or before the requested start date"
+    if str(parse_date(event_date).year) not in page_text:
+        return False, "the event year does not appear anywhere in the cited page"
     return True, ""

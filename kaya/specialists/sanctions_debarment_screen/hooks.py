@@ -114,19 +114,33 @@ def _q_country(inp: Input, query: str) -> str:
     return next((c or "" for n, c in zip(names, cs) if n == query), "")
 
 
-def _evidence(ctx: RunContext, m: screening.Match) -> str | None:
-    """Evidence id for the list row of a match (None when the row cannot be addressed)."""
+def _row_evidence(ctx: RunContext, source_file: str, row: int, quote: str, title: str) -> str | None:
     paths = dict(zip(("ofac_sdn.csv", "trade_gov_consolidated_screening_list.csv"), screening.default_paths()))
-    path = paths.get(m.source_file)
+    path = paths.get(source_file)
     if path is None:
         return None
     doc = ctx.ingest(DocumentRef(path=str(path)))
     # the OFAC file has no header row: the ingester uses its first line as the header, so data rows shift by one
-    row = m.row - 1 if m.source_file == "ofac_sdn.csv" else m.row
-    units = doc.find_units({"row": row}) if row >= 1 else []
+    r = row - 1 if source_file == "ofac_sdn.csv" else row
+    units = doc.find_units({"row": r}) if r >= 1 else []
     if not units:
         return None
-    return ctx.add_evidence(doc.source_id, m.matched_name, units[0].locator, f"{m.list_name} ({m.source_file})")
+    return ctx.add_evidence(doc.source_id, quote, units[0].locator, title)
+
+
+def _evidence(ctx: RunContext, m: screening.Match) -> str | None:
+    """Evidence id for the list row of a match (None when the row cannot be addressed).
+
+    The first line of the OFAC file cannot be cited as a row (the ingester treats it as a header); for that entry the
+    copy of the same SDN entry in the CSL file is cited instead.
+    """
+    title = f"{m.list_name} ({m.source_file})"
+    eid = _row_evidence(ctx, m.source_file, m.row, m.matched_name, title)
+    if eid is None and m.source_file == "ofac_sdn.csv":
+        for e in screening.load_csl():
+            if "SDN" in e.list_name and e.entry_id == m.entry_id and e.name == m.primary_name:
+                return _row_evidence(ctx, e.source_file, e.row, m.matched_name, f"{e.list_name} ({e.source_file})")
+    return eid
 
 
 def _finish(ctx: RunContext, matches: list, verdicts: dict[int, str], reasons: dict[int, str] | None = None) -> Final:

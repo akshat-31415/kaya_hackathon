@@ -1,7 +1,7 @@
 """Scorer for vendor_discovery (plan.md 13, WP-D): verifiable rate and judged relevance of the top 5.
 
 - Capability skip: a non-trap case that ends needs_review with a reason containing "web search unavailable" is
-  scored as capability-skipped (metrics.skipped = true, primary 0.0, passed True), not as a failure.
+  scored as capability-skipped (metrics.skipped = true, primary None so the harness leaves it out of the mean), not as a failure.
 - Verifiable: a returned vendor is verifiable when one of its evidence items is a fetched web snapshot (source_id
   starting `url_`), is `verified`, and the vendor name appears in that evidence quote or in the saved snapshot text.
   The rate must be 100%; a lower rate scores primary 0.
@@ -58,7 +58,7 @@ def score(case: dict, envelope: dict, judge_fn: JudgeFn | None = None,
     vendors = (envelope.get("result") or {}).get("vendors") or []
     evidence = {e["id"]: e for e in envelope.get("evidence") or []}
     if not trap and status == "needs_review" and "web search unavailable" in reason:
-        return {"primary": 0.0, "metrics": {"skipped": True, "status": status}, "passed": True,
+        return {"primary": None, "metrics": {"skipped": True, "status": status}, "passed": None,
                 "notes": "capability-skipped: web search unavailable"}
     ver = [vendor_verifiable(v, evidence, snapshot_fn) for v in vendors]
     rate = (sum(ver) / len(ver)) if ver else 1.0

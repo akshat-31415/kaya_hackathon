@@ -60,6 +60,7 @@ class Candidate:
     evidence_ids: list[str] = field(default_factory=list)
     mentions: int = 1          # number of fetched pages that mention the name (computed in Python)
     relevance: float = 0.5     # model's 0..1 fit, used only to break ties
+    region_hit: bool = False   # the stated location or quote contains a distinctive word of the requested region
 
 
 def dedupe(cands: list[Candidate], exclude: list[str] | None = None) -> list[Candidate]:
@@ -81,12 +82,29 @@ def dedupe(cands: list[Candidate], exclude: list[str] | None = None) -> list[Can
         hit.evidence_ids = list(dict.fromkeys(hit.evidence_ids + c.evidence_ids))
         hit.mentions = max(hit.mentions, c.mentions)
         hit.relevance = max(hit.relevance, c.relevance)
+        hit.region_hit = hit.region_hit or c.region_hit
         hit.website = hit.website or c.website
         hit.location = hit.location or c.location
     return out
 
 
+_REGION_STOP = {"united", "states", "region", "area", "north", "south", "east", "west", "northern", "southern",
+                "eastern", "western", "america", "american", "usa", "central", "coast"}
+
+
+def region_words(region: str) -> list[str]:
+    """Distinctive words of a region string ("Pacific Northwest, USA" -> ["pacific", "northwest"])."""
+    return [w for w in norm(region).split() if len(w) >= 4 and w not in _REGION_STOP]
+
+
+def in_region(text: str, region: str) -> bool:
+    """True when the text contains any distinctive word of the region (Python check, no model)."""
+    t = f" {norm(text)} "
+    return any(f" {w} " in t for w in region_words(region))
+
+
 def rank(cands: list[Candidate], k: int) -> list[Candidate]:
-    """Best first: more independent page mentions, then stated location, then model relevance, then name."""
-    ordered = sorted(cands, key=lambda c: (-c.mentions, c.location is None, -c.relevance, c.name.lower()))
+    """Best first: region word present, more page mentions, stated location, model relevance, then name."""
+    ordered = sorted(cands, key=lambda c: (not c.region_hit, -c.mentions, c.location is None, -c.relevance,
+                                           c.name.lower()))
     return ordered[:max(0, k)]

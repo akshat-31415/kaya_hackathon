@@ -64,7 +64,16 @@ def test_scorer_unverifiable_vendor_zeroes_primary():
 def test_scorer_capability_skip_and_trap():
     skip = _env([], [], "needs_review", "web search unavailable")
     out = scorer.score(CASE, skip, judge_fn=fake_judge)
-    assert out["metrics"]["skipped"] and out["passed"]
+    assert out["metrics"]["skipped"] and out["primary"] is None
     trap = {"trap": True, "answer_key": {"expected_status": ["needs_review", "not_found"]}}
     assert scorer.score(trap, _env([], [], "not_found", "none"))["primary"] == 1.0
     assert scorer.score(trap, _env([{"name": "Ghost", "evidence_ids": []}], [], "ok"))["primary"] == 0.0
+
+
+def test_region_rank_boost():
+    assert core.in_region("plant in Roanoke, Virginia", "United States, Southeast") is False
+    assert core.in_region("fabricator in Georgia", "Georgia")
+    assert not core.in_region("Texas plant", "Pacific Northwest")
+    a = Candidate("A", None, "X", "", mentions=3)
+    b = Candidate("B", None, "Y", "", mentions=1, region_hit=True)
+    assert [c.name for c in core.rank([a, b], 2)] == ["B", "A"]
