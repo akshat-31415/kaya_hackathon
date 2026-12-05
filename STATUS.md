@@ -83,3 +83,8 @@
     keep 08:00–12:30 as the window but start Tier 1 earlier if all Tier 1 are merged.
 17. Only the orchestrator runs evals/leakage_check.py (hit reports name held-out strings). WP-0 dropped 4 dev key items
     that collided with common UFGS numbers in held-out cases; accepted (dev-side change only).
+18. 18:35 UTC: nemotron at effort high: 11/62 calls hit `length`, 3 timed out (180 s). Engine now applies per-provider
+    `features.effort_map` (nemotron high→medium, medium→low) and `max_tokens_multiplier` (2) from capabilities.json;
+    cloud call timeout 300 s (6b6b9bd). Pilot dev re-run: 001 answered from Gemini cache (0.923), 002 failed (nemotron
+    timeout → Gemini 429), 003 trap OK → row 0.641 (models: gemini). Re-running 002 on nemotron; the pilot's headline
+    row must be re-measured on nemotron only (rule 43).
