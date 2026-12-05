@@ -29,6 +29,7 @@ def test_needs_review_with_two_not_run():
     assert core.needs_review(rows("pass", "not_run")) is False
     assert core.needs_review(rows("pass", "not_run", "not_run")) is True
     assert core.needs_review(rows("pass"), identified=False) is True
+    assert core.needs_review(rows("fail"), identified=False) is False   # a listed vendor is a clear answer
 
 
 def test_financial_rule():

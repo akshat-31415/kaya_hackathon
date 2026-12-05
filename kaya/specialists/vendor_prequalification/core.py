@@ -69,5 +69,9 @@ def not_run_count(rows: list[dict]) -> int:
 
 
 def needs_review(rows: list[dict], identified: bool | None = None) -> bool:
-    """Two or more not_run checks, or an unidentified vendor, send the run to a person."""
-    return not_run_count(rows) >= 2 or identified is False
+    """Two or more not_run checks send the run to a person; so does an unidentified vendor with no fail or flag.
+
+    A listed vendor that no web page names is still a clear answer (fail or flag), so it is not held back.
+    """
+    flagged = any(r["outcome"] in ("fail", "flag") for r in rows)
+    return not_run_count(rows) >= 2 or (identified is False and not flagged)

@@ -90,8 +90,11 @@ def build_case(case_id: str, seed: int, plan: list[str], n_clean: int, clean_off
             if e.name in used:
                 continue
             q = VARIANTS[kind](e.name, rng)
-            hits = [m for m in screening.screen(q) if m.matched_name == e.name or m.primary_name == e.name]
-            if hits and (kind != "exact" or q == e.name):
+            allhits = screening.screen(q)
+            hits = [m for m in allhits if m.matched_name == e.name or m.primary_name == e.name]
+            # the key must be unambiguous: no other distinct list entry may also reach the threshold
+            alone = {screening.normalize_name(m.primary_name) for m in allhits} == {screening.normalize_name(e.name)}
+            if hits and alone and (kind != "exact" or q == e.name):
                 used.add(e.name)
                 names.append(q)
                 matches.append({"query": q, "matched_name": e.name, "list_name": e.list_name, "variant": kind})

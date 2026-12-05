@@ -6,15 +6,15 @@
  "trap": false,
  "input": {
   "names": [
-   "Librai Switchgear Works",
-   "Zunleatrer Power Equipment",
-   "Limited Technology Sinovac",
-   "Kionbras Grid Equipment",
    "Pikatris Power Products",
-   "MSE OVERSEAS PTE.",
-   "Wellgo International Industrial Limtied",
-   "RAMNIKLAL S GOSALIA AND COMPANY",
-   "Aeroscan Limited Liability Companny"
+   "Kionbras Grid Equipment",
+   "Librai Switchgear Works",
+   "MSE OVEREAS PTE. LTD.",
+   "Shnezhen Xinkailai Industrial Machinery Co., Ltd.",
+   "SKY TRADE",
+   "CO PEACE SHIPPING WORTH LIMITED",
+   "Zunleatrer Power Equipment",
+   "RAMNIKLAL S GOSALIA AND COMPANY"
   ]
  },
  "answer_key": {
@@ -28,23 +28,23 @@
     "list_name": "OFAC SDN"
    },
    {
-    "query": "Aeroscan Limited Liability Companny",
-    "matched_name": "Aeroscan Limited Liability Company",
-    "list_name": "Entity List (EL) - Bureau of Industry and Security"
-   },
-   {
-    "query": "Limited Technology Sinovac",
-    "matched_name": "Sinovac Technology Limited",
-    "list_name": "Entity List (EL) - Bureau of Industry and Security"
-   },
-   {
-    "query": "MSE OVERSEAS PTE.",
+    "query": "MSE OVEREAS PTE. LTD.",
     "matched_name": "MSE OVERSEAS PTE. LTD.",
     "list_name": "OFAC SDN"
    },
    {
-    "query": "Wellgo International Industrial Limtied",
-    "matched_name": "Wellgo International Industrial Limited",
+    "query": "CO PEACE SHIPPING WORTH LIMITED",
+    "matched_name": "PEACE WORTH SHIPPING CO., LIMITED",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "SKY TRADE",
+    "matched_name": "SKY TRADE COMPANY",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "Shnezhen Xinkailai Industrial Machinery Co., Ltd.",
+    "matched_name": "Shenzhen Xinkailai Industrial Machinery Co., Ltd.",
     "list_name": "Entity List (EL) - Bureau of Industry and Security"
    }
   ],
