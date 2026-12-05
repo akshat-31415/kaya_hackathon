@@ -105,3 +105,20 @@ def prepare(inp: Input, ctx: RunContext) -> Final:
                      reason=f"no submittal items were found in: {', '.join(empty)}",
                      question="Are these documents specification sections? Please check them manually.")
     return Final(result=result, findings=findings)
+
+
+def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
+    """A register item whose quote does not verify keeps its parsed facts but loses its evidence id (and is warned)."""
+    res = final.result
+    if not isinstance(res, Result) or not res.submittals:
+        return final
+    ok = ctx.verified_evidence_ids()
+    bad = [i for i in res.submittals if i.evidence_id and i.evidence_id not in ok]
+    for item in bad:
+        item.evidence_id = None
+    if bad:
+        ctx.warn(f"{len(bad)} register item(s) have no verified citation: " + ", ".join(i.item_id for i in bad[:10]))
+        final.status = final.status or "needs_review"
+        final.reason = final.reason or "some register items could not be cited verbatim"
+        final.question = final.question or "Please check the register items that have no citation."
+    return final

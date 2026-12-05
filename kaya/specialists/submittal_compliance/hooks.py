@@ -419,8 +419,36 @@ def _action(items: list[ComplianceItem]) -> str:
 
 
 def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
-    """Log a one-line summary (counts and the recommended action are already set)."""
+    """Never keep a verdict whose citations do not check out; then refresh counts and the recommended action.
+
+    complies and deviates need a verified spec quote and a verified submittal quote: without the submittal quote the item
+    becomes missing; without the spec quote it keeps its status but loses the id and its finding is capped. Findings
+    were created in item order, so finding i belongs to item i.
+    """
     res = final.result
-    if isinstance(res, Result):
-        ctx.log("summary", {"counts": res.counts.model_dump(), "wrong_product": res.wrong_product})
+    if not isinstance(res, Result) or not res.items:
+        return final
+    ok = ctx.verified_evidence_ids()
+    changed = False
+    for idx, item in enumerate(res.items):
+        finding = final.findings[idx] if idx < len(final.findings) else None
+        if item.spec_evidence_id and item.spec_evidence_id not in ok:
+            item.spec_evidence_id = None
+            item.note = (item.note or "") + "; the spec citation could not be verified"
+            if finding is not None:
+                finding.confidence = min(finding.confidence, 0.3)
+            ctx.warn(f"{item.req_id}: spec citation not verified")
+        if item.status in ("complies", "deviates") and (item.submittal_evidence_id or "") not in ok:
+            item.status = "missing"
+            item.submitted_value = None
+            item.submittal_evidence_id = None
+            item.note = "the submittal citation could not be verified; " + (item.note or "")
+            if finding is not None:
+                finding.confidence = min(finding.confidence, 0.3)
+            ctx.warn(f"{item.req_id}: submittal citation not verified; item set to missing")
+            changed = True
+    if changed:
+        res.counts = _counts(res.items)
+        res.recommended_action = _action(res.items)
+    ctx.log("summary", {"counts": res.counts.model_dump(), "wrong_product": res.wrong_product})
     return final

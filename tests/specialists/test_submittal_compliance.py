@@ -201,3 +201,29 @@ def test_hook_wrong_product_stops(tmp_path):
     env = _run_fake(tmp_path, wrong, [])
     assert env.status == "needs_review" and env.result["wrong_product"] is True and env.result["items"] == []
     assert env.handoff.needed and env.handoff.question_for_human
+
+
+def test_postprocess_downgrades_unverified_verdicts(tmp_path):
+    """A complies/deviates item whose submittal citation does not verify becomes missing."""
+    from kaya.engine.context import Final, RunContext
+    from kaya.engine.registry import get_spec
+    from kaya.schemas import Finding
+    from kaya.specialists.submittal_compliance import hooks
+    from kaya.specialists.submittal_compliance.models import ComplianceItem, Counts, Input, Result
+
+    spec = get_spec("submittal_compliance")
+    ctx = RunContext(spec, "t-pp", tmp_path)
+    ctx.verified_evidence_ids = lambda: {"E1", "E2"}  # E3 does not verify
+    items = [ComplianceItem(req_id="R1", status="complies", spec_evidence_id="E1", submittal_evidence_id="E2",
+                            submitted_value="5"),
+             ComplianceItem(req_id="R2", status="deviates", spec_evidence_id="E1", submittal_evidence_id="E3",
+                            submitted_value="9")]
+    findings = [Finding(id="F1", claim="a", confidence=0.9, evidence_ids=["E1", "E2"]),
+                Finding(id="F2", claim="b", confidence=0.9, evidence_ids=["E1", "E3"])]
+    final = Final(result=Result(items=items, counts=Counts(complies=1, deviates=1)), findings=findings)
+    out = hooks.postprocess(final, Input(requirements=[], submittal_docs=[]), ctx)
+    r = out.result
+    assert r.items[0].status == "complies" and r.items[1].status == "missing"
+    assert r.items[1].submittal_evidence_id is None and r.items[1].submitted_value is None
+    assert r.counts.missing == 1 and r.counts.deviates == 0
+    assert out.findings[1].confidence <= 0.3 and out.findings[0].confidence == 0.9
