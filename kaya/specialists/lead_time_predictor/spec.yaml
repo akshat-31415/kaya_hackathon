@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.lead_time_predictor.models:Input
 result_model: kaya.specialists.lead_time_predictor.models:Result
 prompt: prompt.md
-tools: [search_documents, calculator, web_search, web_fetch]
-model_role: main
-effort: high
-max_tokens: 16000
-max_turns: 12
-timeout_s: 420
+tools: []
+model_role: light
+effort: low
+max_tokens: 2000
+max_turns: 2
+timeout_s: 180
 confidence_threshold: 0.70
 consumes: []

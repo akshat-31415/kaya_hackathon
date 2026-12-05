@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.schedule_delivery_risk.models:Input
 result_model: kaya.specialists.schedule_delivery_risk.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
+tools: []
 model_role: main
-effort: high
-max_tokens: 16000
-max_turns: 12
-timeout_s: 420
+effort: low
+max_tokens: 4000
+max_turns: 2
+timeout_s: 300
 confidence_threshold: 0.70
 consumes: [expediting_tracker, lead_time_predictor]

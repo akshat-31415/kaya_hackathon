@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.procurement_log_builder.models:Input
 result_model: kaya.specialists.procurement_log_builder.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
-model_role: main
-effort: medium
-max_tokens: 16000
-max_turns: 8
-timeout_s: 420
+tools: []
+model_role: light
+effort: low
+max_tokens: 3000
+max_turns: 2
+timeout_s: 180
 confidence_threshold: 0.70
 consumes: [lead_time_predictor]
