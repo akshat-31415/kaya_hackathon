@@ -2,8 +2,8 @@
 
 ## Now
 - **UTC:** 2026-12-05 17:30 · **Phase:** P1
-- **Next action:** wait for WP-0M (≈18:45) → start WP-HO1 in the free 4th slot (models exist; it re-validates at
-  G1). Then wait for WP-DATA (≈20:30) and WP-0 (G1 21:40) → review subagent → merge → G1 → P2 queue.
+- **UTC 17:45.** Next action: wait for WP-DATA (≈20:30) and WP-0 (G1 21:40) → review subagent → merge → G1 →
+  P2 queue (A, B, C, P, HO2, F, D, E, G, H; max 4 in parallel incl. HO1).
 - Worktrees: ../kaya-wp-0, ../kaya-wp-0m, ../kaya-wp-data.
 
 ## Clock
@@ -24,7 +24,8 @@
 | WP | State | Branch | Notes |
 | --- | --- | --- | --- |
 | WP-0 | running (17:28) | wp-0 | opus; cap 100 main; engine, MCP, CLI, evals, pilot |
-| WP-0M | running (17:27) | wp-0m | sonnet; schemas + 30 models.py/spec.yaml (split out of WP-0, decision 4) |
+| WP-0M | done 17:31 (88c2eca) | wp-0m | 94 tests pass; merged into wp-0 by WP-0 (not into main directly) |
+| WP-HO1 | running (17:40) | main checkout, evals/heldout only | sonnet; 100 Tier 1 cases; no LLM calls; validates vs wp-0m models, re-validates vs main after G1; due Sun 00:30 |
 | WP-DATA | running (17:27) | wp-data | sonnet; cap 20 main (should need none) |
 | WP-HO1, A, B, C, P, HO2, F, D, E, G, H | queued (P2) | | |
 
@@ -46,4 +47,6 @@
    `scripts/keep_building.sh` default deadline moved 13:30 → 15:00 UTC by atomic replace. The watchdog process
    already running (started before the change) keeps its old 13:30 cut-off: no auto-nudges 13:30–14:30 unless people
    restart it. P2 dev work still draws on day-1 quota until 08:00.
+9. `evals/ANSWER_KEYS.md` (a652c49): answer_key field names for all 30 specialists, shared by dev (WP) and held-out
+   (HO) builders so scorers work on both; `eval_env` per case for lead-time leave-one-source-out. Sent to WP-0 and HO1.
 8. WP-0/WP-0M/WP-DATA briefs went out before the schedule change; their P1 deadlines are unchanged (G1 21:40).
