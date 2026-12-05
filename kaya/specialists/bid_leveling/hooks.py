@@ -20,7 +20,8 @@ from kaya.engine import ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import normalize
 from kaya.specialists.award_memo_writer.numbers import allowed_numbers, unsupported_numbers
-from kaya.specialists.bid_exclusions_extractor.hooks import StatementDraft, assemble, input_budget, resolve_bidder
+from kaya.specialists.bid_exclusions_extractor.hooks import (StatementDraft, assemble, bidder_evidence, input_budget,
+                                                             resolve_bidder)
 from kaya.specialists.bid_exclusions_extractor.models import Result as ExclusionsResult
 from kaya.specialists.bid_leveling.leveling import PRICED_STATUSES, CellIn, level
 from kaya.specialists.bid_leveling.models import (Adjustment, BidderTotal, Cell, Input, MatrixRow, Recommendation,
@@ -131,7 +132,30 @@ def _scope_view(inp: Input) -> str:
     return f"<scope package=\"{inp.package.name}\">\n{items}\n</scope>"
 
 
-def _bid_block(st: BidState) -> str:
+SUGGEST_MIN = 55
+
+
+def suggest_matches(inp: Input, pb: core.ParsedBid) -> dict[str, tuple[str, int]]:
+    """Python's own guess of which price line carries which scope item: greedy best description similarity,
+    one line per item and one item per line, above SUGGEST_MIN. Returns item_key -> (line_no, score)."""
+    pairs = []
+    for item in inp.package.scope_items:
+        for ln in pb.lines:
+            if ln.is_alternate:
+                continue
+            score = int(fuzz.token_set_ratio(normalize(item.description), normalize(ln.description)))
+            if score >= SUGGEST_MIN:
+                pairs.append((score, item.item_key, ln.line_no))
+    out: dict[str, tuple[str, int]] = {}
+    used: set[str] = set()
+    for score, key, no in sorted(pairs, key=lambda t: (-t[0], t[1], t[2])):
+        if key not in out and no not in used:
+            out[key] = (no, score)
+            used.add(no)
+    return out
+
+
+def _bid_block(st: BidState, hints: dict[str, tuple[str, int]] | None = None) -> str:
     doc = st.doc
     assert doc is not None
     multi = len({ln.bidder for ln in st.parsed.lines}) > 1 or any(ln.bidder != st.parsed.bidder for ln in st.parsed.lines)
@@ -140,14 +164,19 @@ def _bid_block(st: BidState) -> str:
     else:
         text = ingest.render_for_llm(doc)
     lines = _lines_view(st.parsed) if st.parsed.lines else "(the price lines of this bid could not be read)"
-    return (f"{text}\n<bidder_lines bidder=\"{st.parsed.bidder}\" source_id=\"{doc.source_id}\">\n{lines}\n"
+    hint = ""
+    if hints:
+        hint = ("\n<suggested_matches note=\"a program's guess from description similarity; may be wrong\">\n"
+                + "\n".join(f"{k} -> line {no} (similarity {sc})" for k, (no, sc) in hints.items())
+                + "\n</suggested_matches>")
+    return (f"{text}\n<bidder_lines bidder=\"{st.parsed.bidder}\" source_id=\"{doc.source_id}\">\n{lines}{hint}\n"
             "</bidder_lines>")
 
 
-def _groups(states: list[BidState], budget: int) -> list[list[BidState]]:
+def _groups(states: list[BidState], budget: int, inp: Input) -> list[list[BidState]]:
     out, cur, used = [], [], 0
     for st in states:
-        cost = ingest.estimate_tokens(_bid_block(st)) + 50
+        cost = ingest.estimate_tokens(_bid_block(st, suggest_matches(inp, st.parsed))) + 50
         if cur and used + cost > budget:
             out.append(cur)
             cur, used = [], 0
@@ -178,6 +207,7 @@ def _apply_draft(inp: Input, st: BidState, draft: BidDraft, scope_keys: list[str
         owner[no] = max(keys, key=lambda k: fuzz.token_set_ratio(normalize(desc[k]), normalize(by_no[no].description)))
         if len(keys) > 1:
             ctx.warn(f"{st.parsed.bidder}: line {no} was mapped to {len(keys)} scope items; kept for the closest")
+    hints = suggest_matches(inp, st.parsed)
     seen_keys: set[str] = set()
     for c in draft.cells:
         if c.item_key not in scope_keys or c.item_key in seen_keys:
@@ -186,6 +216,12 @@ def _apply_draft(inp: Input, st: BidState, draft: BidDraft, scope_keys: list[str
         lines = [by_no[str(no).strip()] for no in dict.fromkeys(str(n).strip() for n in c.line_nos)
                  if owner.get(str(no).strip()) == c.item_key]
         idx = index_of[c.statement_idx] if c.statement_idx is not None and 0 <= c.statement_idx < len(index_of) else None
+        if not lines and c.status in PRICED_STATUSES:  # the model named no usable line: fall back to the program's guess
+            guess = hints.get(c.item_key)
+            if guess and guess[0] in by_no and guess[0] not in owner:
+                lines = [by_no[guess[0]]]
+                owner[guess[0]] = c.item_key
+                ctx.warn(f"{st.parsed.bidder}: no line given for {c.item_key}; used the closest line ({guess[0]})")
         status, amount = c.status, sum(ln.amount or 0.0 for ln in lines)
         if status in PRICED_STATUSES and amount <= 0:
             status = "excluded" if lines and any(ln.price_text for ln in lines) else "not_mentioned"
@@ -336,21 +372,29 @@ def run(inp: Input, ctx: RunContext) -> Final:
     system = ctx.spec.prompt_text()
     drafts: list[BidDraft] = []
     todo = list(states.values())
-    for group in _groups(todo, input_budget()):
-        body = "\n\n".join(_bid_block(st) for st in group if st.doc is not None)
-        user = f"{_scope_view(inp)}\n\n{body}\n\n{MAP_TASK}"
-        resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
-                       result_model=BatchDraft)
-        if resp.parsed is None:
-            ctx.warn(f"a group of {len(group)} bids returned no usable reading ({resp.finish_reason})")
-            continue
-        drafts += resp.parsed.bids
+    for attempt in range(2):  # a second call for bids the first answer left out
+        if attempt:
+            todo = [st for n, st in states.items() if st.doc is not None and _find_draft(drafts, st, n) is None]
+            if not todo:
+                break
+            ctx.warn(f"asked again for {len(todo)} bid(s) missing from the first reading")
+        for group in _groups(todo, input_budget(), inp):
+            body = "\n\n".join(_bid_block(st, suggest_matches(inp, st.parsed)) for st in group if st.doc is not None)
+            user = f"{_scope_view(inp)}\n\n{body}\n\n{MAP_TASK}"
+            resp = ctx.llm([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                           result_model=BatchDraft)
+            if resp.parsed is None:
+                ctx.warn(f"a group of {len(group)} bids returned no usable reading ({resp.finish_reason})")
+                continue
+            drafts += resp.parsed.bids
     findings = []
+    missing_reading: list[str] = []
     renamed: dict[str, str] = {}
     for name, st in list(states.items()):
         d = _find_draft(drafts, st, name)
         if d is None:
-            ctx.warn(f"no reading of the bid of {name}")
+            ctx.warn(f"the model returned no reading of the bid of {name}")
+            missing_reading.append(name)
             st.readable = False
             for k in scope_keys:
                 st.cells[k] = ("not_mentioned", [], None)
@@ -389,6 +433,8 @@ def run(inp: Input, ctx: RunContext) -> Final:
     exclusions = [ExclusionsResult(bidder=n, items=st.statements) for n, st in states.items()]
     # ---- recommendation
     blocked = [n for n in names if n in unread]
+    blocked_why = {n: ("no readable price table" if n not in missing_reading else "the model returned no reading")
+                   for n in blocked}
     decided = bool(ranking) and not blocked and len(ranking) >= 2
     best = ranking[0] if decided else None
     rec = Recommendation(bidder=best)
@@ -403,9 +449,13 @@ def run(inp: Input, ctx: RunContext) -> Final:
             rec.reasons = [_cite(p) for p in reasons]
             rec.risks = [_cite(p) for p in risks]
             for p in reasons:
-                ids = p.evidence_ids or _any_evidence(states, ranking[0])
-                findings.append(ctx.finding(p.text[:300], ids, 0.85, label="reason", entities=[ranking[0]]
-                                            if normalize(ranking[0]) in normalize(p.text) else []))
+                named = [n for n in names if normalize(n) in normalize(p.text)]
+                ids = list(p.evidence_ids) or _any_evidence(states, ranking[0])
+                for n in named:  # a finding that names a bidder must also cite a quote that shows the name
+                    ev = bidder_evidence(ctx, states[n].doc, n) if states[n].doc else None
+                    if ev and ev not in ids:
+                        ids.append(ev)
+                findings.append(ctx.finding(p.text[:300], ids, 0.85, label="reason", entities=named))
         else:
             rec.risks = [f"Provisional leader among the readable bids: {plain}"]
     for n in blocked:
@@ -415,8 +465,8 @@ def run(inp: Input, ctx: RunContext) -> Final:
                     recommendation=rec)
     if blocked:
         return Final(result=result, findings=findings, status="needs_review",
-                     reason="a bid has no readable price table: " + "; ".join(blocked),
-                     question="Please supply a readable price schedule for: " + "; ".join(blocked) +
+                     reason="a bid could not be priced: " + "; ".join(f"{n} ({blocked_why[n]})" for n in blocked),
+                     question="Please supply a readable price schedule, or retry, for: " + "; ".join(blocked) +
                               ". The award cannot be recommended until every bid is priced.")
     if not decided:
         return Final(result=result, findings=findings, status="needs_review",

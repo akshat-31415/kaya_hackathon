@@ -223,3 +223,40 @@ def test_model_cannot_set_prices_or_statuses_that_python_contradicts(fake_llm, s
     env = run_specialist("bid_leveling", case["input"], base_dir=CASES / "bl_dev_001").model_dump(mode="json")
     assert any("no priced line" in w for w in env["warnings"])
     assert scorer.score(case, env)["metrics"]["leveled_within_2pct"] == 1.0
+
+
+@needs_engine
+def test_weak_reader_that_gives_no_line_numbers_is_rescued_by_python_matching(fake_llm, state_dir):
+    from kaya.engine.runner import run_specialist
+
+    plan, case = _plan_for_case("bl_dev_002")
+    for b in plan.bidders:
+        gen_bids.rows_for(plan, b)
+
+    def weak(messages):
+        resp = _fake_reader(plan)(messages)
+        for bid in resp["parsed"]["bids"]:
+            for c in bid["cells"]:
+                c["line_nos"] = []
+        return resp
+
+    fake_llm.add({"parsed": {"reasons": [], "risks": []}}, specialist="bid_leveling", result_model="Narrative")
+    fake_llm.add(weak, specialist="bid_leveling", result_model="BatchDraft")
+    env = run_specialist("bid_leveling", case["input"], base_dir=CASES / "bl_dev_002").model_dump(mode="json")
+    s = scorer.score(case, env)
+    assert s["metrics"]["leveled_within_2pct"] == 1.0 and s["metrics"]["award"] == 1.0, (s, env["warnings"][:6])
+
+
+def test_suggest_matches_is_one_to_one_and_skips_alternates():
+    from kaya.schemas import ItemRef
+    from kaya.specialists.bid_leveling.hooks import suggest_matches
+    from kaya.specialists.bid_leveling.models import Input, Package
+
+    inp = Input(package=Package(name="p", scope_items=[
+        ItemRef(item_key="a", description="Factory witness test"), ItemRef(item_key="b", description="Operator training")]),
+        bids=[])
+    pb = core.ParsedBid("X", [core.LineRec("X", "1", "Witnessed factory acceptance test", 1, "LS", 5.0, 5.0),
+                              core.LineRec("X", "2", "Owner operator training sessions", 1, "LS", 5.0, 5.0),
+                              core.LineRec("X", "3", "Alternate 1: operator training extra", 1, "LS", 5.0, 5.0)])
+    got = suggest_matches(inp, pb)
+    assert got["a"][0] == "1" and got["b"][0] == "2"
