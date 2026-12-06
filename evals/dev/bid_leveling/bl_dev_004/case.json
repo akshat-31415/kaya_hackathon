@@ -1,0 +1,268 @@
+{
+  "case_id": "bl_dev_004",
+  "specialist": "bid_leveling",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "package": {
+      "name": "Low-voltage switchgear",
+      "scope_items": [
+        {
+          "item_key": "switchgear-item01-1ff529",
+          "description": "Low-voltage switchgear lineup, main-tie-main",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item02-c7ded3",
+          "description": "Feeder circuit breakers, draw-out type",
+          "qty": 12.0
+        },
+        {
+          "item_key": "switchgear-item03-48da1b",
+          "description": "Ground-fault protection on main breakers",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item04-db8d17",
+          "description": "Metering and power monitoring package",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item05-8034f6",
+          "description": "Factory witness test",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item06-52cbd9",
+          "description": "Seismic certification and anchorage",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item07-415e38",
+          "description": "Freight and delivery to site",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item08-5378fd",
+          "description": "Field start-up and commissioning",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item09-4c5694",
+          "description": "Operator training",
+          "qty": 16.0
+        },
+        {
+          "item_key": "switchgear-item10-dfb633",
+          "description": "Spare parts kit",
+          "qty": 1.0
+        }
+      ]
+    },
+    "bids": [
+      {
+        "path": "docs/bid_a.xlsx"
+      },
+      {
+        "path": "docs/bid_b.pdf"
+      },
+      {
+        "path": "docs/bid_c.xlsx"
+      },
+      {
+        "path": "docs/bid_d.pdf"
+      },
+      {
+        "path": "docs/bid_e.xlsx"
+      },
+      {
+        "path": "docs/bid_f.pdf"
+      }
+    ],
+    "currency": "USD"
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "exclusions": [
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "text_contains": "Pricing for the spare parts kit assumes the owner providing temporary power for testing",
+        "type": "condition",
+        "item_key": "switchgear-item10-dfb633"
+      },
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "text_contains": "Overtime and premium-time labor are not included",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "text_contains": "Permit and inspection fees are by others",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "text_contains": "Prices are subject to adjustment if the order is not released within the validity period",
+        "type": "condition"
+      },
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Feazocin Distribution Equipment",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Feazocin Distribution Equipment",
+        "text_contains": "The price shown does not cover freight and delivery to site",
+        "type": "exclusion",
+        "item_key": "switchgear-item07-415e38"
+      },
+      {
+        "bidder": "Feazocin Distribution Equipment",
+        "text_contains": "We have assumed that the owner will provide a concrete pad ready for installation",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Feazocin Distribution Equipment",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "text_contains": "Sales and use taxes are excluded from the prices shown",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "text_contains": "The price shown does not cover the spare parts kit",
+        "type": "exclusion",
+        "item_key": "switchgear-item10-dfb633"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "text_contains": "This proposal is valid for 60 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "text_contains": "Permit and inspection fees are by others",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "text_contains": "Performance and payment bonds are not included in the price",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Bijior Distribution Equipment",
+        "text_contains": "Sales and use taxes are excluded from the prices shown",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Bijior Distribution Equipment",
+        "text_contains": "Pricing for seismic certification and anchorage assumes site access being available for a single continuous delivery",
+        "type": "condition",
+        "item_key": "switchgear-item06-52cbd9"
+      },
+      {
+        "bidder": "Bijior Distribution Equipment",
+        "text_contains": "This proposal is valid for 45 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Bijior Distribution Equipment",
+        "text_contains": "Prices are subject to adjustment if the order is not released within the validity period",
+        "type": "condition"
+      },
+      {
+        "bidder": "Cikarai Backup Power",
+        "text_contains": "Prices are subject to adjustment if the order is not released within the validity period",
+        "type": "condition"
+      },
+      {
+        "bidder": "Cikarai Backup Power",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Librai Switchgear Works",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Librai Switchgear Works",
+        "text_contains": "Field start-up and commissioning is offered as an alternate and is not part of the base price",
+        "type": "alternate",
+        "item_key": "switchgear-item08-5378fd"
+      },
+      {
+        "bidder": "Librai Switchgear Works",
+        "text_contains": "This proposal is valid for 90 days from the bid date",
+        "type": "validity"
+      }
+    ],
+    "not_mentioned_items": [
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "item_key": "switchgear-item04-db8d17"
+      },
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "item_key": "switchgear-item08-5378fd"
+      },
+      {
+        "bidder": "Seatrai Switchgear Works",
+        "item_key": "switchgear-item09-4c5694"
+      },
+      {
+        "bidder": "Feazocin Distribution Equipment",
+        "item_key": "switchgear-item08-5378fd"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "item_key": "switchgear-item03-48da1b"
+      },
+      {
+        "bidder": "Jazin Power Products",
+        "item_key": "switchgear-item09-4c5694"
+      },
+      {
+        "bidder": "Bijior Distribution Equipment",
+        "item_key": "switchgear-item03-48da1b"
+      },
+      {
+        "bidder": "Librai Switchgear Works",
+        "item_key": "switchgear-item05-8034f6"
+      }
+    ],
+    "base_totals": {
+      "Seatrai Switchgear Works": 339571.71,
+      "Feazocin Distribution Equipment": 355532.32,
+      "Jazin Power Products": 325538.74,
+      "Bijior Distribution Equipment": 360740.45,
+      "Cikarai Backup Power": 333133.2,
+      "Librai Switchgear Works": 337641.25
+    },
+    "leveled_totals": {
+      "Seatrai Switchgear Works": 374270.78,
+      "Feazocin Distribution Equipment": 383156.42,
+      "Jazin Power Products": 344896.32,
+      "Bijior Distribution Equipment": 370736.15,
+      "Cikarai Backup Power": 333133.2,
+      "Librai Switchgear Works": 361232.5
+    },
+    "award": "Cikarai Backup Power"
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 104,
+    "sources": []
+  },
+  "notes": "seeded exclusions, conditions and alternates buried in bid letters; PDF and XLSX mixed; leveled totals by median plug; award = lowest leveled total"
+}

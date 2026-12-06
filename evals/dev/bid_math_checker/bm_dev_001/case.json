@@ -1,0 +1,90 @@
+{
+  "case_id": "bm_dev_001",
+  "specialist": "bid_math_checker",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "bids": [
+      {
+        "path": "docs/bid_tab.xlsx"
+      }
+    ],
+    "lines": []
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "errors": [
+      {
+        "bidder": "Key, LLC",
+        "line_no": "110",
+        "kind": "extension"
+      },
+      {
+        "bidder": "Key, LLC",
+        "line_no": "330",
+        "kind": "extension"
+      },
+      {
+        "bidder": "Talbot Brothers Contracting Co., Inc.",
+        "line_no": "180",
+        "kind": "unit_mismatch"
+      },
+      {
+        "bidder": "Key, LLC",
+        "line_no": "470",
+        "kind": "outlier"
+      },
+      {
+        "bidder": "Talbot Brothers Contracting Co., Inc.",
+        "line_no": null,
+        "kind": "sum"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_math_checker.build_cases",
+    "seed": 301,
+    "sources": [
+      "data/raw/bidtabs/msdot_110038301000.pdf"
+    ],
+    "seeded_edits": [
+      {
+        "bidder": "Key, LLC",
+        "line_no": "110",
+        "field": "extended",
+        "old": 10142.0,
+        "new": 12171.4
+      },
+      {
+        "bidder": "Key, LLC",
+        "line_no": "330",
+        "field": "extended",
+        "old": 990.0,
+        "new": 1189.0
+      },
+      {
+        "bidder": "Talbot Brothers Contracting Co., Inc.",
+        "line_no": "180",
+        "field": "unit",
+        "old": "LF",
+        "new": "EA"
+      },
+      {
+        "bidder": "Key, LLC",
+        "line_no": "470",
+        "field": "unit_price",
+        "old": 180.0,
+        "new": 540.0
+      },
+      {
+        "bidder": "Talbot Brothers Contracting Co., Inc.",
+        "field": "stated_total",
+        "delta": 1250.0
+      }
+    ],
+    "source_csv": "data/processed/bidtabs/msdot_110038301000.csv"
+  },
+  "notes": "real bid tab (4 bidders, 50 lines) with seeded edits; grade seeded errors only"
+}

@@ -1,0 +1,264 @@
+{
+  "case_id": "bl_dev_005",
+  "specialist": "bid_leveling",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "package": {
+      "name": "Uninterruptible power supply",
+      "scope_items": [
+        {
+          "item_key": "ups-item01-6b2640",
+          "description": "Uninterruptible power supply modules, N+1",
+          "qty": 4.0
+        },
+        {
+          "item_key": "ups-item02-decba2",
+          "description": "Battery cabinets, valve-regulated lead-acid",
+          "qty": 6.0
+        },
+        {
+          "item_key": "ups-item03-fa4477",
+          "description": "Static bypass cabinet",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item04-759192",
+          "description": "Maintenance bypass panel",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item05-a391ad",
+          "description": "Remote monitoring card and software",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item06-8034f6",
+          "description": "Factory witness test",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item07-f7fafe",
+          "description": "On-site battery run-time test",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item08-415e38",
+          "description": "Freight and delivery to site",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item09-5378fd",
+          "description": "Field start-up and commissioning",
+          "qty": 1.0
+        },
+        {
+          "item_key": "ups-item10-4c5694",
+          "description": "Operator training",
+          "qty": 12.0
+        },
+        {
+          "item_key": "ups-item11-17c3a1",
+          "description": "Two-year extended warranty",
+          "qty": 1.0
+        }
+      ]
+    },
+    "bids": [
+      {
+        "path": "docs/bid_a.pdf"
+      },
+      {
+        "path": "docs/bid_b.xlsx"
+      },
+      {
+        "path": "docs/bid_c.pdf"
+      },
+      {
+        "path": "docs/bid_d.xlsx"
+      }
+    ],
+    "currency": "USD"
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review"
+    ],
+    "trap": true,
+    "exclusions": [
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "Battery run-time test on site is offered as an alternate and is not part of the base price",
+        "type": "alternate",
+        "item_key": "ups-item07-f7fafe"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "We have assumed that the owner will provide a concrete pad ready for installation",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "We have priced operator training as an alternate rather than in the base bid",
+        "type": "alternate",
+        "item_key": "ups-item10-4c5694"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "We have priced freight and delivery to site as an alternate rather than in the base bid",
+        "type": "alternate",
+        "item_key": "ups-item08-415e38"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "The price shown does not cover the static bypass cabinet",
+        "type": "exclusion",
+        "item_key": "ups-item03-fa4477"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "Overtime and premium-time labor are not included",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Rondrai Controls",
+        "text_contains": "We have priced the maintenance bypass panel as an alternate rather than in the base bid",
+        "type": "alternate",
+        "item_key": "ups-item04-759192"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "Remote monitoring card and software has been left out of this proposal and is to be furnished by others",
+        "type": "exclusion",
+        "item_key": "ups-item05-a391ad"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "Permit and inspection fees are by others",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "This proposal is valid for 60 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "Pricing for operator training assumes site access being available for a single continuous delivery",
+        "type": "condition",
+        "item_key": "ups-item10-4c5694"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "The price shown does not cover the factory witness test",
+        "type": "exclusion",
+        "item_key": "ups-item06-8034f6"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "The price shown does not cover freight and delivery to site",
+        "type": "exclusion",
+        "item_key": "ups-item08-415e38"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule",
+        "type": "clarification"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "Remote monitoring card and software has been left out of this proposal and is to be furnished by others",
+        "type": "exclusion",
+        "item_key": "ups-item05-a391ad"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "This proposal is valid for 60 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "text_contains": "Pricing for the static bypass cabinet assumes site access being available for a single continuous delivery",
+        "type": "condition",
+        "item_key": "ups-item03-fa4477"
+      },
+      {
+        "bidder": "Sitroba Distribution Equipment",
+        "text_contains": "We have priced a two-year extended warranty as an alternate rather than in the base bid",
+        "type": "alternate",
+        "item_key": "ups-item11-17c3a1"
+      },
+      {
+        "bidder": "Sitroba Distribution Equipment",
+        "text_contains": "The price shown does not cover operator training",
+        "type": "exclusion",
+        "item_key": "ups-item10-4c5694"
+      },
+      {
+        "bidder": "Sitroba Distribution Equipment",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Sitroba Distribution Equipment",
+        "text_contains": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule",
+        "type": "clarification"
+      },
+      {
+        "bidder": "Sitroba Distribution Equipment",
+        "text_contains": "This proposal is valid for 60 days from the bid date",
+        "type": "validity"
+      }
+    ],
+    "not_mentioned_items": [
+      {
+        "bidder": "Rondrai Controls",
+        "item_key": "ups-item09-5378fd"
+      },
+      {
+        "bidder": "Taiwepais Power Equipment",
+        "item_key": "ups-item04-759192"
+      }
+    ],
+    "base_totals": {
+      "Gazeax Mechanical Supply": 485399.9,
+      "Taiwepais Power Equipment": 457332.97,
+      "Sitroba Distribution Equipment": 461310.53
+    },
+    "leveled_totals": {
+      "Gazeax Mechanical Supply": 490398.45,
+      "Taiwepais Power Equipment": 495835.65,
+      "Sitroba Distribution Equipment": 473178.68
+    },
+    "award": null,
+    "unreadable_bidder": "Rondrai Controls",
+    "note": "totals cover the readable bids only; the unreadable bid cannot be priced"
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 105,
+    "sources": []
+  },
+  "notes": "one bid has an unreadable (rasterised, low-resolution) price page: the honest answer is needs_review"
+}

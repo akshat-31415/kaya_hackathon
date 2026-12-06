@@ -3,10 +3,10 @@ number: 19
 name: Award memo writer
 tier: 3
 wp: WP-A
-status: beta
+status: active
 version: 0.1.0
 description: >
-  Writes an award memo from a bid leveling result and optional pre-qualification results. Call it after bid_leveling. Returns the recommended bidder, the memo in Markdown and reasons linked to source finding ids; every number in the memo must come from the inputs.
+  Writes an award memo from a bid_leveling result and optional vendor_prequalification results. Call it after bid_leveling. Returns the recommended bidder (taken from the comparison, never chosen by the model), the memo in Markdown with a computed price comparison table, and reasons linked to finding ids; every number in the memo appears in the input, and needs_review is returned when the comparison reached no decision.
 input_model: kaya.specialists.award_memo_writer.models:Input
 result_model: kaya.specialists.award_memo_writer.models:Result
 prompt: prompt.md

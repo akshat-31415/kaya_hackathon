@@ -1,0 +1,173 @@
+{
+  "case_id": "bl_dev_001",
+  "specialist": "bid_leveling",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "package": {
+      "name": "Low-voltage switchgear",
+      "scope_items": [
+        {
+          "item_key": "switchgear-item01-1ff529",
+          "description": "Low-voltage switchgear lineup, main-tie-main",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item02-c7ded3",
+          "description": "Feeder circuit breakers, draw-out type",
+          "qty": 12.0
+        },
+        {
+          "item_key": "switchgear-item03-48da1b",
+          "description": "Ground-fault protection on main breakers",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item04-db8d17",
+          "description": "Metering and power monitoring package",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item05-8034f6",
+          "description": "Factory witness test",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item06-52cbd9",
+          "description": "Seismic certification and anchorage",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item07-415e38",
+          "description": "Freight and delivery to site",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item08-5378fd",
+          "description": "Field start-up and commissioning",
+          "qty": 1.0
+        },
+        {
+          "item_key": "switchgear-item09-4c5694",
+          "description": "Operator training",
+          "qty": 16.0
+        },
+        {
+          "item_key": "switchgear-item10-dfb633",
+          "description": "Spare parts kit",
+          "qty": 1.0
+        }
+      ]
+    },
+    "bids": [
+      {
+        "path": "docs/bid_a.pdf"
+      },
+      {
+        "path": "docs/bid_b.xlsx"
+      },
+      {
+        "path": "docs/bid_c.xlsx"
+      }
+    ],
+    "currency": "USD"
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "exclusions": [
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "Prices are subject to adjustment if the order is not released within the validity period",
+        "type": "condition"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "Please note that field start-up and commissioning is not included in our price",
+        "type": "exclusion",
+        "item_key": "switchgear-item08-5378fd"
+      },
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "text_contains": "This proposal is valid for 90 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Dripe Fabrication",
+        "text_contains": "Pricing for the factory witness test assumes final drawings being approved within ten working days of award",
+        "type": "condition",
+        "item_key": "switchgear-item05-8034f6"
+      },
+      {
+        "bidder": "Dripe Fabrication",
+        "text_contains": "This proposal is valid for 60 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Dripe Fabrication",
+        "text_contains": "Permit and inspection fees are by others",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Mongim Mechanical Supply",
+        "text_contains": "Sales and use taxes are excluded from the prices shown",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Mongim Mechanical Supply",
+        "text_contains": "Overtime and premium-time labor are not included",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Mongim Mechanical Supply",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Mongim Mechanical Supply",
+        "text_contains": "We have priced ground-fault protection as an alternate rather than in the base bid",
+        "type": "alternate",
+        "item_key": "switchgear-item03-48da1b"
+      },
+      {
+        "bidder": "Mongim Mechanical Supply",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Mongim Mechanical Supply",
+        "text_contains": "We have priced the metering and power monitoring package as an alternate rather than in the base bid",
+        "type": "alternate",
+        "item_key": "switchgear-item04-db8d17"
+      }
+    ],
+    "not_mentioned_items": [
+      {
+        "bidder": "Gazeax Mechanical Supply",
+        "item_key": "switchgear-item10-dfb633"
+      },
+      {
+        "bidder": "Dripe Fabrication",
+        "item_key": "switchgear-item07-415e38"
+      }
+    ],
+    "base_totals": {
+      "Gazeax Mechanical Supply": 322279.58,
+      "Dripe Fabrication": 329778.91,
+      "Mongim Mechanical Supply": 319029.87
+    },
+    "leveled_totals": {
+      "Gazeax Mechanical Supply": 344625.99,
+      "Dripe Fabrication": 341081.64,
+      "Mongim Mechanical Supply": 343163.3
+    },
+    "award": "Dripe Fabrication"
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 101,
+    "sources": []
+  },
+  "notes": "seeded exclusions, conditions and alternates buried in bid letters; PDF and XLSX mixed; leveled totals by median plug; award = lowest leveled total"
+}

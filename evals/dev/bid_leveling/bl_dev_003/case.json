@@ -1,0 +1,270 @@
+{
+  "case_id": "bl_dev_003",
+  "specialist": "bid_leveling",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "package": {
+      "name": "Standby generator",
+      "scope_items": [
+        {
+          "item_key": "generator-item01-35deb0",
+          "description": "Diesel generator set, standby rated",
+          "qty": 3.0
+        },
+        {
+          "item_key": "generator-item02-e09741",
+          "description": "Paralleling switchgear",
+          "qty": 1.0
+        },
+        {
+          "item_key": "generator-item03-de4e1a",
+          "description": "Sub-base fuel tanks",
+          "qty": 3.0
+        },
+        {
+          "item_key": "generator-item04-4836e1",
+          "description": "Sound attenuated enclosures",
+          "qty": 3.0
+        },
+        {
+          "item_key": "generator-item05-e6b5f5",
+          "description": "On-site load bank test",
+          "qty": 1.0
+        },
+        {
+          "item_key": "generator-item06-6f3b92",
+          "description": "Remote annunciator panel",
+          "qty": 1.0
+        },
+        {
+          "item_key": "generator-item07-4dce10",
+          "description": "Crane and rigging at site",
+          "qty": 1.0
+        },
+        {
+          "item_key": "generator-item08-415e38",
+          "description": "Freight and delivery to site",
+          "qty": 1.0
+        },
+        {
+          "item_key": "generator-item09-5378fd",
+          "description": "Field start-up and commissioning",
+          "qty": 1.0
+        },
+        {
+          "item_key": "generator-item10-4c5694",
+          "description": "Operator training",
+          "qty": 16.0
+        }
+      ]
+    },
+    "bids": [
+      {
+        "path": "docs/bid_a.xlsx"
+      },
+      {
+        "path": "docs/bid_b.xlsx"
+      },
+      {
+        "path": "docs/bid_c.xlsx"
+      },
+      {
+        "path": "docs/bid_d.pdf"
+      },
+      {
+        "path": "docs/bid_e.pdf"
+      }
+    ],
+    "currency": "USD"
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "exclusions": [
+      {
+        "bidder": "Divigal Fabrication",
+        "text_contains": "Overtime and premium-time labor are not included",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Divigal Fabrication",
+        "text_contains": "Permit and inspection fees are by others",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Divigal Fabrication",
+        "text_contains": "Freight and delivery to site has been left out of this proposal and is to be furnished by others",
+        "type": "exclusion",
+        "item_key": "generator-item08-415e38"
+      },
+      {
+        "bidder": "Divigal Fabrication",
+        "text_contains": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule",
+        "type": "clarification"
+      },
+      {
+        "bidder": "Divigal Fabrication",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Divigal Fabrication",
+        "text_contains": "The price for the remote annunciator panel is conditional on the owner providing temporary power for testing",
+        "type": "condition",
+        "item_key": "generator-item06-6f3b92"
+      },
+      {
+        "bidder": "Bronai Grid Equipment",
+        "text_contains": "This proposal is valid for 90 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Bronai Grid Equipment",
+        "text_contains": "The price shown does not cover the load bank test",
+        "type": "exclusion",
+        "item_key": "generator-item05-e6b5f5"
+      },
+      {
+        "bidder": "Bronai Grid Equipment",
+        "text_contains": "Sales and use taxes are excluded from the prices shown",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Bronai Grid Equipment",
+        "text_contains": "Prices are subject to adjustment if the order is not released within the validity period",
+        "type": "condition"
+      },
+      {
+        "bidder": "Bronai Grid Equipment",
+        "text_contains": "The sound attenuated enclosures is offered as an alternate and is not part of the base price",
+        "type": "alternate",
+        "item_key": "generator-item04-4836e1"
+      },
+      {
+        "bidder": "Brawovex Power Equipment",
+        "text_contains": "Our proposal excludes crane and rigging at site",
+        "type": "exclusion",
+        "item_key": "generator-item07-4dce10"
+      },
+      {
+        "bidder": "Brawovex Power Equipment",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Brawovex Power Equipment",
+        "text_contains": "We have assumed that the owner will provide a concrete pad ready for installation",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Brawovex Power Equipment",
+        "text_contains": "This proposal is valid for 60 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Randrobur Grid Equipment",
+        "text_contains": "Please note that the sound attenuated enclosures is not included in our price",
+        "type": "exclusion",
+        "item_key": "generator-item04-4836e1"
+      },
+      {
+        "bidder": "Randrobur Grid Equipment",
+        "text_contains": "Permit and inspection fees are by others",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Randrobur Grid Equipment",
+        "text_contains": "This proposal is valid for 30 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Randrobur Grid Equipment",
+        "text_contains": "Performance and payment bonds are not included in the price",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "Sales and use taxes are excluded from the prices shown",
+        "type": "exclusion"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "We have assumed that the owner will provide a concrete pad ready for installation",
+        "type": "assumption"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "The price shown does not cover the sub-base fuel tanks",
+        "type": "exclusion",
+        "item_key": "generator-item03-de4e1a"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "This proposal is valid for 90 days from the bid date",
+        "type": "validity"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "Freight and delivery to site has been left out of this proposal and is to be furnished by others",
+        "type": "exclusion",
+        "item_key": "generator-item08-415e38"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "The load bank test has been left out of this proposal and is to be furnished by others",
+        "type": "exclusion",
+        "item_key": "generator-item05-e6b5f5"
+      },
+      {
+        "bidder": "Nonmaix Grid Equipment",
+        "text_contains": "Our price assumes a single delivery to a site with paved access and an unloading area",
+        "type": "assumption"
+      }
+    ],
+    "not_mentioned_items": [
+      {
+        "bidder": "Divigal Fabrication",
+        "item_key": "generator-item03-de4e1a"
+      },
+      {
+        "bidder": "Divigal Fabrication",
+        "item_key": "generator-item07-4dce10"
+      },
+      {
+        "bidder": "Bronai Grid Equipment",
+        "item_key": "generator-item09-5378fd"
+      },
+      {
+        "bidder": "Brawovex Power Equipment",
+        "item_key": "generator-item09-5378fd"
+      },
+      {
+        "bidder": "Randrobur Grid Equipment",
+        "item_key": "generator-item08-415e38"
+      }
+    ],
+    "base_totals": {
+      "Divigal Fabrication": 1419085.01,
+      "Bronai Grid Equipment": 1480646.76,
+      "Brawovex Power Equipment": 1449912.29,
+      "Randrobur Grid Equipment": 1360555.0,
+      "Nonmaix Grid Equipment": 1358541.95
+    },
+    "leveled_totals": {
+      "Divigal Fabrication": 1524553.53,
+      "Bronai Grid Equipment": 1610144.21,
+      "Brawovex Power Equipment": 1488403.34,
+      "Randrobur Grid Equipment": 1483283.7,
+      "Nonmaix Grid Equipment": 1457866.07
+    },
+    "award": "Nonmaix Grid Equipment"
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 103,
+    "sources": []
+  },
+  "notes": "seeded exclusions, conditions and alternates buried in bid letters; PDF and XLSX mixed; leveled totals by median plug; award = lowest leveled total"
+}
