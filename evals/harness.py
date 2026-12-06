@@ -102,6 +102,42 @@ def _docs_text(case_dir: Path, case_input: Any) -> str:
     return "\n".join(texts)
 
 
+NAME_FIELDS = {"vendor", "manufacturer", "model", "bidder", "company", "matched_name", "recommended_bidder", "name"}
+
+
+def _name_values(obj: Any) -> list[str]:
+    """String values of name-like fields anywhere in a Result."""
+    out: list[str] = []
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in NAME_FIELDS and isinstance(v, str) and v.strip():
+                out.append(v)
+            elif k in NAME_FIELDS and isinstance(v, dict) and isinstance(v.get("name"), str):
+                out.append(v["name"])
+            else:
+                out += _name_values(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            out += _name_values(v)
+    return out
+
+
+def _supported(name: str, support: str) -> bool:
+    from rapidfuzz import fuzz
+
+    n = normalize(name)
+    return not n or n in support or (len(n) >= 4 and fuzz.partial_ratio(n, support) >= 90)
+
+
+def invented_entities(env: dict, support: str) -> list[str]:
+    """Entities not backed by the input, the input documents or the evidence: surviving finding entities and
+    name-like Result fields (fuzzy >= 90), plus findings grounding removed for unsupported entities."""
+    out = [ent for f in env.get("findings") or [] for ent in f.get("entities") or [] if not _supported(ent, support)]
+    out += [v for v in _name_values(env.get("result") or {}) if not _supported(v, support)]
+    out += [w for w in env.get("warnings") or [] if "removed: entities not found" in w]
+    return out
+
+
 def common_checks(spec: Any, case: dict, case_dir: Path, env: dict) -> dict:
     """Schema validity, citation validity, invented entities, trap handling, usage."""
     schema_ok = True
@@ -116,8 +152,7 @@ def common_checks(spec: Any, case: dict, case_dir: Path, env: dict) -> dict:
     verified = sum(1 for e in evidence if e.get("verified"))
     support = normalize(json.dumps(case.get("input", {})) + " " + _docs_text(case_dir, case.get("input", {})) + " "
                         + " ".join(e.get("quote", "") for e in evidence))
-    invented = [ent for f in env.get("findings") or [] for ent in f.get("entities") or []
-                if ent and normalize(ent) not in support]
+    invented = invented_entities(env, support)
     expected = case.get("answer_key", {}).get("expected_status", "ok")
     expected = [expected] if isinstance(expected, str) else list(expected)
     is_trap = case.get("kind") == "trap" or "ok" not in expected
@@ -191,33 +226,63 @@ def _parse_deadline(text: str | None) -> float | None:
     return dt.timestamp()
 
 
+def _log_rec(rec: dict) -> None:
+    s, c = rec["score"], rec["common"]
+    log(f"  {rec['case_id']:<28} {rec['envelope']['status']:<12} primary={s.get('primary')} "
+        f"cites {c['evidence_verified']}/{c['evidence']} invented={c['invented_entities']} "
+        f"{c['model']} {c['latency_s']}s {s.get('notes', '')[:160]}")
+
+
+def _case_job(spec_id: str, case_dir: str, case: dict, split: str, profile: str, rerun: bool,
+              deadline: float | None) -> dict | None:
+    """Run one case in a worker process (its own os.environ, so eval_env stays isolated)."""
+    if deadline and time.time() > deadline:
+        return None
+    return run_case(registry.get_spec(spec_id), Path(case_dir), case, split, profile, rerun)
+
+
 def evaluate(spec_ids: list[str], split: str, limit: int | None = None, rerun: bool = False,
-             deadline: float | None = None, case_filter: str | None = None) -> dict[str, list[dict]]:
-    """Run the cases of several specialists; returns {spec_id: [records]}."""
+             deadline: float | None = None, case_filter: str | None = None, workers: int = 1) -> dict[str, list[dict]]:
+    """Run the cases of several specialists; returns {spec_id: [records]}.
+
+    workers > 1 runs cases in parallel worker processes (the shared limiter and caps still apply)."""
     profile = config.profile()
-    out: dict[str, list[dict]] = {}
+    jobs: list[tuple[str, Path, dict]] = []
     for sid in spec_ids:
-        spec = registry.get_spec(sid)
         cases = load_cases(sid, split)
         if case_filter:
             cases = [c for c in cases if c[1].get("case_id") == case_filter]
         if limit:
             cases = cases[:limit]
-        if not cases:
-            continue
-        log(f"== {sid} ({split}, {profile}): {len(cases)} cases")
-        recs = []
-        for case_dir, case in cases:
+        if cases:
+            log(f"== {sid} ({split}, {profile}): {len(cases)} cases")
+        jobs += [(sid, d, c) for d, c in cases]
+    out: dict[str, list[dict]] = {}
+    if workers <= 1:
+        for sid, case_dir, case in jobs:
             if deadline and time.time() > deadline:
                 log("  deadline reached: not starting more cases")
                 break
-            rec = run_case(spec, case_dir, case, split, profile, rerun)
-            s, c = rec["score"], rec["common"]
-            log(f"  {rec['case_id']:<28} {rec['envelope']['status']:<12} primary={s.get('primary')} "
-                f"cites {c['evidence_verified']}/{c['evidence']} invented={c['invented_entities']} "
-                f"{c['model']} {c['latency_s']}s {s.get('notes', '')[:160]}")
-            recs.append(rec)
-        out[sid] = recs
+            rec = run_case(registry.get_spec(sid), case_dir, case, split, profile, rerun)
+            _log_rec(rec)
+            out.setdefault(sid, []).append(rec)
+        return out
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        futs = {pool.submit(_case_job, sid, str(d), c, split, profile, rerun, deadline): sid for sid, d, c in jobs}
+        for f in as_completed(futs):
+            try:
+                rec = f.result()
+            except Exception as err:  # a crashed case must not stop the run
+                log(f"  {futs[f]}: case crashed: {err!r}")
+                continue
+            if rec is None:
+                continue
+            _log_rec(rec)
+            out.setdefault(futs[f], []).append(rec)
+    for sid in out:
+        out[sid].sort(key=lambda r: r["case_id"])
     return out
 
 
@@ -279,7 +344,8 @@ def main(args: argparse.Namespace) -> int:
         ids = [args.specialist]
     limit = args.per_specialist or args.limit
     results = evaluate(ids, args.split, limit=limit, rerun=args.rerun, deadline=_parse_deadline(args.deadline),
-                       case_filter=getattr(args, "case", None))
+                       case_filter=getattr(args, "case", None),
+                       workers=getattr(args, "workers", 1) or 1)
     rows = [summarize(sid, args.split, config.profile(), recs) for sid, recs in results.items() if recs]
     if rows and not args.no_scoreboard and not getattr(args, "case", None):
         write_scoreboard(rows)

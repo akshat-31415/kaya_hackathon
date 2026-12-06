@@ -3,15 +3,54 @@
   "openai_sdk": "3.65.0",
   "profiles": {
     "cloud": {
-      "primary": "gemini",
+      "primary": "nvidia",
       "chain": [
+        {
+          "provider": "nvidia",
+          "base_url": "https://integrate.api.nvidia.com/v1",
+          "key_env": "NVIDIA_API_KEY",
+          "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "rpm": 30,
+          "rpd": null,
+          "max_prompt_tokens": null,
+          "features": {
+            "structured_output": "parse",
+            "structured_output_after_tools": "parse",
+            "reasoning_effort": true,
+            "max_tokens_param": "max_tokens",
+            "effort_map": {
+              "high": "medium",
+              "medium": "low",
+              "low": "low"
+            },
+            "max_tokens_multiplier": 2
+          },
+          "checks": {
+            "structured_output": {
+              "ok": true,
+              "detail": "Paris via parse; tokens 30 in / 205 out",
+              "seconds": 1.8
+            },
+            "tool_call": {
+              "ok": true,
+              "detail": "called lookup_part({\"part_number\":\"ABC-123\"})",
+              "seconds": 1.1
+            },
+            "tool_loop_then_structured": {
+              "ok": true,
+              "detail": "tool result used; final answer via parse",
+              "seconds": 3.0
+            }
+          },
+          "note": "Primary main since 2026-12-05 18:25 UTC because Gemini Flash's free tier allows only 20 requests/day. effort_map and max_tokens_multiplier added 18:35 UTC: at effort high 11 of 62 calls hit the length limit and 3 timed out (reasoning output up to 17k tokens)."
+        },
         {
           "provider": "gemini",
           "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
           "key_env": "GEMINI_API_KEY",
           "model": "gemini-3.6-flash",
           "rpm": 8,
-          "rpd": null,
+          "rpd": 20,
           "max_prompt_tokens": null,
           "features": {
             "structured_output": "parse",
@@ -35,39 +74,8 @@
               "detail": "tool result used; final answer via parse",
               "seconds": 150.6
             }
-          }
-        },
-        {
-          "provider": "nvidia",
-          "base_url": "https://integrate.api.nvidia.com/v1",
-          "key_env": "NVIDIA_API_KEY",
-          "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-          "rpm": 30,
-          "rpd": null,
-          "max_prompt_tokens": null,
-          "features": {
-            "structured_output": "parse",
-            "structured_output_after_tools": "parse",
-            "reasoning_effort": true,
-            "max_tokens_param": "max_tokens"
           },
-          "checks": {
-            "structured_output": {
-              "ok": true,
-              "detail": "Paris via parse; tokens 30 in / 205 out",
-              "seconds": 1.8
-            },
-            "tool_call": {
-              "ok": true,
-              "detail": "called lookup_part({\"part_number\":\"ABC-123\"})",
-              "seconds": 1.1
-            },
-            "tool_loop_then_structured": {
-              "ok": true,
-              "detail": "tool result used; final answer via parse",
-              "seconds": 3.0
-            }
-          }
+          "note": "Free tier: 20 generate requests/day/model on this project (429 body, quotaId GenerateRequestsPerDayPerProjectPerModel-FreeTier, 2026-12-05 18:22 UTC). Demoted to second in the chain."
         }
       ],
       "light": {
@@ -113,5 +121,6 @@
         }
       }
     }
-  }
+  },
+  "orchestrator_change": "2026-12-05T18:25Z: chain reordered (nvidia primary, gemini main rpd=20); see STATUS.md decision 15"
 }

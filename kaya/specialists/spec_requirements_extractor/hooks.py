@@ -26,8 +26,6 @@ from kaya.specialists.spec_requirements_extractor.models import Input, Result
 CATEGORIES = ["rating", "performance", "construction", "material", "dimension", "environmental", "standard",
               "testing", "submittal", "warranty", "installation", "documentation", "general"]
 SKIP_TITLES = re.compile(r"^(references|related requirements|definitions|submittals)\b", re.I)
-BATCH_TOKENS_CLOUD = 6000
-BATCH_TOKENS_PRIVATE = 2500
 MAX_BATCHES = 6
 PARALLEL_CALLS = 3
 
@@ -40,7 +38,7 @@ _VALUE_RE = re.compile(r"(?<![\w.])(-?\d[\d,]*(?:\.\d+)?)(?:\s*-\s*|\s+)(" + _UN
 
 
 def value_hints(text: str) -> list[str]:
-    """Numbers with units stated outside [bracketed editor options], e.g. '24 hours', '6.35 mm' (deterministic)."""
+    """Numbers with units stated outside [bracketed editor options], e.g. '12 hours', '4.5 mm' (deterministic)."""
     outside = re.sub(r"\[[^\[\]]*\]", " ", text)
     outside = re.sub(r"\[[^\[\]]*\]", " ", outside)
     seen, out = set(), []
@@ -56,7 +54,7 @@ class ExtractedRequirement(BaseModel):
     """One requirement the model found in one paragraph."""
 
     ref: str = Field(description="The paragraph ref exactly as given in <para ref=...>")
-    parameter: str = Field(description="Short name of what is required, e.g. 'insulating barrier thickness'")
+    parameter: str = Field(description="Short name of what is required, e.g. 'minimum enclosure rating'")
     value: str | None = Field(default=None, description="The required value exactly as written in the paragraph, "
                               "without the unit (null for a purely textual requirement)")
     unit: str | None = Field(default=None, description="Unit as written, e.g. 'mm', 'percent', 'volts'")
@@ -82,7 +80,8 @@ TASK = (
     "convert units or compute. When a paragraph gives the same value in two unit systems (e.g. metric then inch), "
     "report the first one.\n"
     "- Bracketed alternatives like [A][B] or blanks like [_____] are unselected editor options: report the "
-    "requirement with value null, comparator text, unless one fixed value is stated outside the brackets.\n"
+    "requirement with value null, comparator text, unless one fixed value is stated outside the brackets (a value "
+    "outside the brackets in the same paragraph is a fixed requirement: report it).\n"
     "- Each <para> may carry a `values` attribute listing every number-with-unit found in it by a parser. Account "
     "for each listed value: output one requirement per value (the same physical value given in two unit systems "
     "counts once), unless the value is clearly not a requirement.\n"
@@ -158,8 +157,9 @@ def run(inp: Input, ctx: RunContext) -> Final:
     paras: list[dict] = ctx.facts.pop("paragraphs")
     sid: str = ctx.facts.pop("doc_source_id")
     doc = ctx.documents[sid]
-    budget = BATCH_TOKENS_PRIVATE if ctx.profile == "private" else BATCH_TOKENS_CLOUD
-    budget = min(budget, max(1000, config.max_input_tokens() - 3000))
+    st = config.settings().get("spec_requirements_extractor", {})  # batch sizes live in config/settings.yaml
+    budget = int(st["batch_tokens_private" if ctx.profile == "private" else "batch_tokens"])
+    budget = min(budget, max(int(st["min_batch_tokens"]), config.max_input_tokens() - int(st["reserve_tokens"])))
     batches = _batches(paras, budget)
     if len(batches) > MAX_BATCHES:  # keep the call count small: merge into at most MAX_BATCHES batches
         per = -(-len(paras) // MAX_BATCHES)

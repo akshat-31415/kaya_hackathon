@@ -122,6 +122,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--include-beta", action="store_true", default=True, dest="include_beta")
     s.add_argument("--no-scoreboard", action="store_true", help="do not write evals/results/scoreboard.*")
     s.add_argument("--case", help="run only this case id")
+    s.add_argument("--workers", type=int, default=1, help="cases run in parallel worker processes (default 1)")
     s.add_argument("--profile", dest="eval_profile", choices=["cloud", "private"], help="same as the global --profile")
     s = sub.add_parser("demo", help="run the demo chain")
     s.add_argument("--replay", action="store_true", help="replay from demo/cache with no key")

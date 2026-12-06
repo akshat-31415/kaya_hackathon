@@ -19,12 +19,6 @@
         "unit": "years"
       },
       {
-        "section_ref": "26 12 21 1.5.3.1",
-        "parameter": "certified record of satisfactory field operation",
-        "value": "6000",
-        "unit": "hours"
-      },
-      {
         "section_ref": "26 12 21 1.5.3.2",
         "parameter": "maximum age of products at delivery",
         "value": "4",
@@ -37,33 +31,15 @@
         "unit": "amperes"
       },
       {
-        "section_ref": "26 12 21 2.2.1.1.a",
-        "parameter": "load-break connector short time rating",
-        "value": "10,000",
-        "unit": "amperes"
-      },
-      {
         "section_ref": "26 12 21 2.2.1.1.b",
         "parameter": "dead-break connector continuous current rating",
         "value": "600",
         "unit": "amperes"
       },
       {
-        "section_ref": "26 12 21 2.2.1.1.b",
-        "parameter": "dead-break connector short time rating",
-        "value": "25,000",
-        "unit": "amperes"
-      },
-      {
         "section_ref": "26 12 21 2.2.1.1.d",
         "parameter": "one-piece bushing current rating",
         "value": "600",
-        "unit": "amperes"
-      },
-      {
-        "section_ref": "26 12 21 2.2.1.1.e",
-        "parameter": "load-break switch make-and-latch rating",
-        "value": "12,000",
         "unit": "amperes"
       },
       {

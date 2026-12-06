@@ -265,14 +265,16 @@ def _call_entry(e: dict, role: str, messages: list, tools: list | None, result_m
     """Call one provider with retries. Returns (response, cache record) or raises _Failover / RunTimeout."""
     s = config.settings().get("llm", {})
     backoff = list(s.get("retry_backoff_s", [5, 15]))
-    rate_waited = False
+    rate_waits = 0
     length_retried = False
     attempt = 0
     while True:
         if _remaining(deadline) < 2:
             raise RunTimeout("run deadline reached before the model answered")
         try:
-            ledger.acquire(e, role if e.get("_primary") else "backup", deadline)
+            ledger.acquire(e, role, deadline)
+        except ledger.TagCapExceeded:
+            raise  # the work package's share is used up: never fail over around it
         except ledger.QuotaExceeded as q:
             raise _Failover(str(q), count_failure=False)
         except ledger.LimiterTimeout as lt:
@@ -280,13 +282,18 @@ def _call_entry(e: dict, role: str, messages: list, tools: list | None, result_m
                 raise RunTimeout(str(lt))
             raise _Failover(str(lt), count_failure=False)
         t0 = time.monotonic()
-        effort_sent = effort if (effort and e.get("features", {}).get("reasoning_effort", True)
+        feats = e.get("features", {})
+        effort_sent = effort if (effort and feats.get("reasoning_effort", True)
                                  and e["provider"] != "ollama") else None
+        # per-provider adjustments from capabilities.json (e.g. a reasoning model that over-thinks at "high")
+        if effort_sent:
+            effort_sent = (feats.get("effort_map") or {}).get(effort_sent, effort_sent)
+        tokens_sent = int(max_tokens * float(feats.get("max_tokens_multiplier", 1)))
         try:
             if e["provider"] == "ollama":
                 resp = _ollama_request(e, messages, tools, result_model, max_tokens, deadline)
             else:
-                resp = _openai_request(e, messages, tools, result_model, effort_sent, max_tokens, deadline)
+                resp = _openai_request(e, messages, tools, result_model, effort_sent, tokens_sent, deadline)
         except _Retryable as r:
             _ledger_entry(e, role, specialist, 0, 0, time.monotonic() - t0, f"error: {r}")
             if r.kind == "rate":
@@ -294,9 +301,9 @@ def _call_entry(e: dict, role: str, messages: list, tools: list | None, result_m
                     ledger.learn_daily_limit(e, str(r))
                     ledger.open_circuit(e["provider"], e["model"], 1800, str(r))
                     raise _Failover(f"daily quota exhausted: {r}", count_failure=False)
-                if rate_waited:
+                if rate_waits >= 2:  # plan 8.3: wait the server delay and retry twice, then fail over
                     raise _Failover(f"rate limited: {r}")
-                rate_waited = True
+                rate_waits += 1
                 ledger.penalize(e)
                 wait = min(r.retry_after or 20.0, float(s.get("max_rate_limit_wait_s", 90)))
                 if _remaining(deadline) < wait + 5:
@@ -364,7 +371,7 @@ def _client(e: dict):
         raise _Failover(f"{e.get('key_env')} is not set", count_failure=False)
     ck = (e["base_url"], e.get("key_env"))
     if ck not in _CLIENTS:
-        _CLIENTS[ck] = OpenAI(api_key=key, base_url=e["base_url"], max_retries=0, timeout=180)
+        _CLIENTS[ck] = OpenAI(api_key=key, base_url=e["base_url"], max_retries=0, timeout=300)
     return _CLIENTS[ck]
 
 
@@ -451,7 +458,10 @@ def _openai_request(e: dict, messages: list, tools: list | None, result_model: t
                 raise _Failover(f"no free quota (limit: 0): {msg[:200]}", count_failure=False)
             daily = bool(re.search(r"per ?day|PerDay|daily", msg, flags=re.I))
             raise _Retryable(msg, "rate", _retry_after(msg), daily=daily)
-        except (openai.InternalServerError, openai.APITimeoutError) as err:
+        except openai.APITimeoutError as err:
+            # a timed-out call already used up to call_timeout_s: fail over instead of repeating it
+            raise _Failover(f"{type(err).__name__}: {err}")
+        except openai.InternalServerError as err:
             raise _Retryable(f"{type(err).__name__}: {err}", "server")
         except openai.APIConnectionError as err:
             _reraise_guard(err)

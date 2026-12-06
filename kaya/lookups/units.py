@@ -126,7 +126,7 @@ _AMBIGUOUS = {"c", "f", "m", "l", "a", "in", "w", "v"}
 def parse_quantity(text: str) -> list[tuple[float, str, int, int]]:
     """Find numbers with units in free text: [(value, canonical_unit, start, end)].
 
-    Handles thousands separators ("1,200 amperes"), decimals ("6.35 mm"), wye voltages ("480Y/277 volts" -> 480 V)
+    Handles thousands separators ("1,200 amperes"), decimals ("4.5 mm"), wye voltages ("480Y/277 volts" -> 480 V)
     and spelled-out temperatures ("100 degrees F"). Single-letter units such as "A" or "m" count only when written
     in their usual case right after the number.
     """
