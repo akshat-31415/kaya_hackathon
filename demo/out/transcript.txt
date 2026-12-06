@@ -48,7 +48,7 @@ Kaya demo chain, replayed from demo/cache (offline)
    citations: 27
 
 == #21 submittal_compliance: Check the UPS data sheet against the extracted requirements
-   status=ok confidence=0.81
+   status=needs_review confidence=0.81
    - counts: {'complies': 2, 'deviates': 0, 'missing': 6, 'not_applicable': 0}
    - R3 missing: value spec 10 to 30 degrees C vs submitted None
    - R15 missing: value spec = 100 percent vs submitted None
@@ -56,6 +56,7 @@ Kaya demo chain, replayed from demo/cache (offline)
    - R22 missing: System Requirements spec <= 50 percent percent vs submitted None
    - R25 missing: Harmonic content (RMS voltage) spec <= 4 percent percent vs submitted None
    - R26 complies: Harmonic content (RMS voltage) spec <= 2 percent percent vs submitted 2 percent
+   needs a person: confidence 0.812 is below the threshold 0.85 / Please check this spec and submittal compliance result: confidence 0.812 is below the threshold 0.85.
    citations: 6
 
 == #5 lead_time_predictor: Predict lead times for the generator, UPS and switchgear

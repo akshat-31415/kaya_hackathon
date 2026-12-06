@@ -45,7 +45,7 @@
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
 | WP-G | merged 02:33 (fixes 59780ee, orchestrator-checked) | wp-g | #29 1.0 (n=7), #18 0.926 (n=3) |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
-| WP-INT helper | demo built (90029f1, replay works, fresh-clone passed on c2878cd); adding #15 step | wp-int | not merged yet |
+| WP-INT helper | merged 03:15 (18b63ed) | wp-int | 10-step demo incl. #15, replay offline OK; fresh-clone passed on an early commit (re-run at P4) |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
@@ -132,3 +132,5 @@
 31. **Eval freeze 03:05 UTC (tag eval-freeze):** specialist code frozen for the held-out run (only fixes a failing test
     demands). Cloud held-out eval started 03:05: `--split heldout --specialist all --tier 1..3 --workers 6 --deadline
     11:00Z`, tag EVAL-HO, log runs/eval_heldout_cloud.log. `eval --specialist all` now covers active only.
+32. 03:16: held-out Tier 1 progress 46 cases (0 failed). Next: WP-P report → private held-out subset; WP-DOCS at ~08:00
+    (or earlier if the eval finishes); re-run scripts/fresh_clone_test.sh on the final tree in P4.
