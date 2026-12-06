@@ -1,0 +1,68 @@
+{
+  "case_id": "dti_dev_002",
+  "specialist": "invoice_three_way_match",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "invoice_doc": {
+      "path": "docs/invoice.xlsx"
+    },
+    "po": {
+      "po_number": "PO-21582",
+      "vendor": {
+        "name": "Driociosis Switchgear Works"
+      },
+      "lines": [
+        {
+          "line": "1",
+          "item_key": "it-3002-0-0",
+          "description": "centrifugal pump, 10 hp, model NV-8442",
+          "qty": 2.0,
+          "unit_price": 3000.0
+        },
+        {
+          "line": "2",
+          "item_key": "it-3002-0-1",
+          "description": "diesel generator set, 500 kW, model LA-6628",
+          "qty": 6.0,
+          "unit_price": 18000.0
+        },
+        {
+          "line": "3",
+          "item_key": "it-3002-0-2",
+          "description": "dry-type transformer, 750 kVA, model NR-4190",
+          "qty": 2.0,
+          "unit_price": 16000.0
+        }
+      ]
+    },
+    "receipt": {
+      "lines": [
+        {
+          "po_line": "1",
+          "qty_received": 2.0
+        },
+        {
+          "po_line": "2",
+          "qty_received": 6.0
+        },
+        {
+          "po_line": "3",
+          "qty_received": 2.0
+        }
+      ]
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "discrepancy_kinds": [],
+    "approve": true
+  },
+  "provenance": {
+    "generator": "evals.dev.invoice_three_way_match.build_cases",
+    "seed": 3002,
+    "sources": []
+  },
+  "notes": "XLSX invoice that agrees with the PO and the receipt: approve."
+}

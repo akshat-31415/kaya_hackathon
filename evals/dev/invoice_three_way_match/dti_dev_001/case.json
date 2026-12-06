@@ -1,0 +1,93 @@
+{
+  "case_id": "dti_dev_001",
+  "specialist": "invoice_three_way_match",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "invoice_doc": {
+      "path": "docs/invoice.pdf"
+    },
+    "po": {
+      "po_number": "PO-11857",
+      "vendor": {
+        "name": "Hecabris Electromechanical"
+      },
+      "lines": [
+        {
+          "line": "1",
+          "item_key": "it-3001-0-0",
+          "description": "variable frequency drive, 40 hp, model MY-6444",
+          "qty": 6.0,
+          "unit_price": 39000.0
+        },
+        {
+          "line": "2",
+          "item_key": "it-3001-0-1",
+          "description": "diesel generator set, 1000 kW, model WX-7044",
+          "qty": 3.0,
+          "unit_price": 14000.0
+        },
+        {
+          "line": "3",
+          "item_key": "it-3001-0-2",
+          "description": "centrifugal pump, 100 hp, model XA-9366",
+          "qty": 2.0,
+          "unit_price": 59000.0
+        },
+        {
+          "line": "4",
+          "item_key": "it-3001-0-3",
+          "description": "distribution switchboard, 3000 A, model FJ-7720",
+          "qty": 6.0,
+          "unit_price": 57000.0
+        },
+        {
+          "line": "5",
+          "item_key": "it-3001-0-4",
+          "description": "dry-type transformer, 75 kVA, model LS-4248",
+          "qty": 4.0,
+          "unit_price": 36000.0
+        }
+      ]
+    },
+    "receipt": {
+      "lines": [
+        {
+          "po_line": "1",
+          "qty_received": 6.0
+        },
+        {
+          "po_line": "2",
+          "qty_received": 2.0
+        },
+        {
+          "po_line": "3",
+          "qty_received": 2.0
+        },
+        {
+          "po_line": "5",
+          "qty_received": 4.0
+        }
+      ]
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "discrepancy_kinds": [
+      "extension_error",
+      "price_mismatch",
+      "qty_over_received",
+      "total_error",
+      "unknown_line",
+      "unreceived_line"
+    ],
+    "approve": false
+  },
+  "provenance": {
+    "generator": "evals.dev.invoice_three_way_match.build_cases",
+    "seed": 3001,
+    "sources": []
+  },
+  "notes": "PDF invoice with six seeded discrepancy kinds."
+}

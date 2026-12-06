@@ -12,7 +12,7 @@ result_model: kaya.specialists.item_record_linker.models:Result
 prompt: prompt.md
 tools: []
 model_role: main
-effort: medium
+effort: high
 max_tokens: 3000
 max_turns: 0
 timeout_s: 420

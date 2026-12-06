@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.invoice_three_way_match.models:Input
 result_model: kaya.specialists.invoice_three_way_match.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
+tools: []
 model_role: light
 effort: low
-max_tokens: 16000
-max_turns: 6
+max_tokens: 5000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

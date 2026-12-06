@@ -20,6 +20,7 @@ from kaya.specialists.expediting_tracker import core
 from kaya.specialists.expediting_tracker.models import ChaseEmail, Input, Result, Slip, Update
 
 CHUNK = 6
+CALL_EFFORT = "low"  # extraction is reading, not reasoning; keeps slow reasoning models fast
 CALL_MAX_TOKENS = 6000
 
 
@@ -99,7 +100,7 @@ def _extract(ctx: RunContext, path, batch) -> Extraction | None:  # noqa: ANN001
     user = (f"Purchase order lines now on record:\n{_po_table(path)}\n\nNew messages:\n\n{body}\n\n"
             "Return JSON for Extraction with one entry per message id above.")
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=Extraction, max_tokens=CALL_MAX_TOKENS)
+                   result_model=Extraction, max_tokens=CALL_MAX_TOKENS, effort=CALL_EFFORT)
     return resp.parsed
 
 

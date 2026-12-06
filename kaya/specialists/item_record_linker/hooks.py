@@ -20,6 +20,7 @@ from kaya.specialists.item_record_linker import core
 from kaya.specialists.item_record_linker.models import Ambiguous, Cluster, Input, Result
 
 MAX_ASKED = 30
+CALL_EFFORT = "low"  # extraction is reading, not reasoning; keeps slow reasoning models fast
 CALL_MAX_TOKENS = 3000
 LLM_SAME_SCORE = 0.78
 
@@ -105,7 +106,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
         user = ("Decide for each pair whether the two records describe the same physical item (same product, same "
                 "rating).\n\n" + _ask_text(asked, by_id) + "\n\nReturn JSON for PairRulings with one ruling per pair.")
         resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                       result_model=PairRulings, max_tokens=CALL_MAX_TOKENS)
+                       result_model=PairRulings, max_tokens=CALL_MAX_TOKENS, effort=CALL_EFFORT)
         rulings = {r.pair: r for r in (resp.parsed.rulings if resp.parsed else [])}
         if resp.parsed is None:
             ctx.warn("the model gave no usable ruling; grey pairs are reported as ambiguous")

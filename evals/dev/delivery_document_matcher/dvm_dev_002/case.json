@@ -1,0 +1,85 @@
+{
+  "case_id": "dvm_dev_002",
+  "specialist": "delivery_document_matcher",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "delivery_doc": {
+      "path": "docs/ticket.png"
+    },
+    "pos": [
+      {
+        "po_number": "PO-21859",
+        "vendor": {
+          "name": "Troncaze Mechanical Supply"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-2902-0-0",
+            "description": "distribution switchboard, 1200 A, model JZ-7860",
+            "qty": 4.0,
+            "unit_price": 74000.0
+          },
+          {
+            "line": "2",
+            "item_key": "it-2902-0-1",
+            "description": "UPS module, 150 kVA, model YS-9746",
+            "qty": 8.0,
+            "unit_price": 26000.0
+          },
+          {
+            "line": "3",
+            "item_key": "it-2902-0-2",
+            "description": "centrifugal pump, 100 hp, model BT-2953",
+            "qty": 6.0,
+            "unit_price": 40000.0
+          },
+          {
+            "line": "4",
+            "item_key": "it-2902-0-3",
+            "description": "variable frequency drive, 60 hp, model TE-5724",
+            "qty": 8.0,
+            "unit_price": 49000.0
+          }
+        ]
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "lines": [
+      {
+        "doc_line": "1",
+        "po_number": "PO-21859",
+        "po_line": "1",
+        "status": "match"
+      },
+      {
+        "doc_line": "2",
+        "po_number": "PO-21859",
+        "po_line": "2",
+        "status": "match"
+      },
+      {
+        "doc_line": "3",
+        "po_number": "PO-21859",
+        "po_line": "3",
+        "status": "qty_mismatch"
+      },
+      {
+        "doc_line": "4",
+        "po_number": "PO-21859",
+        "po_line": "4",
+        "status": "match"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.delivery_document_matcher.build_cases",
+    "seed": 2902,
+    "sources": []
+  },
+  "notes": "PNG ticket rendered from a PDF page: three matches and one quantity mismatch (OCR path)."
+}

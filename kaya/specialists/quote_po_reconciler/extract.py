@@ -18,6 +18,7 @@ from kaya.engine.grounding import normalize
 from kaya.specialists.expediting_tracker.core import date_in_quote, parse_date
 
 MAX_SEGMENT_CHARS = 400
+CALL_EFFORT = "low"  # reading, not reasoning; keeps slow reasoning models fast
 
 
 @dataclass
@@ -145,7 +146,7 @@ def quote_for(segs: list[Seg], start: int | None, end: int | None) -> tuple[str,
     if start is None or not 1 <= start <= len(segs):
         return None
     end = end if end is not None and start <= end <= len(segs) else start
-    end = min(end, start + 5)
+    end = min(end, start + 8)
     chosen = [s for s in segs[start - 1:end] if s.locator == segs[start - 1].locator]
     return " ".join(s.text for s in chosen)[:500], segs[start - 1].locator
 
@@ -212,5 +213,17 @@ def extract_document(ctx: RunContext, docs_and_labels: list[tuple[str, ingest.Do
         content = [{"type": "text", "text": user}] + [
             {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{b}"}} for b in images]
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": content}],
-                   result_model=result_model, max_tokens=max_tokens)
+                   result_model=result_model, max_tokens=max_tokens, effort=CALL_EFFORT)
     return resp.parsed
+
+
+def grounded_in(line: DocLine, quote: str) -> bool:
+    """True when the line's model number or most of its description words occur in the quote (rejects invented lines)."""
+    nq = re.sub(r"[^a-z0-9]", "", quote.lower())
+    if line.model and re.sub(r"[^a-z0-9]", "", line.model.lower()) and re.sub(r"[^a-z0-9]", "", line.model.lower()) in nq:
+        return True
+    words = [w for w in re.findall(r"[a-z0-9]+", (line.description or "").lower()) if len(w) >= 3]
+    if not words:
+        return False
+    nqs = quote.lower()
+    return sum(1 for w in words if w in nqs) / len(words) >= 0.6
