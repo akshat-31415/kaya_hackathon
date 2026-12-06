@@ -1,0 +1,17 @@
+activity_id,name,duration_days,predecessors,item_key
+A001,Notice to proceed,1,,
+A002,Building shell and equipment pads,568,A001,
+A100,Prepare submittal G-1,10,A001,
+A101,Review and approve submittal G-1,14,A100,
+A102,Set G-1,5,A101;A002,diesel-standby-generator-af7d04
+A103,Connect and test G-1,12,A102,
+A200,Prepare submittal UPS-1,10,A001,
+A201,Review and approve submittal UPS-1,14,A200,
+A202,Set UPS-1,5,A201;A002,uninterruptible-power-supply-ba48cc
+A203,Connect and test UPS-1,12,A202,
+A300,Prepare submittal SWGR-1,10,A001,
+A301,Review and approve submittal SWGR-1,14,A300,
+A302,Set SWGR-1,5,A301;A002,low-voltage-switchgear-lineup-2af7f7
+A303,Connect and test SWGR-1,12,A302,
+A900,Integrated systems test,10,A103;A203;A303,
+A910,Data hall energized,0,A900,

@@ -127,8 +127,8 @@ def _chain() -> list[Step]:
         ctx["reqs"] = [dict(r, evidence_id=None) for r in reqs[:8]]
 
     def s6(s: Step) -> None:
-        res = _run(s, {"need": "diesel standby generator set manufacturers, 2 MW class, with US service support",
-                       "category": "standby generator sets", "region": "United States", "k": 5})
+        res = _run(s, {"need": "low-voltage switchgear manufacturers for data centers",
+                       "category": "low-voltage switchgear", "region": "United States", "k": 5})
         ctx["found"] = [v for v in (res or {}).get("vendors", [])]
 
     def s7a(s: Step) -> None:
@@ -154,6 +154,8 @@ def _chain() -> list[Step]:
             sub = Step(s.num, s.specialist, s.title, s.note)
             res = _run(sub, {"item": {"item_key": _key(desc), "description": desc, "rating_value": rv,
                                       "rating_unit": ru, "qty": qty}, "region": "US", "order_date": ORDER_DATE})
+            if sub.env:
+                sub.env["result"] = dict(sub.env.get("result") or {}, item=desc)
             ests.append((desc, sub.env))
             if res and res.get("p50_weeks") is not None:
                 ctx.setdefault("lt", {})[_key(desc)] = res
@@ -163,7 +165,7 @@ def _chain() -> list[Step]:
 
     def pos() -> list[dict]:
         out = []
-        slack = [-7, 21, 28]
+        slack = [12, 21, 28]
         for i, (desc, _m, _rv, _ru, qty, _t) in enumerate(ITEMS):
             lt = ctx.get("lt", {}).get(_key(desc), {})
             weeks = lt.get("p50_weeks") or 30
@@ -199,8 +201,10 @@ def _chain() -> list[Step]:
         ctx["exp"] = _run(s, {"state_id": "demo-chain-electrical", "pos": p, "messages": msgs(p)})
 
     def schedule_csv() -> Path:
+        gen = ctx.get("lt", {}).get(_key(ITEMS[0][0]), {}).get("p50_weeks") or 30
+        shell = int(gen * 7) + 11  # building and pads are ready 12 days after an on-time generator arrives
         rows = ["activity_id,name,duration_days,predecessors,item_key", "A001,Notice to proceed,1,,",
-                "A002,Site duct bank and equipment pads,60,A001,"]
+                f"A002,Building shell and equipment pads,{shell},A001,"]
         ids = []
         for i, (desc, _m, _rv, _ru, _q, tag) in enumerate(ITEMS):
             b = 10 + i * 10
@@ -234,7 +238,7 @@ def _chain() -> list[Step]:
 
     add("1", "spec_requirements_extractor", "Extract UPS requirements from the spec (UFGS 26 33 53)",
         "Reads the spec section and returns cited requirements.", s1)
-    add("6", "vendor_discovery", "Find generator-set vendors on the web", "Web search and fetch; cited quotes.", s6)
+    add("6", "vendor_discovery", "Find low-voltage switchgear vendors on the web", "Web search and fetch; cited quotes.", s6)
     add("7a", "vendor_prequalification", "Pre-qualify a fictional vendor (ends needs_review on purpose)",
         "A made-up vendor has no public record, so the checks cannot pass and a person is asked.", s7a)
     add("7b", "vendor_prequalification", "Pre-qualify the top discovered vendor (list screens)",
@@ -284,8 +288,8 @@ def _summary(step: Step) -> list[str]:
     if sp == "spec_requirements_extractor":
         out.append(f"{len(r.get('requirements', []))} requirements from section {r.get('section_number')} "
                    f"({r.get('section_title')})")
-        out += [f"{q['section_ref']}: {q['parameter']} {q.get('comparator')} {q.get('value')} {q.get('unit') or ''}"
-                for q in r.get("requirements", [])[:5] if q.get("parameter")]
+        out += [f"{q['section_ref']}: {q['parameter']} ({q.get('comparator')}) {q.get('value')} {q.get('unit') or ''}"
+                for q in r.get("requirements", []) if q.get("parameter") and q.get("comparator") != "text"][:6]
     elif sp == "vendor_discovery":
         out += [f"{v['name']}: {v['relevance_reason']}" for v in r.get("vendors", [])[:5]] or ["no vendors found"]
     elif sp == "vendor_prequalification":
@@ -297,8 +301,10 @@ def _summary(step: Step) -> list[str]:
                 f"{i.get('submitted_value')}" for i in r.get("items", [])[:6]]
     elif sp == "lead_time_predictor":
         for run in r.get("runs", []):
-            if run:
-                out.append(f"{run.get('category')}: P10 {run.get('p10_weeks')}, P50 {run.get('p50_weeks')}, "
+            if run and run.get("p50_weeks") is None:
+                out.append(f"{run.get('item')}: no estimate (no reference data for this category)")
+            elif run:
+                out.append(f"{run.get('item')} [{run.get('category')}]: P10 {run.get('p10_weeks')}, P50 {run.get('p50_weeks')}, "
                            f"P90 {run.get('p90_weeks')} weeks ({run.get('data_points_used')} reference rows)")
     elif sp == "expediting_tracker":
         out.append(f"{len(r.get('updates', []))} updates, {len(r.get('slips', []))} slips, "
@@ -403,13 +409,44 @@ def _write(steps: list[Step], replay: bool) -> None:
     (OUT / "transcript.txt").write_text("\n".join(lines))
 
 
-def main(replay: bool = False) -> int:
+def _track_hits() -> set[Path]:
+    """Record every cache file read during a replay (used by --prune to keep only the entries the chain uses)."""
+    from kaya.engine import cache
+
+    hits: set[Path] = set()
+    orig = cache.get
+
+    def get(key: str, namespace: str = "llm") -> dict | None:
+        val = orig(key, namespace)
+        if val is not None:
+            hits.add(cache.path_for(key, namespace))
+        return val
+
+    cache.get = get  # type: ignore[assignment]
+    return hits
+
+
+def _prune(hits: set[Path]) -> None:
+    """Replace demo/cache by the files a replay actually read."""
+    tmp = Path(os.environ["KAYA_CACHE_DIR"])
+    keep = [(h.relative_to(tmp), h) for h in hits if tmp in h.parents]
+    shutil.rmtree(CACHE)
+    for rel, src in keep:
+        (CACHE / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, CACHE / rel)
+    print(f"demo/cache pruned to {len(keep)} entries")
+
+
+def main(replay: bool = False, prune: bool = False) -> int:
     """Run the chain and write demo/out/report.html and transcript.txt. Returns 0 when the report was written."""
     sys.path.insert(0, str(ROOT))
     runs = _setup(replay)
+    hits = _track_hits() if prune and replay else None
     try:
         steps = _chain()
         _write(steps, replay)
+        if hits is not None and all(s.env or s.skipped for s in steps):
+            _prune(hits)
     finally:
         shutil.rmtree(runs, ignore_errors=True)
     done = [s for s in steps if s.env]
@@ -418,4 +455,4 @@ def main(replay: bool = False) -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(replay="--replay" in sys.argv))
+    raise SystemExit(main(replay="--replay" in sys.argv, prune="--prune" in sys.argv))

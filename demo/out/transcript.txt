@@ -1,0 +1,79 @@
+Kaya demo chain, replayed from demo/cache (offline)
+
+== #1 spec_requirements_extractor: Extract UPS requirements from the spec (UFGS 26 33 53)
+   status=ok confidence=0.94
+   - 122 requirements from section 26 33 53 (STATIC UNINTERRUPTIBLE POWER SUPPLY (UPS))
+   - 26 33 53 1.8.1.d: value (range) 10 degrees C
+   - 26 33 53 2.2.5: value (eq) 100 percent 
+   - 26 33 53 2.2.6: value (range) 1 
+   - 26 33 53 2.4.2: System Requirements (max) 50 percent percent
+   - 26 33 53 2.4.7.h: Harmonic content (RMS voltage) (max) 4 percent percent
+   - 26 33 53 2.4.7.h: Harmonic content (RMS voltage) (max) 2 percent percent
+   citations: 122
+
+== #6 vendor_discovery: Find low-voltage switchgear vendors on the web
+   status=ok confidence=0.90
+   - Vertiv: Name is written in page and page shows it provides low-voltage switchgear and manufactures in US: company is listed under US switchgear manufacturers for data centers; voltage segment MV and LV with LV assembly current 6,300 A; standards include UL 891 (US low-voltage switchboard option) and IEC 61439 (LV); manufacturing locations include United States.
+   - Powell Industries: Name is written in page and page shows it provides low-voltage switchgear and manufactures in US: listed under US switchgear manufacturers for data centers; voltage segment MV and LV with LV assembly current 5,000 A; manufacturing location Houston, Texas, United States (also Bradford, United Kingdom).
+   - Myers Power Products: Name is written in page and page shows it provides low-voltage switchgear and manufactures in US: listed under US switchgear manufacturers for data centers; voltage segment MV and LV with LV assembly current 10,000 A; standards state UL 1558 and UL 891 designs available for LV assemblies; manufacturing location Ontario, California, United States.
+   - BCS Switchgear: Name is written in page and page shows it provides low-voltage switchgear/switchboard and manufactures in US: directory row states based in Krugerville, TX and BCS Switchgear manufactures UL-891 compliant switchboards with capacities from 1600 to 4000 amps and also specializes in switchgear manufacturing.
+   - Gavan-Graham: Name is written in page and page shows it provides low-voltage switchgear and manufactures in US: listed under US switchgear manufacturers for data centers; voltage segment MV and LV with LV assembly current 6,000 A; manufacturing location Union, New Jersey, United States.
+   citations: 7
+
+== #7a vendor_prequalification: Pre-qualify a fictional vendor (ends needs_review on purpose)
+   status=needs_review confidence=0.60
+   - overall: flag
+   - sanctions: pass, no entry scored 85 or higher against the OFAC SDN list and the other trade.gov CSL lists
+   - debarment: pass, no entry scored 85 or higher against the State Department ITAR debarred list and the BIS Denied Persons list (trade.gov CSL); SAM.gov exclusions are not covered
+   - safety: not_run, OSHA inspection data needs a DOL API key (DOL_API_KEY is not set)
+   - license: not_run, the CSLB contractor license data file is not available (it is only downloadable through a web form, see data/raw/lists/cslb_status.txt)
+   - financial: not_run, no cached SEC filing covers this company and live EDGAR needs KAYA_CONTACT_EMAIL
+   - adverse_news: not_run, none of the 3 fetched pages mentions the vendor name, so no web presence could be confirmed
+   needs a person: 4 check(s) did not run; not_run never counts as pass / Which of the checks that did not run (safety, license, financial, adverse_news) should be completed manually?
+   citations: 0
+
+== #7b vendor_prequalification: Pre-qualify the top discovered vendor (list screens)
+   status=ok confidence=0.90
+   - overall: pass
+   - sanctions: pass, no entry scored 85 or higher against the OFAC SDN list and the other trade.gov CSL lists
+   - debarment: pass, no entry scored 85 or higher against the State Department ITAR debarred list and the BIS Denied Persons list (trade.gov CSL); SAM.gov exclusions are not covered
+   citations: 0
+
+== #15 bid_leveling: Level the bids
+   skipped: bid_leveling is not active in this build (status beta), so the chain skips #15.
+
+== #21 submittal_compliance: Check the UPS data sheet against the extracted requirements
+   status=ok confidence=0.81
+   - counts: {'complies': 2, 'deviates': 0, 'missing': 6, 'not_applicable': 0}
+   - R3 missing: value spec 10 to 30 degrees C vs submitted None
+   - R15 missing: value spec = 100 percent vs submitted None
+   - R17 missing: value spec 1 to 3 vs submitted None
+   - R22 missing: System Requirements spec <= 50 percent percent vs submitted None
+   - R25 missing: Harmonic content (RMS voltage) spec <= 4 percent percent vs submitted None
+   - R26 complies: Harmonic content (RMS voltage) spec <= 2 percent percent vs submitted 2 percent
+   citations: 6
+
+== #5 lead_time_predictor: Predict lead times for the generator, UPS and switchgear
+   status=not_found confidence=0.00
+   - Diesel standby generator set, 2000 kW [generator]: P10 42.5, P50 79.7, P90 119.9 weeks (2 reference rows)
+   - Uninterruptible power supply, 1000 kW: no estimate (no reference data for this category)
+   - Low-voltage switchgear lineup, 4000 A main bus [switchgear]: P10 37.4, P50 44.0, P90 103.5 weeks (3 reference rows)
+   needs a person: None / None
+   citations: 5
+
+== #25 expediting_tracker: Process supplier emails against three synthetic POs
+   status=ok confidence=0.90
+   - 1 updates, 1 slips, 1 chase emails
+   - slip: PO-7200 line 1 moved 35 days
+   citations: 1
+
+== #24 schedule_delivery_risk: Which late deliveries threaten the energization milestone
+   status=ok confidence=0.90
+   - rank 1: diesel-standby-generator-af7d04 late 23.0 days, critical=True, milestone impact 23.0 days
+   - milestone A910: 23.0 days
+   citations: 1
+
+== #29 price_escalation_analyzer: Assess a 6 percent price escalation claim
+   status=ok confidence=0.92
+   - verdict: partially_justified; justified 3.413085 percent (8532.71), requested 15000.0
+   citations: 9
