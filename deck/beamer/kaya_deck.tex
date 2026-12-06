@@ -22,6 +22,7 @@
 \newcommand{\good}[1]{\textcolor{kgreen}{\textbf{#1}}}
 \newcommand{\weak}[1]{\textcolor{kred}{\textbf{#1}}}
 \newcommand{\spec}[1]{\texttt{\small #1}}
+\newcommand{\fwhead}[1]{{\color{kblue}\textbf{#1}}\par\vspace{1pt}}
 \newcommand{\stat}[2]{\begin{minipage}[t]{0.23\textwidth}\centering{\Large\textbf{\textcolor{kblue}{#1}}}\\[2pt]{\scriptsize #2}\end{minipage}}
 
 \title{Kaya: procurement specialists Amber can rely on}
@@ -214,17 +215,19 @@ bid leveling & 0.08 & \weak{0.00}\\
 \end{frame}
 
 % 9 ------------------------------------------------------------------------------------------
-\begin{frame}{Models, cost and response time per run}
+\begin{frame}{Models, cost, speed and data}
 \begin{columns}[T]
-\column{0.5\textwidth}\small
+\column{0.5\textwidth}\footnotesize
 \textbf{Models}
 \begin{itemize}
   \item Cloud main: NVIDIA \texttt{nemotron-3.5-super-vl-120b-a12b}
   \item Cloud light: Google \texttt{gemini-3.5-flash-lite}
-  \item Private: \texttt{qwen3:4b} via Ollama
-  \item Automatic failover between cloud providers; private never falls back to the cloud.
+  \item Private: \texttt{qwen3:4b} via Ollama; private never falls back to the cloud.
 \end{itemize}
-\textbf{Cost:} \$0 per run on free tiers; private mode costs only the hardware.
+\textbf{Cost:} \$0 per run on free tiers; private mode costs only the hardware.\\[4pt]
+\textbf{Data:} public sources only (UFGS specs, sanctions lists, BLS indexes, DOT bid tabs, SEC filings, data sheets), each with URL, date and hash; synthetic documents are labelled.\\[4pt]
+\textbf{Method:} development cases to build and calibrate, held-out cases to score (never tuned on); a leakage check
+keeps test answers out of the code.
 \column{0.48\textwidth}
 \scriptsize
 \begin{tabular}{@{}lrr@{}}
@@ -248,32 +251,40 @@ All 26: median p50 28 s; range 0.02--397 s.
 \end{frame}
 
 % 10 -----------------------------------------------------------------------------------------
-\begin{frame}{Data, method and Round 2}
+\begin{frame}{Future work: the Round 2 plan}
+\footnotesize
+\setlength{\itemsep}{0pt}
 \begin{columns}[T]
-\column{0.5\textwidth}\footnotesize
-\textbf{Data}
-\begin{itemize}
-  \item Public sources only: UFGS specs, OFAC and trade.gov lists, BLS price indexes, state DOT bid tabs, SEC filings,
-        manufacturer data sheets, lead-time reports; each with URL, date and hash.
-  \item Synthetic documents are labelled as synthetic. No confidential data.
+\column{0.49\textwidth}
+\fwhead{1. Accuracy where we are weak}
+\begin{itemize}\setlength{\itemsep}{1pt}
+  \item \textbf{Bid leveling (0.33):} read wide PDF bid tabs.
+  \item \textbf{Vendor discovery (0.43):} better search, more public sources.
+  \item \textbf{Submittal compliance (0.56):} a stronger route when no requirement list is given.
+  \item \textbf{Product equivalents:} no model name without a source.
 \end{itemize}
-\textbf{Method}
-\begin{itemize}
-  \item Development cases to build and calibrate; held-out cases to score, never tuned on.
-  \item A leakage check keeps test answers out of the code.
+\vspace{4pt}
+\fwhead{3. Private deployment}
+\begin{itemize}\setlength{\itemsep}{1pt}
+  \item Larger open-weight models on a GPU server; vLLM.
+  \item Close the gap: cloud 0.71 vs private 0.55.
 \end{itemize}
-\column{0.46\textwidth}\footnotesize
-\textbf{Round 2}
-\begin{itemize}
-  \item Fix the weak specialists: bid leveling on wide PDF bid tabs, vendor discovery search, submittal compliance.
-  \item Larger local models on a GPU server.
-  \item More real data: SAM.gov, OSHA, contractor licences.
-  \item Ship the four beta specialists; closer integration with Amber.
+\column{0.49\textwidth}
+\fwhead{2. Coverage}
+\begin{itemize}\setlength{\itemsep}{1pt}
+  \item Ship the four beta specialists: equipment schedules, RFQ packages, bidder questions, addenda.
+  \item Make today's \texttt{not\_run} checks real: SAM.gov, OSHA, contractor licences, live SEC filings.
 \end{itemize}
-\vspace{6pt}
-\textbf{Try it:} \texttt{python -m kaya demo --replay}\\
-\texttt{python -m kaya serve} (MCP)
+\vspace{4pt}
+\fwhead{4. Evidence and product}
+\begin{itemize}\setlength{\itemsep}{1pt}
+  \item Larger held-out sets with real documents and repeated runs (now n = 3 to 10 per specialist).
+  \item Closer integration with Amber; job-site photos and voice notes as inputs.
+\end{itemize}
 \end{columns}
+\vfill
+\centering\scriptsize Plans, not measured results. \quad
+\textbf{Try it today:} \texttt{python -m kaya demo --replay} \quad \texttt{python -m kaya serve}
 \end{frame}
 
 \end{document}
