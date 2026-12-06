@@ -24,7 +24,7 @@ python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
 `demo --replay` writes `demo/out/report.html` and `demo/out/transcript.txt`. Without `--replay`, `python -m kaya demo`
 runs the chain live against your configured provider (see "Use your own key") and refreshes the saved answers.
 To call one specialist from a shell: `.venv/bin/python -m kaya run <id> --input input.json` (`python -m kaya --help`
-lists the rest). Python 3.12 was used; 3.10 or later is required by `requirements.txt`.
+lists the rest). Python 3.14 was used for the measured runs; 3.10 or later is required by `requirements.txt`.
 
 ## Specialists
 
@@ -120,6 +120,9 @@ KAYA_MODEL_MAIN=<a Claude model id>
 Answers are cached by provider and model, so your run never replays ours. We measured only our default chain (NVIDIA,
 then Gemini) for this submission; the other presets are supported by the code path, but we did not measure their
 scores. Other models will score differently from the tables below.
+
+To reproduce our scores, keep the committed `config/capabilities.json`, set `NVIDIA_API_KEY` and `GEMINI_API_KEY`,
+and do not run `scripts/api_check.py`: it re-selects the models and overwrites the measured configuration.
 
 ## Models and effort
 
@@ -318,8 +321,9 @@ details are not published here; `evals/heldout/` is accessed only through script
   With dev n this small, treat the calibration as weak.
 - **`needs_review` and `not_found` with a question.** The envelope's `handoff` holds a specific question for a person
   rather than a guess. A check that cannot run is `not_run` and never counts as a pass.
-- **No invented entities.** Vendors, products, model numbers and URLs must appear in an input document or a fetched
-  page; the harness counts entities found in neither.
+- **Invented-entity check.** Vendors, products, model numbers and URLs must appear in an input document or a fetched
+  page; the harness counts entities found in neither. In the held-out run it flagged 3 names in one
+  `product_equivalents_finder` case and 0 in the other 25 specialists.
 - **Document and web text is data, never instructions.**
 - **Network guard in private mode** (see above). Web steps are explicit tools with cached, saved pages.
 - **OCR for scans.** PNG scans and text-less PDF pages are read with Tesseract (through PyMuPDF, English model
@@ -356,15 +360,20 @@ details are not published here; `evals/heldout/` is accessed only through script
 
 ## Round 2 roadmap
 
-- Run the private profile on a GPU server with a larger local model (for example 14B to 30B class) and re-measure
-  accuracy and latency against the cloud profile on the same held-out cases.
-- More real data: real bid tabs, submittals and spec sections from partners, and wider dev and held-out sets so each
-  specialist has n of 20 or more, with confidence intervals.
-- Fix the weak specialists (bid-tab parsing, spec-only submittal compliance, vendor discovery relevance) on dev, then
-  re-run held-out as a new, separately reported run.
-- Finish the 4 beta specialists and the missing pre-qualification checks (SAM, DOL, CSLB) with API keys.
-- Closer integration with Amber: shared item keys across specialists, progress streaming, and a human-review queue fed
-  by the `handoff` questions.
+Round 2 is judged on measured improvement, so every item below is planned on dev cases and measured on a fresh
+held-out set (the current one is now public). The research behind each item, with citations, is in
+[docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
+
+- Bid leveling: a parser ensemble (pdfplumber, Camelot, Docling/TableFormer) with Python arithmetic checks choosing
+  the grid, then the model reads one cropped table at a time.
+- Submittal compliance: Python segments the spec into paragraphs; the model extracts one paragraph at a time.
+- Vendor discovery: a capped multi-query search loop, registry verification (GLEIF, SAM.gov) and a small reranker.
+- Trust: a small NLI checker (MiniCheck or HHEM) in the grounding validator, so a quote must support the finding, not
+  only exist; conformal thresholds for needs_review.
+- Prompts: GEPA reflective prompt optimisation on dev cases, followed by the leakage check.
+- Private mode: Qwen3.5-4B, schema-constrained output, prompt caching, then a GPU server with a larger model.
+- Data: real bid tabs, submittals and specs from partners; n >= 20 per specialist with confidence intervals.
+- Amber: shared item keys, progress streaming, and a human-review queue fed by the handoff questions.
 
 ## Repository map
 
