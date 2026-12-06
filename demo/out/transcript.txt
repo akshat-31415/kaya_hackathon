@@ -39,8 +39,11 @@ Kaya demo chain, replayed from demo/cache (offline)
    - debarment: pass, no entry scored 85 or higher against the State Department ITAR debarred list and the BIS Denied Persons list (trade.gov CSL); SAM.gov exclusions are not covered
    citations: 0
 
-== #15 bid_leveling: Level the bids
-   skipped: bid_leveling is not active in this build (status beta), so the chain skips #15.
+== #15 bid_leveling: Level three synthetic switchgear bids
+   status=failed confidence=0.00
+   - recommendation: None; 
+   needs a person: no model available: KAYA_OFFLINE=1 and this request is not in the LLM cache / None
+   citations: 0
 
 == #21 submittal_compliance: Check the UPS data sheet against the extracted requirements
    status=ok confidence=0.81

@@ -142,6 +142,55 @@ def _chain() -> list[Step]:
         v = found[0]
         _run(s, {"vendor": {"name": v["name"], "website": v.get("website")}, "checks": ["sanctions", "debarment"]})
 
+    scope = [("Low-voltage switchgear lineup, main-tie-main", 1, "LS", 205000.0),
+             ("Draw-out feeder breakers", 12, "EA", 5000.0), ("Ground-fault protection on main breakers", 1, "LS", 9000.0),
+             ("Metering and power monitoring package", 1, "LS", 14500.0),
+             ("Witnessed factory acceptance test", 1, "LS", 7300.0),
+             ("Seismic certification and anchorage", 1, "LS", 8600.0)]
+
+    def write_bids() -> list[str]:
+        import openpyxl
+
+        d = SCEN / "bids"
+        d.mkdir(exist_ok=True)
+        plan = [(names[4], 1.00, None, "Pricing includes every item in the request."),
+                (names[5], 0.93, 4, "The witnessed factory acceptance test is excluded from this proposal."),
+                (names[6], 1.06, None, "Seismic certification is priced as an alternate, subject to final anchorage "
+                                       "details.")]
+        paths = []
+        for k, (bidder, f, skip, note) in enumerate(plan):
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Letter"
+            ws.append(["Bid letter", f"Bidder: {bidder}"])
+            ws.append(["Package", "Low-voltage switchgear"])
+            ws.append(["Paragraph 1", f"{bidder} submits this proposal for the low-voltage switchgear package. "
+                                      f"{note} This proposal is valid for 60 days from the bid date."])
+            ws.append([None, None])
+            ws.append([FOOTER, None])
+            ps = wb.create_sheet("Price Schedule")
+            ps.append(["Item", "Description", "Qty", "Unit", "Unit Price", "Extended"])
+            tot = 0.0
+            for i, (desc, q, u, price) in enumerate(scope):
+                if skip == i:
+                    continue
+                up = round(price * f, 2)
+                tot += round(up * q, 2)
+                ps.append([str(i + 1), desc, q, u, up, round(up * q, 2)])
+            ps.append([None, "Total Bid Price", None, None, None, round(tot, 2)])
+            ps.append([None, None, None, None, None, None])
+            ps.append([FOOTER, None, None, None, None, None])
+            f_ = d / f"bid_{'abc'[k]}.xlsx"
+            wb.save(f_)
+            paths.append(f"demo/scenario/bids/{f_.name}")
+        return paths
+
+    def s15(s: Step) -> None:
+        items = [{"item_key": _key(d), "description": d, "qty": float(q), "tag": f"LV-{i + 1}"}
+                 for i, (d, q, _u, _p) in enumerate(scope)]
+        _run(s, {"package": {"name": "Low-voltage switchgear", "scope_items": items},
+                 "bids": [{"path": b} for b in write_bids()]})
+
     def s21(s: Step) -> None:
         if not ctx.get("reqs"):
             s.skipped = "step 1 produced no numeric requirements to check"
@@ -243,8 +292,8 @@ def _chain() -> list[Step]:
         "A made-up vendor has no public record, so the checks cannot pass and a person is asked.", s7a)
     add("7b", "vendor_prequalification", "Pre-qualify the top discovered vendor (list screens)",
         "Sanctions and debarment lists are screened by Python.", s7b)
-    add("15", "bid_leveling", "Level the bids", "", lambda s: setattr(
-        s, "skipped", "bid_leveling is not active in this build (status beta), so the chain skips #15."))
+    add("15", "bid_leveling", "Level three synthetic switchgear bids",
+        "Bids are synthetic spreadsheets with one exclusion and one alternate; totals are computed in Python.", s15)
     add("21", "submittal_compliance", "Check the UPS data sheet against the extracted requirements",
         "Requirements from step 1 against the Galaxy VX technical specification.", s21)
     add("5", "lead_time_predictor", "Predict lead times for the generator, UPS and switchgear",
@@ -295,6 +344,10 @@ def _summary(step: Step) -> list[str]:
     elif sp == "vendor_prequalification":
         out.append(f"overall: {r.get('overall')}")
         out += [f"{x['check']}: {x['outcome']}, {x['detail']}" for x in r.get("scorecard", [])]
+    elif sp == "bid_leveling":
+        out += [f"{t['bidder']}: leveled total {t.get('total')}" for t in r.get("leveled_totals", r.get("totals", []))]
+        rec = r.get("recommendation") or {}
+        out.append(f"recommendation: {rec.get('bidder')}; " + "; ".join(rec.get("reasons", [])[:2]))
     elif sp == "submittal_compliance":
         out.append(f"counts: {r.get('counts')}")
         out += [f"{i['req_id']} {i['status']}: {i.get('parameter')} spec {i.get('spec_value')} vs submitted "
