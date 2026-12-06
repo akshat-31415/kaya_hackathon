@@ -3,7 +3,7 @@ number: 18
 name: Commercial terms reviewer
 tier: 2
 wp: WP-G
-status: beta
+status: active
 version: 0.1.0
 description: >
   Reviews a quote's commercial terms against the standard terms checklist. Call it with the terms document. Returns clauses by topic (payment, warranty, liquidated damages and others) with quoted text, risk level, deviation and recommendation.
@@ -12,8 +12,8 @@ result_model: kaya.specialists.commercial_terms_reviewer.models:Result
 prompt: prompt.md
 tools: []
 model_role: main
-effort: low
-max_tokens: 6000
+effort: medium
+max_tokens: 12000
 max_turns: 3
 timeout_s: 420
 confidence_threshold: 0.70

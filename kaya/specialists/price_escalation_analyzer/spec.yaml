@@ -12,7 +12,7 @@ result_model: kaya.specialists.price_escalation_analyzer.models:Result
 prompt: prompt.md
 tools: []
 model_role: main
-effort: low
+effort: high
 max_tokens: 4000
 max_turns: 3
 timeout_s: 420

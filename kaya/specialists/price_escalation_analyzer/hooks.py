@@ -177,7 +177,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
             f"<claim_context>PO base date: {inp.po_line.base_date}; claim date: {inp.claim.claim_date}</claim_context>\n"
             f"{ingest.render_for_llm(doc)}\n\n{TASK}")
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=ClauseExtract, max_tokens=3000)
+                   result_model=ClauseExtract, max_tokens=4000, effort="low")
     x: ClauseExtract | None = resp.parsed
     if x is None:
         return _blocked(ClauseTerms(), "the model returned no readable answer",

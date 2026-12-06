@@ -53,7 +53,7 @@ class Facts(BaseModel):
     validity_days: float | None = Field(default=None, description="Days the quote stays valid")
     delivery_firm: bool | None = Field(default=None, description="A firm date or lead time is stated")
     delivery_terms_named: bool | None = Field(default=None, description="Incoterm or place of delivery is named")
-    risk_transfer: str | None = Field(default=None, description="Risk passes: delivery, before_delivery or after_delivery")
+    risk_transfer: str | None = Field(default=None, description="When risk of loss passes: delivery (at delivery to the named place), before_delivery (for example when the goods leave the seller works, are loaded or collected), or after_delivery")
     buyer_can_insure: bool | None = Field(default=None, description="When risk passes before delivery: the buyer can insure the goods")
     buyer_can_terminate_for_breach: bool | None = Field(default=None, description="Buyer may terminate for breach")
     cure_period_stated: bool | None = Field(default=None, description="A cure period is stated")
@@ -221,7 +221,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
                                 "risk termination cancellation indemnity", CTX_TOKENS)
     user = (f"<checklist>\n{checklist_text()}\n</checklist>\n{ingest.render_for_llm(doc, units, toc=True)}\n\n{TASK}")
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=ClauseList, max_tokens=6000)
+                   result_model=ClauseList, max_tokens=12000, effort="low")
     if resp.parsed is None:
         return Final(result=Result(), status="needs_review", reason="the model returned no readable answer",
                      question="The terms could not be read automatically; please review them by hand.")
