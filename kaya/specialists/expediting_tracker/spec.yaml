@@ -3,7 +3,7 @@ number: 25
 name: Expediting tracker
 tier: 1
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Tracks PO delivery promises from supplier emails with a persistent, idempotent state. Call it with a state id, POs and new messages. Returns changes to promised dates, quantities and status, slips against need dates, drafted chase emails and the state version.

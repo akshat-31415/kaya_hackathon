@@ -3,7 +3,7 @@ number: 23
 name: Quote-to-PO reconciler
 tier: 2
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Compares a vendor quote with the PO issued against it. Call it with both documents. Returns mismatches in quantity, unit price, extension, model, delivery date, payment terms or incoterms, with the lines affected and citations to both.

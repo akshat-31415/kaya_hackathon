@@ -3,7 +3,7 @@ number: 27
 name: Delivery document matcher
 tier: 3
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Matches the lines of a delivery ticket or packing list to open PO lines. Call it with the delivery document and POs. Returns per line the matched PO line and a status of match, qty_mismatch, model_mismatch, rating_mismatch or unknown_item.

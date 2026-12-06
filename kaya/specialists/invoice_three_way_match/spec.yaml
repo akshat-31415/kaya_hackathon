@@ -3,7 +3,7 @@ number: 28
 name: Invoice three-way match
 tier: 3
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Matches an invoice against its PO and the goods receipt. Call it with the invoice, the PO and the received quantities. Returns discrepancies and whether the invoice can be approved.
