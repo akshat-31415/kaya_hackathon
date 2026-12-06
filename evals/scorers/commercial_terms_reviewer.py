@@ -2,11 +2,14 @@
 accuracy.
 
 recall = share of answer_key.risky_clauses whose topic appears among the output clauses; risk accuracy = among those
-found, the share whose risk level equals the key's (an output clause of the same topic with the key's level counts).
+found, the share whose risk level equals the key's (the highest risk among the output clauses of that topic is the one compared).
 primary = recall x accuracy. A non-trap case whose status is not in expected_status scores 0. A trap case scores 1
 when the status is acceptable. An empty key on a non-trap case scores 1 only when the output holds no high clause.
 """
 from __future__ import annotations
+
+
+ORDER = {"low": 0, "medium": 1, "high": 2}
 
 
 def score(case: dict, envelope: dict) -> dict:
@@ -35,12 +38,17 @@ def score(case: dict, envelope: dict) -> dict:
             notes.append(f"missed {g['topic']}")
             continue
         found += 1
-        if any(c.get("risk") == g["risk"] for c in same):
+        worst = max((c.get("risk") for c in same), key=lambda r: ORDER.get(r, -1))
+        if worst == g["risk"]:
             right += 1
         else:
-            notes.append(f"{g['topic']}: {sorted({c.get('risk') for c in same})} != {g['risk']}")
+            notes.append(f"{g['topic']}: worst {worst} != {g['risk']}")
+    low = list(key.get("low_topics") or [])
+    low_ok = [t for t in low if all(c.get("risk") == "low" for c in out if c.get("topic") == t)
+              and any(c.get("topic") == t for c in out)]
     recall = found / len(gold)
     acc = right / found if found else 0.0
     return {"primary": round(recall * acc, 4),
-            "metrics": {"status": status, "recall": round(recall, 4), "risk_accuracy": round(acc, 4)},
+            "metrics": {"status": status, "recall": round(recall, 4), "risk_accuracy": round(acc, 4),
+                        "low_topics_accuracy": round(len(low_ok) / len(low), 4) if low else None},
             "passed": recall == 1.0 and acc == 1.0, "notes": " | ".join(notes)}

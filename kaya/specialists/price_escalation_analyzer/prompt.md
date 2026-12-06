@@ -21,3 +21,10 @@ What to report (one JSON object, see the task for the exact fields):
   plain numbers in percent.
 - Every non-null term needs a `quote`: a fragment copied exactly from the document that contains the value. Use the
   `source_id` of the document you quoted.
+
+Unsupported wording (important): the program supports only two ways of fixing the adjustment month: an explicit month,
+or exactly "the month of the claim". For any other wording (for example the month before the claim, the latest
+published index, a rolling average, the month of delivery) set `adjustment_rule_other` true and leave
+`adjustment_period` null and `adjustment_is_claim_month` false. The program supports only a threshold that, when the
+index moves by more than it, makes the whole movement count. If the clause adjusts only the excess above the threshold,
+or the threshold works in any other way, set `threshold_excess_only` true.

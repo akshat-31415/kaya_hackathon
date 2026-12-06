@@ -40,7 +40,8 @@ V = {  # topic -> {level: text}
     "liability_cap": {
         "low": "The Seller's total liability is limited to 100 percent of the contract price. This limit does not "
                "apply to death or personal injury, fraud or wilful default.",
-        "medium": "The Seller's total liability is limited to 100 percent of the contract price, whatever the cause.",
+        "medium": "The Seller's total liability is limited to 100 percent of the contract price, and no exception to this "
+                  "limit is stated.",
         "high": "The Seller's total liability is limited to 40 percent of the contract price.",
     },
     "escalation": {
@@ -85,7 +86,7 @@ CASES = [
     dict(id="ctr_dev_001", seed=21, plan={
         "payment": "medium", "warranty": "high", "liquidated_damages": "low", "liability_cap": "high",
         "escalation": "low", "validity": "low", "delivery": "low", "title_risk": "low", "termination": "medium",
-        "indemnity": "low"}, note="Mixed quote: five risky clauses (medium and high), five acceptable."),
+        "indemnity": "low"}, note="Mixed quote: four risky clauses (payment, warranty, liability cap, termination) and six acceptable."),
     dict(id="ctr_dev_002", seed=22, plan={
         "payment": "high", "warranty": "low", "liquidated_damages": "medium", "liability_cap": "medium",
         "escalation": "high", "validity": "high", "delivery": "high", "title_risk": "medium",

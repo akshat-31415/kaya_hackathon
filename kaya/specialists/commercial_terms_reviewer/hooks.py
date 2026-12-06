@@ -252,7 +252,13 @@ def run(inp: Input, ctx: RunContext) -> Final:
                      reason="no commercial terms on the checklist topics were found in the document")
     missing = [t for t in TOPICS if t not in {c.topic for c in clauses}]
     if missing:
-        ctx.warn("topics not covered by the document: " + ", ".join(missing))
+        absent_high = [t for t in missing if any("not stated" in x or x.startswith("No validity") for x in checklist()[t]["high_risk_if"])]
+        other = [t for t in missing if t not in absent_high]
+        if absent_high:
+            ctx.warn("HIGH RISK by checklist (absence is itself high risk): the document states nothing on "
+                     + ", ".join(absent_high))
+        if other:
+            ctx.warn("topics not covered by the document: " + ", ".join(other))
     return Final(result=Result(clauses=clauses), findings=findings)
 
 

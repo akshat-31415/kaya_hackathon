@@ -102,6 +102,15 @@ def test_hook_traps(tmp_path):
     assert _run(tmp_path, bad_num).status == "needs_review"                                      # quote fails the value
 
 
+def test_unsupported_wording_and_unresolved_index_block(tmp_path):
+    e = _run(tmp_path, _extract(adjustment_period=None, adjustment_rule_other=True))
+    assert e.status == "needs_review" and e.result["verdict"] == "cannot_determine"
+    e = _run(tmp_path, _extract(threshold_excess_only=True))
+    assert e.status == "needs_review" and e.result["justified_amount"] is None
+    e = _run(tmp_path, _extract(), claim={"cited_index": "some loose description of a cost index"})
+    assert e.status == "needs_review" and e.result["justified_amount"] is None
+
+
 def test_beyond_data(tmp_path):
     from kaya.lookups import bls
 

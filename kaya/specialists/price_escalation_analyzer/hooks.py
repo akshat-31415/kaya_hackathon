@@ -44,6 +44,10 @@ class ClauseExtract(BaseModel):
     adjustment_period: str | None = Field(default=None, description="Adjustment month, YYYY-MM")
     adjustment_is_claim_month: bool = Field(default=False, description="True when it is the month of the claim")
     adjustment_quote: str | None = Field(default=None, description="Verbatim quote stating the adjustment month")
+    adjustment_rule_other: bool = Field(default=False, description="True when the adjustment month is given by any "
+                                        "wording other than an explicit month or exactly the month of the claim")
+    threshold_excess_only: bool = Field(default=False, description="True when only the part of the movement above the "
+                                        "threshold is adjusted, or the threshold works any way other than a whole-move trigger")
     adjustable_share_pct: float | None = Field(default=None, description="Adjustable share of the price, percent")
     share_quote: str | None = Field(default=None, description="Verbatim quote with the share")
     cap_pct: float | None = Field(default=None, description="Cap, percent")
@@ -241,6 +245,14 @@ def run(inp: Input, ctx: RunContext) -> Final:
         return _blocked(terms, "a clause term could not be verified in the document: " + ", ".join(sorted(set(bad))),
                         "The clause wording could not be matched to the extracted terms; please check the clause.",
                         ctx, findings, requested)
+    if x.adjustment_rule_other:
+        return _blocked(terms, "the clause defines the adjustment month in a way this tool does not compute",
+                        "How is the adjustment month defined (for example the month before the claim, or the latest published month)? Please state the month.",
+                        ctx, findings, requested)
+    if x.threshold_excess_only:
+        return _blocked(terms, "the clause threshold works in a way this tool does not compute (not a whole-move trigger)",
+                        "Does the threshold apply to the whole movement or only to the excess above it? Please confirm the intended calculation.",
+                        ctx, findings, requested)
     if series_id is None:
         return _blocked(terms, "the index named in the clause is not among the available published series",
                         "Which published index does the clause refer to? It does not match any series on file.",
@@ -261,7 +273,9 @@ def run(inp: Input, ctx: RunContext) -> Final:
                         "The supplier cites a different index than the clause names; is the claim based on the right index?",
                         ctx, findings, requested)
     if inp.claim.cited_index and cited is None:
-        ctx.warn("the index cited in the claim could not be matched to a known series; the clause's index was used")
+        return _blocked(terms, f"the index cited in the claim ({inp.claim.cited_index!r}) cannot be matched to the clause's index {series_id}",
+                        "The supplier's cited index could not be matched to a published series; is it the index the clause names?",
+                        ctx, findings, requested)
 
     i_base, i_adj = bls.value_at(series_id, base_eff), bls.value_at(series_id, adj_eff)
     if i_base is None or i_adj is None:
