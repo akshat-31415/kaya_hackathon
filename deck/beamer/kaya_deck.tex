@@ -15,6 +15,9 @@
 \definecolor{kblue}{HTML}{1F4E8C}
 \definecolor{kgreen}{HTML}{1E7B45}
 \definecolor{kred}{HTML}{B03A2E}
+\definecolor{muted}{HTML}{5B6573}
+\colorlet{bad}{kred}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \definecolor{kgrey}{HTML}{EEF2F7}
 \setbeamercolor{frametitle}{bg=kblue}
 \setbeamercolor{progress bar}{fg=kgreen}
@@ -251,40 +254,26 @@ All 26: median p50 28 s; range 0.02--397 s.
 \end{frame}
 
 % 10 -----------------------------------------------------------------------------------------
-\begin{frame}{Future work: the Round 2 plan}
-\footnotesize
-\setlength{\itemsep}{0pt}
-\begin{columns}[T]
-\column{0.49\textwidth}
-\fwhead{1. Accuracy where we are weak}
-\begin{itemize}\setlength{\itemsep}{1pt}
-  \item \textbf{Bid leveling (0.33):} read wide PDF bid tabs.
-  \item \textbf{Vendor discovery (0.43):} better search, more public sources.
-  \item \textbf{Submittal compliance (0.56):} a stronger route when no requirement list is given.
-  \item \textbf{Product equivalents:} no model name without a source.
+\begin{frame}[t,shrink=12]{Round 2: what we will improve, and how we will measure it}
+\vspace{-0.6em}
+{\scriptsize\color{muted} \textbf{Measure first:} a fresh held-out set (Round 1's is now public), at least 20 cases per Tier 1 specialist, with confidence intervals. Every item below is a plan, not yet measured.}
+
+\vspace{0.15em}\tiny\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.9}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.85cm} c >{\raggedright\arraybackslash}p{2.75cm} Y@{}}\toprule
+\textbf{Tier 1 specialist} & \textbf{Now / target} & \textbf{Cause we found} & \textbf{Round 2 change [research basis]}\\\midrule
+Bid leveling & \textcolor{bad}{\textbf{0.33}} / 0.90 & Wide PDF bid tabs parse only when pdfplumber finds the table & Several parsers (pdfplumber, Camelot, Docling/TableFormer); Python's sum checks pick the right grid; the model reads one cropped table at a time [Docling 2024; PubTables-v2]\\
+Spec and submittal compliance & \textcolor{bad}{\textbf{0.56}} / 0.85 & Without a requirement list it reads the whole spec section: slow and weak & Python splits the spec into parts, articles and paragraphs; the model extracts one paragraph at a time [Submittals Agent, FLAIRS 2026: 94.3\% F1 on real specs]\\
+Vendor and subcontractor discovery & \textcolor{bad}{\textbf{0.43}} / 0.70 & One fixed web search; results depend on search quality & Up to 3 model-written queries with a hard cap; a vendor counts only if 2 independent sites or a registry (GLEIF, SAM.gov) confirm it [Search-R1; DeepResearcher, 2025]\\
+Product discovery (equivalents) & \textcolor{bad}{\textbf{0.74}} / 0.80 & Per-requirement status errors; 3 names flagged by the invented-entity check & Attribute definitions and examples in each prompt, units via Pint, and grounding checks every name field, not only findings [Brinkmann et al., ADBIS 2024]\\
+Expediting tracker & \textcolor{bad}{\textbf{0.80}} / 0.90 & Missed a trap: a revised or withdrawn promise & Revisions and withdrawals become explicit quoted events; Python keeps the latest promise still standing [LongMemEval, ICLR 2025]\\
+Price escalation analyzer & \textcolor{bad}{\textbf{0.80}} / 0.90 & Clause shapes outside the fixed extraction schema & Check preconditions with quoted spans first; the model writes the clause as a small formula that Python runs [ContractNLI; Program of Thoughts]\\
+\bottomrule\end{tabularx}
+
+\vspace{0.1em}\tiny
+\begin{itemize}\setlength\itemsep{0em}
+\item \textbf{All specialists:} a small entailment model (MiniCheck or HHEM, runs on CPU) in the grounding validator, so a quote must support its finding, not only exist; GEPA prompt optimisation on dev cases, then the leakage check.
+\item \textbf{Private mode:} a newer 4B model, schema-constrained output and prompt caching, then a GPU server. Full plan and citations: \texttt{docs/FUTURE\_WORK.md}.
 \end{itemize}
-\vspace{4pt}
-\fwhead{3. Private deployment}
-\begin{itemize}\setlength{\itemsep}{1pt}
-  \item Larger open-weight models on a GPU server; vLLM.
-  \item Close the gap: cloud 0.71 vs private 0.55.
-\end{itemize}
-\column{0.49\textwidth}
-\fwhead{2. Coverage}
-\begin{itemize}\setlength{\itemsep}{1pt}
-  \item Ship the four beta specialists: equipment schedules, RFQ packages, bidder questions, addenda.
-  \item Make today's \texttt{not\_run} checks real: SAM.gov, OSHA, contractor licences, live SEC filings.
-\end{itemize}
-\vspace{4pt}
-\fwhead{4. Evidence and product}
-\begin{itemize}\setlength{\itemsep}{1pt}
-  \item Larger held-out sets with real documents and repeated runs (now n = 3 to 10 per specialist).
-  \item Closer integration with Amber; job-site photos and voice notes as inputs.
-\end{itemize}
-\end{columns}
-\vfill
-\centering\scriptsize Plans, not measured results. \quad
-\textbf{Try it today:} \texttt{python -m kaya demo --replay} \quad \texttt{python -m kaya serve}
 \end{frame}
 
 \end{document}
