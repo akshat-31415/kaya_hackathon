@@ -40,10 +40,12 @@ Kaya demo chain, replayed from demo/cache (offline)
    citations: 0
 
 == #15 bid_leveling: Level three synthetic switchgear bids
-   status=failed confidence=0.00
-   - recommendation: None; 
-   needs a person: no model available: KAYA_OFFLINE=1 and this request is not in the LLM cache / None
-   citations: 0
+   status=ok confidence=0.88
+   - Zunleatrer Power Equipment: leveled total 304400.0
+   - Kionbras Grid Equipment: leveled total 283822.0
+   - Peanfes Controls: leveled total 330963.0
+   - recommendation: Kionbras Grid Equipment; Kionbras Grid Equipment is ranked first with the lowest leveled total of 283,822.00 (base total 276,303.00), below Zunleatrer Power Equipment at 304,400.00 and Peanfes Controls at 330,963.00. [E23, E22, E24]; Kionbras remains lowest after leveling, with only a 7,519.00 addition for the excluded witnessed factory acceptance test; no other scope item adds to its evaluated price. [E2, E23, E22, E24]
+   citations: 27
 
 == #21 submittal_compliance: Check the UPS data sheet against the extracted requirements
    status=ok confidence=0.81

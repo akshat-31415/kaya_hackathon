@@ -14,7 +14,7 @@ import shutil
 import sys
 import tempfile
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable
 
@@ -159,6 +159,10 @@ def _chain() -> list[Step]:
                                        "details.")]
         paths = []
         for k, (bidder, f, skip, note) in enumerate(plan):
+            f_ = d / f"bid_{'abc'[k]}.xlsx"
+            paths.append(f"demo/scenario/bids/{f_.name}")
+            if f_.is_file():  # committed files are reused so document hashes (and the replay cache) stay stable
+                continue
             wb = openpyxl.Workbook()
             ws = wb.active
             ws.title = "Letter"
@@ -180,9 +184,8 @@ def _chain() -> list[Step]:
             ps.append([None, "Total Bid Price", None, None, None, round(tot, 2)])
             ps.append([None, None, None, None, None, None])
             ps.append([FOOTER, None, None, None, None, None])
-            f_ = d / f"bid_{'abc'[k]}.xlsx"
+            wb.properties.created = wb.properties.modified = datetime(2027, 1, 4)  # same bytes on every run
             wb.save(f_)
-            paths.append(f"demo/scenario/bids/{f_.name}")
         return paths
 
     def s15(s: Step) -> None:
