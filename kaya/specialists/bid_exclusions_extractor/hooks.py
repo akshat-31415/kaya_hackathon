@@ -49,6 +49,7 @@ _CUES = (
     ("clarification", re.compile(r"\bclarif\w+|\bfor clarity\b|\bplease note\b|\bnote that\b|\bunderstood that\b",
                                  re.I)),
 )
+_BULLET = re.compile(r"(?m)^[ \t]*(?:[-\u2022*\u2013\u25cf]|\(?[a-zA-Z0-9]{1,2}[.)])[ \t]+(?=\S)")
 _SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
 
 
@@ -122,15 +123,18 @@ def candidates(doc: ingest.Document) -> list[Cand]:
     validity, numbered from 1 in reading order. Deterministic; the model judges them."""
     out: list[Cand] = []
     for ui, u in enumerate(doc.units):
-        text = re.sub(r"\s+", " ", FOOTER_RE.sub("", u.text)).strip()
-        for sent in _SENT.split(text):
-            sent = sent.strip()
-            if len(sent) <= 15:
-                continue
-            for typ, rx in _CUES:
-                if rx.search(sent):
-                    out.append(Cand(len(out) + 1, sent[:500], typ, ui))
-                    break
+        raw = FOOTER_RE.sub("", u.text)
+        raw = _BULLET.sub("\n\x00", raw)  # a bullet or numbered item starts a new segment
+        for seg in re.split(r"\x00|;\s", raw):
+            text = re.sub(r"\s+", " ", seg).strip(" -\u2022*\u2013\n")
+            for sent in _SENT.split(text):
+                sent = sent.strip()
+                if len(sent) <= 15:
+                    continue
+                for typ, rx in _CUES:
+                    if rx.search(sent):
+                        out.append(Cand(len(out) + 1, sent[:500], typ, ui))
+                        break
     return out
 
 

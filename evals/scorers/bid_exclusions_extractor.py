@@ -1,6 +1,6 @@
 """Scorer for bid_exclusions_extractor (#16): primary = F1 of seeded items (card).
 
-A key item is found when an output item's text (with `affects`) contains the key's `text_contains` (normalised,
+A key item is found when an output item's text (the verified quote) contains the key's `text_contains` (normalised,
 partial_ratio >= 85); matching is one-to-one. Precision = matched output items / all output items, recall = matched
 key items / all key items. The item `type` is reported as `type_accuracy` over matched items but does not change F1.
 The bidder name is reported as `bidder_ok`. Status rules as in evals/scorers/bid_leveling.py. passed = F1 >= 0.6.
@@ -17,7 +17,7 @@ def score(case: dict, envelope: dict) -> dict:
         return gate
     key = case["answer_key"]
     res = envelope.get("result") or {}
-    out = [f"{i.get('text', '')} {i.get('affects') or ''}" for i in res.get("items", []) or []]
+    out = [i.get("text", "") for i in res.get("items", []) or []]
     out_types = [i.get("type") for i in res.get("items", []) or []]
     used: set[int] = set()
     tp, type_ok = 0, 0

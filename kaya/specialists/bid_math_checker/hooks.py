@@ -21,6 +21,7 @@ from kaya.specialists.bid_exclusions_extractor.hooks import (bid_path, bidder_ev
 from kaya.specialists.bid_math_checker import core
 from kaya.specialists.bid_math_checker.models import Input, MathError, Result
 
+MIN_PRICES_TO_COPY = 4  # fewer parseable prices than this (a garbled scan) is not worth a model copy-out
 MAX_COPY_ROWS = 80  # beyond this many numeric lines the model is not asked to copy a table
 ARITHMETIC = {"extension", "sum", "unit_mismatch"}
 
@@ -107,12 +108,16 @@ def collect(inp: Input, ctx: RunContext) -> tuple[list[tuple[ingest.Document | N
         pairs += [(doc, pb) for pb in good]
         if len(good) == len(parsed):
             continue
+        if any(w.startswith("wide table") for pb in parsed for w in pb.warnings):  # never guess the bidders
+            unreadable.append(f"{doc.title} ({parsed[0].warnings[0]})")
+            continue
         blank = [p for p in parsed[0].unreadable_pages if p not in ocr_readable_pages(doc)]  # OCR can read some
         many_rows = sum(1 for ln in doc.full_text().splitlines() if re.search(r"\d", ln)) > MAX_COPY_ROWS
         if many_rows and not good:
             ctx.warn(f"{doc.title}: a long price table with a layout the reader does not support (for example several "
                      "bidders side by side); it was not copied with the model")
-        if not good and not blank and not many_rows and is_readable(doc):  # no table the parser reads: the model copies
+        prices = len(re.findall(r"(?<![\w.])\d[\d,]*\.\d{2}\b", doc.full_text()))
+        if not good and not blank and not many_rows and is_readable(doc) and prices >= MIN_PRICES_TO_COPY:  # no table the parser reads: the model copies
             llm = [pb for pb in _llm_parse(doc, ctx) if pb.lines]
             pairs += [(doc, pb) for pb in llm]
             if llm:

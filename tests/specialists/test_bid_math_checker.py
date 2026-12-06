@@ -320,3 +320,103 @@ def test_pipeline_with_lines_input_cites_the_input_lines(state_dir):
     assert kinds == [("Dune Ltd", "outlier"), ("Orchid Works", "extension")]
     assert env["status"] == "ok" and env["evidence"] and all(e["verified"] for e in env["evidence"])
     assert env["usage"]["llm_calls"] == 0
+
+
+WIDE_ROWS = [["", "", "", "", "Orchid Works", "", "Birch Supply", "", "Cedar Co", ""],
+             ["Item", "Description", "Qty", "Unit", "Unit Price", "Amount", "Unit Price", "Amount", "Unit Price", "Amount"],
+             ["1", "Panel", "2", "EA", "10.00", "20.00", "11.00", "22.00", "10.50", "21.00"],
+             ["2", "Cable", "100", "LF", "1.00", "100.00", "1.10", "110.00", "9.00", "905.00"],
+             ["", "Total Bid", "", "", "", "120.00", "", "132.00", "", "926.00"]]
+
+
+def _wide_summary(bids):
+    return {b.bidder: (core.bid_total(b), b.stated_total.value if b.stated_total else None,
+                       [ln.line_no for ln in b.lines]) for b in bids}
+
+
+def test_wide_xlsx_tab_gives_one_record_per_bidder(tmp_path):
+    from openpyxl import Workbook
+
+    wb = Workbook()
+    ws = wb.active
+    for r in WIDE_ROWS:
+        ws.append([c if c != "" else None for c in r])
+    f = tmp_path / "tab.xlsx"
+    wb.save(f)
+    bids = core.parse_bid_file(f)
+    assert _wide_summary(bids) == {"Orchid Works": (120.0, 120.0, ["1", "2"]), "Birch Supply": (132.0, 132.0, ["1", "2"]),
+                                   "Cedar Co": (921.0, 926.0, ["1", "2"])}
+    errs = {(e.bidder, e.kind) for e in core.check_bid_lines(bids)}
+    assert {("Cedar Co", "outlier"), ("Cedar Co", "extension")} <= errs and ("Cedar Co", "sum") not in errs
+    assert bids[0].lines[0].locator["sheet"] == "Sheet" and bids[0].lines[0].locator["row"] >= 1
+
+
+def test_wide_pdf_tab_gives_one_record_per_bidder(tmp_path):
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import landscape, letter
+    from reportlab.platypus import SimpleDocTemplate, Table, TableStyle
+
+    t = Table(WIDE_ROWS)
+    t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), 0.4, colors.grey)]))
+    f = tmp_path / "tab.pdf"
+    SimpleDocTemplate(str(f), pagesize=landscape(letter)).build([t])
+    bids = core.parse_bid_file(f)
+    assert {b.bidder for b in bids} == {"Orchid Works", "Birch Supply", "Cedar Co"}
+    assert _wide_summary(bids)["Birch Supply"][:2] == (132.0, 132.0)
+
+
+def test_wide_tab_with_names_in_the_price_headers(tmp_path):
+    from openpyxl import Workbook
+
+    wb = Workbook()
+    ws = wb.active
+    ws.append(["Item", "Description", "Qty", "Orchid Unit Price", "Orchid Amount", "Birch Unit Price", "Birch Amount"])
+    ws.append([1, "Panel", 2, 10.0, 20.0, 11.0, 22.0])
+    f = tmp_path / "tab.xlsx"
+    wb.save(f)
+    assert {b.bidder: core.bid_total(b) for b in core.parse_bid_file(f)} == {"Orchid": 20.0, "Birch": 22.0}
+
+
+def test_wide_tab_without_bidder_names_is_never_one_bidder(tmp_path):
+    from openpyxl import Workbook
+
+    wb = Workbook()
+    ws = wb.active
+    ws.append(["Item", "Description", "Qty", "Unit Price", "Amount", "Unit Price", "Amount"])
+    ws.append([1, "Panel", 2, 10.0, 20.0, 11.0, 22.0])
+    f = tmp_path / "tab.xlsx"
+    wb.save(f)
+    (b,) = core.parse_bid_file(f)
+    assert not b.lines and b.warnings[0].startswith("wide table")
+
+
+def test_single_price_group_is_not_wide():
+    grid = core.Grid([["Item", "Description", "Qty", "Unit Price", "Amount", "Total"], ["1", "Panel", "2", "10", "20", "20"]])
+    lines, _, cols, _ = core.parse_grid(grid, "A")
+    assert len(lines) == 1 and "_wide" not in cols
+
+
+@needs_engine
+def test_pipeline_wide_tab_is_split_by_bidder_and_unnamed_wide_tab_needs_review(state_dir, tmp_path):
+    from openpyxl import Workbook
+
+    from kaya.engine.runner import run_specialist
+
+    wb = Workbook()
+    ws = wb.active
+    for r in WIDE_ROWS:
+        ws.append([c if c != "" else None for c in r])
+    good = tmp_path / "tab.xlsx"
+    wb.save(good)
+    env = run_specialist("bid_math_checker", {"bids": [{"path": str(good)}]}, base_dir=tmp_path).model_dump(mode="json")
+    assert ("Cedar Co", "extension") in {(e["bidder"], e["kind"]) for e in env["result"]["errors"]}
+    assert env["usage"]["llm_calls"] == 0
+    assert all(e["verified"] for e in env["evidence"])
+    wb2 = Workbook()
+    ws2 = wb2.active
+    ws2.append(["Item", "Description", "Qty", "Unit Price", "Amount", "Unit Price", "Amount"])
+    ws2.append([1, "Panel", 2, 10.0, 20.0, 11.0, 22.0])
+    bad = tmp_path / "unnamed.xlsx"
+    wb2.save(bad)
+    env = run_specialist("bid_math_checker", {"bids": [{"path": str(bad)}]}, base_dir=tmp_path).model_dump(mode="json")
+    assert env["status"] == "needs_review" and env["usage"]["llm_calls"] == 0

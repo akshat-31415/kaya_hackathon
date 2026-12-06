@@ -2,7 +2,7 @@
 
 Primary metric = mean of three numbers, exactly as the card defines:
 1. exclusion recall: share of answer_key.exclusions found in the output. An output exclusion matches a key entry when
-   it belongs to the same bidder (normalised name, rapidfuzz ratio >= 90) and its text (or `affects`) contains the key's
+   it belongs to the same bidder (normalised name, rapidfuzz ratio >= 90) and its verified quote text contains the key's
    `text_contains` (normalised, rapidfuzz partial_ratio >= 85). Matching is one-to-one. Only `exclusions` count
    (answer_key.not_mentioned_items has no text to match, per the Semantics section).
 2. leveled totals within 2%: share of answer_key.leveled_totals bidders whose output leveled total is within 2%.
@@ -70,7 +70,7 @@ def exclusion_recall(key_items: list[dict], out_exclusions: list[dict]) -> tuple
     pool = []
     for ex in out_exclusions or []:
         for it in ex.get("items", []) or []:
-            pool.append((ex.get("bidder"), f"{it.get('text', '')} {it.get('affects') or ''}"))
+            pool.append((ex.get("bidder"), it.get("text", "")))
     used: set[int] = set()
     hit = 0
     for k in key_items:

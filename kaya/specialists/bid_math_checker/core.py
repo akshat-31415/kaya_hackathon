@@ -206,12 +206,87 @@ def _cell(row: list[str], cols: dict[str, int], name: str) -> str:
     return str(row[i]).strip() if i is not None and i < len(row) and row[i] is not None else ""
 
 
+class WideTableError(Exception):
+    """A table with several bidders side by side whose bidder names cannot be found."""
+
+
+def _price_fields(row: list[Any]) -> list[tuple[int, str, str]]:
+    """(column, field, name prefix) for every unit-price or extended-price header cell of a row. A header such as
+    'Acme Unit Price' gives the prefix 'Acme'."""
+    out = []
+    for i, cell in enumerate(row):
+        h = _norm_header(cell)
+        raw = re.sub(r"\s+", " ", str(cell or "")).strip()
+        exact = [f for f in ("unit_price", "extended") if h in _HEADER_SYNONYMS[f]]
+        if exact:
+            out.append((i, exact[0], ""))
+            continue
+        best: tuple[int, str] | None = None  # longest header phrase the cell ends with ('Acme Unit Price')
+        for fld in ("unit_price", "extended"):
+            for syn in _HEADER_SYNONYMS[fld]:
+                if len(syn) >= 8 and h.endswith(" " + syn) and (best is None or len(syn) > best[0]):
+                    best = (len(syn), fld)
+        if best:
+            syn_len = best[0]
+            out.append((i, best[1], raw[: max(0, len(raw) - syn_len)].strip(" -:_(")))
+    return out
+
+
+def wide_groups(grid: Grid, header_idx: int) -> list[dict]:
+    """Bidder column groups of a wide bid tab: [{'name', 'unit_price', 'extended'}] when the header repeats the
+    price columns (two or more groups), else []. Names come from the header prefix ('<Name> Unit Price') or the
+    nearest filled cell above (merged cells are read from the left). Raises WideTableError if a name is missing."""
+    fields = _price_fields(grid.rows[header_idx])
+    groups: list[dict] = []
+    for col, fld, prefix in fields:
+        if not groups or fld in groups[-1] or (prefix and groups[-1].get("prefix") and prefix != groups[-1]["prefix"]):
+            groups.append({"prefix": prefix})
+        groups[-1][fld] = col
+        groups[-1]["prefix"] = groups[-1].get("prefix") or prefix
+    if len(groups) < 2 or len({frozenset(k for k in g if k != "prefix") for g in groups}) != 1:
+        return []  # not a repeated per-bidder layout (for example 'Amount' and 'Total' side by side)
+    for g in groups:
+        name = g["prefix"]
+        cols = [g[f] for f in ("unit_price", "extended") if f in g]
+        if not name:
+            for r in range(header_idx - 1, -1, -1):
+                row = grid.rows[r]
+                for c in cols:
+                    cand = ""
+                    j = c
+                    while j >= 0 and not cand:  # merged name cells: look left until a filled cell
+                        cand = re.sub(r"\s+", " ", str(row[j] if j < len(row) and row[j] is not None else "")).strip()
+                        if cand and (j != c and j in {x for gg in groups for x in (gg.get("unit_price"), gg.get("extended"))}
+                                     and j not in cols):
+                            cand = ""  # that cell belongs to another group's own column
+                        j -= 1
+                    if cand and not _norm_header(cand) in sum(_HEADER_SYNONYMS.values(), ()):
+                        name = cand
+                        break
+                if name:
+                    break
+        if not name:
+            raise WideTableError("bidder names not found above or in the price headers of a table with several price groups")
+        g["name"] = name
+    names = [g["name"] for g in groups]
+    if len(set(map(normalize_name, names))) != len(names):
+        raise WideTableError("bidder names in a table with several price groups are not distinct")
+    return groups
+
+
+def normalize_name(s: str) -> str:
+    """Lower-case name with collapsed whitespace."""
+    return re.sub(r"\s+", " ", s or "").strip().lower()
+
+
 def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
                ) -> tuple[list[LineRec], TotalRec | None, dict[str, int] | None, dict[str, TotalRec]]:
-    """Parse one grid into (lines, stated total, header map, totals by bidder for bid tabs). `carry` is the previous header map (continuation pages)."""
+    """Parse one grid into (lines, stated total, header map, totals by bidder for bid tabs). `carry` is the previous
+    header map (continuation pages). A wide tab (price columns repeated per bidder) gives lines for each bidder;
+    raises WideTableError when its bidder names cannot be found."""
     cols = None
     start = 0
-    for i, row in enumerate(grid.rows[:6]):
+    for i, row in enumerate(grid.rows[:8]):
         cols = map_header(row)
         if cols:
             start = i + 1
@@ -221,10 +296,33 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
         cols, carried = carry, carry is not None
     if cols is None:
         return [], None, None, {}
+    header_row = grid.rows[start - 1] if start else []
+    groups = wide_groups(grid, start - 1) if start else (cols.get("_wide") or [])  # type: ignore[assignment]
+    if groups and not header_row:
+        header_row = [""] * max(len(r) for r in grid.rows)
+    if groups:
+        lines: list[LineRec] = []
+        totals_by: dict[str, TotalRec] = {}
+        price_cols = {g[f] for g in groups for f in ("unit_price", "extended") if f in g}
+        for g in groups:
+            gcols = {k: v for k, v in cols.items() if k not in ("unit_price", "extended", "_wide")}
+            gcols.update({f: g[f] for f in ("unit_price", "extended") if f in g})
+            keep = {i for i in range(len(header_row)) if i not in price_cols} | {g[f] for f in ("unit_price", "extended") if f in g}
+            ls, tot, _, _ = _parse_rows(grid, start, gcols, g["name"], False, header_row, keep)
+            lines += ls
+            if tot is not None:
+                totals_by[g["name"]] = tot
+        return lines, None, {**cols, "_wide": groups}, totals_by  # type: ignore[dict-item]
+    ls, total, _, totals_by = _parse_rows(grid, start, cols, bidder, carried, header_row, None)
+    return ls, total, cols, totals_by
+
+
+def _parse_rows(grid: Grid, start: int, cols: dict[str, int], bidder: str, carried: bool, header_row: list,
+                keep: set[int] | None) -> tuple[list[LineRec], TotalRec | None, dict[str, int], dict[str, TotalRec]]:
+    """The row loop of parse_grid; `keep` limits the cells used in quotes (one bidder of a wide tab)."""
     lines: list[LineRec] = []
     total: TotalRec | None = None
     totals_by: dict[str, TotalRec] = {}
-    header_row = grid.rows[start - 1] if start else []
     for gi in range(start, len(grid.rows)):
         row = [("" if c is None else str(c)) for c in grid.rows[gi]]
         if not any(c.strip() for c in row):
@@ -238,7 +336,8 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
             qty, unit_text = parse_number(m_qu.group(1)), m_qu.group(2).strip()
         ext_text, up_text = _cell(row, cols, "extended"), _cell(row, cols, "unit_price")
         ext = parse_number(ext_text)
-        quote = " ".join(re.sub(r"\s+", " ", c).strip() for c in row if c.strip())
+        used = [i for i in range(len(row)) if keep is None or i in keep]
+        quote = " ".join(re.sub(r"\s+", " ", row[i]).strip() for i in used if row[i].strip())
         loc: dict = {}
         if grid.page is not None:
             loc["page"] = grid.page
@@ -247,8 +346,8 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
         if grid.row_numbers is not None:
             loc["row"] = grid.row_numbers[gi]
             hdr = [str(h).strip() for h in header_row]
-            quote = " | ".join(f"{(hdr[i] if i < len(hdr) and hdr[i] else f'col{i + 1}')}: {str(v).strip()}"
-                               for i, v in enumerate(row) if str(v).strip())
+            quote = " | ".join(f"{(hdr[i] if i < len(hdr) and hdr[i] else f'col{i + 1}')}: {row[i].strip()}"
+                               for i in used if row[i].strip())
         if _SUBTOTAL_ROW.search(desc):
             continue
         if _TOTAL_ROW.match(desc) and qty is None and up is None:
@@ -279,7 +378,10 @@ def parse_grids(grids: Iterable[Grid], bidder: str) -> list[ParsedBid]:
     carry = None
     for g in grids:
         eff = g.bidder or bidder
-        lines, total, carry, tb = parse_grid(g, eff, carry)
+        try:
+            lines, total, carry, tb = parse_grid(g, eff, carry)
+        except WideTableError as e:
+            return [ParsedBid(bidder=bidder, warnings=[f"wide table: {e}"])]
         lines_all += lines
         totals_all.update(tb)
         if total is not None and not tb:
@@ -392,7 +494,7 @@ def parse_bid_file(path: str | Path, fallback_bidder: str | None = None) -> list
     parsed = parse_grids(grids, bidder)
     for pb in parsed:
         pb.unreadable_pages = blank
-        if not pb.lines:
+        if not pb.lines and not pb.warnings:
             pb.warnings.append("no price table could be read")
     return parsed
 

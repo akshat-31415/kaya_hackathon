@@ -210,3 +210,16 @@ def test_scanned_bid_is_read_through_ocr(fake_llm, state_dir, tmp_path):
     assert env.status == "ok", (env.handoff, env.warnings)
     assert len(env.result["items"]) >= 4 and all(e.verified for e in env.evidence)
     assert any(f.confidence <= 0.8 for f in env.findings)  # OCR'd evidence is trusted a little less
+
+
+def test_bullets_without_full_stops_are_separate_candidates():
+    from kaya.engine import ingest
+    from kaya.specialists.bid_exclusions_extractor.hooks import candidates
+
+    text = ("Our proposal notes the following:\n- Freight to site is excluded\n- Sales taxes are by others\n"
+            "- Price is valid for 30 days\n(a) Crane work is not included; permits are by others\n")
+    doc = ingest.text_document(text, "doc_x", "bid", "bid.txt")
+    got = [(c.cue, c.text) for c in candidates(doc)]
+    assert [t for _, t in got] == ["Freight to site is excluded", "Sales taxes are by others",
+                                   "Price is valid for 30 days", "Crane work is not included", "permits are by others"]
+    assert [c for c, _ in got][:3] == ["exclusion", "exclusion", "validity"]

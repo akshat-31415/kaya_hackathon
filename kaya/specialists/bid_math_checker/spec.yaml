@@ -6,7 +6,7 @@ wp: WP-A
 status: active
 version: 0.1.0
 description: >
-  Recomputes bid arithmetic and flags anomalies, in Python. Call it with bid documents (PDF, XLSX or CSV price tables, including bid tabs) or already extracted bid lines. Returns errors of kind extension, sum, unit_mismatch, outlier (a unit price above 2x or below 0.5x the median of the other bidders) or unbalanced, with expected and found values and the bid row cited; needs_review when a bid's price page cannot be read.
+  Recomputes bid arithmetic and flags anomalies, in Python. Call it with bid documents (PDF, XLSX or CSV price tables, including bid tabs) or already extracted bid lines. Returns errors of kind extension, sum, unit_mismatch, outlier (a unit price above 2x or below 0.5x the median of the other bidders) or unbalanced (a price far above the others on one line, offset by prices far below elsewhere, with the bid total not above the median), with expected and found values and the bid row cited; needs_review when a bid's price page cannot be read.
 input_model: kaya.specialists.bid_math_checker.models:Input
 result_model: kaya.specialists.bid_math_checker.models:Result
 prompt: prompt.md
