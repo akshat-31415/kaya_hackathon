@@ -45,7 +45,7 @@
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
 | WP-G | merged 02:33 (fixes 59780ee, orchestrator-checked) | wp-g | #29 1.0 (n=7), #18 0.926 (n=3) |
 | WP-DOCS1 | running (~03:50) | wp-docs1 | README.md, DATA.md; due 06:30 |
-| WP-DOCS2 | running (~03:50) | wp-docs2 | deck (10 slides), demo/VIDEO_SCRIPT.md; due 06:30 |
+| WP-DOCS2 | merged (d8cbb9f) | wp-docs2 | deck 10 slides + VIDEO_SCRIPT.md; re-run deck/build_deck.py after private_vs_cloud.json lands; re-check narration numbers |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
 | WP-INT helper | merged 03:15 (18b63ed) | wp-int | 10-step demo incl. #15, replay offline OK; fresh-clone passed on an early commit (re-run at P4) |
 
