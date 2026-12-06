@@ -1,7 +1,10 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 05:16 · **Phase:** P3/P4 · active: 26 · private held-out subset running (runs/eval_heldout_private.log)
+- **UTC:** 2026-12-06 05:45 · **Phase:** P4 · private held-out run 12/18 (3 specialists done: 1.0/1.0/1.0 private vs cloud) · fresh-clone test running
+- **Final steps:** when the private run ends → `python scripts/finalize_docs.py` (fills README/HANDOFF private + quota,
+  rebuilds deck) → review numbers in VIDEO_SCRIPT narration → `git add -f evals/heldout` → `git mv HANDOFF.draft.md
+  HANDOFF.md` → commit → `git tag v1.0` → clean tree.
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
@@ -162,3 +165,5 @@
     Thinking off (WP-P: thinking on hit the run limit on 2/2 cases).
 40. ~05:50: team ended low-usage mode: medium pace (≤2 subagents, sonnet; opus only if really needed) until 06:50, then ≤3.
     Deferred work started: HANDOFF.md draft (orchestrator), README private section + deck rebuild prepared, fresh-clone test.
+41. HANDOFF drafted as HANDOFF.draft.md (the watchdog stops when HANDOFF.md exists). scripts/finalize_docs.py tested on
+    partial private results (works; outputs reverted).
