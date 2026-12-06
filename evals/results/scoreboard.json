@@ -20,7 +20,71 @@
         "gemini:gemini-3.6-flash"
       ],
       "updated_at": "2026-12-05T18:03:45Z"
+    },
+    "dev|cloud|lead_time_predictor": {
+      "specialist": "lead_time_predictor",
+      "tier": 1,
+      "status": "active",
+      "split": "dev",
+      "profile": "cloud",
+      "n": 5,
+      "primary": 1.0,
+      "schema_valid": 1.0,
+      "citation_validity": 1.0,
+      "invented_entities": 0,
+      "traps_handled": "2/2",
+      "median_tokens": 0,
+      "median_cost_usd": 0.0,
+      "latency_p50_s": 0.01,
+      "latency_p95_s": 2.05,
+      "models": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "updated_at": "2026-12-05T20:08:13Z"
+    },
+    "dev|cloud|procurement_log_builder": {
+      "specialist": "procurement_log_builder",
+      "tier": 2,
+      "status": "active",
+      "split": "dev",
+      "profile": "cloud",
+      "n": 3,
+      "primary": 1.0,
+      "schema_valid": 1.0,
+      "citation_validity": 1.0,
+      "invented_entities": 0,
+      "traps_handled": "1/1",
+      "median_tokens": 0,
+      "median_cost_usd": 0.0,
+      "latency_p50_s": 0.02,
+      "latency_p95_s": 2.15,
+      "models": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "updated_at": "2026-12-05T20:08:13Z"
+    },
+    "dev|cloud|schedule_delivery_risk": {
+      "specialist": "schedule_delivery_risk",
+      "tier": 1,
+      "status": "active",
+      "split": "dev",
+      "profile": "cloud",
+      "n": 5,
+      "primary": 1.0,
+      "schema_valid": 1.0,
+      "citation_validity": 1.0,
+      "invented_entities": 0,
+      "traps_handled": "1/1",
+      "median_tokens": 4144,
+      "median_cost_usd": 0.0,
+      "latency_p50_s": 44.22,
+      "latency_p95_s": 70.67,
+      "models": [
+        "gemini:gemini-3.6-flash",
+        "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
+      "updated_at": "2026-12-05T20:10:50Z"
     }
   },
-  "updated_at": "2026-12-05T18:03:45Z"
+  "updated_at": "2026-12-05T20:10:50Z"
 }
