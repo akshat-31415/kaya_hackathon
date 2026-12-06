@@ -44,6 +44,8 @@
 | WP-P | resumed 02:20 (report by 05:30) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
 | WP-G | merged 02:33 (fixes 59780ee, orchestrator-checked) | wp-g | #29 1.0 (n=7), #18 0.926 (n=3) |
+| WP-DOCS1 | running (~03:50) | wp-docs1 | README.md, DATA.md; due 06:30 |
+| WP-DOCS2 | running (~03:50) | wp-docs2 | deck (10 slides), demo/VIDEO_SCRIPT.md; due 06:30 |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
 | WP-INT helper | merged 03:15 (18b63ed) | wp-int | 10-step demo incl. #15, replay offline OK; fresh-clone passed on an early commit (re-run at P4) |
 
@@ -144,3 +146,5 @@
     report per-specialist held-out vs target honestly, and HANDOFF lists the weak ones. Not marking low scorers beta:
     plan 15 rule 7 floor would then not be met and the weakness is reported, not hidden.
 35. Next: WP-P report → private held-out subset (plan 10.8, 21 cases); WP-DOCS starts now (time is available; pacing ≤3).
+36. P4 started early (03:50) because P3's cloud run finished at 03:37. Quota at 03:45: nemotron 455 attempts today,
+    flash-lite 141, Gemini Flash 34 (capped), Tavily 130/1000 this month; paid-equivalent $0.64 (nemotron not priced).
