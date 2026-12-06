@@ -162,10 +162,10 @@ def build() -> None:
     add_text(s, 0.8, 1.8, 11.5, 2.0, ["Kaya: procurement specialists Amber can rely on"], size=40, color=ACCENT, bold=True)
     add_text(s, 0.8, 4.0, 11.5, 1.0, ["Kaya Grand Challenge, Track 03: Vertical Agents. 26 active specialists served over MCP, "
                                       "cloud and fully private profiles."], size=20)
-    add_text(s, 0.8, 5.8, 11.5, 0.6, ["Team: <names, affiliations>  Division: <division>"], size=18, color=MUTED)
+    add_text(s, 0.8, 5.8, 11.5, 0.6, ["Team: PiedPiper  Division: Student"], size=18, color=MUTED)
     record(1, "Kaya: procurement specialists Amber can rely on",
            ["- Kaya Grand Challenge, Track 03: Vertical Agents", "- 26 active specialists served over MCP; cloud and private profiles",
-            "- Team: <names, affiliations>  Division: <division>"], notes)
+            "- Team: PiedPiper  Division: Student"], notes)
 
     # 2 problem
     b = ["Bids for one package cover different things; hidden exclusions get missed.",

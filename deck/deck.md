@@ -4,7 +4,7 @@
 
 - Kaya Grand Challenge, Track 03: Vertical Agents
 - 26 active specialists served over MCP; cloud and private profiles
-- Team: <names, affiliations>  Division: <division>
+- Team: PiedPiper  Division: Student
 
 Speaker notes: Kaya, Track 03 Vertical Agents. Say what it is in one sentence: 26 procurement specialists that Amber can call over MCP, each cited, calibrated and honest about what it does not know. People: fill in the team line.
 
