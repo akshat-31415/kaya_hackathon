@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 02:30 · **Phase:** P2 (restart) · active on main: 7 (#1, #2, #9, #10, #11, #21, #22)
+- **UTC:** 2026-12-06 02:45 · **Phase:** P2 · active on main: 10 (#1, #2, #4, #5, #9, #10, #11, #21, #22, #24)
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
@@ -36,7 +36,7 @@
 | WP-HO1 | built 17:34 | main checkout, evals/heldout only | 100 cases, 20 traps, check_all OK vs wp-0m models. TODO after G1: re-run `evals/heldout/_build/check_all.py <main root>` (script, report counts only) |
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
 | WP-HO2 | built 17:43 (+ #22 mandatory-flag regen) | main checkout, evals/heldout only (_build_ho2) | 80 cases, check_all OK vs wp-0m. TODO after G1: re-run `evals/heldout/_build_ho2/check_all.py <main root>` |
-| WP-C | resumed 02:00 (report due 03:00) | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
+| WP-C | merged 02:40 (c03b458; orchestrator check, no separate review subagent per pacing) | wp-c | #5/#24/#4 dev 1.0; #5 median P90/P10 = 5.45 (wide, reflects sources); LOO coverage 13/15 | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
 | WP-A | fixing after review 1 FAIL (due 04:15): wide bid tabs silently wrong; bullet lists merged | wp-a | #15 1.0 (n=5), #16 0.97, #17 1.0, #19/#20 smoke 1.0; #15 001-002 and #16 need re-runs; wide PDF bid tabs unsupported |
 | WP-B | merged 02:05 (fixes 940fed3, checked by orchestrator) | wp-b | #21 dev gate on main: 0.903/1/1/1/trap 1 (nemotron), cites 100% | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | review (e2a1980): all 4 active on dev (1.0, n=2-5) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
@@ -114,3 +114,5 @@
     4–6 subagents, next could land ~08:30–09:30. WP-H cut entirely (#3, #12, #13, #14 beta). No new WPs: remaining work
     is finishing A, C, D, F, G, P, then P3/P4. Six were running at 02:30 (A fix, C, G, P, 2 reviews): nothing new
     starts until ≤2 are running.
+26. WP-C merged after an orchestrator check instead of an opus review (pacing): numbers are pure Python, scorers checked
+    against the card. Leakage: shared lead-time reference text/URLs exempt (LOSO cases name them by design).
