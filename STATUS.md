@@ -38,8 +38,8 @@
 | WP-B | merged 02:05 (fixes 940fed3, checked by orchestrator) | wp-b | #21 dev gate re-running on main (runs/orch_wpb_gate.log) | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | resumed 02:00 (report by 05:30) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
-| WP-P | stopped 19:20 (deploy script, smoke, report script committed 1e3b16f; 9B pulled); resume when a slot frees | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
-| WP-F | resumed 02:00 (report by 06:00) | wp-f | sonnet; cap 80 |
+| WP-P | resumed 02:20 (report by 05:30) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
+| WP-F | review (5f24a34): all 5 active on dev (#26 0.997, #25 1.0, #23 1.0, #27/#28 1.0) | wp-f | sonnet; cap 80 |
 | WP-G | running (~02:10) | wp-g | sonnet; cap 80; #29 by 05:00, #18 by 06:30 |
 | WP-H | queued: #12 only (cut) | | |
 
