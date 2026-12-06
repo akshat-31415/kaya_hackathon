@@ -1,0 +1,33 @@
+{
+  "case_id": "lt_dev_004",
+  "specialist": "lead_time_predictor",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "item": {
+      "item_key": "item-e8ce5f",
+      "description": "Quantum busbar, 4000 A, room-temperature superconducting"
+    },
+    "category": null,
+    "region": "US",
+    "order_date": "2026-12-05"
+  },
+  "answer_key": {
+    "category": null,
+    "published_value_weeks": null,
+    "excluded_source_url": null,
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.lead_time_predictor.datagen",
+    "seed": null,
+    "sources": [
+      "data/processed/lead_time_reference.csv"
+    ]
+  },
+  "notes": "Made-up item type: no reference rows, must not guess."
+}

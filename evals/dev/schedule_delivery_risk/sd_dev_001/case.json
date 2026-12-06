@@ -1,0 +1,147 @@
+{
+  "case_id": "sd_dev_001",
+  "specialist": "schedule_delivery_risk",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "schedule": {
+      "path": "docs/schedule.csv"
+    },
+    "project_start": "2027-02-23",
+    "milestones": [
+      "A080",
+      "A084"
+    ],
+    "pos": [
+      {
+        "po_number": "PO-7100",
+        "vendor": {
+          "name": "Gazeax Mechanical Supply",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "medium-voltage-switchgear-3b7583",
+            "description": "Set medium-voltage switchgear 1. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 123000.0,
+            "promised_date": "2027-07-07",
+            "need_date": "2027-06-30"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7101",
+        "vendor": {
+          "name": "Dripe Fabrication",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-transformer-cfda63",
+            "description": "Set power transformer 2. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 359000.0,
+            "promised_date": "2027-06-09",
+            "need_date": "2027-05-06"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7102",
+        "vendor": {
+          "name": "Mongim Mechanical Supply",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "standby-generator-951380",
+            "description": "Set standby generator 3. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 424000.0,
+            "promised_date": "2027-06-13",
+            "need_date": "2027-05-09"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7103",
+        "vendor": {
+          "name": "Maijiom Power Products",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "ups-system-97aa76",
+            "description": "Set UPS system 4. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 101000.0,
+            "promised_date": "2027-07-04",
+            "need_date": "2027-06-02"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7104",
+        "vendor": {
+          "name": "Tapum Mechanical Supply",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "power-distribution-unit-aa9759",
+            "description": "Set power distribution unit 5.",
+            "qty": 1,
+            "unit_price": 603000.0,
+            "promised_date": "2027-04-14",
+            "need_date": "2027-05-01"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-7105",
+        "vendor": {
+          "name": "Drinpim Switchgear Works",
+          "country": "US"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "automatic-transfer-switch-31dda7",
+            "description": "Set automatic transfer switch 6. Supplier note: shipment held at factory.",
+            "qty": 1,
+            "unit_price": 398000.0,
+            "promised_date": "2027-07-03",
+            "need_date": "2027-06-25"
+          }
+        ]
+      }
+    ],
+    "updates": null,
+    "lead_times": null
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "milestone_impacts": {
+      "A080": 7,
+      "A084": 9
+    },
+    "critical_items": [
+      "medium-voltage-switchgear-3b7583",
+      "ups-system-97aa76",
+      "automatic-transfer-switch-31dda7"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.schedule_delivery_risk.datagen",
+    "seed": 101,
+    "sources": []
+  },
+  "notes": "84 activities, 3 seeded critical late POs, 2 late POs with float, others on time"
+}
