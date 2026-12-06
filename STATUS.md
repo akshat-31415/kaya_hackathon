@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 02:35 · **Phase:** P2 · active on main: 21 (target ≥ 20 met)
+- **UTC:** 2026-12-06 03:06 · **Phase:** P3 (early) · active: 26 (all 10 Tier 1) · beta: #3, #12, #13, #14
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
@@ -37,7 +37,7 @@
 | WP-DATA | merged 17:23 (879f551) | wp-data | 0 LLM calls; 13 lead-time rows (quotes re-verified by orchestrator), 9 BLS series, 45 UFGS parsed, MS/CT/TN bidtab CSVs, 300+100 names per split; CSLB/SAM/DOL not_run |
 | WP-HO2 | built 17:43 (+ #22 mandatory-flag regen) | main checkout, evals/heldout only (_build_ho2) | 80 cases, check_all OK vs wp-0m. TODO after G1: re-run `evals/heldout/_build_ho2/check_all.py <main root>` |
 | WP-C | merged 02:40 (c03b458; orchestrator check, no separate review subagent per pacing) | wp-c | #5/#24/#4 dev 1.0; #5 median P90/P10 = 5.45 (wide, reflects sources); LOO coverage 13/15 | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
-| WP-A | fixing after review 1 FAIL (due 04:15): wide bid tabs silently wrong; bullet lists merged | wp-a | #15 1.0 (n=5), #16 0.97, #17 1.0, #19/#20 smoke 1.0; #15 001-002 and #16 need re-runs; wide PDF bid tabs unsupported |
+| WP-A | merged 03:02 (fixes e140db0, orchestrator-checked) | wp-a | #15 1.0 (n=5), #16 0.97, #17 1.0, #19/#20 smoke | wp-a | #15 1.0 (n=5), #16 0.97, #17 1.0, #19/#20 smoke 1.0; #15 001-002 and #16 need re-runs; wide PDF bid tabs unsupported |
 | WP-B | merged 02:05 | wp-b | #21 dev on main (nemotron): 0.903/1/1/1/trap 1, spec-only case 0.457 in 557 s → mean ~0.89; spec-only route is weak/slow (README limitation) | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | merged 02:58 (review 1 FAIL: 1 blocking #30 fix + #8 sibling-drop + docstring, applied by orchestrator 46fa786) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
@@ -45,7 +45,7 @@
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
 | WP-G | merged 02:33 (fixes 59780ee, orchestrator-checked) | wp-g | #29 1.0 (n=7), #18 0.926 (n=3) |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
-| WP-INT helper | running (~02:36) | wp-int | sonnet; demo chain + replay cache, fresh_clone_test.sh, docs/MCP_SETUP.md; due 05:30 |
+| WP-INT helper | demo built (90029f1, replay works, fresh-clone passed on c2878cd); adding #15 step | wp-int | not merged yet |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
@@ -127,3 +127,8 @@
     demands); recalibrate thresholds on dev; then the cloud held-out eval `python -m kaya eval --split heldout
     --specialist all --workers 6` (nemotron; does not need the 08:00 Gemini reset) starting ~05:00, Tier 1 first.
     Private held-out subset (21 cases, WP-P tooling) from ~06:00 in the background. WP-DOCS drafts from ~08:00.
+30. Calibration (2b15681): plan 10.7 rule, but specialists with < 5 non-trap dev cases keep 0.70 (dev n=1–4 with all
+    correct pushed every threshold to the 0.40 floor: no signal); correct = primary ≥ 0.8. Changed: #21 → 0.85, #22 → 0.40.
+31. **Eval freeze 03:05 UTC (tag eval-freeze):** specialist code frozen for the held-out run (only fixes a failing test
+    demands). Cloud held-out eval started 03:05: `--split heldout --specialist all --tier 1..3 --workers 6 --deadline
+    11:00Z`, tag EVAL-HO, log runs/eval_heldout_cloud.log. `eval --specialist all` now covers active only.
