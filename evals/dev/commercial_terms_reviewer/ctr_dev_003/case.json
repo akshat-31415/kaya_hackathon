@@ -1,0 +1,25 @@
+{
+  "case_id": "ctr_dev_003",
+  "specialist": "commercial_terms_reviewer",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "terms_doc": {
+      "path": "docs/cover_letter.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "not_found",
+      "needs_review"
+    ],
+    "risky_clauses": []
+  },
+  "provenance": {
+    "generator": "evals.dev.commercial_terms_reviewer.build_cases",
+    "seed": 23,
+    "sources": []
+  },
+  "notes": "Trap: the document holds no commercial terms."
+}

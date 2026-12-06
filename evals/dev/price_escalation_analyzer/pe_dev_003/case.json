@@ -1,0 +1,38 @@
+{
+  "case_id": "pe_dev_003",
+  "specialist": "price_escalation_analyzer",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "po_line": {
+      "original_price": 120000.0,
+      "currency": "USD",
+      "base_date": "2025-06-10"
+    },
+    "claim": {
+      "requested_pct": 3.0,
+      "claim_date": "2026-02-05",
+      "cited_index": null
+    },
+    "clause_doc": {
+      "path": "docs/escalation_clause.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "verdict": "not_justified",
+    "justified_pct": 0.0,
+    "justified_amount": 0.0,
+    "series_id": "WPU1174",
+    "index_move_pct": 3.5983
+  },
+  "provenance": {
+    "generator": "evals.dev.price_escalation_analyzer.build_cases",
+    "seed": 13,
+    "sources": [
+      "data/processed/bls_series.json"
+    ]
+  },
+  "notes": "Move below the 4 percent threshold: nothing is justified; base is the PO base date month."
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "ctr_dev_001",
+  "specialist": "commercial_terms_reviewer",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "terms_doc": {
+      "path": "docs/quote_terms.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "risky_clauses": [
+      {
+        "topic": "payment",
+        "risk": "medium"
+      },
+      {
+        "topic": "warranty",
+        "risk": "high"
+      },
+      {
+        "topic": "liability_cap",
+        "risk": "high"
+      },
+      {
+        "topic": "termination",
+        "risk": "medium"
+      }
+    ],
+    "low_topics": [
+      "liquidated_damages",
+      "escalation",
+      "validity",
+      "delivery",
+      "title_risk",
+      "indemnity"
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.commercial_terms_reviewer.build_cases",
+    "seed": 21,
+    "sources": [
+      "data/processed/terms_checklist.yaml"
+    ]
+  },
+  "notes": "Mixed quote: four risky clauses (payment, warranty, liability cap, termination) and six acceptable."
+}

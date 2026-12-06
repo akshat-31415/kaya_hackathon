@@ -1,0 +1,40 @@
+{
+  "case_id": "pe_dev_006",
+  "specialist": "price_escalation_analyzer",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "po_line": {
+      "original_price": 350000.0,
+      "currency": "USD",
+      "base_date": "2025-01-12"
+    },
+    "claim": {
+      "requested_pct": 4.5,
+      "claim_date": "2027-03-10",
+      "cited_index": null
+    },
+    "clause_doc": {
+      "path": "docs/escalation_clause.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "verdict": null,
+    "justified_pct": null,
+    "justified_amount": null,
+    "series_id": null
+  },
+  "provenance": {
+    "generator": "evals.dev.price_escalation_analyzer.build_cases",
+    "seed": 16,
+    "sources": [
+      "data/processed/bls_series.json"
+    ]
+  },
+  "notes": "Claim period beyond the available index data (data ends 2026-10)."
+}
