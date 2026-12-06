@@ -1,8 +1,8 @@
 {
-  "label": "dev, qwen3:4b (kaya-private-fast), thinking off, n small",
+  "label": "dev, qwen3:4b (kaya-private-fast), thinking off, n=2 per specialist",
   "split": "dev",
   "tier": 0,
-  "generated_at": "2026-12-06T03:12:31Z",
+  "generated_at": "2026-12-06T05:13:09Z",
   "hardware": "13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic",
   "web_dependent_excluded": [
     "lead_time_predictor",
@@ -19,11 +19,11 @@
     "invented_private": 10,
     "private_speed": {
       "generation_tok_s": 2.9,
-      "prompt_tok_s": 31.8,
-      "output_tokens": 4232,
-      "prompt_tokens": 28640
+      "prompt_tok_s": 28.6,
+      "output_tokens": 4222,
+      "prompt_tokens": 21524
     },
-    "private_latency_p50_s": 605.68,
+    "private_latency_p50_s": 484.94,
     "private_latency_p95_s": 1799.11,
     "primary_diff_mean": -0.4106
   },
@@ -56,12 +56,11 @@
         "primary": 0.0,
         "schema_valid": 1.0,
         "invented_entities": 0,
-        "failed": 1,
+        "failed": 2,
         "statuses": {
-          "failed": 1,
-          "needs_review": 1
+          "failed": 2
         },
-        "latency_p50_s": 1054.96,
+        "latency_p50_s": 1.93,
         "latency_p95_s": 1799.11,
         "models": [
           "ollama:kaya-private-fast"
@@ -69,10 +68,10 @@
       },
       "primary_diff": -0.9161,
       "private_speed": {
-        "generation_tok_s": 4.11,
-        "prompt_tok_s": 73.8,
-        "output_tokens": 18,
-        "prompt_tokens": 10807
+        "generation_tok_s": 3.97,
+        "prompt_tok_s": 12611.3,
+        "output_tokens": 8,
+        "prompt_tokens": 3691
       }
     },
     {
