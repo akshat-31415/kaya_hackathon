@@ -17,7 +17,13 @@
             "structured_output": "parse",
             "structured_output_after_tools": "parse",
             "reasoning_effort": true,
-            "max_tokens_param": "max_tokens"
+            "max_tokens_param": "max_tokens",
+            "effort_map": {
+              "high": "medium",
+              "medium": "low",
+              "low": "low"
+            },
+            "max_tokens_multiplier": 2
           },
           "checks": {
             "structured_output": {
@@ -36,7 +42,7 @@
               "seconds": 3.0
             }
           },
-          "note": "Primary main since 2026-12-05 18:25 UTC because Gemini Flash's free tier allows only 20 requests/day."
+          "note": "Primary main since 2026-12-05 18:25 UTC because Gemini Flash's free tier allows only 20 requests/day. effort_map and max_tokens_multiplier added 18:35 UTC: at effort high 11 of 62 calls hit the length limit and 3 timed out (reasoning output up to 17k tokens)."
         },
         {
           "provider": "gemini",

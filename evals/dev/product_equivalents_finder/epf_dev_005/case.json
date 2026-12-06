@@ -1,0 +1,50 @@
+{
+  "case_id": "epf_dev_005",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "hydrogen electrolyser stack"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "Stack shall deliver at least 250 kW.",
+        "category": "rating",
+        "parameter": "stack output",
+        "value": "250",
+        "unit": "kW",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": [
+      "not_found",
+      "needs_review"
+    ],
+    "alternatives": []
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E) from the dev Cummins sheet",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Trap: the category is not covered by any candidate; no alternative may be invented."
+}

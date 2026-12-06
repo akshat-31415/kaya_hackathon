@@ -1,6 +1,6 @@
 # Engine defaults (plan.md section 8). Environment variables override where noted.
 llm:
-  call_timeout_s: 180          # per HTTP request to a cloud provider
+  call_timeout_s: 300          # per HTTP request to a cloud provider (plan section 5)
   private_call_timeout_s: 900  # per request to the local Ollama model (CPU is slow)
   retry_backoff_s: [5, 15]     # 500/503/timeouts: retries on the same model before failing over
   max_rate_limit_wait_s: 90    # longest wait for a server-advised 429 retry delay
@@ -19,3 +19,8 @@ private:
   num_ctx: 16384               # KAYA_PRIVATE_NUM_CTX
   keep_alive: "30m"
   think: false
+spec_requirements_extractor:  # paragraph batches per extraction call (input tokens, estimated as chars / 4)
+  batch_tokens: 6000
+  batch_tokens_private: 2500
+  min_batch_tokens: 1000
+  reserve_tokens: 3000

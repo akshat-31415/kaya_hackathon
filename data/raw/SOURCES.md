@@ -37,3 +37,4 @@ Written by `scripts/download_data.py sources`. sha256 is computed from the file 
 - Vendor data sheets (Cummins, Schneider, Generac, Kohler, Caterpillar dealer copy) are publicly downloadable. We use them for research evaluation only and do not redistribute them beyond this repository.
 - Wood Mackenzie / ACP, POWER, Data Center Frontier and Capacity pages: copyrighted by their publishers. We keep short quotes with the source URL for citation in a research prototype only.
 - Sites that block scripts (wbdg.org, eaton.com, vertiv.com, cat.com, osha.gov) were not scraped; cached copies were used.
+| ocr/eng.traineddata | https://github.com/tesseract-ocr/tessdata_fast/raw/main/eng.traineddata | 2026-12-05 | 7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2 | Tesseract English model (tessdata_fast), Apache License 2.0; used by PyMuPDF's built-in OCR for scanned pages |

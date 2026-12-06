@@ -1,0 +1,139 @@
+{
+  "case_id": "epf_dev_004",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "uninterruptible power supply"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "UPS shall deliver at least 400 kW.",
+        "category": "rating",
+        "parameter": "output power",
+        "value": "400",
+        "unit": "kW",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "99 99 99 2.2",
+        "text": "UPS efficiency shall be at least 96 percent.",
+        "category": "rating",
+        "parameter": "double-conversion efficiency",
+        "value": "96",
+        "unit": "%",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "99 99 99 2.3",
+        "text": "Battery runtime shall be at least 10 minutes.",
+        "category": "performance",
+        "parameter": "battery runtime at full load",
+        "value": "10",
+        "unit": "minutes",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "99 99 99 2.4",
+        "text": "UPS shipping weight shall not exceed 1000 kg.",
+        "category": "dimension",
+        "parameter": "shipping weight",
+        "value": "1000",
+        "unit": "kg",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "99 99 99 2.5",
+        "text": "Input voltage shall be 480 volts.",
+        "category": "rating",
+        "parameter": "input voltage",
+        "value": "480",
+        "unit": "V",
+        "comparator": "eq",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "docs/deahapeax_px982-k6.pdf"
+      },
+      {
+        "path": "docs/veadedrais_up817-k5.pdf"
+      },
+      {
+        "path": "docs/fimol_px791-k8.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "alternatives": [
+      {
+        "manufacturer": "Deahapeax Mechanical Supply",
+        "model": "PX982-K6",
+        "source_path": "docs/deahapeax_px982-k6.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "falls_short",
+          "R4": "meets",
+          "R5": "falls_short"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Veadedrais Power Equipment",
+        "model": "UP817-K5",
+        "source_path": "docs/veadedrais_up817-k5.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "falls_short",
+          "R3": "meets",
+          "R4": "falls_short",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Fimol Switchgear Works",
+        "model": "PX791-K8",
+        "source_path": "docs/fimol_px791-k8.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "falls_short",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.product_equivalents_finder.build_cases",
+    "seed": 4102,
+    "sources": []
+  },
+  "notes": "Three synthetic UPS sheets; minute spellings and one sheet in pounds (unit conversion)."
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "coo_dev_003",
+  "specialist": "country_of_origin_check",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "product": {
+      "item_key": "valve-dev3",
+      "description": "Ball valve",
+      "manufacturer": "Meapitre Fabrication",
+      "model": "BV-55"
+    },
+    "docs": [
+      {
+        "path": "docs/quote_sheet.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "origin": "Mexico",
+    "domestic_content_claim_present": false
+  },
+  "provenance": {
+    "generator": "evals.dev.country_of_origin_check.build_cases",
+    "seed": 4301,
+    "sources": []
+  },
+  "notes": "Head-office and service addresses in the USA are distractors; the product is made in Mexico."
+}
