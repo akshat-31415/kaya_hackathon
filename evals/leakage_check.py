@@ -249,9 +249,21 @@ def _dev_source_text() -> str:
         return ""
 
 
+ALLOWLIST = Path(__file__).with_name("leakage_allowlist.txt")
+
+
+def _allowed_digests() -> set[str]:
+    """Digests the orchestrator reviewed and accepted as coincidences (evals/leakage_allowlist.txt: digest + reason)."""
+    if not ALLOWLIST.is_file():
+        return set()
+    return {ln.split()[0] for ln in ALLOWLIST.read_text().splitlines() if ln.strip() and not ln.startswith("#")}
+
+
 def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
     """Search the roots for distinctive held-out strings and return every hit (strings are reported as hashes)."""
     _, needles = collect(Path(heldout_dir))
+    allowed = _allowed_digests()
+    needles = {k: v for k, v in needles.items() if _digest(k) not in allowed}
     public = _dev_source_text()
     needles = {k: v for k, v in needles.items()
                if not (v in ("quote", "name", "model") and public and re.sub(r"\s+", " ", k) in public)}
@@ -269,6 +281,8 @@ def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
                 continue
             for i, line in enumerate(lines, 1):
                 low = STD_RE.sub(" ", line.lower())
+                if path.suffix == ".py":
+                    low = re.sub(r"\{\d+,\d*\}", " ", low)  # regex quantifiers such as {1,100}
                 low_num = norm_numbers(low)
                 for needle, kind in needles.items():
                     if kind == "number":
