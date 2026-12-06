@@ -56,7 +56,7 @@ async def mcp_call(list_only: bool, timeout_s: int) -> None:
     from mcp import ClientSession
     from mcp.client.stdio import StdioServerParameters, stdio_client
 
-    params = StdioServerParameters(command=sys.executable, args=["-m", "kaya", "serve", "--profile", "private"],
+    params = StdioServerParameters(command=sys.executable, args=["-m", "kaya", "--profile", "private", "serve"],
                                    cwd=str(ROOT), env={**__import__("os").environ, "KAYA_PROFILE": "private"})
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as session:

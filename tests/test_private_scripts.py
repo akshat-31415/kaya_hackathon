@@ -14,7 +14,7 @@ def test_print_config_is_valid_mcp_json():
     out = subprocess.run(["bash", str(ROOT / "scripts" / "deploy_private.sh"), "--print-config"],
                          capture_output=True, text=True, check=True).stdout
     cfg = json.loads(out)["mcpServers"]["kaya-private"]
-    assert cfg["args"][-2:] == ["--profile", "private"] and cfg["env"]["KAYA_PROFILE"] == "private"
+    assert cfg["args"] == ["-m", "kaya", "--profile", "private", "serve"] and cfg["env"]["KAYA_PROFILE"] == "private"
 
 
 def test_modelfile_sets_context():

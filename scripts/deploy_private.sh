@@ -37,7 +37,7 @@ if [ "$PRINT_CONFIG" = 1 ]; then
   "mcpServers": {
     "kaya-private": {
       "command": "$PY",
-      "args": ["-m", "kaya", "serve", "--profile", "private"],
+      "args": ["-m", "kaya", "--profile", "private", "serve"],
       "cwd": "$ROOT",
       "env": { "KAYA_PROFILE": "private", "KAYA_HOME": "$KAYA_HOME", "KAYA_MAX_INPUT_TOKENS": "8000" }
     }
@@ -73,7 +73,16 @@ say "alias $ALIAS -> $BASE (num_ctx 16384)"
 export KAYA_MODEL_PRIVATE_OVERRIDE="$ALIAS"
 
 # 4. Private API check (writes config/capabilities.json profiles.private); the long-prompt test can take minutes
-KAYA_MODEL_PRIVATE="$ALIAS" "$PY" scripts/api_check.py --profile private
+# The long-prompt probe (12k tokens) takes 15+ minutes on a CPU, so it is skipped when capabilities.json already records
+# a passing probe for this alias; set KAYA_FORCE_LONG_CHECK=1 to run it anyway.
+LONG_ARG=""
+if [ "${KAYA_FORCE_LONG_CHECK:-0}" != 1 ] && "$PY" - "$ALIAS" <<'PYEOF'
+import json, sys
+m = json.load(open("config/capabilities.json")).get("profiles", {}).get("private", {}).get("roles", {}).get("main", {})
+sys.exit(0 if m.get("model") == sys.argv[1] and m.get("checks", {}).get("long_context", {}).get("ok") else 1)
+PYEOF
+then LONG_ARG="--no-long-context"; say "long-prompt probe already passed for $ALIAS; skipping it"; fi
+KAYA_MODEL_PRIVATE="$ALIAS" "$PY" scripts/api_check.py --profile private $LONG_ARG
 
 # 5. Smoke test with the network guard on (an MCP call through the private profile)
 "$PY" scripts/private_smoke.py "${SMOKE_ARGS[@]}"
@@ -84,4 +93,4 @@ say "private deployment is ready. MCP client config: bash scripts/deploy_private
 # 6. Serve over MCP stdio (the client starts this command itself; running it by hand is for testing)
 export KAYA_PROFILE=private
 export KAYA_MAX_INPUT_TOKENS="${KAYA_MAX_INPUT_TOKENS:-8000}"
-exec "$PY" -m kaya serve --profile private
+exec "$PY" -m kaya --profile private serve
