@@ -187,7 +187,7 @@ def _web(ctx: RunContext, inp: Input, want_news: bool) -> tuple[ScorecardRow | N
         return None, True
     user = (f'<vendor name="{name}"/>\n' + web.render_pages(named, 6000) + "\n\n" + TASK)
     resp = ctx.llm([{"role": "system", "content": ctx.spec.prompt_text()}, {"role": "user", "content": user}],
-                   result_model=AdverseItems, role="light")
+                   result_model=AdverseItems, role="light", effort="low")
     kept = []
     for it in (resp.parsed.items if resp.parsed else []):
         if not 0 <= it.page_index < len(named):

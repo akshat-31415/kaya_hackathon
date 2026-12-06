@@ -94,7 +94,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
     verdicts: dict[int, str] = {}
     reasons: dict[int, str] = {}
     try:
-        resp = ctx.llm(messages, result_model=Verdicts, role="light")
+        resp = ctx.llm(messages, result_model=Verdicts, role="light", effort="low")
         if resp.parsed is not None:
             for v in resp.parsed.verdicts:
                 verdicts[v.index] = v.verdict

@@ -17,7 +17,7 @@ result_model: kaya.specialists.vendor_prequalification.models:Result
 prompt: prompt.md
 tools: []
 model_role: light
-effort: low
+effort: high
 max_tokens: 4000
 max_turns: 0
 timeout_s: 420
