@@ -1,0 +1,33 @@
+{
+  "case_id": "coo_dev_004",
+  "specialist": "country_of_origin_check",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "product": {
+      "item_key": "pump-dev4",
+      "description": "Centrifugal pump",
+      "manufacturer": "Dreabrairom Mechanical Supply",
+      "model": "MX-900"
+    },
+    "docs": [
+      {
+        "path": "docs/other_sheet.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "origin": null
+  },
+  "provenance": {
+    "generator": "evals.dev.country_of_origin_check.build_cases",
+    "seed": 4301,
+    "sources": []
+  },
+  "notes": "Trap: the only document describes another product; its origin must not be attributed to the pump."
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "cc_dev_001",
+  "specialist": "certification_check",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "product": {
+      "item_key": "genset-800kw-dev1",
+      "description": "800 kW diesel generator set",
+      "manufacturer": "Cummins",
+      "model": "C800D6E"
+    },
+    "claimed": [
+      "ISO 9001",
+      "ISO 14001",
+      "NFPA 110 Type 10 Level 1",
+      "EPA Tier 4 Final",
+      "FM Approved",
+      "UL 1741"
+    ],
+    "docs": [
+      {
+        "path": "../../../../data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "certs": {
+      "ISO 9001": "confirmed",
+      "ISO 14001": "confirmed",
+      "NFPA 110 Type 10 Level 1": "confirmed",
+      "EPA Tier 4 Final": "contradicted",
+      "FM Approved": "not_found",
+      "UL 1741": "not_found"
+    }
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E)",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf"
+    ]
+  },
+  "notes": "Cummins sheet: facility certifications and NFPA 110 stated; the engine is certified to Tier 2, so a Tier 4 Final claim is contradicted; two claims are absent."
+}

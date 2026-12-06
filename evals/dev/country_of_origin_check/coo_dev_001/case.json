@@ -1,0 +1,34 @@
+{
+  "case_id": "coo_dev_001",
+  "specialist": "country_of_origin_check",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "product": {
+      "item_key": "ups-dev1",
+      "description": "Galaxy VX UPS",
+      "manufacturer": "Schneider Electric",
+      "model": "Galaxy VX"
+    },
+    "docs": [
+      {
+        "path": "../../../../data/raw/datasheets/schneider_galaxy_vx_ups_tech_spec.pdf"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "not_found"
+    ],
+    "origin": null
+  },
+  "provenance": {
+    "generator": "hand-written (WP-E)",
+    "seed": null,
+    "sources": [
+      "data/raw/datasheets/schneider_galaxy_vx_ups_tech_spec.pdf"
+    ]
+  },
+  "notes": "The technical specification states no country of origin (usual outcome: not_found)."
+}

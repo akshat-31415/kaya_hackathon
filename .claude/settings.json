@@ -16,6 +16,9 @@
       "Read(./evals/heldout/**)",
       "Bash(sudo *)",
       "Bash(git push *)"
+    ],
+    "additionalDirectories": [
+      "/tmp/claude-1000"
     ]
   }
 }

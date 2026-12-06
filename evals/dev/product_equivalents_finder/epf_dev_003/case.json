@@ -1,0 +1,152 @@
+{
+  "case_id": "epf_dev_003",
+  "specialist": "product_equivalents_finder",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "specified": {
+      "manufacturer": null,
+      "model": null,
+      "category": "dry-type distribution transformer"
+    },
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "99 99 99 2.1",
+        "text": "Transformer shall be rated at least 500 kVA.",
+        "category": "rating",
+        "parameter": "rated capacity",
+        "value": "500",
+        "unit": "kVA",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "99 99 99 2.2",
+        "text": "Primary voltage shall be 480 volts.",
+        "category": "rating",
+        "parameter": "primary voltage",
+        "value": "480",
+        "unit": "V",
+        "comparator": "eq",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "99 99 99 2.3",
+        "text": "Temperature rise shall not exceed 115 degrees C.",
+        "category": "rating",
+        "parameter": "temperature rise",
+        "value": "115",
+        "unit": "°C",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "99 99 99 2.4",
+        "text": "Sound level shall not exceed 62 dB(A).",
+        "category": "performance",
+        "parameter": "sound level",
+        "value": "62",
+        "unit": "dB(A)",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "99 99 99 2.5",
+        "text": "Windings shall be copper.",
+        "category": "material",
+        "parameter": "copper windings",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": true
+      }
+    ],
+    "candidates": [
+      {
+        "path": "docs/treantrindol_xd-892e.pdf"
+      },
+      {
+        "path": "docs/dinges_dt-343e.pdf"
+      },
+      {
+        "path": "docs/totam_kt-967d.pdf"
+      }
+    ],
+    "k": 5,
+    "use_web": false
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "alternatives": [
+      {
+        "manufacturer": "Treantrindol Switchgear Works",
+        "model": "XD-892E",
+        "source_path": "docs/treantrindol_xd-892e.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "equivalent"
+      },
+      {
+        "manufacturer": "Dinges Power Products",
+        "model": "DT-343E",
+        "source_path": "docs/dinges_dt-343e.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "falls_short"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Dinges Power Products",
+        "model": "DT-791D",
+        "source_path": "docs/dinges_dt-343e.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "falls_short",
+          "R3": "meets",
+          "R4": "meets",
+          "R5": "meets"
+        },
+        "overall": "not_equivalent"
+      },
+      {
+        "manufacturer": "Totam Switchgear Works",
+        "model": "KT-967D",
+        "source_path": "docs/totam_kt-967d.pdf",
+        "per_requirement": {
+          "R1": "meets",
+          "R2": "meets",
+          "R3": "meets",
+          "R4": "unknown",
+          "R5": "falls_short"
+        },
+        "overall": "not_equivalent"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.product_equivalents_finder.build_cases",
+    "seed": 4101,
+    "sources": []
+  },
+  "notes": "Three synthetic makers, four models; one model omits the sound level (unknown)."
+}

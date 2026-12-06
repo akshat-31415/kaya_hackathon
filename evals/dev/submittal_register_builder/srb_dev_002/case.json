@@ -1,0 +1,199 @@
+{
+  "case_id": "srb_dev_002",
+  "specialist": "submittal_register_builder",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "spec_docs": [
+      {
+        "path": "../../../../data/raw/specs/UFGS_26_23_00.pdf"
+      },
+      {
+        "path": "../../../../data/processed/ufgs_sec/26 11 16.SEC"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "submittals": [
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-02",
+        "description": "Switchgear Drawings",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-03",
+        "description": "Switchgear",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-06",
+        "description": "Switchgear Design Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-06",
+        "description": "Switchgear Production Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-06",
+        "description": "Acceptance Checks and Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-10",
+        "description": "Switchgear Operation and Maintenance, Data Package 5",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-11",
+        "description": "Assembled Operation and Maintenance Manuals",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-11",
+        "description": "Equipment Test Schedule",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-11",
+        "description": "Request for Settings",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-11",
+        "description": "Required Settings",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 23 00",
+        "sd_type": "SD-11",
+        "description": "Service Entrance Available Fault Current Label",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-02",
+        "description": "Unit Substation Drawings",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-02",
+        "description": "Transformer Drawings (to Code [[DC44][CI46]] [074])",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-03",
+        "description": "Fuse Curves",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-03",
+        "description": "Secondary Unit Substation [ Excluding Transformer Data]",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-03",
+        "description": "Transformer (Liquid-filled) (to Code [DC44][074])",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-03",
+        "description": "Transformer (Dry-type) (to Code [CI46][074])",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-06",
+        "description": "Acceptance Checks and Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-07",
+        "description": "Paint Coating System",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-07",
+        "description": "Transformer Efficiencies",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-09",
+        "description": "Load Interrupter Switch Production Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-09",
+        "description": "Transformer Design Tests (Liquid-filled) [ (to Code [DC44][074])]",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-09",
+        "description": "Transformer Routine and Other Tests (Liquid-filled) [ (to Code [DC44][074])]",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-09",
+        "description": "Design Tests (Dry-type) [ (to Code [CI46][074])]",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-09",
+        "description": "Routine and Other Tests (Dry-type) [ (to Code [CI46][074])]",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-10",
+        "description": "Unit Substations, Data Package 5",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-11",
+        "description": "Assembled Operation and Maintenance Manuals",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 11 16",
+        "sd_type": "SD-11",
+        "description": "Equipment Test Schedule [ (to Code [[DC44 for Liquid-filled Units][CI46 for Dry-type Units]] [074])]",
+        "government_approval": true
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_register_builder.build_cases",
+    "seed": null,
+    "sources": [
+      "data/raw/specs/UFGS_26_23_00.pdf",
+      "data/processed/ufgs_sec/26 11 16.SEC"
+    ]
+  },
+  "notes": "Two sections in one call, one as a PDF (line-based parse) and one as XML."
+}

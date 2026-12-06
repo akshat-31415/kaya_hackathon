@@ -1,0 +1,225 @@
+{
+  "case_id": "scc_dev_002",
+  "specialist": "submittal_compliance",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "requirements": [
+      {
+        "req_id": "R1",
+        "section_ref": "26 33 53 2.4.7.c.1",
+        "text": "Balanced load: Plus or minus 1.0 percent.",
+        "category": "performance",
+        "parameter": "output voltage regulation, balanced load",
+        "value": "1.0",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "26 33 53 2.8.1.2",
+        "text": "Meter Construction. Display alphanumeric parameters based on true RMS metering with 2 percent accuracy at full scale(minimum 4 significant digits) at the display panel.",
+        "category": "performance",
+        "parameter": "display meter accuracy",
+        "value": "2",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": false,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "26 33 53 2.14.1.c",
+        "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules.",
+        "category": "performance",
+        "parameter": "battery rated service life",
+        "value": "10",
+        "unit": "years",
+        "comparator": "min",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "26 33 53 2.4.7.h",
+        "text": "Harmonic content (RMS voltage): Provide a system that meets the following voltage THD levels: maximum of 4 percent RMS total,2 percent total with 100 percent on any single harmonic (linear load) and 5 percent RMS total for up to 100 percent nonlinear load.",
+        "category": "performance",
+        "parameter": "output voltage THD, maximum total",
+        "value": "4",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "26 33 53 2.4.7.f",
+        "text": "Frequency regulation: Plus or minus 0.1 percent, when on internal oscillator. Internal oscillator is to be temperature compensated.",
+        "category": "performance",
+        "parameter": "output frequency regulation on internal oscillator",
+        "value": "0.1",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R6",
+        "section_ref": "26 33 53 2.4.8.1.a",
+        "text": "100 percent load step: Plus or minus 5 percent.",
+        "category": "performance",
+        "parameter": "output voltage deviation on 100 percent load step",
+        "value": "5",
+        "unit": "percent",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R7",
+        "section_ref": "26 33 53 2.14.4",
+        "text": "Cell-Terminal Covers. Provide acid-resistant transparent cell-terminal covers not exceeding 1.83 meters 6 feet in length and with vent holes drilled on top where needed.",
+        "category": "performance",
+        "parameter": "maximum length of cell-terminal covers",
+        "value": "1.83",
+        "unit": "meters",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R8",
+        "section_ref": "26 33 53 2.4.8.2.a",
+        "text": "Transients: Plus or minus 0.6 Hz maximum.",
+        "category": "performance",
+        "parameter": "output frequency transient deviation",
+        "value": "0.6",
+        "unit": "Hz",
+        "comparator": "max",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R9",
+        "section_ref": "26 33 53 2.3.6.3",
+        "text": "Drawout Assemblies. Provide a means of lifting, either an overhead device or a hoisting device for drawout assemblies weighing 23 kg 50 lbs or more. Device can either be part of the UPS or a separate portable device that can be used to perform the lifting.",
+        "category": "performance",
+        "parameter": "lifting means for heavy drawout assemblies",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      },
+      {
+        "req_id": "R10",
+        "section_ref": "26 33 53 2.14.1.c",
+        "text": "Provide a lead calcium battery that is of the float-type, absorbed glass mat (AGM) valve-regulated, lead-acid, sealed, non-gassing, recombinant type (VRLA) that is rated for 10 years. Provide the UPS battery plant of modular construction made up of replaceable, hot-swappable, fused, battery modules.",
+        "category": "performance",
+        "parameter": "hot-swappable fused battery modules",
+        "value": null,
+        "unit": null,
+        "comparator": "text",
+        "value_max": null,
+        "mandatory": true,
+        "evidence_id": null
+      }
+    ],
+    "spec_doc": {
+      "path": "../../../../data/processed/ufgs_sec/26 33 53.SEC"
+    },
+    "submittal_docs": [
+      {
+        "path": "docs/datasheet.xlsx"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "items": [
+      {
+        "req_id": "R1",
+        "section_ref": "26 33 53 2.4.7.c.1",
+        "parameter": "output voltage regulation, balanced load",
+        "status": "complies"
+      },
+      {
+        "req_id": "R2",
+        "section_ref": "26 33 53 2.8.1.2",
+        "parameter": "display meter accuracy",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R3",
+        "section_ref": "26 33 53 2.14.1.c",
+        "parameter": "battery rated service life",
+        "status": "missing"
+      },
+      {
+        "req_id": "R4",
+        "section_ref": "26 33 53 2.4.7.h",
+        "parameter": "output voltage THD, maximum total",
+        "status": "missing"
+      },
+      {
+        "req_id": "R5",
+        "section_ref": "26 33 53 2.4.7.f",
+        "parameter": "output frequency regulation on internal oscillator",
+        "status": "complies"
+      },
+      {
+        "req_id": "R6",
+        "section_ref": "26 33 53 2.4.8.1.a",
+        "parameter": "output voltage deviation on 100 percent load step",
+        "status": "missing"
+      },
+      {
+        "req_id": "R7",
+        "section_ref": "26 33 53 2.14.4",
+        "parameter": "maximum length of cell-terminal covers",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R8",
+        "section_ref": "26 33 53 2.4.8.2.a",
+        "parameter": "output frequency transient deviation",
+        "status": "complies"
+      },
+      {
+        "req_id": "R9",
+        "section_ref": "26 33 53 2.3.6.3",
+        "parameter": "lifting means for heavy drawout assemblies",
+        "status": "deviates"
+      },
+      {
+        "req_id": "R10",
+        "section_ref": "26 33 53 2.14.1.c",
+        "parameter": "hot-swappable fused battery modules",
+        "status": "complies"
+      }
+    ],
+    "wrong_product": false
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_compliance.build_cases",
+    "seed": 22,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ],
+    "company": "Kibas Fabrication",
+    "model": "QL-448"
+  },
+  "notes": "Synthetic data sheet rendered from the key against real UFGS 26 33 53 requirements."
+}

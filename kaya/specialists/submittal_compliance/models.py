@@ -1,5 +1,8 @@
 """Input and Result for #21 submittal_compliance.
 
+Backward-compatible additions by WP-B: ComplianceItem.section_ref, .parameter and .mandatory (optional). They let
+scorers match by section_ref + parameter when req_ids differ, and let #22 tell minor deviations from mandatory ones.
+
 Ambiguity note: `wrong_product` is an added Result flag so submittal_review_drafter (#22) can apply its
 "wrong product -> rejected" rule.
 """
@@ -32,6 +35,13 @@ class ComplianceItem(BaseModel):
     spec_evidence_id: str | None = Field(default=None, description="Evidence id of the spec quote")
     submittal_evidence_id: str | None = Field(default=None, description="Evidence id of the submittal quote")
     note: str | None = Field(default=None, description="Short explanation")
+    section_ref: str | None = Field(default=None, description="Spec paragraph of the requirement (added by WP-B)")
+    parameter: str | None = Field(default=None, description="Requirement parameter name (added by WP-B)")
+    mandatory: bool | None = Field(
+        default=None,
+        description="Whether the requirement is mandatory (added by WP-B); null is treated as mandatory by "
+                    "submittal_review_drafter",
+    )
 
 
 class Counts(BaseModel):
