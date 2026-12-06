@@ -1,15 +1,13 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 19:20 · **Phase:** P2 · active on main: 4 (#1, #9, #10, #11)
-- **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
-  review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
-  Pilot dev row 0.944 (n=3; 001 gemini-cached 0.923, 002 nemotron 0.909 in 504 s, 003 trap OK).
-  Final held-out eval must use `--workers 6` (nemotron ~1.5–8 min per case; 180 cases).
-- Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
-- At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e, ../kaya-wp-p, ../kaya-wp-f.
-- At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
+- **UTC:** 2026-12-06 02:00 · **Phase:** P2 (restart after outage) · active on main: 4 (#1, #9, #10, #11)
+- **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
+  21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
+  dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
+- **Next action (restart plan, ≤4 subagents):** resume WP-C, WP-F, WP-D, WP-A (they keep their context) → re-review
+  WP-B fixes (940fed3) and merge → as slots free: WP-G (#29 T1, #18 T2), WP-P resume, WP-H (#12 only).
+- Worktrees: ../kaya-wp-{0,0m,data,e} done; ../kaya-wp-{a,b,c,d,f,p} in progress.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
@@ -37,7 +35,7 @@
 | WP-HO2 | built 17:43 (+ #22 mandatory-flag regen) | main checkout, evals/heldout only (_build_ho2) | 80 cases, check_all OK vs wp-0m. TODO after G1: re-run `evals/heldout/_build_ho2/check_all.py <main root>` |
 | WP-C | paused, awaiting G1 (b214d1c) | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
 | WP-A | running (~17:36), pre-engine phase | wp-a | sonnet; cap 80; message at G1 |
-| WP-B | review (0052ecd) | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
+| WP-B | fixing after review 1 FAIL (due 20:45): #21 numeric status fell back to the model; spec-only route no cheap path | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | running (~17:44), pre-engine phase | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
 | WP-P | running (~18:50) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
@@ -100,3 +98,9 @@
 21. OCR added to ingest (61c6b08): PyMuPDF built-in Tesseract + public eng.traineddata (tessdata_fast, Apache-2.0,
     data/raw/ocr, sha256 in SOURCES.md). PNG scans → Document kind "scan" with page text; text-less PDF pages OCRed. Held-out
     sets contain PNG scans for #16, #21, #23, #27, #28, #29; without OCR those would all end needs_review. Works offline.
+22. #22 stamp: a non-mandatory missing item is minor → approved_as_noted (recorded in ANSWER_KEYS.md). Possible later
+    engine change: ingest exposes nested UFGS SUBMITTALS items as units (#2 currently cites a unit it appends itself).
+23. **Cut decisions for the lost ~6.5 h (plan 15):** Tier 1 and Tier 2 first. WP-H cut to #12 rfq_package_drafter (T2);
+    #3, #13, #14 stay beta (models only). WP-A's Tier 3 (#19, #20) and WP-F's Tier 3 (#27, #28) only if done by 05:00,
+    else beta. WP-D #30 (T3) beta unless done by 05:00. Rule 4 at 05:00 UTC: any Tier 1 not past G2 gets a dedicated
+    subagent. Rule 5 at 08:00: anything not past G2 → beta. Subagents capped at 4 (usage limit hit at 6).
