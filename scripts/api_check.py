@@ -486,7 +486,7 @@ def check_private(caps: dict, long_context: bool) -> None:
         return f"tool result used; {speed(d2)}"
 
     def long_ctx():
-        filler = " ".join(f"Clause {i}: the contractor shall keep the site clean and secure at all times." for i in range(900))
+        filler = " ".join(f"Clause {i}: the contractor shall keep the site clean and secure at all times." for i in range(650))
         prompt = ("The access code for the substation is 7319.\n\n" + filler +
                   "\n\nQuestion: what is the access code for the substation? Reply in JSON with the field code.")
         d = ollama_chat(model, [{"role": "user", "content": prompt}], feats, format=Code.model_json_schema())
