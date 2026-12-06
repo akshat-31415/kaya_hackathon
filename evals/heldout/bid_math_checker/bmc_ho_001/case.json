@@ -1,0 +1,528 @@
+{
+ "case_id": "bmc_ho_001",
+ "specialist": "bid_math_checker",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "lines": [
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "0120",
+    "description": "EARTH EXCAVATION",
+    "qty": 8299.0,
+    "unit": "c.y.",
+    "unit_price": 47.0,
+    "extended": 390053.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "0120",
+    "description": "EARTH EXCAVATION",
+    "qty": 8299.0,
+    "unit": "c.y.",
+    "unit_price": 42.0,
+    "extended": 348558.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "0120",
+    "description": "EARTH EXCAVATION",
+    "qty": 8299.0,
+    "unit": "c.y.",
+    "unit_price": 61.0,
+    "extended": 506239.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "0120",
+    "description": "EARTH EXCAVATION",
+    "qty": 8299.0,
+    "unit": "c.y.",
+    "unit_price": 31.84,
+    "extended": 264240.16
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "0480",
+    "description": "NON-TRACKING ASPHALT TACK COAT",
+    "qty": 1716.0,
+    "unit": "gal",
+    "unit_price": 11.75,
+    "extended": 20163.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "0480",
+    "description": "NON-TRACKING ASPHALT TACK COAT",
+    "qty": 1716.0,
+    "unit": "gal",
+    "unit_price": 12.0,
+    "extended": 20592.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "0480",
+    "description": "NON-TRACKING ASPHALT TACK COAT",
+    "qty": 1716.0,
+    "unit": "gal",
+    "unit_price": 13.0,
+    "extended": 22308.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "0480",
+    "description": "NON-TRACKING ASPHALT TACK COAT",
+    "qty": 1716.0,
+    "unit": "gal",
+    "unit_price": 18.29,
+    "extended": 31385.64
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "0500",
+    "description": "ASPHALT ADJUSTMENT COST (ESTIMATED COST) ** See Special Provisions **",
+    "qty": 12000.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 12000.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "0500",
+    "description": "ASPHALT ADJUSTMENT COST (ESTIMATED COST) ** See Special Provisions **",
+    "qty": 12000.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 12000.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "0500",
+    "description": "ASPHALT ADJUSTMENT COST (ESTIMATED COST) ** See Special Provisions **",
+    "qty": 12000.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 12000.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "0500",
+    "description": "ASPHALT ADJUSTMENT COST (ESTIMATED COST) ** See Special Provisions **",
+    "qty": 12000.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 12000.0
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "0520",
+    "description": "TYPE 'C' CATCH BASIN - 0' - 10' DEEP",
+    "qty": 17.0,
+    "unit": "ea.",
+    "unit_price": 7965.0,
+    "extended": 135405.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "0520",
+    "description": "TYPE 'C' CATCH BASIN - 0' - 10' DEEP",
+    "qty": 17.0,
+    "unit": "ea.",
+    "unit_price": 5600.0,
+    "extended": 95200.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "0520",
+    "description": "TYPE 'C' CATCH BASIN - 0' - 10' DEEP",
+    "qty": 17.0,
+    "unit": "ea.",
+    "unit_price": 7000.0,
+    "extended": 119000.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "0520",
+    "description": "TYPE 'C' CATCH BASIN - 0' - 10' DEEP",
+    "qty": 17.0,
+    "unit": "ea.",
+    "unit_price": 7074.64,
+    "extended": 120268.88
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "0900",
+    "description": "24'' R.C. PIPE - 0' - 10' DEEP",
+    "qty": 720.0,
+    "unit": "l.f.",
+    "unit_price": 166.0,
+    "extended": 119520.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "0900",
+    "description": "24'' R.C. PIPE - 0' - 10' DEEP",
+    "qty": 720.0,
+    "unit": "l.f.",
+    "unit_price": 159.0,
+    "extended": 114480.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "0900",
+    "description": "24'' R.C. PIPE - 0' - 10' DEEP",
+    "qty": 720.0,
+    "unit": "l.f.",
+    "unit_price": 265.0,
+    "extended": 190800.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "0900",
+    "description": "24'' R.C. PIPE - 0' - 10' DEEP",
+    "qty": 720.0,
+    "unit": "l.f.",
+    "unit_price": 247.57,
+    "extended": 178250.4
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1000",
+    "description": "REMOVE EXISTING PIPE - 0' - 10' DEEP",
+    "qty": 1392.0,
+    "unit": "l.f.",
+    "unit_price": 41.0,
+    "extended": 57072.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1000",
+    "description": "REMOVE EXISTING PIPE - 0' - 10' DEEP",
+    "qty": 1392.0,
+    "unit": "l.f.",
+    "unit_price": 53.0,
+    "extended": 73776.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1000",
+    "description": "REMOVE EXISTING PIPE - 0' - 10' DEEP",
+    "qty": 1392.0,
+    "unit": "l.f.",
+    "unit_price": 50.0,
+    "extended": 69600.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1000",
+    "description": "REMOVE EXISTING PIPE - 0' - 10' DEEP",
+    "qty": 1392.0,
+    "unit": "l.f.",
+    "unit_price": 77.47,
+    "extended": 107838.24
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1030",
+    "description": "STANDARD RIPRAP",
+    "qty": 185.0,
+    "unit": "c.y.",
+    "unit_price": 191.0,
+    "extended": 35335.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1030",
+    "description": "STANDARD RIPRAP",
+    "qty": 185.0,
+    "unit": "c.y.",
+    "unit_price": 177.0,
+    "extended": 32745.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1030",
+    "description": "STANDARD RIPRAP",
+    "qty": 185.0,
+    "unit": "c.y.",
+    "unit_price": 125.0,
+    "extended": 23125.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1030",
+    "description": "STANDARD RIPRAP",
+    "qty": 185.0,
+    "unit": "c.y.",
+    "unit_price": 181.29,
+    "extended": 33538.65
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1230",
+    "description": "TEMPORARY TRAFFIC BARRIER",
+    "qty": 400.0,
+    "unit": "l.f.",
+    "unit_price": 75.0,
+    "extended": 30000.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1230",
+    "description": "TEMPORARY TRAFFIC BARRIER",
+    "qty": 400.0,
+    "unit": "l.f.",
+    "unit_price": 82.0,
+    "extended": 32800.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1230",
+    "description": "TEMPORARY TRAFFIC BARRIER",
+    "qty": 400.0,
+    "unit": "l.f.",
+    "unit_price": 105.0,
+    "extended": 42000.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1230",
+    "description": "TEMPORARY TRAFFIC BARRIER",
+    "qty": 400.0,
+    "unit": "l.f.",
+    "unit_price": 102.02,
+    "extended": 40808.0
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1310",
+    "description": "METAL BEAM RAIL (TYPE R-B 350)",
+    "qty": 86.0,
+    "unit": "l.f.",
+    "unit_price": 35.0,
+    "extended": 3010.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1310",
+    "description": "METAL BEAM RAIL (TYPE R-B 350)",
+    "qty": 86.0,
+    "unit": "l.f.",
+    "unit_price": 58.0,
+    "extended": 4988.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1310",
+    "description": "METAL BEAM RAIL (TYPE R-B 350)",
+    "qty": 86.0,
+    "unit": "l.f.",
+    "unit_price": 42.0,
+    "extended": 3612.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1310",
+    "description": "METAL BEAM RAIL (TYPE R-B 350)",
+    "qty": 86.0,
+    "unit": "l.f.",
+    "unit_price": 51.67,
+    "extended": 4443.62
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1500",
+    "description": "CONCRETE SIDEWALK - 8'' THICK",
+    "qty": 560.0,
+    "unit": "s.f.",
+    "unit_price": 21.0,
+    "extended": 11760.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1500",
+    "description": "CONCRETE SIDEWALK - 8'' THICK",
+    "qty": 560.0,
+    "unit": "s.f.",
+    "unit_price": 17.0,
+    "extended": 9520.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1500",
+    "description": "CONCRETE SIDEWALK - 8'' THICK",
+    "qty": 560.0,
+    "unit": "s.f.",
+    "unit_price": 25.0,
+    "extended": 14000.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1500",
+    "description": "CONCRETE SIDEWALK - 8'' THICK",
+    "qty": 560.0,
+    "unit": "s.f.",
+    "unit_price": 30.56,
+    "extended": 17113.6
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1660",
+    "description": "EROSION CONTROL MATTING TYPE D",
+    "qty": 844.0,
+    "unit": "s.y.",
+    "unit_price": 6.0,
+    "extended": 5064.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1660",
+    "description": "EROSION CONTROL MATTING TYPE D",
+    "qty": 844.0,
+    "unit": "s.y.",
+    "unit_price": 4.0,
+    "extended": 3376.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1660",
+    "description": "EROSION CONTROL MATTING TYPE D",
+    "qty": 844.0,
+    "unit": "s.y.",
+    "unit_price": 4.5,
+    "extended": 3798.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1660",
+    "description": "EROSION CONTROL MATTING TYPE D",
+    "qty": 844.0,
+    "unit": "s.y.",
+    "unit_price": 6.76,
+    "extended": 5705.44
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1720",
+    "description": "TRAFFICPERSON (MUNICIPAL POLICE OFFICER) (ESTIMATED COST)",
+    "qty": 159600.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 159600.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1720",
+    "description": "TRAFFICPERSON (MUNICIPAL POLICE OFFICER) (ESTIMATED COST)",
+    "qty": 159600.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 159600.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1720",
+    "description": "TRAFFICPERSON (MUNICIPAL POLICE OFFICER) (ESTIMATED COST)",
+    "qty": 159600.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 159600.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1720",
+    "description": "TRAFFICPERSON (MUNICIPAL POLICE OFFICER) (ESTIMATED COST)",
+    "qty": 159600.0,
+    "unit": "est.",
+    "unit_price": 1.0,
+    "extended": 159600.0
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1940",
+    "description": "EPOXY RESIN PAVEMENT MARKINGS, SYMBOLS AND LEGENDS",
+    "qty": 3850.0,
+    "unit": "s.f.",
+    "unit_price": 8.5,
+    "extended": 32725.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1940",
+    "description": "EPOXY RESIN PAVEMENT MARKINGS, SYMBOLS AND LEGENDS",
+    "qty": 3850.0,
+    "unit": "s.f.",
+    "unit_price": 9.0,
+    "extended": 34650.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1940",
+    "description": "EPOXY RESIN PAVEMENT MARKINGS, SYMBOLS AND LEGENDS",
+    "qty": 3850.0,
+    "unit": "s.f.",
+    "unit_price": 11.0,
+    "extended": 42350.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1940",
+    "description": "EPOXY RESIN PAVEMENT MARKINGS, SYMBOLS AND LEGENDS",
+    "qty": 3850.0,
+    "unit": "s.f.",
+    "unit_price": 11.78,
+    "extended": 45353.0
+   },
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "1990",
+    "description": "TEMPORARY PLASTIC PAVEMENT MARKING TAPE - 12'' WHITE",
+    "qty": 50.0,
+    "unit": "l.f.",
+    "unit_price": 8.5,
+    "extended": 425.0
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1990",
+    "description": "TEMPORARY PLASTIC PAVEMENT MARKING TAPE - 12'' WHITE",
+    "qty": 50.0,
+    "unit": "l.f.",
+    "unit_price": 9.0,
+    "extended": 450.0
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": "1990",
+    "description": "TEMPORARY PLASTIC PAVEMENT MARKING TAPE - 12'' WHITE",
+    "qty": 50.0,
+    "unit": "l.f.",
+    "unit_price": 10.5,
+    "extended": 525.0
+   },
+   {
+    "bidder": "Walsh Construction Company II LLC",
+    "line_no": "1990",
+    "description": "TEMPORARY PLASTIC PAVEMENT MARKING TAPE - 12'' WHITE",
+    "qty": 50.0,
+    "unit": "l.f.",
+    "unit_price": 14.13,
+    "extended": 706.5
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "errors": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30091,
+  "sources": [
+   "data/raw/bidtabs/ctdot_0320-0017.pdf"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Real CT DOT bid-tab lines (4 bidders x 14 lines) with no errors; the reference check of extensions and outliers finds none. Tests false positives."
+}

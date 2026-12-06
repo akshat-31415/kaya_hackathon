@@ -1,0 +1,285 @@
+{
+ "case_id": "sd_ho_004",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-07-05",
+  "milestones": [
+   "A1350",
+   "A1360",
+   "A1380",
+   "A1400"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4507259",
+    "vendor": {
+     "name": "Daingi Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a-0999",
+      "description": "Automatic transfer switch, 3000 A",
+      "qty": 2.0,
+      "unit_price": 893000.0,
+      "promised_date": "2027-09-25",
+      "need_date": "2027-08-21"
+     },
+     {
+      "line": "20",
+      "item_key": "remote-power-panel-225-a-3c7a",
+      "description": "Remote power panel, 225 A",
+      "qty": 6.0,
+      "unit_price": 391000.0,
+      "promised_date": "2027-10-28",
+      "need_date": "2027-11-01"
+     },
+     {
+      "line": "30",
+      "item_key": "mv-switchgear-lineup-15-kv-ab5c",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 389000.0,
+      "promised_date": "2027-12-04",
+      "need_date": "2027-12-16"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4507294",
+    "vendor": {
+     "name": "Trihom Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "grounding-bus-bar-kit-na-fd51",
+      "description": "Grounding bus bar kit",
+      "qty": 1.0,
+      "unit_price": 164000.0,
+      "promised_date": "2027-09-06",
+      "need_date": "2027-08-21"
+     },
+     {
+      "line": "20",
+      "item_key": "generator-fuel-storage-tank-30000-gal-9b5f",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 674000.0,
+      "promised_date": "2027-11-23",
+      "need_date": "2027-12-16"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4507308",
+    "vendor": {
+     "name": "Caintrahu Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "busway-run-3000-a-13ec",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 101000.0,
+      "promised_date": "2027-08-28",
+      "need_date": "2027-08-21"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a-c3e7",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 563000.0,
+      "promised_date": "2027-11-25",
+      "need_date": "2027-12-13"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4507315",
+    "vendor": {
+     "name": "Dilandes Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw-86cc",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 517000.0,
+      "promised_date": "2027-11-08",
+      "need_date": "2027-11-01"
+     },
+     {
+      "line": "20",
+      "item_key": "static-transfer-switch-800-a-603b",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 321000.0,
+      "promised_date": "2028-01-18",
+      "need_date": "2027-12-16"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4507338",
+    "vendor": {
+     "name": "Ciope Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v-f04e",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 286000.0,
+      "promised_date": "2027-12-31",
+      "need_date": "2027-12-10"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4507343",
+    "vendor": {
+     "name": "Trinmicir Backup Power",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "power-distribution-unit-500-kva-2826",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 180000.0,
+      "promised_date": "2028-01-24",
+      "need_date": "2027-12-16"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva-86aa",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 409000.0,
+      "promised_date": "2027-12-01",
+      "need_date": "2027-12-16"
+     },
+     {
+      "line": "30",
+      "item_key": "load-bank-2000-kw-0de2",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 406000.0,
+      "promised_date": "2028-01-18",
+      "need_date": "2028-01-21"
+     },
+     {
+      "line": "40",
+      "item_key": "battery-cabinet-string-600-v-dc-5c18",
+      "description": "Battery cabinet string, 600 V DC",
+      "qty": 4.0,
+      "unit_price": 858000.0,
+      "promised_date": "2028-01-30",
+      "need_date": "2028-01-21"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "power-distribution-unit-500-kva-2826",
+   "automatic-transfer-switch-3000-a-0999",
+   "paralleling-switchgear-480-v-f04e",
+   "battery-cabinet-string-600-v-dc-5c18",
+   "busway-run-3000-a-13ec"
+  ],
+  "milestone_impacts": {
+   "A1350": 26,
+   "A1360": 39,
+   "A1380": 39,
+   "A1400": 39
+  },
+  "item_milestone_impact_days": {
+   "power-distribution-unit-500-kva-2826": 39,
+   "automatic-transfer-switch-3000-a-0999": 26,
+   "paralleling-switchgear-480-v-f04e": 21,
+   "battery-cabinet-string-600-v-dc-5c18": 9,
+   "busway-run-3000-a-13ec": 7,
+   "static-transfer-switch-800-a-603b": 0,
+   "grounding-bus-bar-kit-na-fd51": 0,
+   "diesel-generator-set-2000-kw-86cc": 0
+  },
+  "late_items_ranked": [
+   "power-distribution-unit-500-kva-2826",
+   "automatic-transfer-switch-3000-a-0999",
+   "paralleling-switchgear-480-v-f04e",
+   "battery-cabinet-string-600-v-dc-5c18",
+   "busway-run-3000-a-13ec",
+   "static-transfer-switch-800-a-603b",
+   "grounding-bus-bar-kit-na-fd51",
+   "diesel-generator-set-2000-kw-86cc"
+  ],
+  "delay_days": {
+   "power-distribution-unit-500-kva-2826": 39,
+   "automatic-transfer-switch-3000-a-0999": 35,
+   "paralleling-switchgear-480-v-f04e": 21,
+   "battery-cabinet-string-600-v-dc-5c18": 9,
+   "busway-run-3000-a-13ec": 7,
+   "static-transfer-switch-800-a-603b": 33,
+   "grounding-bus-bar-kit-na-fd51": 16,
+   "diesel-generator-set-2000-kw-86cc": 7
+  },
+  "total_float_days": {
+   "power-distribution-unit-500-kva-2826": 0,
+   "automatic-transfer-switch-3000-a-0999": 9,
+   "paralleling-switchgear-480-v-f04e": 0,
+   "battery-cabinet-string-600-v-dc-5c18": 0,
+   "busway-run-3000-a-13ec": 0,
+   "static-transfer-switch-800-a-603b": 35,
+   "grounding-bus-bar-kit-na-fd51": 20,
+   "diesel-generator-set-2000-kw-86cc": 83
+  },
+  "activity_of_item": {
+   "power-distribution-unit-500-kva-2826": "A0400",
+   "automatic-transfer-switch-3000-a-0999": "A0060",
+   "paralleling-switchgear-480-v-f04e": "A0370",
+   "battery-cabinet-string-600-v-dc-5c18": "A0800",
+   "busway-run-3000-a-13ec": "A0140",
+   "static-transfer-switch-800-a-603b": "A0440",
+   "grounding-bus-bar-kit-na-fd51": "A0110",
+   "diesel-generator-set-2000-kw-86cc": "A0280"
+  },
+  "milestone_baseline_finish_day": {
+   "A1350": 153,
+   "A1360": 218,
+   "A1380": 227,
+   "A1400": 238
+  },
+  "project_duration_days": 238,
+  "n_activities": 140,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10244,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 5 seeded critical items, 3 late-but-absorbed, rest on time.",
+ "trap": false
+}

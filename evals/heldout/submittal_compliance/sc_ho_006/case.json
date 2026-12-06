@@ -1,0 +1,236 @@
+{
+ "case_id": "sc_ho_006",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 12 19 2.2.2",
+    "text": "Transformer must be 60 hertz.",
+    "category": "performance",
+    "parameter": "frequency",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 12 19 2.2.2",
+    "text": "Temperature rise must not exceed 65 degrees C above a 30 degrees C average ambient.",
+    "category": "performance",
+    "parameter": "winding temperature rise",
+    "value": "65",
+    "unit": "degC",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 12 19 2.2.3",
+    "text": "Insulating liquid fire point must be not less than 300 degrees C per ASTM D92.",
+    "category": "performance",
+    "parameter": "liquid fire point",
+    "value": "300",
+    "unit": "degC",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 12 19 2.2.3",
+    "text": "Insulating liquid dielectric strength must be not less than 33 kV per ASTM D877.",
+    "category": "performance",
+    "parameter": "liquid dielectric strength",
+    "value": "33",
+    "unit": "kV",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 12 19 2.2.4",
+    "text": "Bases and cabinets must be stainless steel, Type 304 or 304L.",
+    "category": "compliance",
+    "parameter": "enclosure material",
+    "value": "Type 304 or 304L stainless steel",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 12 19 2.2.2",
+    "text": "Transformer must be rated not less than 2500 kVA.",
+    "category": "performance",
+    "parameter": "rated capacity",
+    "value": "2500",
+    "unit": "kVA",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 12 19 2.2.1",
+    "text": "High- and low-voltage compartments must be separated by steel isolating barriers.",
+    "category": "compliance",
+    "parameter": "compartment barriers",
+    "value": "steel isolating barriers",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 12 19 2.4",
+    "text": "An arc flash warning label must be provided on the high voltage compartment door.",
+    "category": "compliance",
+    "parameter": "arc flash label",
+    "value": "label on HV door",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 12 19 2.8.2",
+    "text": "Design test reports to IEEE C57.12.90 must be provided.",
+    "category": "compliance",
+    "parameter": "design test reports",
+    "value": "IEEE C57.12.90",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 12 19 2.2.3.1",
+    "text": "Nameplate must be in accordance with IEEE C57.12.00.",
+    "category": "compliance",
+    "parameter": "nameplate standard",
+    "value": "IEEE C57.12.00",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/technical_data.xlsx",
+    "title": "Technical data"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 12 19 2.2.2",
+    "parameter": "frequency",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 12 19 2.2.2",
+    "parameter": "winding temperature rise",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 12 19 2.2.3",
+    "parameter": "liquid fire point",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 12 19 2.2.3",
+    "parameter": "liquid dielectric strength",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 12 19 2.2.4",
+    "parameter": "enclosure material",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 12 19 2.2.2",
+    "parameter": "rated capacity",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 12 19 2.2.1",
+    "parameter": "compartment barriers",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 12 19 2.4",
+    "parameter": "arc flash label",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 12 19 2.8.2",
+    "parameter": "design test reports",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 12 19 2.2.3.1",
+    "parameter": "nameplate standard",
+    "status": "complies"
+   }
+  ],
+  "wrong_product": false,
+  "counts": {
+   "complies": 6,
+   "deviates": 2,
+   "missing": 2,
+   "not_applicable": 0
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10216,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [
+   "30 kV",
+   "Painted carbon steel",
+   "360 °C"
+  ],
+  "absent_patterns": [
+   "arc flash",
+   "C57\\.12\\.90"
+  ]
+ },
+ "notes": "Synthetic transformer data sheet (XLSX) against requirements anchored on real 26 12 19 paragraphs.",
+ "trap": false
+}

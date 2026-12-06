@@ -1,0 +1,357 @@
+{
+ "case_id": "et_ho_008",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_008_10258",
+  "pos": [
+   {
+    "po_number": "4503603",
+    "vendor": {
+     "name": "Faizex Power Products",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "load-bank-2000-kw",
+      "description": "Load bank 2000 kW",
+      "qty": 3.0,
+      "unit_price": 435000.0,
+      "promised_date": "2028-04-05",
+      "need_date": "2028-03-29"
+     },
+     {
+      "line": "20",
+      "item_key": "paralleling-switchgear-480-v",
+      "description": "Paralleling switchgear 480 V",
+      "qty": 4.0,
+      "unit_price": 306000.0,
+      "promised_date": "2028-06-07",
+      "need_date": "2028-05-31"
+     },
+     {
+      "line": "30",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 3.0,
+      "unit_price": 659000.0,
+      "promised_date": "2028-01-29",
+      "need_date": "2028-02-22"
+     }
+    ]
+   },
+   {
+    "po_number": "4503611",
+    "vendor": {
+     "name": "Mejin Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a",
+      "description": "Static transfer switch 800 A",
+      "qty": 1.0,
+      "unit_price": 493000.0,
+      "promised_date": "2027-11-03",
+      "need_date": "2027-11-23"
+     },
+     {
+      "line": "20",
+      "item_key": "battery-cabinet-string-600-v-dc",
+      "description": "Battery cabinet string 600 V DC",
+      "qty": 4.0,
+      "unit_price": 277000.0,
+      "promised_date": "2028-02-14",
+      "need_date": "2028-02-08"
+     }
+    ]
+   },
+   {
+    "po_number": "4503619",
+    "vendor": {
+     "name": "Gajebox Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "power-distribution-unit-500-kva",
+      "description": "Power distribution unit 500 kVA",
+      "qty": 2.0,
+      "unit_price": 363000.0,
+      "promised_date": "2028-04-27",
+      "need_date": "2028-05-25"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a",
+      "description": "Busway run 3000 A",
+      "qty": 4.0,
+      "unit_price": 154000.0,
+      "promised_date": "2028-01-05",
+      "need_date": "2028-01-29"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<574088a.12@faizex.example>",
+    "received_at": "2027-07-04T19:25:00Z",
+    "from_addr": "meanvur.bromton@faizex-mail.example",
+    "subject": "Conditional date 4503603",
+    "body": "UPS module 800 kVA on PO 4503603 (line 30): we can hold February 28th, 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nMeanvur Bromton\nOrder Desk, Faizex Power Products"
+   },
+   {
+    "message_id": "<228493e.1@gajebox.example>",
+    "received_at": "2027-07-04T19:30:00Z",
+    "from_addr": "conmar.braldale@gajebox-mail.example",
+    "subject": "Revised ship date - PO 4503619",
+    "body": "Confirming revised delivery for 4503619-20 Busway run 3000 A: Feb 14, 2028. Order acknowledgement revision to follow.\n\nBest regards,\nConmar Braldale\nOrder Desk, Gajebox Switchgear Works"
+   },
+   {
+    "message_id": "<2c44973.11@gajebox.example>",
+    "received_at": "2027-07-04T23:39:00Z",
+    "from_addr": "conmar.braldale@gajebox-mail.example",
+    "subject": "Conditional date 4503619",
+    "body": "Busway run 3000 A on PO 4503619 (line 20): we can hold 5 Apr 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nConmar Braldale\nOrder Desk, Gajebox Switchgear Works"
+   },
+   {
+    "message_id": "<402de16.2@faizex.example>",
+    "received_at": "2027-07-05T18:31:00Z",
+    "from_addr": "meanvur.bromton@faizex-mail.example",
+    "subject": "Schedule update 4503603",
+    "body": "Following the shop review, 4503603-20 Paralleling switchgear 480 V will now ship on 11 Jul 2028. This is our firm commitment.\n\nBest regards,\nMeanvur Bromton\nOrder Desk, Faizex Power Products"
+   },
+   {
+    "message_id": "<3565746.13@buyerco-procurement.example>",
+    "received_at": "2027-07-06T01:22:00Z",
+    "from_addr": "ciram.faiberg@buyerco-procurement.example",
+    "subject": "Chasing 4503619",
+    "body": "Hi, any update on PO 4503619 line 10? Site needs a firm date this week.\n\nCiram Faiberg\nProcurement"
+   },
+   {
+    "message_id": "<39c6e3b.5@gajebox.example>",
+    "received_at": "2027-07-06T17:41:00Z",
+    "from_addr": "conmar.braldale@gajebox-mail.example",
+    "subject": "Quantity amendment 4503619",
+    "body": "Per your change order, PO 4503619 line 10 is amended to a quantity of 3.\n\nBest regards,\nConmar Braldale\nOrder Desk, Gajebox Switchgear Works"
+   },
+   {
+    "message_id": "<4751ce8.4@mejin.example>",
+    "received_at": "2027-07-06T17:46:00Z",
+    "from_addr": "miwel.trirley@mejin-mail.example",
+    "subject": "Schedule update 4503611",
+    "body": "We pulled in 4503611-10 Static transfer switch 800 A: new confirmed ship date October 26th, 2027.\n\nBest regards,\nMiwel Trirley\nOrder Desk, Mejin Grid Equipment"
+   },
+   {
+    "message_id": "<52db871.3@faizex.example>",
+    "received_at": "2027-07-06T21:34:00Z",
+    "from_addr": "meanvur.bromton@faizex-mail.example",
+    "subject": "Quantity amendment 4503603",
+    "body": "Per your change order, UPS module 800 kVA on PO 4503603 (line 30) is amended to a quantity of 2.\n\nBest regards,\nMeanvur Bromton\nOrder Desk, Faizex Power Products"
+   },
+   {
+    "message_id": "<5cd4b29.8@gajebox.example>",
+    "received_at": "2027-07-07T17:31:00Z",
+    "from_addr": "conmar.braldale@gajebox-mail.example",
+    "subject": "On Hold: PO 4503619",
+    "body": "4503619-20 Busway run 3000 A is on credit hold pending the revised terms; no production until released.\n\nBest regards,\nConmar Braldale\nOrder Desk, Gajebox Switchgear Works"
+   },
+   {
+    "message_id": "<fdceb9.6@mejin.example>",
+    "received_at": "2027-07-07T21:23:00Z",
+    "from_addr": "miwel.trirley@mejin-mail.example",
+    "subject": "Schedule update 4503611",
+    "body": "Update on PO#4503611 ln 10: we have re-baselined the ship date. The new confirmed ship date is November 23rd, 2027. Apologies for the change.\n\nBest regards,\nMiwel Trirley\nOrder Desk, Mejin Grid Equipment\n\nOn Jul 6, 2027, Miwel Trirley wrote:\n> We pulled in 4503611-10 Static transfer switch 800 A: new confirmed ship date October 26th, 2027.\n> \n> Best regards,\n> Miwel Trirley\n> Order Desk, Mejin Grid Equipment"
+   },
+   {
+    "message_id": "<3aab5a8.7@mejin.example>",
+    "received_at": "2027-07-07T23:06:00Z",
+    "from_addr": "miwel.trirley@mejin-mail.example",
+    "subject": "RE: PO 4503611 status",
+    "body": "Good news, PO#4503611 ln 20 is ahead of plan; we can now ship on 2028-02-04.\n\nBest regards,\nMiwel Trirley\nOrder Desk, Mejin Grid Equipment"
+   },
+   {
+    "message_id": "<1e7741d.15@mejin.example>",
+    "received_at": "2027-07-08T23:42:00Z",
+    "from_addr": "miwel.trirley@mejin-mail.example",
+    "subject": "RE: 4503611",
+    "body": "Thanks for your note. Nothing new on PO#4503611 ln 10; the date we gave you on Wed Nov 3 2027 stands as discussed.\n\n\nBest regards,\nMiwel Trirley\nOrder Desk, Mejin Grid Equipment"
+   },
+   {
+    "message_id": "<5eb78b0.9@gajebox.example>",
+    "received_at": "2027-07-09T22:24:00Z",
+    "from_addr": "conmar.braldale@gajebox-mail.example",
+    "subject": "Revised ship date - PO 4503619",
+    "body": "Regarding 4503619-10 Power distribution unit 500 kVA: the factory has confirmed Sun May 21 2028 as the new ship date.\n\nBest regards,\nConmar Braldale\nOrder Desk, Gajebox Switchgear Works\n\nOn Jul 6, 2027, Conmar Braldale wrote:\n> Per your change order, PO 4503619 line 10 is amended to a quantity of 3.\n> \n> Best regards,\n> Conmar Braldale\n> Order Desk, Gajebox Switchgear Works"
+   },
+   {
+    "message_id": "<316a198.10@faizex.example>",
+    "received_at": "2027-07-12T23:01:00Z",
+    "from_addr": "meanvur.bromton@faizex-mail.example",
+    "subject": "Quantity amendment 4503603",
+    "body": "Per your change order, PO#4503603 ln 30 is amended to a quantity of 1.\n\nBest regards,\nMeanvur Bromton\nOrder Desk, Faizex Power Products"
+   },
+   {
+    "message_id": "<2938315.14@mejin.example>",
+    "received_at": "2027-07-13T21:33:00Z",
+    "from_addr": "miwel.trirley@mejin-mail.example",
+    "subject": "Fwd: ship date PO 5319580",
+    "body": "FYI, see below, not sure if this concerns your job.\n\n---------- Forwarded message ----------\nFrom: logistics@mejin-mail.example\nSubject: ship date PO 5319580\n\nPO 5319580 line 10 now ships 17 Jan 2028.\n\n\nBest regards,\nMiwel Trirley\nOrder Desk, Mejin Grid Equipment"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4503603|10": "2028-04-05",
+   "4503603|20": "2028-07-11",
+   "4503603|30": "2028-01-29",
+   "4503611|10": "2027-11-23",
+   "4503611|20": "2028-02-04",
+   "4503619|10": "2028-05-21",
+   "4503619|20": "2028-02-14"
+  },
+  "slips": [
+   {
+    "po_number": "4503619",
+    "line": "20",
+    "slip_days": 40,
+    "flag_on_message_id": "<228493e.1@gajebox.example>",
+    "vs_need_date_days": 16
+   },
+   {
+    "po_number": "4503603",
+    "line": "20",
+    "slip_days": 34,
+    "flag_on_message_id": "<402de16.2@faizex.example>",
+    "vs_need_date_days": 41
+   },
+   {
+    "po_number": "4503611",
+    "line": "10",
+    "slip_days": 28,
+    "flag_on_message_id": "<fdceb9.6@mejin.example>",
+    "vs_need_date_days": 0
+   },
+   {
+    "po_number": "4503619",
+    "line": "10",
+    "slip_days": 24,
+    "flag_on_message_id": "<5eb78b0.9@gajebox.example>",
+    "vs_need_date_days": -4
+   }
+  ],
+  "restart_after_message": 7,
+  "n_messages": 15,
+  "updates": [
+   {
+    "po_number": "4503619",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-01-05",
+    "new": "2028-02-14",
+    "message_id": "<228493e.1@gajebox.example>"
+   },
+   {
+    "po_number": "4503603",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-06-07",
+    "new": "2028-07-11",
+    "message_id": "<402de16.2@faizex.example>"
+   },
+   {
+    "po_number": "4503619",
+    "line": "10",
+    "field": "qty",
+    "old": "2",
+    "new": "3",
+    "message_id": "<39c6e3b.5@gajebox.example>"
+   },
+   {
+    "po_number": "4503611",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-11-03",
+    "new": "2027-10-26",
+    "message_id": "<4751ce8.4@mejin.example>"
+   },
+   {
+    "po_number": "4503603",
+    "line": "30",
+    "field": "qty",
+    "old": "3",
+    "new": "2",
+    "message_id": "<52db871.3@faizex.example>"
+   },
+   {
+    "po_number": "4503619",
+    "line": "20",
+    "field": "status",
+    "old": null,
+    "new": "on hold",
+    "message_id": "<5cd4b29.8@gajebox.example>"
+   },
+   {
+    "po_number": "4503611",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-10-26",
+    "new": "2027-11-23",
+    "message_id": "<fdceb9.6@mejin.example>"
+   },
+   {
+    "po_number": "4503611",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-02-14",
+    "new": "2028-02-04",
+    "message_id": "<3aab5a8.7@mejin.example>"
+   },
+   {
+    "po_number": "4503619",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2028-04-27",
+    "new": "2028-05-21",
+    "message_id": "<5eb78b0.9@gajebox.example>"
+   },
+   {
+    "po_number": "4503603",
+    "line": "30",
+    "field": "qty",
+    "old": "2",
+    "new": "1",
+    "message_id": "<316a198.10@faizex.example>"
+   }
+  ],
+  "final_qty": {
+   "4503603|10": 3.0,
+   "4503603|20": 4.0,
+   "4503603|30": 1.0,
+   "4503611|10": 1.0,
+   "4503611|20": 4.0,
+   "4503619|10": 3.0,
+   "4503619|20": 4.0
+  },
+  "lines_after_need_date": [
+   "4503603|10",
+   "4503603|20",
+   "4503619|20"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10258,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 15 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

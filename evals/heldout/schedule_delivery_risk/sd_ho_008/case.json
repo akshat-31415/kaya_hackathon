@@ -1,0 +1,231 @@
+{
+ "case_id": "sd_ho_008",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-05-22",
+  "milestones": [
+   "A1050",
+   "A1060",
+   "A1080",
+   "A1100"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4502281",
+    "vendor": {
+     "name": "Sowoli Backup Power",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "epms-metering-gateway-na-c5c8",
+      "description": "EPMS metering gateway",
+      "qty": 2.0,
+      "unit_price": 75000.0,
+      "promised_date": "2027-07-18",
+      "need_date": "2027-06-13"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a-a426",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 634000.0,
+      "promised_date": "2027-10-01",
+      "need_date": "2027-10-13"
+     },
+     {
+      "line": "30",
+      "item_key": "remote-power-panel-225-a-192d",
+      "description": "Remote power panel, 225 A",
+      "qty": 6.0,
+      "unit_price": 307000.0,
+      "promised_date": "2027-11-04",
+      "need_date": "2027-10-13"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4502298",
+    "vendor": {
+     "name": "Leroliom Power Products",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "busway-run-3000-a-ed88",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 102000.0,
+      "promised_date": "2027-06-11",
+      "need_date": "2027-06-21"
+     },
+     {
+      "line": "20",
+      "item_key": "load-bank-2000-kw-af44",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 306000.0,
+      "promised_date": "2027-07-30",
+      "need_date": "2027-06-29"
+     },
+     {
+      "line": "30",
+      "item_key": "power-distribution-unit-500-kva-9386",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 833000.0,
+      "promised_date": "2027-08-18",
+      "need_date": "2027-09-03"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4502323",
+    "vendor": {
+     "name": "Finir Power Products",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a-037f",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 473000.0,
+      "promised_date": "2027-06-28",
+      "need_date": "2027-07-12"
+     },
+     {
+      "line": "20",
+      "item_key": "generator-fuel-storage-tank-30000-gal-5f4c",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 13000.0,
+      "promised_date": "2027-06-17",
+      "need_date": "2027-07-12"
+     },
+     {
+      "line": "30",
+      "item_key": "mv-switchgear-lineup-15-kv-6df3",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 829000.0,
+      "promised_date": "2027-10-02",
+      "need_date": "2027-10-13"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4502332",
+    "vendor": {
+     "name": "Zeanziopi Power Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw-afc0",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 816000.0,
+      "promised_date": "2027-07-01",
+      "need_date": "2027-07-12"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4502361",
+    "vendor": {
+     "name": "Vonis Backup Power",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "grounding-bus-bar-kit-na-c114",
+      "description": "Grounding bus bar kit",
+      "qty": 1.0,
+      "unit_price": 23000.0,
+      "promised_date": "2027-09-01",
+      "need_date": "2027-09-06"
+     },
+     {
+      "line": "20",
+      "item_key": "paralleling-switchgear-480-v-8f46",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 317000.0,
+      "promised_date": "2027-08-15",
+      "need_date": "2027-09-09"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "epms-metering-gateway-na-c5c8",
+   "load-bank-2000-kw-af44",
+   "remote-power-panel-225-a-192d"
+  ],
+  "milestone_impacts": {
+   "A1050": 19,
+   "A1060": 35,
+   "A1080": 35,
+   "A1100": 35
+  },
+  "item_milestone_impact_days": {
+   "epms-metering-gateway-na-c5c8": 35,
+   "load-bank-2000-kw-af44": 24,
+   "remote-power-panel-225-a-192d": 22
+  },
+  "late_items_ranked": [
+   "epms-metering-gateway-na-c5c8",
+   "load-bank-2000-kw-af44",
+   "remote-power-panel-225-a-192d"
+  ],
+  "delay_days": {
+   "epms-metering-gateway-na-c5c8": 35,
+   "load-bank-2000-kw-af44": 31,
+   "remote-power-panel-225-a-192d": 22
+  },
+  "total_float_days": {
+   "epms-metering-gateway-na-c5c8": 0,
+   "load-bank-2000-kw-af44": 7,
+   "remote-power-panel-225-a-192d": 0
+  },
+  "activity_of_item": {
+   "epms-metering-gateway-na-c5c8": "A0050",
+   "load-bank-2000-kw-af44": "A0130",
+   "remote-power-panel-225-a-192d": "A0650"
+  },
+  "milestone_baseline_finish_day": {
+   "A1050": 83,
+   "A1060": 173,
+   "A1080": 183,
+   "A1100": 193
+  },
+  "project_duration_days": 193,
+  "n_activities": 110,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10248,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 3 seeded critical items, 0 late-but-absorbed, rest on time.",
+ "trap": false
+}

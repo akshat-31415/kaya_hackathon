@@ -1,0 +1,179 @@
+{
+ "case_id": "et_ho_009",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "state_id": "ho_et_009_10259",
+  "pos": [
+   {
+    "po_number": "4504913",
+    "vendor": {
+     "name": "Wotidais Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 3.0,
+      "unit_price": 461000.0,
+      "promised_date": "2028-01-22",
+      "need_date": "2028-02-08"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a",
+      "description": "Low-voltage switchboard 4000 A",
+      "qty": 4.0,
+      "unit_price": 158000.0,
+      "promised_date": "2027-11-20",
+      "need_date": "2027-12-14"
+     },
+     {
+      "line": "30",
+      "item_key": "diesel-generator-set-2000-kw",
+      "description": "Diesel generator set 2000 kW",
+      "qty": 2.0,
+      "unit_price": 397000.0,
+      "promised_date": "2028-02-09",
+      "need_date": "2028-02-01"
+     }
+    ]
+   },
+   {
+    "po_number": "4504953",
+    "vendor": {
+     "name": "Virin Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a",
+      "description": "Static transfer switch 800 A",
+      "qty": 2.0,
+      "unit_price": 27000.0,
+      "promised_date": "2027-12-12",
+      "need_date": "2028-01-02"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva",
+      "description": "Pad-mounted transformer 2500 kVA",
+      "qty": 1.0,
+      "unit_price": 739000.0,
+      "promised_date": "2028-03-24",
+      "need_date": "2028-04-04"
+     },
+     {
+      "line": "30",
+      "item_key": "mv-switchgear-lineup-15-kv",
+      "description": "MV switchgear lineup 15 kV",
+      "qty": 2.0,
+      "unit_price": 172000.0,
+      "promised_date": "2028-02-04",
+      "need_date": "2028-02-05"
+     }
+    ]
+   },
+   {
+    "po_number": "4505012",
+    "vendor": {
+     "name": "Madri Backup Power",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 1.0,
+      "unit_price": 673000.0,
+      "promised_date": "2028-04-07",
+      "need_date": "2028-04-30"
+     },
+     {
+      "line": "20",
+      "item_key": "battery-cabinet-string-600-v-dc",
+      "description": "Battery cabinet string 600 V DC",
+      "qty": 2.0,
+      "unit_price": 296000.0,
+      "promised_date": "2027-11-12",
+      "need_date": "2027-12-14"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<2631ebf.1@wotidais.example>",
+    "received_at": "2027-07-02T17:16:00Z",
+    "from_addr": "fitrior.zoner@wotidais-mail.example",
+    "subject": "Status 4504913",
+    "body": "On Automatic transfer switch 3000 A on PO 4504913 (line 10): we are working to recover and the target might be around Tue Mar 7 2028, but this is not confirmed and depends on the sub-supplier.\n\nBest regards,\nFitrior Zoner\nOrder Desk, Wotidais Controls"
+   },
+   {
+    "message_id": "<5b8a28c.2@wotidais.example>",
+    "received_at": "2027-07-04T17:13:00Z",
+    "from_addr": "fitrior.zoner@wotidais-mail.example",
+    "subject": "Status 4504913",
+    "body": "FYI for your order 4504913, item 20 (Low-voltage switchboard 4000 A). Best case 2027-12-24, no commitment yet; we will confirm once the castings clear inspection.\n\nBest regards,\nFitrior Zoner\nOrder Desk, Wotidais Controls"
+   },
+   {
+    "message_id": "<58dea7c.3@wotidais.example>",
+    "received_at": "2027-07-06T17:27:00Z",
+    "from_addr": "fitrior.zoner@wotidais-mail.example",
+    "subject": "Status 4504913",
+    "body": "On Diesel generator set 2000 kW on PO 4504913 (line 30): we are working to recover and the target might be around Tue Apr 4 2028, but this is not confirmed and depends on the sub-supplier.\n\nBest regards,\nFitrior Zoner\nOrder Desk, Wotidais Controls"
+   },
+   {
+    "message_id": "<2360d95.4@virin.example>",
+    "received_at": "2027-07-08T17:13:00Z",
+    "from_addr": "vobios.traimson@virin-mail.example",
+    "subject": "Status 4504953",
+    "body": "On PO#4504953 ln 10: we are working to recover and the target might be around Jan 18, 2028, but this is not confirmed and depends on the sub-supplier.\n\nBest regards,\nVobios Traimson\nOrder Desk, Virin Controls"
+   },
+   {
+    "message_id": "<9cfdbd.5@wotidais.example>",
+    "received_at": "2027-07-09T19:41:00Z",
+    "from_addr": "fitrior.zoner@wotidais-mail.example",
+    "subject": "Order not in your system?",
+    "body": "We are showing PO 4599461 line 10 for a switchboard, shipping January 31, 2028. Please confirm this is yours.\n\nBest regards,\nFitrior Zoner\nOrder Desk, Wotidais Controls"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4504913|10": "2028-01-22",
+   "4504913|20": "2027-11-20",
+   "4504913|30": "2028-02-09",
+   "4504953|10": "2027-12-12",
+   "4504953|20": "2028-03-24",
+   "4504953|30": "2028-02-04",
+   "4505012|10": "2028-04-07",
+   "4505012|20": "2027-11-12"
+  },
+  "slips": [],
+  "restart_after_message": 2,
+  "n_messages": 5,
+  "updates": [],
+  "final_qty": {},
+  "lines_after_need_date": [],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "trap_reason": "only tentative or unconfirmed dates plus a PO that is not in the list",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10259,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 5 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. Trap: only tentative or unconfirmed dates plus a PO that is not in the list",
+ "trap": true
+}

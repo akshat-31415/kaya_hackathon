@@ -1,0 +1,197 @@
+{
+ "case_id": "bl_ho_001",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Standby generator package, 2000 kW",
+   "scope_items": [
+    {
+     "item_key": "diesel-generator-set-2000-kw-7d5e",
+     "description": "Diesel generator set, 2000 kW standby, 480/277 V, 60 Hz",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000,
+     "rating_unit": "kW",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "subbase-fuel-tank-24h-33f7",
+     "description": "Sub-base double-wall fuel tank, 24 hour runtime",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "nfpa110-annunciator-controls-d69e",
+     "description": "NFPA 110 remote annunciator and controls package",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "factory-witness-test-3d3e",
+     "description": "Factory witness test, 4 hour load test",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-b3a6",
+     "description": "Startup and commissioning by manufacturer's technician",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-d650",
+     "description": "Freight and delivery to site, unloaded",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "operator-training-43f7",
+     "description": "Operator and maintenance training, 8 hours",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_dilincas.pdf",
+    "title": "Bid from Dilincas Electromechanical"
+   },
+   {
+    "path": "docs/bid_2_renveawax.pdf",
+    "title": "Bid from Renveawax Electrical Products"
+   },
+   {
+    "path": "docs/bid_3_tanweacion.xlsx",
+    "title": "Bid from Tanweacion Electrical Products"
+   },
+   {
+    "path": "docs/bid_4_trainlain.pdf",
+    "title": "Bid from Trainlain Grid Equipment"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Renveawax Electrical Products",
+    "item_key": "startup-commissioning-b3a6",
+    "text_contains": "Our price excludes startup by the manufacturer's field service technician",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Renveawax Electrical Products",
+    "item_key": "subbase-fuel-tank-24h-33f7",
+    "text_contains": "The sub-base fuel tanks are outside our scope and are to be furnished by others",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Tanweacion Electrical Products",
+    "item_key": "startup-commissioning-b3a6",
+    "text_contains": "Our price excludes startup by the manufacturer's field service technician",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Trainlain Grid Equipment",
+    "item_key": "nfpa110-annunciator-controls-d69e",
+    "text_contains": "Remote annunciators are excluded and may be quoted as an option",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Dilincas Electromechanical": 1592000.0,
+   "Renveawax Electrical Products": 1475100.0,
+   "Tanweacion Electrical Products": 1710300.0,
+   "Trainlain Grid Equipment": 1586200.0
+  },
+  "leveled_totals": {
+   "Dilincas Electromechanical": 1592000.0,
+   "Renveawax Electrical Products": 1747800.0,
+   "Tanweacion Electrical Products": 1751200.0,
+   "Trainlain Grid Equipment": 1629600.0
+  },
+  "award": "Dilincas Electromechanical",
+  "ranking": [
+   "Dilincas Electromechanical",
+   "Trainlain Grid Equipment",
+   "Renveawax Electrical Products",
+   "Tanweacion Electrical Products"
+  ],
+  "not_mentioned_items": [],
+  "adjustments": [
+   {
+    "bidder": "Renveawax Electrical Products",
+    "item_key": "subbase-fuel-tank-24h-33f7",
+    "amount": 231800.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Renveawax Electrical Products",
+    "item_key": "startup-commissioning-b3a6",
+    "amount": 40900.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Tanweacion Electrical Products",
+    "item_key": "startup-commissioning-b3a6",
+    "amount": 40900.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Trainlain Grid Equipment",
+    "item_key": "nfpa110-annunciator-controls-d69e",
+    "amount": 43400.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Dilincas Electromechanical": 1592000,
+   "Renveawax Electrical Products": 1475100,
+   "Tanweacion Electrical Products": 1710300,
+   "Trainlain Grid Equipment": 1586200
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10151,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "4 bidders, package gen. exclusions seeded in letter prose/notes, silent omissions plugged by median; ",
+ "trap": false
+}

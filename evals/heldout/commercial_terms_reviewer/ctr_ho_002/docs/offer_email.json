@@ -1,0 +1,7 @@
+{
+ "from": "offers@bribriwos.example",
+ "to": "buyer@example.invalid",
+ "date": "2027-02-03",
+ "subject": "Our offer and terms",
+ "body": "Hello,\n\nThank you for your enquiry. Our commercial terms for the offer are below.\n\nThe buyer may terminate for the seller's material breach after a 30-day cure period, and for convenience on payment of a charge limited to 8 percent of the price based on costs incurred.\n\nThe seller may adjust the price at its sole discretion before delivery to reflect increases in its costs.\n\nPayment is net 45 days from receipt of a correct invoice.\n\nLiability is limited to the value of the defective part only.\n\nThe equipment is supplied as is, without warranty of any kind.\n\nThe seller retains title to the goods after delivery and installation until it releases it in writing.\n\nThe seller indemnifies the buyer against third-party claims for intellectual-property infringement, bodily injury and property damage caused by the goods or the seller's work.\n\nThis quotation is valid for 30 days from its date.\n\nLiquidated damages for late delivery are 0.25 percent per week, capped at 2 percent of the price, and are the buyer's sole remedy for delay.\n\nDelivery is firm in week 38 of 2027, delivered duty paid to the named site.\n\nBest regards,\nBribriwos Power Equipment sales\n\n-- \nSynthetic test document, Kaya hackathon"
+}

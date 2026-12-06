@@ -1,0 +1,32 @@
+{
+ "case_id": "ese_ho_003",
+ "specialist": "equipment_schedule_extractor",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "doc": {
+   "path": "docs/site_note.pdf",
+   "title": "Site visit note"
+  }
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "items": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30143,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/site_note.pdf",
+    "text": "Site visit note"
+   }
+  ]
+ },
+ "notes": "Trap: a narrative note with no schedule table; nothing to extract."
+}

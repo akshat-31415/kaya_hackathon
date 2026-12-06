@@ -1,0 +1,173 @@
+{
+ "case_id": "plb_ho_003",
+ "specialist": "procurement_log_builder",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "items": [
+   {
+    "item_key": "switchboard-2500a-b4f9ac",
+    "description": "Main switchboard, 2500 A",
+    "rating_value": 2500,
+    "rating_unit": "A",
+    "qty": 1,
+    "tag": "MSB-1",
+    "activity_id": "A1010"
+   },
+   {
+    "item_key": "generator-1500kw-fbca78",
+    "description": "Standby diesel generator set, 1500 kW",
+    "rating_value": 1500,
+    "rating_unit": "kW",
+    "qty": 1,
+    "tag": "G-1",
+    "activity_id": "A1020"
+   },
+   {
+    "item_key": "cable-tray-24in-0b3956",
+    "description": "Aluminum cable tray, 24 in. wide",
+    "rating_value": 24,
+    "rating_unit": "in",
+    "qty": 900,
+    "activity_id": "A1030"
+   },
+   {
+    "item_key": "lighting-control-10ea11",
+    "description": "Lighting control panel",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 4,
+    "tag": "LCP",
+    "activity_id": "A1040"
+   },
+   {
+    "item_key": "ats-800a-b2fce7",
+    "description": "Automatic transfer switch, 800 A",
+    "rating_value": 800,
+    "rating_unit": "A",
+    "qty": 2,
+    "tag": "ATS-2",
+    "activity_id": "A1050"
+   }
+  ],
+  "lead_times": [
+   {
+    "item_key": "switchboard-2500a-b4f9ac",
+    "p10_weeks": 30,
+    "p50_weeks": 38,
+    "p90_weeks": 48,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "generator-1500kw-fbca78",
+    "p10_weeks": 40,
+    "p50_weeks": 50,
+    "p90_weeks": 62,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "cable-tray-24in-0b3956",
+    "p10_weeks": 4,
+    "p50_weeks": 6,
+    "p90_weeks": 9,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "lighting-control-10ea11",
+    "p10_weeks": 6,
+    "p50_weeks": 8,
+    "p90_weeks": 12,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "ats-800a-b2fce7",
+    "p10_weeks": 16,
+    "p50_weeks": 20,
+    "p90_weeks": 26,
+    "as_of": "2027-01-11"
+   }
+  ],
+  "submittal_review_days": 14,
+  "shipping_days": 14,
+  "today": "2027-01-11",
+  "schedule": {
+   "path": "docs/schedule.xlsx",
+   "title": "Project schedule"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "log": {
+   "switchboard-2500a-b4f9ac": {
+    "need_by": "2028-02-01",
+    "order_by_p50": "2027-04-13",
+    "order_by_p90": "2027-02-02",
+    "days_of_float_today": 92,
+    "long_lead": true,
+    "status": "on_track"
+   },
+   "generator-1500kw-fbca78": {
+    "need_by": "2028-03-10",
+    "order_by_p50": "2027-02-26",
+    "order_by_p90": "2026-12-04",
+    "days_of_float_today": 46,
+    "long_lead": true,
+    "status": "at_risk"
+   },
+   "cable-tray-24in-0b3956": {
+    "need_by": "2027-07-26",
+    "order_by_p50": "2027-05-17",
+    "order_by_p90": "2027-04-26",
+    "days_of_float_today": 126,
+    "long_lead": false,
+    "status": "on_track"
+   },
+   "lighting-control-10ea11": {
+    "need_by": "2027-01-30",
+    "order_by_p50": "2026-11-07",
+    "order_by_p90": "2026-10-10",
+    "days_of_float_today": -65,
+    "long_lead": false,
+    "status": "late"
+   },
+   "ats-800a-b2fce7": {
+    "need_by": "2027-07-12",
+    "order_by_p50": "2027-01-25",
+    "order_by_p90": "2026-12-14",
+    "days_of_float_today": 14,
+    "long_lead": false,
+    "status": "at_risk"
+   }
+  },
+  "rules": "order_by = need_by - (weeks*7 + review_days + shipping_days); long_lead if p50 >= 26 weeks; late if today > order_by_p50; at_risk if order_by_p90 < today <= order_by_p50; else on_track"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_time_vendor.py",
+  "seed": 30043,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/schedule.xlsx",
+    "text": "2028-02-01"
+   },
+   {
+    "doc": "docs/schedule.xlsx",
+    "text": "2028-03-10"
+   },
+   {
+    "doc": "docs/schedule.xlsx",
+    "text": "2027-07-26"
+   },
+   {
+    "doc": "docs/schedule.xlsx",
+    "text": "2027-01-30"
+   },
+   {
+    "doc": "docs/schedule.xlsx",
+    "text": "2027-07-12"
+   }
+  ]
+ },
+ "notes": "Need dates are given only in the schedule workbook (column 'Material needed on site by'), keyed by activity id."
+}

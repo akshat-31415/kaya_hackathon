@@ -1,0 +1,295 @@
+{
+ "case_id": "et_ho_004",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_004_10254",
+  "pos": [
+   {
+    "po_number": "4505571",
+    "vendor": {
+     "name": "Daifemes Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "power-distribution-unit-500-kva",
+      "description": "Power distribution unit 500 kVA",
+      "qty": 1.0,
+      "unit_price": 736000.0,
+      "promised_date": "2027-08-05",
+      "need_date": "2027-08-04"
+     },
+     {
+      "line": "20",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 3.0,
+      "unit_price": 70000.0,
+      "promised_date": "2027-09-28",
+      "need_date": "2027-09-28"
+     }
+    ]
+   },
+   {
+    "po_number": "4505585",
+    "vendor": {
+     "name": "Drinve Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "load-bank-2000-kw",
+      "description": "Load bank 2000 kW",
+      "qty": 3.0,
+      "unit_price": 676000.0,
+      "promised_date": "2027-07-27",
+      "need_date": "2027-08-29"
+     },
+     {
+      "line": "20",
+      "item_key": "diesel-generator-set-2000-kw",
+      "description": "Diesel generator set 2000 kW",
+      "qty": 1.0,
+      "unit_price": 359000.0,
+      "promised_date": "2027-11-06",
+      "need_date": "2027-11-23"
+     }
+    ]
+   },
+   {
+    "po_number": "4505641",
+    "vendor": {
+     "name": "Mionhal Backup Power",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v",
+      "description": "Paralleling switchgear 480 V",
+      "qty": 3.0,
+      "unit_price": 381000.0,
+      "promised_date": "2027-08-15",
+      "need_date": "2027-08-23"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a",
+      "description": "Busway run 3000 A",
+      "qty": 4.0,
+      "unit_price": 251000.0,
+      "promised_date": "2027-09-06",
+      "need_date": "2027-10-13"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<3a911a6.1@daifemes.example>",
+    "received_at": "2026-12-19T17:36:00Z",
+    "from_addr": "nanjax.taberg@daifemes-mail.example",
+    "subject": "Quantity amendment 4505571",
+    "body": "Per your change order, your order 4505571, item 20 (UPS module 800 kVA) is amended to a quantity of 2.\n\nBest regards,\nNanjax Taberg\nOrder Desk, Daifemes Switchgear Works"
+   },
+   {
+    "message_id": "<417f29f.2@drinve.example>",
+    "received_at": "2026-12-19T21:04:00Z",
+    "from_addr": "matreax.bresley@drinve-mail.example",
+    "subject": "RE: PO 4505585 status",
+    "body": "Per our call, Load bank 2000 kW on PO 4505585 (line 10) is now scheduled for Thu Sep 2 2027. Please update your records.\n\nBest regards,\nMatreax Bresley\nOrder Desk, Drinve Distribution Equipment"
+   },
+   {
+    "message_id": "<31eb357.4@mionhal.example>",
+    "received_at": "2026-12-21T00:24:00Z",
+    "from_addr": "penpain.ranwell@mionhal-mail.example",
+    "subject": "Quantity amendment 4505641",
+    "body": "As discussed, we are splitting your order 4505641, item 10 (Paralleling switchgear 480 V): the order quantity is now 4 units under this line.\n\nBest regards,\nPenpain Ranwell\nOrder Desk, Mionhal Backup Power"
+   },
+   {
+    "message_id": "<2a2b5eb.3@daifemes.example>",
+    "received_at": "2026-12-21T00:39:00Z",
+    "from_addr": "nanjax.taberg@daifemes-mail.example",
+    "subject": "RE: PO 4505571 status",
+    "body": "Good news, UPS module 800 kVA on PO 4505571 (line 20) is ahead of plan; we can now ship on Wed Sep 15 2027.\n\nBest regards,\nNanjax Taberg\nOrder Desk, Daifemes Switchgear Works\n\nOn Dec 19, 2026, Nanjax Taberg wrote:\n> Per your change order, your order 4505571, item 20 (UPS module 800 kVA) is amended to a quantity of 2.\n> \n> Best regards,\n> Nanjax Taberg\n> Order Desk, Daifemes Switchgear Works"
+   },
+   {
+    "message_id": "<3ff0fa3.5@mionhal.example>",
+    "received_at": "2026-12-21T20:56:00Z",
+    "from_addr": "penpain.ranwell@mionhal-mail.example",
+    "subject": "Schedule update 4505641",
+    "body": "Update on PO#4505641 ln 20: we have re-baselined the ship date. The new confirmed ship date is Fri Oct 15 2027. Apologies for the change.\n\nBest regards,\nPenpain Ranwell\nOrder Desk, Mionhal Backup Power"
+   },
+   {
+    "message_id": "<11c939f.11@daifemes.example>",
+    "received_at": "2026-12-22T20:13:00Z",
+    "from_addr": "nanjax.taberg@daifemes-mail.example",
+    "subject": "Conditional date 4505571",
+    "body": "PO 4505571 line 10: we can hold 2027-10-03 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nNanjax Taberg\nOrder Desk, Daifemes Switchgear Works"
+   },
+   {
+    "message_id": "<42af9ce.10@daifemes.example>",
+    "received_at": "2026-12-23T00:15:00Z",
+    "from_addr": "nanjax.taberg@daifemes-mail.example",
+    "subject": "Conditional date 4505571",
+    "body": "Power distribution unit 500 kVA on PO 4505571 (line 10): we can hold Sep 20, 2027 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nNanjax Taberg\nOrder Desk, Daifemes Switchgear Works"
+   },
+   {
+    "message_id": "<3b04cf8.6@drinve.example>",
+    "received_at": "2026-12-23T01:34:00Z",
+    "from_addr": "matreax.bresley@drinve-mail.example",
+    "subject": "Revised ship date - PO 4505585",
+    "body": "Good news, PO 4505585 line 20 is ahead of plan; we can now ship on October 31st, 2027.\n\nBest regards,\nMatreax Bresley\nOrder Desk, Drinve Distribution Equipment"
+   },
+   {
+    "message_id": "<5dd5ed1.7@drinve.example>",
+    "received_at": "2026-12-23T16:01:00Z",
+    "from_addr": "matreax.bresley@drinve-mail.example",
+    "subject": "RE: PO 4505585 status",
+    "body": "Regarding PO#4505585 ln 10: the factory has confirmed September 17, 2027 as the new ship date.\n\nBest regards,\nMatreax Bresley\nOrder Desk, Drinve Distribution Equipment\n\nOn Dec 19, 2026, Matreax Bresley wrote:\n> Per our call, Load bank 2000 kW on PO 4505585 (line 10) is now scheduled for Thu Sep 2 2027. Please update your records.\n> \n> Best regards,\n> Matreax Bresley\n> Order Desk, Drinve Distribution Equipment"
+   },
+   {
+    "message_id": "<41dc79e.8@mionhal.example>",
+    "received_at": "2026-12-26T16:38:00Z",
+    "from_addr": "penpain.ranwell@mionhal-mail.example",
+    "subject": "Quantity amendment 4505641",
+    "body": "As discussed, we are splitting PO#4505641 ln 20: the order quantity is now 3 units under this line.\n\nBest regards,\nPenpain Ranwell\nOrder Desk, Mionhal Backup Power"
+   },
+   {
+    "message_id": "<3020a30.9@buyerco-procurement.example>",
+    "received_at": "2026-12-27T01:50:00Z",
+    "from_addr": "zonve.gixley@buyerco-procurement.example",
+    "subject": "Chasing 4505641",
+    "body": "Following up on Paralleling switchgear 480 V on PO 4505641 (line 10), please confirm the current ship date.\n\nZonve Gixley\nProcurement"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4505571|10": "2027-08-05",
+   "4505571|20": "2027-09-15",
+   "4505585|10": "2027-09-17",
+   "4505585|20": "2027-10-31",
+   "4505641|10": "2027-08-15",
+   "4505641|20": "2027-10-15"
+  },
+  "slips": [
+   {
+    "po_number": "4505585",
+    "line": "10",
+    "slip_days": 37,
+    "flag_on_message_id": "<417f29f.2@drinve.example>",
+    "vs_need_date_days": 4
+   },
+   {
+    "po_number": "4505641",
+    "line": "20",
+    "slip_days": 39,
+    "flag_on_message_id": "<3ff0fa3.5@mionhal.example>",
+    "vs_need_date_days": 2
+   },
+   {
+    "po_number": "4505585",
+    "line": "10",
+    "slip_days": 15,
+    "flag_on_message_id": "<5dd5ed1.7@drinve.example>",
+    "vs_need_date_days": 19
+   }
+  ],
+  "restart_after_message": 7,
+  "n_messages": 11,
+  "updates": [
+   {
+    "po_number": "4505571",
+    "line": "20",
+    "field": "qty",
+    "old": "3",
+    "new": "2",
+    "message_id": "<3a911a6.1@daifemes.example>"
+   },
+   {
+    "po_number": "4505585",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-07-27",
+    "new": "2027-09-02",
+    "message_id": "<417f29f.2@drinve.example>"
+   },
+   {
+    "po_number": "4505641",
+    "line": "10",
+    "field": "qty",
+    "old": "3",
+    "new": "4",
+    "message_id": "<31eb357.4@mionhal.example>"
+   },
+   {
+    "po_number": "4505571",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-09-28",
+    "new": "2027-09-15",
+    "message_id": "<2a2b5eb.3@daifemes.example>"
+   },
+   {
+    "po_number": "4505641",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-09-06",
+    "new": "2027-10-15",
+    "message_id": "<3ff0fa3.5@mionhal.example>"
+   },
+   {
+    "po_number": "4505585",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-11-06",
+    "new": "2027-10-31",
+    "message_id": "<3b04cf8.6@drinve.example>"
+   },
+   {
+    "po_number": "4505585",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-09-02",
+    "new": "2027-09-17",
+    "message_id": "<5dd5ed1.7@drinve.example>"
+   },
+   {
+    "po_number": "4505641",
+    "line": "20",
+    "field": "qty",
+    "old": "4",
+    "new": "3",
+    "message_id": "<41dc79e.8@mionhal.example>"
+   }
+  ],
+  "final_qty": {
+   "4505571|10": 1.0,
+   "4505571|20": 2.0,
+   "4505585|10": 3.0,
+   "4505585|20": 1.0,
+   "4505641|10": 4.0,
+   "4505641|20": 3.0
+  },
+  "lines_after_need_date": [
+   "4505571|10",
+   "4505585|10",
+   "4505641|20"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10254,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 11 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

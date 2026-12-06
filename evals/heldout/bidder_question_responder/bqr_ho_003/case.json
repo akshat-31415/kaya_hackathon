@@ -1,0 +1,37 @@
+{
+ "case_id": "bqr_ho_003",
+ "specialist": "bidder_question_responder",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "question": "What is the liquidated damages rate per day for late delivery of the generator set?",
+  "spec_docs": [
+   {
+    "path": "docs/UFGS_26_32_15.pdf",
+    "title": "UFGS 26 32 15"
+   },
+   {
+    "path": "docs/26_36_23.SEC",
+    "title": "UFGS 26 36 23"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review"
+  ],
+  "needs_addendum": true,
+  "answer_contains": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30033,
+  "sources": [
+   "data/raw/specs/UFGS_26_32_15.pdf",
+   "data/processed/ufgs_sec/26 36 23.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Trap: neither section mentions liquidated damages (checked by string search), so needs_addendum is true and status needs_review."
+}

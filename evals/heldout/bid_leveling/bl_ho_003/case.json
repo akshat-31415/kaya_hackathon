@@ -1,0 +1,176 @@
+{
+ "case_id": "bl_ho_003",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Low-voltage switchgear package, 4000 A",
+   "scope_items": [
+    {
+     "item_key": "lv-switchgear-lineup-4000-a-7fd7",
+     "description": "Low-voltage switchgear lineup, 4000 A main, 480 V, 65 kA",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000,
+     "rating_unit": "A",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "ground-fault-relaying-812a",
+     "description": "Ground fault relaying and zone selective interlocking",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "power-metering-package-0e65",
+     "description": "Power metering with communications",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "seismic-anchorage-kit-e798",
+     "description": "Seismic anchorage and certification",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "arc-flash-study-support-11b2",
+     "description": "Arc-flash study data and labels",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "field-testing-ce87",
+     "description": "Field testing and acceptance, by manufacturer",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-b6c0",
+     "description": "Freight and delivery to site",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_babam.pdf",
+    "title": "Bid from Babam Backup Power"
+   },
+   {
+    "path": "docs/bid_2_drainsior.pdf",
+    "title": "Bid from Drainsior Electromechanical"
+   },
+   {
+    "path": "docs/bid_3_mimas.xlsx",
+    "title": "Bid from Mimas Mechanical Supply"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Babam Backup Power",
+    "item_key": "power-metering-package-0e65",
+    "text_contains": "The power metering package is not included in our price",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Drainsior Electromechanical",
+    "item_key": "ground-fault-relaying-812a",
+    "text_contains": "Ground fault zone selective interlocking is excluded",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Babam Backup Power": 1249800.0,
+   "Drainsior Electromechanical": 1117400.0,
+   "Mimas Mechanical Supply": 1098300.0
+  },
+  "leveled_totals": {
+   "Babam Backup Power": 1279650.0,
+   "Drainsior Electromechanical": 1186100.0,
+   "Mimas Mechanical Supply": 1098300.0
+  },
+  "award": "Mimas Mechanical Supply",
+  "ranking": [
+   "Mimas Mechanical Supply",
+   "Drainsior Electromechanical",
+   "Babam Backup Power"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Drainsior Electromechanical",
+    "item_key": "arc-flash-study-support-11b2"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Babam Backup Power",
+    "item_key": "power-metering-package-0e65",
+    "amount": 29850.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Drainsior Electromechanical",
+    "item_key": "ground-fault-relaying-812a",
+    "amount": 56400.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Drainsior Electromechanical",
+    "item_key": "arc-flash-study-support-11b2",
+    "amount": 12300.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Babam Backup Power": 1249800,
+   "Drainsior Electromechanical": 1117400,
+   "Mimas Mechanical Supply": 1098300
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10153,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "3 bidders, package swgr. exclusions seeded in letter prose/notes, silent omissions plugged by median; ",
+ "trap": false
+}

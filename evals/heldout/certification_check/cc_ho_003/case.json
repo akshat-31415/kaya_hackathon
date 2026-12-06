@@ -1,0 +1,51 @@
+{
+ "case_id": "cc_ho_003",
+ "specialist": "certification_check",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "product": {
+   "item_key": "galaxy-ups-500-0kva-58c76b",
+   "description": "Galaxy UPS",
+   "manufacturer": "Schneider Electric",
+   "model": "Galaxy",
+   "rating_value": 500.0,
+   "rating_unit": "kVA"
+  },
+  "claimed": [
+   "UL 1778",
+   "IEC 62040-1"
+  ],
+  "docs": [
+   {
+    "path": "docs/caterpillar_C175-16.pdf",
+    "title": "Product sheet"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "certs": {
+   "UL 1778": "not_found",
+   "IEC 62040-1": "not_found"
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30163,
+  "sources": [
+   "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/caterpillar_C175-16.pdf",
+    "text": "ISO 8528"
+   }
+  ]
+ },
+ "notes": "Trap: the supplied document is a generator-set sheet, not the UPS named in the product; the claims cannot be checked against it."
+}

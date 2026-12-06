@@ -1,0 +1,359 @@
+{
+ "case_id": "nb_ho_002",
+ "specialist": "negotiation_brief",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_leveling": {
+   "bidders": [
+    "Jendo Backup Power",
+    "Ronmus Fabrication",
+    "Dalen Power Products",
+    "Ledreasam Distribution Equipment"
+   ],
+   "matrix": [
+    {
+     "item_key": "main-switchgear-lineup-589e49",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "included",
+       "price": 140300.0,
+       "evidence_id": "E1"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 136900.0,
+       "evidence_id": "E2"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "included",
+       "price": 140600.0,
+       "evidence_id": "E3"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 139700.0,
+       "evidence_id": "E4"
+      }
+     ]
+    },
+    {
+     "item_key": "standby-generator-set-48e0d6",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E5"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 121100.0,
+       "evidence_id": "E6"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "included",
+       "price": 124400.0,
+       "evidence_id": "E7"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 123600.0,
+       "evidence_id": "E8"
+      }
+     ]
+    },
+    {
+     "item_key": "automatic-transfer-switch-cab30b",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "included",
+       "price": 315500.0,
+       "evidence_id": "E9"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 307900.0,
+       "evidence_id": "E10"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "included",
+       "price": 316200.0,
+       "evidence_id": "E11"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 314100.0,
+       "evidence_id": "E12"
+      }
+     ]
+    },
+    {
+     "item_key": "distribution-transformer-4a449f",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "included",
+       "price": 224300.0,
+       "evidence_id": "E13"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 218900.0,
+       "evidence_id": "E14"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "included",
+       "price": 224800.0,
+       "evidence_id": "E15"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 223400.0,
+       "evidence_id": "E16"
+      }
+     ]
+    },
+    {
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "included",
+       "price": 314300.0,
+       "evidence_id": "E17"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 306700.0,
+       "evidence_id": "E18"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E19"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 312900.0,
+       "evidence_id": "E20"
+      }
+     ]
+    },
+    {
+     "item_key": "delivery-to-site-and-offloading-1dccca",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "included",
+       "price": 107400.0,
+       "evidence_id": "E21"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 104800.0,
+       "evidence_id": "E22"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "included",
+       "price": 107700.0,
+       "evidence_id": "E23"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 107000.0,
+       "evidence_id": "E24"
+      }
+     ]
+    },
+    {
+     "item_key": "operation-and-maintenance-manuals-ab059a",
+     "cells": [
+      {
+       "bidder": "Jendo Backup Power",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E25"
+      },
+      {
+       "bidder": "Ronmus Fabrication",
+       "status": "included",
+       "price": 262000.0,
+       "evidence_id": "E26"
+      },
+      {
+       "bidder": "Dalen Power Products",
+       "status": "included",
+       "price": 269000.0,
+       "evidence_id": "E27"
+      },
+      {
+       "bidder": "Ledreasam Distribution Equipment",
+       "status": "included",
+       "price": 267300.0,
+       "evidence_id": "E28"
+      }
+     ]
+    }
+   ],
+   "exclusions": [
+    {
+     "bidder": "Jendo Backup Power",
+     "items": [
+      {
+       "type": "exclusion",
+       "text": "Price excludes standby generator set.",
+       "affects": "Standby generator set",
+       "evidence_id": "E5"
+      },
+      {
+       "type": "exclusion",
+       "text": "Price excludes operation and maintenance manuals.",
+       "affects": "Operation and maintenance manuals",
+       "evidence_id": "E25"
+      }
+     ]
+    },
+    {
+     "bidder": "Ronmus Fabrication",
+     "items": []
+    },
+    {
+     "bidder": "Dalen Power Products",
+     "items": [
+      {
+       "type": "exclusion",
+       "text": "Price excludes factory acceptance test and commissioning.",
+       "affects": "Factory acceptance test and commissioning",
+       "evidence_id": "E19"
+      }
+     ]
+    },
+    {
+     "bidder": "Ledreasam Distribution Equipment",
+     "items": []
+    }
+   ],
+   "math_errors": [
+    {
+     "bidder": "Ledreasam Distribution Equipment",
+     "line_no": "3",
+     "kind": "extension",
+     "expected": 314100.0,
+     "found": 317300.0,
+     "evidence_id": "E90"
+    }
+   ],
+   "adjustments": [
+    {
+     "bidder": "Jendo Backup Power",
+     "item_key": "standby-generator-set-48e0d6",
+     "amount": 123600.0,
+     "basis": "median of the other bidders' prices for this item"
+    },
+    {
+     "bidder": "Dalen Power Products",
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "amount": 312900.0,
+     "basis": "median of the other bidders' prices for this item"
+    },
+    {
+     "bidder": "Jendo Backup Power",
+     "item_key": "operation-and-maintenance-manuals-ab059a",
+     "amount": 267300.0,
+     "basis": "median of the other bidders' prices for this item"
+    }
+   ],
+   "base_totals": [
+    {
+     "bidder": "Jendo Backup Power",
+     "total": 1101800.0
+    },
+    {
+     "bidder": "Ronmus Fabrication",
+     "total": 1458300.0
+    },
+    {
+     "bidder": "Dalen Power Products",
+     "total": 1182700.0
+    },
+    {
+     "bidder": "Ledreasam Distribution Equipment",
+     "total": 1488000.0
+    }
+   ],
+   "leveled_totals": [
+    {
+     "bidder": "Jendo Backup Power",
+     "total": 1492700.0
+    },
+    {
+     "bidder": "Ronmus Fabrication",
+     "total": 1458300.0
+    },
+    {
+     "bidder": "Dalen Power Products",
+     "total": 1495600.0
+    },
+    {
+     "bidder": "Ledreasam Distribution Equipment",
+     "total": 1488000.0
+    }
+   ],
+   "recommendation": {
+    "bidder": "Ronmus Fabrication",
+    "reasons": [
+     "Lowest leveled total at $1,458,300.00 after adjustments."
+    ],
+    "risks": [
+     "Jendo Backup Power excluded scope that was priced at the median of the other bids.",
+     "Dalen Power Products excluded scope that was priced at the median of the other bids."
+    ]
+   }
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "bidders": [
+   "Jendo Backup Power",
+   "Ronmus Fabrication",
+   "Dalen Power Products",
+   "Ledreasam Distribution Equipment"
+  ],
+  "rubric": "Ask Jendo Backup Power to price the excluded item(s): Standby generator set, Operation and maintenance manuals. Ask Dalen Power Products to price the excluded item(s): Factory acceptance test and commissioning. Use the lowest leveled total (Ronmus Fabrication) as leverage with the others; a brief is expected for every bidder. Ledreasam Distribution Equipment has an extension error on line 3 that should be corrected in writing.",
+  "leveled_totals": {
+   "Jendo Backup Power": 1492700.0,
+   "Ronmus Fabrication": 1458300.0,
+   "Dalen Power Products": 1495600.0,
+   "Ledreasam Distribution Equipment": 1488000.0
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30222,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "4 bidders with seeded exclusions and one arithmetic error; the brief must cover each bidder with asks tied to the evidence."
+}

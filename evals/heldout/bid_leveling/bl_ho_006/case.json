@@ -1,0 +1,240 @@
+{
+ "case_id": "bl_ho_006",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Low-voltage switchgear package, 4000 A",
+   "scope_items": [
+    {
+     "item_key": "lv-switchgear-lineup-4000-a-75b1",
+     "description": "Low-voltage switchgear lineup, 4000 A main, 480 V, 65 kA",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000,
+     "rating_unit": "A",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "ground-fault-relaying-db41",
+     "description": "Ground fault relaying and zone selective interlocking",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "power-metering-package-6940",
+     "description": "Power metering with communications",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "seismic-anchorage-kit-395e",
+     "description": "Seismic anchorage and certification",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "arc-flash-study-support-2e3f",
+     "description": "Arc-flash study data and labels",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "field-testing-3859",
+     "description": "Field testing and acceptance, by manufacturer",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-f015",
+     "description": "Freight and delivery to site",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_zotra.xlsx",
+    "title": "Bid from Zotra Fabrication"
+   },
+   {
+    "path": "docs/bid_2_trugenmo.pdf",
+    "title": "Bid from Trugenmo Backup Power"
+   },
+   {
+    "path": "docs/bid_3_hatrinai.pdf",
+    "title": "Bid from Hatrinai Grid Equipment"
+   },
+   {
+    "path": "docs/bid_4_senvionba.pdf",
+    "title": "Bid from Senvionba Electromechanical"
+   },
+   {
+    "path": "docs/bid_5_mionhal.xlsx",
+    "title": "Bid from Mionhal Backup Power"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Zotra Fabrication",
+    "item_key": null,
+    "text_contains": "Alternate 1: add $25,000.00 for expedited delivery of the ma",
+    "type": "alternate"
+   },
+   {
+    "bidder": "Hatrinai Grid Equipment",
+    "item_key": "field-testing-3859",
+    "text_contains": "Field testing and acceptance are not part of this proposal",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Hatrinai Grid Equipment",
+    "item_key": null,
+    "text_contains": "Pricing is based on the specified short-circuit rating and assumes no additional tests are",
+    "type": "condition"
+   },
+   {
+    "bidder": "Mionhal Backup Power",
+    "item_key": "ground-fault-relaying-db41",
+    "text_contains": "Ground fault zone selective interlocking is excluded",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Mionhal Backup Power",
+    "item_key": null,
+    "text_contains": "Our price is firm only if ship split is not required by the Owner",
+    "type": "condition"
+   }
+  ],
+  "base_totals": {
+   "Zotra Fabrication": 998700.0,
+   "Trugenmo Backup Power": 1086100.0,
+   "Hatrinai Grid Equipment": 1274500.0,
+   "Senvionba Electromechanical": 1178400.0,
+   "Mionhal Backup Power": 1193900.0
+  },
+  "leveled_totals": {
+   "Zotra Fabrication": 1053900.0,
+   "Trugenmo Backup Power": 1118200.0,
+   "Hatrinai Grid Equipment": 1329750.0,
+   "Senvionba Electromechanical": 1178400.0,
+   "Mionhal Backup Power": 1281200.0
+  },
+  "award": "Zotra Fabrication",
+  "ranking": [
+   "Zotra Fabrication",
+   "Trugenmo Backup Power",
+   "Senvionba Electromechanical",
+   "Mionhal Backup Power",
+   "Hatrinai Grid Equipment"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Zotra Fabrication",
+    "item_key": "ground-fault-relaying-db41"
+   },
+   {
+    "bidder": "Trugenmo Backup Power",
+    "item_key": "freight-to-site-f015"
+   },
+   {
+    "bidder": "Hatrinai Grid Equipment",
+    "item_key": "freight-to-site-f015"
+   },
+   {
+    "bidder": "Mionhal Backup Power",
+    "item_key": "freight-to-site-f015"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Zotra Fabrication",
+    "item_key": "ground-fault-relaying-db41",
+    "amount": 55200.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Trugenmo Backup Power",
+    "item_key": "freight-to-site-f015",
+    "amount": 32100.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Hatrinai Grid Equipment",
+    "item_key": "field-testing-3859",
+    "amount": 23150.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Hatrinai Grid Equipment",
+    "item_key": "freight-to-site-f015",
+    "amount": 32100.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Mionhal Backup Power",
+    "item_key": "ground-fault-relaying-db41",
+    "amount": 55200.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Mionhal Backup Power",
+    "item_key": "freight-to-site-f015",
+    "amount": 32100.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Zotra Fabrication": 998700,
+   "Trugenmo Backup Power": 1086100,
+   "Hatrinai Grid Equipment": 1274500,
+   "Senvionba Electromechanical": 1178400,
+   "Mionhal Backup Power": 1193900
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10156,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "5 bidders, package swgr. exclusions seeded in letter prose/notes, silent omissions plugged by median; ",
+ "trap": false
+}

@@ -1,0 +1,30 @@
+Synthetic test document, Kaya hackathon
+Page 1
+PURCHASE ORDER GENERAL AND SPECIAL
+CONDITIONS
+Between Zantir Grid Equipment (Buyer) and Siobrem Fabrication (Seller)
+1. Definitions. 'Goods' means the equipment described in the Purchase Order schedule. 'Delivery' means delivery to
+the Buyer's site, unloaded.
+2. Invoicing and payment. Invoices are payable net 45 days after receipt of a correct invoice and the documents listed
+in the schedule.
+3. Warranty. The Seller warrants the Goods against defects in materials and workmanship for the period stated in the
+schedule.
+Schedule C - Escalation
+The Seller may request an adjustment of the Unit Prices only as set out in the table below. Change in the Index is
+measured as the Adjustment Index divided by the Base Index, less one.
+Escalation parameter
+Term
+Index
+Producer Price Index, Switchgear, switchboard, and industrial controls (series WPU1175)
+Base period
+January 2025
+Adjustment period
+September 2026
+Adjustable share of price
+55%
+Minimum movement before any adjustment
+2.5%
+Maximum adjustment (cap)
+18%
+Minimum adjustment (floor)
+0%

@@ -1,0 +1,52 @@
+{
+ "case_id": "lt_ho_007",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "item": {
+   "item_key": "dgs-2500kw-0be5",
+   "description": "Diesel generator set 2.5 MW, factory-direct order",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 2500,
+   "rating_unit": "kW",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": null,
+  "region": "US",
+  "order_date": "2027-01-08"
+ },
+ "answer_key": {
+  "category": "generator",
+  "published_value_weeks": 55.0,
+  "excluded_source_url": "https://www.datacenterfrontier.com/energy/article/55281190/generac-sharpens-focus-on-data-center-power-with-scalable-diesel-and-natural-gas-generators",
+  "published_range_weeks": [
+   50.0,
+   60.0
+  ],
+  "published_row_categories": [
+   "generator_diesel_datacenter_one_maker"
+  ],
+  "reference_rows_remaining_family": 1,
+  "reference_rows_remaining_exact_category": 1,
+  "coverage_rule": "published_value_weeks must lie inside [p10_weeks, p90_weeks] of the specialist output; P50 error is reported as |p50 - published|",
+  "expected_status": [
+   "needs_review"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10057,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Only one generator row remains once the vendor-claim source is excluded (fewer than 2 rows): correct output is needs_review.",
+ "eval_env": {
+  "KAYA_LEADTIME_EXCLUDE_URLS": "https://www.datacenterfrontier.com/energy/article/55281190/generac-sharpens-focus-on-data-center-power-with-scalable-diesel-and-natural-gas-generators"
+ },
+ "trap": true
+}

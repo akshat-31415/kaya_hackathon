@@ -1,0 +1,48 @@
+{
+ "case_id": "vp_ho_008",
+ "specialist": "vendor_prequalification",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "vendor": {
+   "name": "Vertiv Holdings Co",
+   "website": null,
+   "country": "United States",
+   "state": "OH",
+   "identifiers": {
+    "sec_cik": "0001674101"
+   }
+  },
+  "checks": [
+   "sanctions",
+   "financial"
+  ]
+ },
+ "answer_key": {
+  "overall": "pass",
+  "checks": {
+   "sanctions": "pass"
+  },
+  "screening_top_match": {
+   "score_token_set": 84.2,
+   "score_wratio": 80.0,
+   "score_token_sort": 76.9,
+   "listed_name": "RG HOLDINGS LTD",
+   "list": "SDN",
+   "list_country_or_program": "GLOMAG"
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b7.py",
+  "seed": 10078,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv",
+   "data/raw/filings/sec_submissions_vertiv_CIK1674101.json"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Public company whose EDGAR filings are in the raw data. Sanctions pass; financial check may be pass or not_run (a single not_run does not force needs_review).",
+ "trap": false
+}

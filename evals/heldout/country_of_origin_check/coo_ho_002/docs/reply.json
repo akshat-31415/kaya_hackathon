@@ -1,0 +1,7 @@
+{
+ "from": "export@virin.example",
+ "to": "buyer@example.invalid",
+ "date": "2027-03-09",
+ "subject": "Re: drive origin",
+ "body": "Hi,\n\nThanks for asking about the drive. The unit is built in our Canadian plant and ships from there.\n\nFor customs, the attached certificate of origin lists the country of origin as Malaysia, because the power stage is made there.\n\nRegards,\nVirin Controls export desk\n\n-- \nSynthetic test document, Kaya hackathon"
+}

@@ -1,0 +1,86 @@
+{
+ "case_id": "bmc_ho_003",
+ "specialist": "bid_math_checker",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "bids": [
+   {
+    "path": "docs/proposal_1.pdf",
+    "title": "Mack Construction, LLC"
+   },
+   {
+    "path": "docs/proposal_2.pdf",
+    "title": "Jones Bros. Contractors, LLC"
+   },
+   {
+    "path": "docs/proposal_3.pdf",
+    "title": "Summers-Taylor, Inc."
+   },
+   {
+    "path": "docs/proposal_4.pdf",
+    "title": "Adams Contracting, LLC"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "errors": [
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": null,
+    "kind": "sum"
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0062",
+    "kind": "extension"
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0025",
+    "kind": "extension"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30093,
+  "sources": [
+   "data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/proposal_1.pdf",
+    "text": "Mack Construction, LLC"
+   },
+   {
+    "doc": "docs/proposal_2.pdf",
+    "text": "Jones Bros. Contractors, LLC"
+   },
+   {
+    "doc": "docs/proposal_3.pdf",
+    "text": "Summers-Taylor, Inc."
+   },
+   {
+    "doc": "docs/proposal_4.pdf",
+    "text": "Adams Contracting, LLC"
+   },
+   {
+    "doc": "docs/proposal_1.pdf",
+    "text": "174,825.00"
+   },
+   {
+    "doc": "docs/proposal_2.pdf",
+    "text": "4,064.50"
+   },
+   {
+    "doc": "docs/proposal_4.pdf",
+    "text": "1,535,797.50"
+   }
+  ],
+  "seeded_errors": "2 extension errors (+2400.00, -735.50), 1 total off by -1800.00"
+ },
+ "notes": "Real TDOT lines re-rendered as one PDF per bidder, with 3 seeded errors."
+}

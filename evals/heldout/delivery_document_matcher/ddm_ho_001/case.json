@@ -1,0 +1,149 @@
+{
+ "case_id": "ddm_ho_001",
+ "specialist": "delivery_document_matcher",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "delivery_doc": {
+   "path": "docs/delivery_ticket.pdf",
+   "title": "Delivery ticket"
+  },
+  "pos": [
+   {
+    "po_number": "PO-40361",
+    "vendor": {
+     "name": "Sisionmal Fabrication"
+    },
+    "lines": [
+     {
+      "line": "1",
+      "item_key": "feeder-breaker-molded-case-400a-e4c5fb",
+      "description": "Feeder breaker, molded case, 400 A, model SIS-143E",
+      "qty": 8.0,
+      "unit_price": 17600.72,
+      "promised_date": "2027-11-15",
+      "need_date": "2027-11-29"
+     },
+     {
+      "line": "2",
+      "item_key": "busway-section-10-ft-800a-0d841c",
+      "description": "Busway section, 10 ft, 800 A, model SIS-795B",
+      "qty": 1.0,
+      "unit_price": 32194.67,
+      "promised_date": "2027-11-29",
+      "need_date": "2027-12-13"
+     },
+     {
+      "line": "3",
+      "item_key": "metering-cubicle-600a-45c0c5",
+      "description": "Metering cubicle, 600 A, model SIS-885F",
+      "qty": 2.0,
+      "unit_price": 17323.34,
+      "promised_date": "2027-09-06",
+      "need_date": "2027-09-20"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-46706",
+    "vendor": {
+     "name": "Sisionmal Fabrication"
+    },
+    "lines": [
+     {
+      "line": "1",
+      "item_key": "motor-control-center-bucket-30hp-87fbe1",
+      "description": "Motor control center bucket, 30 hp, model SIS-161H",
+      "qty": 10.0,
+      "unit_price": 36752.14,
+      "promised_date": "2027-09-20",
+      "need_date": "2027-10-04"
+     },
+     {
+      "line": "2",
+      "item_key": "metering-cubicle-600a-4c312f",
+      "description": "Metering cubicle, 600 A, model SIS-843A",
+      "qty": 10.0,
+      "unit_price": 4147.9,
+      "promised_date": "2027-10-18",
+      "need_date": "2027-11-01"
+     },
+     {
+      "line": "3",
+      "item_key": "feeder-breaker-molded-case-400a-24a195",
+      "description": "Feeder breaker, molded case, 400 A, model SIS-354F",
+      "qty": 3.0,
+      "unit_price": 27203.35,
+      "promised_date": "2027-11-22",
+      "need_date": "2027-12-06"
+     }
+    ]
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "lines": [
+   {
+    "doc_line": "1",
+    "po_number": "PO-46706",
+    "po_line": "1",
+    "status": "match"
+   },
+   {
+    "doc_line": "2",
+    "po_number": "PO-46706",
+    "po_line": "2",
+    "status": "rating_mismatch"
+   },
+   {
+    "doc_line": "3",
+    "po_number": "PO-40361",
+    "po_line": "2",
+    "status": "qty_mismatch"
+   },
+   {
+    "doc_line": "4",
+    "po_number": "PO-40361",
+    "po_line": "1",
+    "status": "match"
+   },
+   {
+    "doc_line": "5",
+    "po_number": null,
+    "po_line": null,
+    "status": "unknown_item"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30121,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/delivery_ticket.pdf",
+    "text": "Motor control center bucket, 30 hp, model SIS-161H"
+   },
+   {
+    "doc": "docs/delivery_ticket.pdf",
+    "text": "Metering cubicle, 800 A, model SIS-843A"
+   },
+   {
+    "doc": "docs/delivery_ticket.pdf",
+    "text": "Busway section, 10 ft, 800 A, model SIS-795B"
+   },
+   {
+    "doc": "docs/delivery_ticket.pdf",
+    "text": "Feeder breaker, molded case, 400 A, model SIS-143E"
+   },
+   {
+    "doc": "docs/delivery_ticket.pdf",
+    "text": "Spare fuse kit, class J, 200 A, model ZZZ-940B"
+   }
+  ],
+  "doc_format": "pdf"
+ },
+ "notes": "Delivery ticket rendered from two of our own POs, with a qty difference, a model or rating difference and (case 1) an item on no PO."
+}

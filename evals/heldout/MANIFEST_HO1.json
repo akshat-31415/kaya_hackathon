@@ -1,0 +1,1137 @@
+{
+ "builder": "WP-HO1",
+ "inputs_commit": "main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb)",
+ "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+ "cases": [
+  {
+   "case_id": "lt_ho_001",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10051,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_002",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10052,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_003",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10053,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_004",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10054,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_005",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10055,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_006",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10056,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_007",
+   "specialist": "lead_time_predictor",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10057,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_008",
+   "specialist": "lead_time_predictor",
+   "kind": "real",
+   "trap": false,
+   "seed": 10058,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_009",
+   "specialist": "lead_time_predictor",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10059,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "lt_ho_010",
+   "specialist": "lead_time_predictor",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10060,
+   "sources": [
+    "data/processed/lead_time_reference.csv (main 879f551)"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_001",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10061,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_002",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10062,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_003",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10063,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_004",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10064,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_005",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10065,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_006",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10066,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_007",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10067,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_008",
+   "specialist": "vendor_discovery",
+   "kind": "real",
+   "trap": false,
+   "seed": 10068,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_009",
+   "specialist": "vendor_discovery",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10069,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vd_ho_010",
+   "specialist": "vendor_discovery",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10070,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_001",
+   "specialist": "vendor_prequalification",
+   "kind": "real",
+   "trap": false,
+   "seed": 10071,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_002",
+   "specialist": "vendor_prequalification",
+   "kind": "seeded",
+   "trap": false,
+   "seed": 10072,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_003",
+   "specialist": "vendor_prequalification",
+   "kind": "real",
+   "trap": false,
+   "seed": 10073,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_004",
+   "specialist": "vendor_prequalification",
+   "kind": "seeded",
+   "trap": false,
+   "seed": 10074,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_005",
+   "specialist": "vendor_prequalification",
+   "kind": "seeded",
+   "trap": false,
+   "seed": 10075,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_006",
+   "specialist": "vendor_prequalification",
+   "kind": "real",
+   "trap": false,
+   "seed": 10076,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_007",
+   "specialist": "vendor_prequalification",
+   "kind": "real",
+   "trap": false,
+   "seed": 10077,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_008",
+   "specialist": "vendor_prequalification",
+   "kind": "real",
+   "trap": false,
+   "seed": 10078,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv",
+    "data/raw/filings/sec_submissions_vertiv_CIK1674101.json"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_009",
+   "specialist": "vendor_prequalification",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10079,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "vp_ho_010",
+   "specialist": "vendor_prequalification",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10080,
+   "sources": [
+    "data/raw/lists/ofac_sdn.csv",
+    "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+   ],
+   "doc_formats": []
+  },
+  {
+   "case_id": "pe_ho_001",
+   "specialist": "product_equivalents_finder",
+   "kind": "real",
+   "trap": false,
+   "seed": 10091,
+   "sources": [
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf",
+    "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_002",
+   "specialist": "product_equivalents_finder",
+   "kind": "real",
+   "trap": false,
+   "seed": 10092,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf",
+    "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_003",
+   "specialist": "product_equivalents_finder",
+   "kind": "real",
+   "trap": false,
+   "seed": 10093,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf",
+    "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_004",
+   "specialist": "product_equivalents_finder",
+   "kind": "real",
+   "trap": false,
+   "seed": 10094,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_005",
+   "specialist": "product_equivalents_finder",
+   "kind": "real",
+   "trap": false,
+   "seed": 10095,
+   "sources": [
+    "data/raw/datasheets/schneider_galaxy_990-91399.pdf",
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_006",
+   "specialist": "product_equivalents_finder",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10096,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_007",
+   "specialist": "product_equivalents_finder",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10097,
+   "sources": [],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_008",
+   "specialist": "product_equivalents_finder",
+   "kind": "real",
+   "trap": false,
+   "seed": 10098,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf",
+    "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_009",
+   "specialist": "product_equivalents_finder",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10099,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf",
+    "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pe_ho_010",
+   "specialist": "product_equivalents_finder",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10100,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf",
+    "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "bl_ho_001",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10151,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_002",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10152,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_003",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10153,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_004",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10154,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_005",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10155,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_006",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10156,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_007",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10157,
+   "sources": [],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "bl_ho_008",
+   "specialist": "bid_leveling",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10158,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_009",
+   "specialist": "bid_leveling",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10159,
+   "sources": [],
+   "doc_formats": [
+    ".pdf",
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "bl_ho_010",
+   "specialist": "bid_leveling",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10160,
+   "sources": [],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_001",
+   "specialist": "submittal_compliance",
+   "kind": "seeded",
+   "trap": false,
+   "seed": 10211,
+   "sources": [
+    "data/raw/datasheets/generac_MD2000.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_002",
+   "specialist": "submittal_compliance",
+   "kind": "real",
+   "trap": false,
+   "seed": 10212,
+   "sources": [
+    "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_003",
+   "specialist": "submittal_compliance",
+   "kind": "real",
+   "trap": false,
+   "seed": 10213,
+   "sources": [
+    "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_004",
+   "specialist": "submittal_compliance",
+   "kind": "seeded",
+   "trap": false,
+   "seed": 10214,
+   "sources": [
+    "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_005",
+   "specialist": "submittal_compliance",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10215,
+   "sources": [],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_006",
+   "specialist": "submittal_compliance",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10216,
+   "sources": [],
+   "doc_formats": [
+    ".xlsx"
+   ]
+  },
+  {
+   "case_id": "sc_ho_007",
+   "specialist": "submittal_compliance",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10217,
+   "sources": [],
+   "doc_formats": [
+    ".png"
+   ]
+  },
+  {
+   "case_id": "sc_ho_008",
+   "specialist": "submittal_compliance",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10218,
+   "sources": [],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_009",
+   "specialist": "submittal_compliance",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10219,
+   "sources": [
+    "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sc_ho_010",
+   "specialist": "submittal_compliance",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10220,
+   "sources": [],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "sd_ho_001",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10241,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_002",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10242,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_003",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10243,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_004",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10244,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_005",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10245,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_006",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10246,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_007",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10247,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_008",
+   "specialist": "schedule_delivery_risk",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10248,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_009",
+   "specialist": "schedule_delivery_risk",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10249,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "sd_ho_010",
+   "specialist": "schedule_delivery_risk",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10250,
+   "sources": [],
+   "doc_formats": [
+    ".csv",
+    ".txt"
+   ]
+  },
+  {
+   "case_id": "et_ho_001",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10251,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_002",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10252,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_003",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10253,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_004",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10254,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_005",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10255,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_006",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10256,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_007",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10257,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_008",
+   "specialist": "expediting_tracker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10258,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_009",
+   "specialist": "expediting_tracker",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10259,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "et_ho_010",
+   "specialist": "expediting_tracker",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10260,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_001",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10261,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_002",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10262,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_003",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10263,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_004",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10264,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_005",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10265,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_006",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10266,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_007",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10267,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_008",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10268,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_009",
+   "specialist": "item_record_linker",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10269,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "il_ho_010",
+   "specialist": "item_record_linker",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10270,
+   "sources": [],
+   "doc_formats": []
+  },
+  {
+   "case_id": "pa_ho_001",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10291,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_002",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10292,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_003",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10293,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_004",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10294,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_005",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10295,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_006",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10296,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_007",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10297,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_008",
+   "specialist": "price_escalation_analyzer",
+   "kind": "synthetic",
+   "trap": false,
+   "seed": 10298,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".png"
+   ]
+  },
+  {
+   "case_id": "pa_ho_009",
+   "specialist": "price_escalation_analyzer",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10299,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  },
+  {
+   "case_id": "pa_ho_010",
+   "specialist": "price_escalation_analyzer",
+   "kind": "trap",
+   "trap": true,
+   "seed": 10300,
+   "sources": [
+    "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+   ],
+   "doc_formats": [
+    ".pdf"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "section_number": "26 05 33",
+ "title": "DOCKSIDE POWER CONNECTION STATIONS",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nASTM INTERNATIONAL (ASTM)\nASTM A167 (2011) Standard Specification for Stainless and Heat-Resisting Chromium-Nickel Steel Plate, Sheet, and Strip\nASTM B33 (2010; R 2020) Standard Specification for Tinned Soft or Annealed Copper Wire for Electrical Purposes\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nASTM D1535 (2014; R 2018) Standard Practice for Specifying Color by the Munsell System\nASTM D2240 (2015; R 2021) Standard Test Method for Rubber Property - Durometer Hardness\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 100 (2000; Archived) The Authoritative Dictionary of IEEE Standards Terms\nIEEE 386 (2016) Separable Insulated Connector Systems for Power Distribution Systems Rated 2.5 kV through 35 kV\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C57.12.28 (2023) Standard for Pad-Mounted Equipment - Enclosure Integrity\nIEEE C57.13 (2016) Standard Requirements for Instrument Transformers\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C12.7 (2022) Requirements for Watthour Meter Sockets\nNEMA WC 58/ICEA S-75-381 (2008) Portable and Power Feeder Cables for Use in Mines and Similar Applications\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nU.S. DEPARTMENT OF DEFENSE (DOD)\nMIL-C-24368/1 (2021; Rev C) Connector Assemblies; Plug, Power Transfer, Shore to Ship and Ship to Ship, 500 Volts, 500 Amperes, 60 Hertz, Symbol Number 1160\nMIL-C-24368/2 (2021; Rev B) Connector Assemblies; Receptacle, and Receptacle-Cabled, Power Transfer, Shore to Ship and Ship to Ship, 500 Volts, 500 Amperes, 60 Hertz, Symbol Number 1161\nMIL-DTL-24643/3 (2023; Rev F) Cable, Electrical, -20 Degrees C to +90 Degrees, 600 Volts, Types LSSHOF, LSDHOF, LSTHOF, and LSFHOF\nUL SOLUTIONS (UL)\nUL 50 (2024) UL Standard for Safety Enclosures for Electrical Equipment, Non-Environmental Considerations\nUL 94 (2023; Reprint Feb 2026) UL Standard for Safety Tests for Flammability of Plastic Materials for Parts in Devices and Appliances\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section 26 08 00 APPARATUS INSPECTION AND TESTING applies to this section, with the additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "Unless otherwise specified or indicated, electrical and electronics terms used in these specifications, and on the drawings, must be as defined in IEEE 100."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\n600 V Power Connection Station; G, [_____]\n15 kV Power Connection Station; G, [_____]\nShip Service Emergency Trip Panel; G, [_____]\nSD-03 Product Data\n600 V Single Pole Connectors; G, [_____]\nIndustrial Service Auxiliary Devices; G, [_____]\nMetering Accessories; G, [_____]\n15 kV Cable Couplers; G, [_____]\nDeadbreak Junctions; G, [_____]\nHigh-Voltage Connectors; G, [_____]\nFlexible Power Cable; G, [_____]\nSD-06 Test Reports\nPaint Coating System; G, [_____]\n600 V Single Pole Connector Compatibility Tests; G, [_____]\n600 V Single Pole Connector Torque Test; G, [_____]\nPower Receptacle and Plug Assembly Tests; G, [_____]\n15 kV Cable Coupler Design Tests; G, [_____]\nAcceptance Checks and Tests; G, [_____]\nSD-10 Operation and Maintenance Data\n600 V Power Connection Station, data package 5; G, [_____]\n15 kV Power Connection Station, data package 5; G, [_____]\nShip Service Emergency Trip Panel; G, [_____]"
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Drawings",
+   "text": "Furnish drawings that include, but are not limited to, the following:\na. One-line diagram including breakers, fuses, current transformers, and meters.\nb. Outline drawings including front elevation, section views, footprint, and overall dimensions.\nc. Markings and NEMA nameplate data, including fuse information (manufacturer's name, catalog number, and ratings).\nd. Circuit breaker type, interrupting rating, and trip devices, including available settings.\ne. Three-line diagrams and elementary diagrams and wiring diagrams with terminals identified, and indicating prewired interconnections between items of equipment and the interconnection between the items.\nf. Manufacturer's instruction manuals and published time-current curves (on full size logarithmic paper) of the main secondary breaker and largest secondary feeder device. These must be used by the designer of record to provide breaker settings that will insure protection and coordination are achieved."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "In each of the publications referred to herein, consider the advisory provisions to be mandatory, as though the word, \"must\" had been substituted for \"should\" wherever it appears. Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officer. Equipment, materials, installation, and workmanship must be in accordance with the mandatory and advisory provisions of NFPA 70 unless more stringent requirements are specified or indicated."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship. Products must have been in satisfactory commercial or industrial use for 2 years prior to bid opening. The 2-year period must include applications of equipment and materials under similar circumstances and of similar size. The product must have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period. Where two or more items of the same class of equipment are required, these items must be products of a single manufacturer and the component parts of the item must be the products of the same manufacturer."
+  },
+  {
+   "ref": "1.5.3.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a 2-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished."
+  },
+  {
+   "ref": "1.5.3.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Products manufactured more than 3 years prior to date of delivery to site must not be used, unless specified otherwise."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "The equipment items must be supported by service organizations which are reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.7.1",
+   "part": 1,
+   "title": "Operation and Maintenance Data",
+   "text": "Submit Operation and Maintenance Manuals in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "600 V POWER CONNECTION STATION",
+   "text": "Ship service and industrial service power connection station assemblies must include enclosure, power receptacles, auxiliary devices, metering accessories, and related wiring. Each power connection station must have the number of circuits indicated and each circuit must provide three-phase, three-wire service."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Enclosure Integrity",
+   "text": "Enclosure must be UL 50 listed, type 3R, fabricated entirely of ASTM A167 type 304 or 304L stainless steel. All interior and exterior covers and doors must be minimum 12 gauge stainless steel sheets. Unit must have fixed top and open bottom. Side covers must be bolt-on and removable. Rear covers must be hinged. Optional doors must have full height continuous hinge and door stop to allow door to be secured open at 90 degrees. Ventilating or similar openings in equipment must be designed so that foreign objects inserted through these openings are deflected from energized parts. Paint enclosure ASTM D1535 light gray No. 61. Paint coating system must comply with IEEE C57.12.28.[ Provide removable mullions between the doors.]"
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "600 V Single Pole Connectors",
+   "text": "Insulated connectors must be rated for 600 volts, 690 amperes, 60 hertz, single pole, continuous duty operation. Connectors must be compatible with Leviton and Duraline cam-type positive latching ball nose connectors. Insulation and protective caps must be ethylene propylene thermoplastic rubber (EPTR) colored black phase A, white phase B, and red phase C, conforming to the following:\na. Constant Service Temperature Range: minus 60 degrees C to 135 degrees C(minus 81 degrees F to 275 degrees F)\nb. Flammability: UL 94 HB Rated\nc. Electrical: UL Relative Thermal Index (RTI): 100 degrees C(212 degrees F) minimum\nd. Durometer Hardness: ASTM D2240, 55 - 65A"
+  },
+  {
+   "ref": "2.1.2.1",
+   "part": 2,
+   "title": "Panel Mount Connectors",
+   "text": "Provide 15 degree angled, panel mount female connectors (receptacles) with threaded stud terminations. Each receptacle must be provided with a protective cap attached via wirelon.[ Panel Mount Connectors (receptacles) indicated to have electric interlock switches must have a thru-center plunger that engages a single-pole double-throw, water-tight aluminum housed \"roller lever actuated\" switch upon insertion of a connector plug. UL listed switch must be electrically rated for 100,000 cycles at 10 amps, 125/250 VAC, and mechanically rated for 20,000,000 cycles.]"
+  },
+  {
+   "ref": "2.1.2.2",
+   "part": 2,
+   "title": "Cable Mount In-Line Connectors",
+   "text": "Male and female cable mount in-line connectors (plugs) must be designed for terminating on 500 kcmil cables with a crimp-type connection. The connectors must lock together so that they can not twist or turn loose unless a push button release mechanism is engaged. The insulated sleeve must be mechanically secured to the connector contacts to give a minimum of 3100N(700 pounds) shear force.[ Provide a mating male cable mount in-line connector (plug) for each panel mount connector to be turned over to the contracting officer.][ Provide [_____] male and [_____] female cable mount in-line connectors[ terminated as indicated][ to be turned over to the contracting officer].]"
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "600 V Power Receptacle",
+   "text": "Rated for 500 volts, 500 amperes, 60 hertz, three-pole, continuous duty operation. Power receptacle assembly must conform to MIL-C-24368/2. Provide receptacle assembly with factory potted cable pigtails. Cable pigtails must be a minimum of 1220 mm(4 feet) in length and 3-1/c Type LSSHOF-500 cables conforming to MIL-DTL-24643/3. Provide each receptacle with provisions for interlocking the receptacle with its respective feeder circuit breaker so that breaker will trip automatically if an attempt is made to remove the plug from the receptacle and when the receptacle cover is opened."
+  },
+  {
+   "ref": "2.1.4",
+   "part": 2,
+   "title": "Industrial Service Auxiliary Devices",
+   "text": "Provide the following auxiliary devices for each industrial service power connection station circuit."
+  },
+  {
+   "ref": "2.1.4.1",
+   "part": 2,
+   "title": "Shunt Trip Pushbutton Control",
+   "text": "Provide NEMA Q600 rated, 30 millimeter(12 inches), heavy duty industrial type, normally-open, momentary, red pushbutton behind a spring return cover, each circuited to shunt trip one circuit breaker."
+  },
+  {
+   "ref": "2.1.4.2",
+   "part": 2,
+   "title": "Fusing",
+   "text": "Provide a fuse block mounted in the enclosure containing one fuse per phase to protect the voltage input to the[ watt hour meter][ and][ circuit breaker shunt trip]."
+  },
+  {
+   "ref": "2.1.4.3",
+   "part": 2,
+   "title": "Circuit Breaker",
+   "text": "UL 489. 100 percent rated,[ non-fused, current limiting,] molded case circuit breaker, 480 VAC, 400 amperes, 3-pole, [200][_____] kaic short circuit current interrupting rating, with a 480 V shunt trip."
+  },
+  {
+   "ref": "2.1.4.4",
+   "part": 2,
+   "title": "Circuit Breaker Operating Mechanism",
+   "text": "Provide flexible cable mechanism with flange mounted disconnect handle for each circuit breaker as indicated."
+  },
+  {
+   "ref": "2.1.5",
+   "part": 2,
+   "title": "Metering Accessories",
+   "text": "Provide watt-hour meter and current transformers for each industrial service power connection station circuit."
+  },
+  {
+   "ref": "2.1.5.1",
+   "part": 2,
+   "title": "Watt-hour Meter",
+   "text": "Provide a socket-mounted, electronic programmable outdoor watt-hour meter mounted on door of cabinet. Meter must either be programmed at the factory or must be programmed in the field. When field programming is performed, turn field programming device over to the Contracting Officer at completion of project. Meter must be coordinated to system requirements and conform to ANSI C12.1.\na. Design: Provide watt-hour meter for use on a three-phase, 3-wire, 480 volt system with 3 current transformers. Include necessary KYZ pulse initiation hardware for Energy Monitoring and Control System (EMCS).\nb. Class: 20; Form: 45S, accuracy: plus or minus 1.0 percent; Finish: Class II\nc. Cover: Polycarbonate and lockable to prevent tampering and unauthorized removal.\nd. Kilowatt-hour Register: Five digit electronic programmable type\ne. Demand Register:\nf. Provide solid state.\ng. Meter reading multiplier: Indicate multiplier on the meter face.\nh. Demand interval length: Must be programmed for 15 minutes with rolling demand up to six subintervals per interval.\ni. Socket: ANSI C12.7. Provide NEMA Type 3R, box-mounted socket, ringless, having manual circuit-closing bypass and having jaws compatible with requirements of the meter. Cover unused hub openings with blank hub plates. Provide manufacturers standard enclosure color unless otherwise indicated."
+  },
+  {
+   "ref": "2.1.5.2",
+   "part": 2,
+   "title": "Current Transformers",
+   "text": "IEEE C57.13. Provide butyl-molded window type current transformers with 600 volt insulation, 10 kV BIL. Provide three current transformers with characteristics listed in the following table."
+  },
+  {
+   "ref": "2.1.5.3",
+   "part": 2,
+   "title": "Watt-hour Meter/Current Transformer Cabinet",
+   "text": "Cabinet must be NEMA 3R fabricated of 12 gauge stainless steel and must have hinged front door with vault handle. Paint enclosure ASTM D1535 light gray No. 61. Paint coating system must comply with IEEE C57.12.28."
+  },
+  {
+   "ref": "2.1.6",
+   "part": 2,
+   "title": "Enclosure Configurations",
+   "text": "a. Enclosures for ship service stations must be configured as indicated. All three receptacles of the same circuit must be mounted on a common plate. Each plate must have handles on both ends and must be bolted to the front cover so that it can be removed from the front without disconnecting the incoming circuit power cables. Each section must include a full width ground bus.[ Each section must have a hinged pad lockable door.] Provide nameplates to identify each phase designation and each circuit number as indicated.\nb. Enclosures for industrial service stations must be configured as indicated. All three receptacles of the same circuit must be mounted on a common plate. Each plate must have handles on both ends and must be bolted to the front cover so that it can be removed from the front without disconnecting the power cable. Include a full width internal ground bus and a ground bus with four NEMA spaced lug mounting holes on the exterior as indicated.[ Mount the[ circuit breakers,][ and][ current transformers] on inside of enclosure.][ The handle for the circuit breaker operating mechanism must be located on the rear flange.][ Mount watt-hour meters on rear hinged covers.][ Mount shunt trip pushbuttons on side cover as indicated.]"
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "15 KV POWER CONNECTION STATION",
+   "text": "15 kV power connection station assemblies must include enclosure, 15 kV power receptacles, dead-front high-voltage deadbreak junctions, and insulated high-voltage connectors. Each power connection station must have the number of circuits indicated and each circuit must provide three-phase, three-wire service."
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Enclosure Integrity",
+   "text": "IEEE C57.12.28 fabricated entirely of ASTM A167 type 304 or 304L stainless steel. All interior and exterior covers and doors must be minimum 12 gauge stainless steel sheets. Unit must have fixed top and open bottom with padlockable two-door front and removable center post. Side and rear covers must be bolt-on. Doors must be 915mm(36 inch) wide with full height continuous hinge and door stops to allow doors to be secured open at 90 degrees. Paint enclosure ASTM D1535 light gray No. 61. Paint coating system must comply with IEEE C57.12.28.[ Provide removable mullions between the doors.]"
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "15 kV Cable Couplers",
+   "text": "Provide high voltage cable couplers rated for 15,000 volts, 500 amperes, 60 hertz, three-phase, continuous duty operation, and configured with three insulated phase contacts, one ground contact, and one isolated ground check contact. Couplers must be aluminum with epoxy powder coating and include hypalon gaskets and seals, all stainless steel hardware and[ three-bolt quick flip][ or][ 90 degree turn] connection feature. Receptacles must be equipment mount type with provisions for terminating [_____] mm([_____] inch) diameter [350][_____] kcmil cables and include Live End Covers.[ Provide one cable mount type plug with weatherproof cover and provisions for terminating [_____] mm([_____] inch) diameter [350][_____] kcmil cables for each receptacle. Turn plugs over to the contracting officer.] Coupler pairs must[ have provisions for padlocking][ have a mechanical interlock that allows key release only after the coupler pair is locked].\na. Voltage ratings: Withstand voltages must comply with IEEE 386 voltage ratings and characteristics of connectors rated 14.4 kV rms phase-to-phase.\nb. Current ratings: Short-time current ratings must comply with IEEE 386 current ratings and characteristics of 600 A connectors."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Separable Insulated Connectors and Accessories",
+   "text": "IEEE 386. 15 kV, 95 kV BIL."
+  },
+  {
+   "ref": "2.2.3.1",
+   "part": 2,
+   "title": "Deadbreak Junctions",
+   "text": "Provide 600 A deadbreak junctions with two interfaces. Brackets must be stainless steel."
+  },
+  {
+   "ref": "2.2.3.2",
+   "part": 2,
+   "title": "Insulated High-Voltage Connectors",
+   "text": "Provide 600 Ampere deadbreak connectors."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Flexible Power Cable",
+   "text": "ASTM B33, NEMA WC 58/ICEA S-75-381. Flexible power cable Type SH, 15 kV single conductor."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Enclosure Configuration",
+   "text": "Enclosures must be configured as indicated. Include a full width ground bus. A power cable terminated with a 600-ampere deadbreak connector must connect each phase of each receptacle to one of the 600-ampere one-piece deadbreak apparatus bushings of a deadbreak junction. The remaining apparatus bushing for each deadbreak junction must be used for connection of the incoming circuit power cables terminated with 600-ampere deadbreak connectors. Provide nameplates to identify each phase designation and each circuit number."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "SHIP SERVICE EMERGENCY TRIP PANEL",
+   "text": "Provide a stainless steel NEMA 3R cabinet sized as necessary with a color red pushbutton cover mounted behind the front door. Pushbutton must be rated for 10 amperes continuous at 600 volts, heavy duty, watertight, momentary contact, marked \"SHIP SERVICE EMERGENCY TRIP\".\nInclude wiring diagrams and installation details of equipment indicating layout and arrangement, control panels, accessories, and other items that must be shown to ensure a coordinated installation. Wiring diagrams must identify circuit terminals and indicate the internal wiring for each item of equipment and the interconnection between each item of equipment. Drawings must indicate adequate clearance for operation, maintenance, and replacement of operating equipment devices. Submittals must include the nameplate data, size, and capacity. Submittals must also include applicable federal, military, industry, and technical society publication references."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "MANUFACTURER'S NAMEPLATE",
+   "text": "Each item of equipment must have a nameplate bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "FIELD FABRICATED NAMEPLATES",
+   "text": "ASTM D709. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings. Each nameplate inscription must identify the function and, when applicable, the position. Nameplates must be melamine plastic, 3 mm(0.125 inch) thick, white with [black][_____] center core. Surface must be matte finish. Corners must be square. Accurately align lettering and engrave into the core. Minimum size of nameplates must be 25 by 65 mm(one by 2.5 inches). Lettering must be a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "WARNING SIGNS",
+   "text": "Provide warning signs for the enclosures of electrical equipment having a nominal rating exceeding 600 volts.\na. When the enclosure integrity of such equipment is specified to be in accordance with IEEE C57.12.28, provide self-adhesive warning signs on the outside of the high voltage compartment door(s). Sign must be a decal and must have nominal dimensions of 178 by 255 mm(7 by 10 inches) with the legend \"DANGER HIGH VOLTAGE\" printed in two lines of nominal 50 mm(2 inch) high letters. The word \"DANGER\" must be in white letters on a red background and the words \"HIGH VOLTAGE\" must be in black letters on a white background."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "Paint Coating System",
+   "text": "Submit IEEE C57.12.28 paint coating system performance requirement tests."
+  },
+  {
+   "ref": "2.7.2",
+   "part": 2,
+   "title": "600 V Single Pole Connector Compatibility Tests",
+   "text": "Conduct the following tests in the sequence noted on a male in-line connector mated with a Leviton or Duraline female in-line connector and a female in-line connector mated with a Leviton or Duraline male in-line connector with each connector terminated on a bare 500 kcmil copper conductor. After completion of the tests, inspect assemblies. There must be no evidence of damage to the connectors. Assemblies must be satisfactory for immediate return to service at full ratings without maintenance or repair.[ Contracting Officer or his designated representative will witness the tests.][ A factory-certified report of the specified tests previously performed on identical units of each rating will be acceptable.]"
+  },
+  {
+   "ref": "2.7.2.1",
+   "part": 2,
+   "title": "Impact Test",
+   "text": "Drop each mated connector set in a horizontal position from a height of 36-inches onto a concrete floor 50 times."
+  },
+  {
+   "ref": "2.7.2.2",
+   "part": 2,
+   "title": "Pull Strain Test",
+   "text": "Apply a 500-lb straight pull on each mated connector set for a duration of 5-minutes."
+  },
+  {
+   "ref": "2.7.2.3",
+   "part": 2,
+   "title": "Shear Test",
+   "text": "Apply a 100-lb perpendicular pull on each mated connector set for a duration of 5-minutes."
+  },
+  {
+   "ref": "2.7.2.4",
+   "part": 2,
+   "title": "Torque Test",
+   "text": "Apply a 100 ft-lb torque on each mated connector set for a duration of 5-minutes."
+  },
+  {
+   "ref": "2.7.2.5",
+   "part": 2,
+   "title": "Heat Rise Test",
+   "text": "Apply 400 amperes through each mated connector set for duration of 30-minutes. Record temperature rise at surface of each mated connector set via infrared scanning equipment. Temperature rise must be less than 45 degree C."
+  },
+  {
+   "ref": "2.7.2.6",
+   "part": 2,
+   "title": "Moisture Resistance Test",
+   "text": "Subject the mated connectors to a water spray maintained at 5-psi, with a collection rate of 18-in/hr, at a distance of 5-feet, for one hour. Verify that no water penetrated the connection."
+  },
+  {
+   "ref": "2.7.2.7",
+   "part": 2,
+   "title": "Dielectric Voltage Withstand Test",
+   "text": "Wrap the mated connectors in conductive foil and apply a test potential of 2200 VAC between the conductor and the foil for a period of 5-minutes. Dielectric breakdown must constitute a failed test."
+  },
+  {
+   "ref": "2.7.2.8",
+   "part": 2,
+   "title": "Insulation Resistance Test",
+   "text": "Wrap the mated connectors in conductive foil and using a Megger insulation resistance tester with an open circuit output of 500 VDC, measure the insulation resistance between the conductor and foil. Resistance measurement must be greater than 100 Megohms."
+  },
+  {
+   "ref": "2.7.3",
+   "part": 2,
+   "title": "600 V Single Pole Connector Torque Test",
+   "text": "Conduct a torque test on three male and three female cable mount in-line connectors as follows: With the metal connector part rigidly secured, apply a rotating (twisting) force of 700 lbs on the insulating sleeve. The insulating sleeve must not break free and spin around the connector metal part.[ Contracting Officer or his designated representative will witness the tests.][ A factory-certified report of the specified tests previously performed on identical units of each rating will be acceptable.]"
+  },
+  {
+   "ref": "2.7.4",
+   "part": 2,
+   "title": "Power Receptacle and Plug Assembly Tests",
+   "text": "Conduct design, production, and quality assurance tests, as required by MIL-C-24368/1 and MIL-C-24368/2, at the manufacturer's plant during fabrication and assembly of power receptacle and plug assemblies. After completion of tests, inspect assemblies. There must be no evidence of damage to the receptacle or plug assembly. Assemblies must be satisfactory for immediate return to service at full ratings without maintenance or repair.[ Contracting Officer or his designated representative will witness the tests.][ A factory-certified report of the specified tests previously performed on identical units of each rating will be acceptable.]"
+  },
+  {
+   "ref": "2.7.5",
+   "part": 2,
+   "title": "15 kV Cable Coupler Design Tests",
+   "text": "Furnish reports which include results of AC withstand voltage, DC withstand voltage, impulse withstand voltage, short time current, and current cycling design tests performed in accordance with IEEE 386."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Electrical installations must conform to IEEE C2, NFPA 70, and to the requirements specified herein."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "POWER CONNECTION STATION GROUNDING",
+   "text": "Ground in accordance with NFPA 70. Maximum resistance from assembly to ground must be 3 ohms."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "Paint electrical equipment as required to match finish of adjacent surfaces or to meet the indicated or specified safety criteria. Painting must be as specified in Section 09 90 00 ARCHITECTURAL PAINTS AND COATINGS."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FIELD FABRICATED NAMEPLATE MOUNTING",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "WARNING SIGN MOUNTING",
+   "text": "Provide the number of signs required to be readable from each accessible side, but space the signs a maximum of 9 meters(30 feet) apart."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.6.1",
+   "part": 3,
+   "title": "Performance of Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests, performed in accordance with NETA ATS."
+  },
+  {
+   "ref": "3.6.1.1",
+   "part": 3,
+   "title": "Power Connection Stations and Control Panels",
+   "text": "a. Visual and mechanical inspection performed in accordance with inspection and test procedures for Switchgear and Switchboard Assemblies.\nb. System function tests."
+  },
+  {
+   "ref": "3.6.1.2",
+   "part": 3,
+   "title": "Current Transformers",
+   "text": "a. Visual and mechanical inspection in accordance with inspection and test procedures for Instrument Transformers.\nb. Electrical tests in accordance with inspection and test procedures for Instrument Transformers."
+  },
+  {
+   "ref": "3.6.1.3",
+   "part": 3,
+   "title": "Watt-hour Meters",
+   "text": "a. Visual and mechanical inspection in accordance with inspection and test procedures for Metering Devices.\nb. Electrical tests in accordance with inspection and test procedures for Metering Devices."
+  },
+  {
+   "ref": "3.6.1.4",
+   "part": 3,
+   "title": "Circuit Breakers",
+   "text": "a. Visual and mechanical inspection in accordance with inspection and test procedures for Circuit Breakers, Air, Insulated-Case/Molded-Case.\nb. Perform Electrical tests in accordance with inspection and test procedures for Circuit Breakers, Air, Insulated-Case/Molded-Case."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "DEMONSTRATION",
+   "text": "Upon completion of the work and at a time approved by the Contracting Officer, the Contractor must provide instructions by a qualified instructor to the Government personnel in the proper operation and maintenance of the equipment. [_____] Government personnel must receive training comparable to the equipment manufacturer's factory training. The duration of instruction must be for not less than one 8 hour working day for instruction of operating and maintenance personnel."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "600 V Power Connection Station",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "15 kV Power Connection Station",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Ship Service Emergency Trip Panel",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "600 V Single Pole Connectors",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Industrial Service Auxiliary Devices",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Metering Accessories",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "15 kV Cable Couplers",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Deadbreak Junctions",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "High-Voltage Connectors",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Flexible Power Cable",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Paint Coating System",
+   "government_approval": true,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "600 V Single Pole Connector Compatibility Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "600 V Single Pole Connector Torque Test",
+   "government_approval": true,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Power Receptacle and Plug Assembly Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "15 kV Cable Coupler Design Tests",
+   "government_approval": true,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks and Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "600 V Power Connection Station, data package 5",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "15 kV Power Connection Station, data package 5",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Ship Service Emergency Trip Panel",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  }
+ ]
+}

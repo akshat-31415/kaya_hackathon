@@ -1,0 +1,238 @@
+{
+ "case_id": "bl_ho_002",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Static UPS package, 800 kVA",
+   "scope_items": [
+    {
+     "item_key": "ups-module-800-kva-a736",
+     "description": "UPS module, 800 kVA, 480 V, double-conversion",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800,
+     "rating_unit": "kVA",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "battery-cabinets-15min-8ca1",
+     "description": "Battery cabinets, 15 minute runtime at full load",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 4.0,
+     "tag": null
+    },
+    {
+     "item_key": "maintenance-bypass-cabinet-1c48",
+     "description": "External maintenance bypass cabinet",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "remote-monitoring-card-4ded",
+     "description": "Network management and remote monitoring",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-4a34",
+     "description": "Startup and load bank commissioning",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-6760",
+     "description": "Freight and delivery to site",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "seismic-anchorage-kit-4234",
+     "description": "Seismic anchorage kit with certification",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_faimam.xlsx",
+    "title": "Bid from Faimam Switchgear Works"
+   },
+   {
+    "path": "docs/bid_2_caintrahu.pdf",
+    "title": "Bid from Caintrahu Switchgear Works"
+   },
+   {
+    "path": "docs/bid_3_fujior.pdf",
+    "title": "Bid from Fujior Grid Equipment"
+   },
+   {
+    "path": "docs/bid_4_raiza.pdf",
+    "title": "Bid from Raiza Power Products"
+   },
+   {
+    "path": "docs/bid_5_dentean.pdf",
+    "title": "Bid from Dentean Distribution Equipment"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Faimam Switchgear Works",
+    "item_key": "battery-cabinets-15min-8ca1",
+    "text_contains": "Batteries are not included; they are to be supplied by the Owner's battery vendor",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Faimam Switchgear Works",
+    "item_key": null,
+    "text_contains": "Price assumes a single delivery to a loading dock with a level approach",
+    "type": "condition"
+   },
+   {
+    "bidder": "Raiza Power Products",
+    "item_key": "seismic-anchorage-kit-4234",
+    "text_contains": "Seismic anchorage hardware and calculations are excluded",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Raiza Power Products",
+    "item_key": null,
+    "text_contains": "Pricing assumes battery room ventilation and temperature are provided by others to the man",
+    "type": "condition"
+   },
+   {
+    "bidder": "Dentean Distribution Equipment",
+    "item_key": "seismic-anchorage-kit-4234",
+    "text_contains": "Seismic anchorage hardware and calculations are excluded",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Dentean Distribution Equipment",
+    "item_key": "remote-monitoring-card-4ded",
+    "text_contains": "Network monitoring cards are excluded",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Faimam Switchgear Works": 844900.0,
+   "Caintrahu Switchgear Works": 1153900.0,
+   "Fujior Grid Equipment": 942300.0,
+   "Raiza Power Products": 1032200.0,
+   "Dentean Distribution Equipment": 1149000.0
+  },
+  "leveled_totals": {
+   "Faimam Switchgear Works": 1148700.0,
+   "Caintrahu Switchgear Works": 1153900.0,
+   "Fujior Grid Equipment": 1058450.0,
+   "Raiza Power Products": 1042100.0,
+   "Dentean Distribution Equipment": 1171200.0
+  },
+  "award": "Raiza Power Products",
+  "ranking": [
+   "Raiza Power Products",
+   "Fujior Grid Equipment",
+   "Faimam Switchgear Works",
+   "Caintrahu Switchgear Works",
+   "Dentean Distribution Equipment"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Fujior Grid Equipment",
+    "item_key": "freight-to-site-6760"
+   },
+   {
+    "bidder": "Fujior Grid Equipment",
+    "item_key": "maintenance-bypass-cabinet-1c48"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Faimam Switchgear Works",
+    "item_key": "battery-cabinets-15min-8ca1",
+    "amount": 303800.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Fujior Grid Equipment",
+    "item_key": "maintenance-bypass-cabinet-1c48",
+    "amount": 96200.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Fujior Grid Equipment",
+    "item_key": "freight-to-site-6760",
+    "amount": 19950.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Raiza Power Products",
+    "item_key": "seismic-anchorage-kit-4234",
+    "amount": 9900.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Dentean Distribution Equipment",
+    "item_key": "remote-monitoring-card-4ded",
+    "amount": 12300.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Dentean Distribution Equipment",
+    "item_key": "seismic-anchorage-kit-4234",
+    "amount": 9900.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Faimam Switchgear Works": 844900,
+   "Caintrahu Switchgear Works": 1153900,
+   "Fujior Grid Equipment": 942300,
+   "Raiza Power Products": 1032200,
+   "Dentean Distribution Equipment": 1149000
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10152,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "5 bidders, package ups. exclusions seeded in letter prose/notes, silent omissions plugged by median; ",
+ "trap": false
+}

@@ -1,0 +1,299 @@
+{
+ "case_id": "sd_ho_005",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-03-11",
+  "milestones": [
+   "A1000",
+   "A1010",
+   "A1030",
+   "A1050"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4508751",
+    "vendor": {
+     "name": "Dilincas Electromechanical",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "battery-cabinet-string-600-v-dc-a1c7",
+      "description": "Battery cabinet string, 600 V DC",
+      "qty": 4.0,
+      "unit_price": 162000.0,
+      "promised_date": "2027-04-03",
+      "need_date": "2027-04-14"
+     },
+     {
+      "line": "20",
+      "item_key": "generator-fuel-storage-tank-30000-gal-80b8",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 402000.0,
+      "promised_date": "2027-07-27",
+      "need_date": "2027-08-05"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508781",
+    "vendor": {
+     "name": "Drudeance Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw-5dc9",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 192000.0,
+      "promised_date": "2027-04-10",
+      "need_date": "2027-04-19"
+     },
+     {
+      "line": "20",
+      "item_key": "grounding-bus-bar-kit-na-3b42",
+      "description": "Grounding bus bar kit",
+      "qty": 1.0,
+      "unit_price": 626000.0,
+      "promised_date": "2027-06-30",
+      "need_date": "2027-07-14"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508813",
+    "vendor": {
+     "name": "Jibear Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "ups-module-800-kva-cba3",
+      "description": "UPS module, 800 kVA",
+      "qty": 4.0,
+      "unit_price": 754000.0,
+      "promised_date": "2027-05-23",
+      "need_date": "2027-04-25"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva-dbfa",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 192000.0,
+      "promised_date": "2027-06-01",
+      "need_date": "2027-05-28"
+     },
+     {
+      "line": "30",
+      "item_key": "paralleling-switchgear-480-v-b3e9",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 235000.0,
+      "promised_date": "2027-07-13",
+      "need_date": "2027-07-27"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508823",
+    "vendor": {
+     "name": "Gubum Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "load-bank-2000-kw-5d5c",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 611000.0,
+      "promised_date": "2027-05-25",
+      "need_date": "2027-05-01"
+     },
+     {
+      "line": "20",
+      "item_key": "power-distribution-unit-500-kva-3b13",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 437000.0,
+      "promised_date": "2027-07-04",
+      "need_date": "2027-07-14"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508863",
+    "vendor": {
+     "name": "Ginnal Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a-e4f9",
+      "description": "Automatic transfer switch, 3000 A",
+      "qty": 2.0,
+      "unit_price": 535000.0,
+      "promised_date": "2027-04-24",
+      "need_date": "2027-05-19"
+     },
+     {
+      "line": "20",
+      "item_key": "static-transfer-switch-800-a-44b9",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 413000.0,
+      "promised_date": "2027-05-14",
+      "need_date": "2027-05-22"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508874",
+    "vendor": {
+     "name": "Tanbrogain Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "busway-run-3000-a-c111",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 376000.0,
+      "promised_date": "2027-07-01",
+      "need_date": "2027-07-12"
+     }
+    ]
+   }
+  ],
+  "updates": [
+   {
+    "updates": [
+     {
+      "po_number": "PO-4508751",
+      "line": "10",
+      "field": "promised_date",
+      "old": "2027-04-03",
+      "new": "2027-04-26",
+      "message_id": "<msg-5496@dilincas-mail.example>",
+      "evidence_id": null
+     },
+     {
+      "po_number": "PO-4508751",
+      "line": "20",
+      "field": "promised_date",
+      "old": "2027-07-27",
+      "new": "2027-08-06",
+      "message_id": "<msg-8407@dilincas-mail.example>",
+      "evidence_id": null
+     },
+     {
+      "po_number": "PO-4508813",
+      "line": "10",
+      "field": "promised_date",
+      "old": "2027-05-23",
+      "new": "2027-06-07",
+      "message_id": "<msg-2175@jibear-mail.example>",
+      "evidence_id": null
+     },
+     {
+      "po_number": "PO-4508874",
+      "line": "10",
+      "field": "promised_date",
+      "old": "2027-07-01",
+      "new": "2027-07-27",
+      "message_id": "<msg-4982@tanbrogain-mail.example>",
+      "evidence_id": null
+     }
+    ],
+    "slips": [],
+    "chase_emails": [],
+    "state_version": 4
+   }
+  ],
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "ups-module-800-kva-cba3",
+   "load-bank-2000-kw-5d5c",
+   "battery-cabinet-string-600-v-dc-a1c7"
+  ],
+  "milestone_impacts": {
+   "A1000": 43,
+   "A1010": 43,
+   "A1030": 43,
+   "A1050": 43
+  },
+  "item_milestone_impact_days": {
+   "ups-module-800-kva-cba3": 43,
+   "load-bank-2000-kw-5d5c": 24,
+   "battery-cabinet-string-600-v-dc-a1c7": 12,
+   "busway-run-3000-a-c111": 0,
+   "pad-mounted-transformer-2500-kva-dbfa": 0,
+   "generator-fuel-storage-tank-30000-gal-80b8": 0
+  },
+  "late_items_ranked": [
+   "ups-module-800-kva-cba3",
+   "load-bank-2000-kw-5d5c",
+   "battery-cabinet-string-600-v-dc-a1c7",
+   "busway-run-3000-a-c111",
+   "pad-mounted-transformer-2500-kva-dbfa",
+   "generator-fuel-storage-tank-30000-gal-80b8"
+  ],
+  "delay_days": {
+   "ups-module-800-kva-cba3": 43,
+   "load-bank-2000-kw-5d5c": 24,
+   "battery-cabinet-string-600-v-dc-a1c7": 12,
+   "busway-run-3000-a-c111": 15,
+   "pad-mounted-transformer-2500-kva-dbfa": 4,
+   "generator-fuel-storage-tank-30000-gal-80b8": 1
+  },
+  "total_float_days": {
+   "ups-module-800-kva-cba3": 0,
+   "load-bank-2000-kw-5d5c": 0,
+   "battery-cabinet-string-600-v-dc-a1c7": 0,
+   "busway-run-3000-a-c111": 38,
+   "pad-mounted-transformer-2500-kva-dbfa": 11,
+   "generator-fuel-storage-tank-30000-gal-80b8": 6
+  },
+  "activity_of_item": {
+   "ups-module-800-kva-cba3": "A0160",
+   "load-bank-2000-kw-5d5c": "A0210",
+   "battery-cabinet-string-600-v-dc-a1c7": "A0060",
+   "busway-run-3000-a-c111": "A0590",
+   "pad-mounted-transformer-2500-kva-dbfa": "A0360",
+   "generator-fuel-storage-tank-30000-gal-80b8": "A0510"
+  },
+  "milestone_baseline_finish_day": {
+   "A1000": 108,
+   "A1010": 185,
+   "A1030": 197,
+   "A1050": 208
+  },
+  "project_duration_days": 208,
+  "n_activities": 105,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10245,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 3 seeded critical items, 3 late-but-absorbed, rest on time.",
+ "trap": false
+}

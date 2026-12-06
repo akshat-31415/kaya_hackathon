@@ -1,0 +1,88 @@
+{
+ "case_id": "bex_ho_004",
+ "specialist": "bid_exclusions_extractor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_doc": {
+   "path": "docs/proposal_scan.png",
+   "title": "Bid from Driobrol Distribution Equipment"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "bidder": "Driobrol Distribution Equipment",
+  "items": [
+   {
+    "type": "clarification",
+    "text_contains": "we have priced the middle value"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "spare parts and special tools"
+   },
+   {
+    "type": "condition",
+    "text_contains": "payment of 40 percent of the order value"
+   },
+   {
+    "type": "validity",
+    "text_contains": "valid for 60 days"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "arc-flash labels and studies"
+   },
+   {
+    "type": "assumption",
+    "text_contains": "factory acceptance testing is witnessed on a single day"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "sales tax and import duties"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30074,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "we have priced the middle value"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "spare parts and special tools"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "payment of 40 percent of the order value"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "valid for 60 days"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "arc-flash labels and studies"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "factory acceptance testing is witnessed on a single day"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "sales tax and import duties"
+   },
+   {
+    "doc": "docs/proposal_scan.png",
+    "text": "Driobrol Distribution Equipment"
+   }
+  ],
+  "doc_format": "png"
+ },
+ "notes": "Seeded qualifications of 6-9 statements across types, some hidden in running prose among clean sentences."
+}

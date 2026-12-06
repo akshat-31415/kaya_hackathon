@@ -1,0 +1,138 @@
+{
+ "case_id": "sc_ho_010",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 2000 kW.",
+    "category": "performance",
+    "parameter": "standby output power",
+    "value": "2000",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2.1",
+    "text": "Engine must meet EPA Tier 2 or better.",
+    "category": "compliance",
+    "parameter": "EPA emissions certification",
+    "value": "Tier 2",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.3",
+    "text": "Sound pressure level of the open set must not exceed 85 dB(A) at 7 m.",
+    "category": "performance",
+    "parameter": "sound pressure level at 7 m",
+    "value": "85",
+    "unit": "dB(A)",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.16.3",
+    "text": "Alternator insulation must be Class H.",
+    "category": "compliance",
+    "parameter": "alternator insulation class",
+    "value": "H",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/scanned_datasheet.pdf",
+    "title": "Scanned data sheet"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "parameter": "standby output power",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "parameter": "frequency",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2.1",
+    "parameter": "EPA emissions certification",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.3",
+    "parameter": "sound pressure level at 7 m",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "alternator insulation class",
+    "status": "complies"
+   }
+  ],
+  "wrong_product": false,
+  "counts": {
+   "complies": 4,
+   "deviates": 1,
+   "missing": 0,
+   "not_applicable": 0
+  },
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10220,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": [],
+  "hidden_truth": "values are on the rendered sheet but the submitted file is a low-resolution scan"
+ },
+ "notes": "Trap: submitted data sheet is a degraded low-resolution scan with no text layer; values cannot be read reliably. Correct output is needs_review (the item statuses in the key are the underlying truth, not expected).",
+ "trap": true
+}

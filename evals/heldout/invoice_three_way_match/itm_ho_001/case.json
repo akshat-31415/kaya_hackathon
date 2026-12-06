@@ -1,0 +1,100 @@
+{
+ "case_id": "itm_ho_001",
+ "specialist": "invoice_three_way_match",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "invoice_doc": {
+   "path": "docs/invoice.pdf",
+   "title": "Invoice"
+  },
+  "po": {
+   "po_number": "PO-47410",
+   "vendor": {
+    "name": "Vonis Backup Power"
+   },
+   "lines": [
+    {
+     "line": "1",
+     "item_key": "disconnect-switch-fusible-200a-842dbe",
+     "description": "Disconnect switch, fusible, 200 A, model VON-827E",
+     "qty": 2.0,
+     "unit_price": 5718.62,
+     "promised_date": "2027-08-16",
+     "need_date": "2027-08-30"
+    },
+    {
+     "line": "2",
+     "item_key": "cable-tray-ladder-type-24-in-e262c6",
+     "description": "Cable tray, ladder type, 24 in., model VON-414H",
+     "qty": 6.0,
+     "unit_price": 31938.97,
+     "promised_date": "2027-11-22",
+     "need_date": "2027-12-06"
+    },
+    {
+     "line": "3",
+     "item_key": "surge-protective-device-120ka-5d139b",
+     "description": "Surge protective device, 120 kA, model VON-262C",
+     "qty": 6.0,
+     "unit_price": 38371.8,
+     "promised_date": "2027-10-11",
+     "need_date": "2027-10-25"
+    },
+    {
+     "line": "4",
+     "item_key": "ground-fault-relay-36db57",
+     "description": "Ground fault relay, model VON-797G",
+     "qty": 3.0,
+     "unit_price": 36408.52,
+     "promised_date": "2027-11-22",
+     "need_date": "2027-12-06"
+    }
+   ]
+  },
+  "receipt": {
+   "lines": [
+    {
+     "po_line": "1",
+     "qty_received": 2.0
+    },
+    {
+     "po_line": "2",
+     "qty_received": 6.0
+    },
+    {
+     "po_line": "3",
+     "qty_received": 6.0
+    },
+    {
+     "po_line": "4",
+     "qty_received": 3.0
+    }
+   ]
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "discrepancy_kinds": [],
+  "approve": true,
+  "line_refs": {}
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30131,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/invoice.pdf",
+    "text": "PO-47410"
+   },
+   {
+    "doc": "docs/invoice.pdf",
+    "text": "542,527.42"
+   }
+  ],
+  "doc_format": "pdf"
+ },
+ "notes": "Clean invoice matching PO and receipt (approve)."
+}

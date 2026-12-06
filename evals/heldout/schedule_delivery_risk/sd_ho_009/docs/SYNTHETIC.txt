@@ -1,0 +1,1 @@
+Synthetic test document, Kaya hackathon (schedule.csv is synthetic; the footer is kept out of the CSV so it stays machine-readable)

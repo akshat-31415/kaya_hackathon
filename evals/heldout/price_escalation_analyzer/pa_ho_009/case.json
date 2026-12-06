@@ -1,0 +1,44 @@
+{
+ "case_id": "pa_ho_009",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "po_line": {
+   "original_price": 1106000.0,
+   "currency": "USD",
+   "base_date": "2025-06-26"
+  },
+  "claim": {
+   "requested_pct": null,
+   "requested_amount": 83949.74,
+   "claim_date": "2027-03-17",
+   "cited_index": "Producer Price Index by industry: Switchgear and Switchboard Apparatus Manufacturing (NAICS 335313)"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.pdf",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "cannot_determine",
+  "justified_pct": null,
+  "justified_amount": null,
+  "series_id": "PCU335313335313",
+  "trap_reason": "adjustment period 2027-02 is after the last available value (2026-10)",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10299,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style A; claim mode pct_high. Trap: adjustment period 2027-02 is after the last available value (2026-10)",
+ "trap": true
+}

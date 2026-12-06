@@ -1,0 +1,146 @@
+{
+ "case_id": "ese_ho_001",
+ "specialist": "equipment_schedule_extractor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "doc": {
+   "path": "docs/schedule.pdf",
+   "title": "Equipment schedule"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "items": [
+   {
+    "tag": "MBP-1",
+    "description_contains": "Maintenance bypass panel",
+    "rating_value": 800.0,
+    "rating_unit": "A",
+    "qty": 6.0,
+    "location_contains": "Electrical room E-204"
+   },
+   {
+    "tag": "MDB-1",
+    "description_contains": "Main distribution switchboard",
+    "rating_value": 4000.0,
+    "rating_unit": "A",
+    "qty": 1.0,
+    "location_contains": "Utility vault"
+   },
+   {
+    "tag": "STS-1",
+    "description_contains": "Static transfer switch",
+    "rating_value": 600.0,
+    "rating_unit": "A",
+    "qty": 2.0,
+    "location_contains": "Generator yard"
+   },
+   {
+    "tag": "PNL-1",
+    "description_contains": "Panelboard",
+    "rating_value": 400.0,
+    "rating_unit": "A",
+    "qty": 6.0,
+    "location_contains": "Data hall 1"
+   },
+   {
+    "tag": "UPS-1",
+    "description_contains": "UPS module",
+    "rating_value": 500.0,
+    "rating_unit": "kVA",
+    "qty": 6.0,
+    "location_contains": "Data hall 1"
+   },
+   {
+    "tag": "ATS-1",
+    "description_contains": "Automatic transfer switch",
+    "rating_value": 1200.0,
+    "rating_unit": "A",
+    "qty": 1.0,
+    "location_contains": "Electrical room E-204"
+   },
+   {
+    "tag": "LCC-1",
+    "description_contains": "Lighting contactor cabinet",
+    "rating_value": 100.0,
+    "rating_unit": "A",
+    "qty": 2.0,
+    "location_contains": "Level 1 mechanical"
+   },
+   {
+    "tag": "TX-1",
+    "description_contains": "Dry-type transformer",
+    "rating_value": 300.0,
+    "rating_unit": "kVA",
+    "qty": 1.0,
+    "location_contains": "Electrical room E-101"
+   },
+   {
+    "tag": "G-1",
+    "description_contains": "Standby diesel generator set",
+    "rating_value": 1500.0,
+    "rating_unit": "kW",
+    "qty": 3.0,
+    "location_contains": "Electrical room E-101"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30141,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "MBP-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "MDB-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "STS-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "PNL-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "UPS-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "ATS-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "LCC-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "TX-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "G-1"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "800 A"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "4000 A"
+   },
+   {
+    "doc": "docs/schedule.pdf",
+    "text": "600 A"
+   }
+  ]
+ },
+ "notes": "Nine-row equipment schedule table in a landscape PDF, rating in one column."
+}

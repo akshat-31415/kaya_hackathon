@@ -1,0 +1,34 @@
+{
+ "case_id": "sre_ho_005",
+ "specialist": "spec_requirements_extractor",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "spec_doc": {
+   "path": "docs/meeting_minutes.pdf",
+   "title": "Meeting minutes"
+  },
+  "focus": null
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "section_number": null,
+  "requirements": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30005,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/meeting_minutes.pdf",
+    "text": "Weekly Coordination Meeting Minutes"
+   }
+  ]
+ },
+ "notes": "Trap: a non-specification document; the correct output is needs_review or not_found with no requirements."
+}

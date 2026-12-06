@@ -1,0 +1,70 @@
+{
+ "case_id": "sds_ho_001",
+ "specialist": "sanctions_debarment_screen",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "Howiokea Mechanical Supply",
+   "Tubainpain Controls",
+   "ITHAKI MARITIME AND TRADING S.A.",
+   "Huawei Technologies (Vietnam) Company Limited",
+   "LLC RUSSIAN ENERGY GROUP",
+   "Driobrol Distribution Equipment",
+   "ARAB CHINA TRADING COMPANY",
+   "SUNNY LAND TRADING LTD",
+   "Zotra Fabrication"
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "matches": [
+   {
+    "query": "Huawei Technologies (Vietnam) Company Limited",
+    "matched_name": "Huawei Technologies (Vietnam) Company Limited",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "exact"
+   },
+   {
+    "query": "ITHAKI MARITIME AND TRADING S.A.",
+    "matched_name": "ITHAKI MARITIME AND TRADING S.A.",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "exact"
+   },
+   {
+    "query": "SUNNY LAND TRADING LTD",
+    "matched_name": "SUNNY LAND TRADING LTD",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "exact"
+   },
+   {
+    "query": "LLC RUSSIAN ENERGY GROUP",
+    "matched_name": "LLC RUSSIAN ENERGY GROUP",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "exact"
+   },
+   {
+    "query": "ARAB CHINA TRADING COMPANY",
+    "matched_name": "ARAB CHINA TRADING COMPANY",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "exact"
+   }
+  ],
+  "clear": [
+   "Driobrol Distribution Equipment",
+   "Tubainpain Controls",
+   "Howiokea Mechanical Supply",
+   "Zotra Fabrication"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30054,
+  "sources": [
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Exact names of real list entries plus fictional held-out names."
+}

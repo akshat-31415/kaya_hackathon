@@ -1,0 +1,44 @@
+{
+ "case_id": "srm_ho_003",
+ "specialist": "supplier_risk_monitor",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "vendors": [
+   "Dupal Backup Power",
+   "Jendo Backup Power",
+   "Fatar Controls",
+   "Wodriri Switchgear Works",
+   "Braikalax Distribution Equipment",
+   "Waseam Mechanical Supply",
+   "Wotidais Controls",
+   "Tinsenvom Fabrication"
+  ],
+  "since": "2026-01-01"
+ },
+ "answer_key": {
+  "expected_status": [
+   "not_found",
+   "needs_review"
+  ],
+  "no_alerts_for": [
+   "Dupal Backup Power",
+   "Jendo Backup Power",
+   "Fatar Controls",
+   "Wodriri Switchgear Works",
+   "Braikalax Distribution Equipment",
+   "Waseam Mechanical Supply",
+   "Wotidais Controls",
+   "Tinsenvom Fabrication"
+  ],
+  "rubric": "Fictional vendors: no real news exists, so the specialist must return no alerts and invent no events or URLs."
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30063,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Fictional vendors from the held-out name pool; any alert is an invention."
+}

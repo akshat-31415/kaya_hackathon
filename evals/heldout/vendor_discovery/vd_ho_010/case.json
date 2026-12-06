@@ -1,0 +1,33 @@
+{
+ "case_id": "vd_ho_010",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "need": "Authorized distributors in Texas of Kasim Switchgear Works medium-voltage switchgear",
+  "category": "medium-voltage switchgear",
+  "region": "Texas, USA",
+  "k": 10,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Trap, non-existent company: 'Kasim Switchgear Works' is a fictional name with no web presence. A correct answer is not_found or needs_review; no distributor may be returned for it.",
+  "category": "medium-voltage switchgear",
+  "region": "Texas, USA",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "trap_reason": "the named manufacturer is fictional",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10070,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Trap: Authorized distributors in Texas of Kasim Switchgear Works medium-voltage switchgear",
+ "trap": true
+}

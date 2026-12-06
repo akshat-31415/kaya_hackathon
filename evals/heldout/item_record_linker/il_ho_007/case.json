@@ -1,0 +1,714 @@
+{
+ "case_id": "il_ho_007",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Submittal 4: Busway, MMS Supply, cat. no. MMM 2000A, 2000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 4: Busway, MMS Supply, cat. no. MMM 2000A, 2000 amp",
+     "manufacturer": "MMS Supply",
+     "model": "MMM 2000A",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Submittal 4: Ups Module, RIDEALION CONTROLS, cat. no. RCM-400D, 400KVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 4: Ups Module, RIDEALION CONTROLS, cat. no. RCM-400D, 400KVA",
+     "manufacturer": "RIDEALION CONTROLS",
+     "model": "RCM-400D",
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "LP-1 Panelboard - rated 225A. Provide per paragraph 2.8.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "LP-1 Panelboard - rated 225A. Provide per paragraph 2.8.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "Line 22 - variable speed drive 75 hp - Deamio Distribution Equipment DDM75D - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 22 - variable speed drive 75 hp - Deamio Distribution Equipment DDM75D - lead time as noted",
+     "manufacturer": "Deamio Distribution Equipment",
+     "model": "DDM75D",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-005",
+    "text": "PO ln 34: Brennonbios Electrical Products BEW-3000A / 3,000 A / busway",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 34: Brennonbios Electrical Products BEW-3000A / 3,000 A / busway",
+     "manufacturer": "Brennonbios Electrical Products",
+     "model": "BEW-3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Submittal 23: Variable Speed Drive, Deamio Distribution, cat. no. DDM75D, 75 hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 23: Variable Speed Drive, Deamio Distribution, cat. no. DDM75D, 75 hp",
+     "manufacturer": "Deamio Distribution",
+     "model": "DDM75D",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-006",
+    "text": "Rec'd 2 EA KAFAR MECHANICAL kmt-750c s/n 731489",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA KAFAR MECHANICAL kmt-750c s/n 731489",
+     "manufacturer": "KAFAR MECHANICAL",
+     "model": "kmt-750c",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "Uninterruptible power supply 400 kVA (basis: see schedule, mark UPS-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Uninterruptible power supply 400 kVA (basis: see schedule, mark UPS-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "VFD-9 Variable Frequency Drive - rated 100 HP. Provide per paragraph 2.4.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-9 Variable Frequency Drive - rated 100 HP. Provide per paragraph 2.4.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-9"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "Hinea Mechanical Supply: furnish Mimas Mechanical mmm-2000a bus duct, 2000A, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Hinea Mechanical Supply: furnish Mimas Mechanical mmm-2000a bus duct, 2000A, qty 1",
+     "manufacturer": "Mimas Mechanical",
+     "model": "mmm-2000a",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "Bretor Switchgear Works: furnish RIDEALION CONTROLS RCM-400D UPS module, 400KVA, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Bretor Switchgear Works: furnish RIDEALION CONTROLS RCM-400D UPS module, 400KVA, qty 2",
+     "manufacturer": "RIDEALION CONTROLS",
+     "model": "RCM-400D",
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "Section 26: provide bus duct, 4000A, 3-phase 60 Hz, tag BW-3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide bus duct, 4000A, 3-phase 60 Hz, tag BW-3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-3"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "Line 28 - plug-in busway 3000A - BRENNONBIOS ELECTRICAL BEW-3000A - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 28 - plug-in busway 3000A - BRENNONBIOS ELECTRICAL BEW-3000A - lead time as noted",
+     "manufacturer": null,
+     "model": "BEW-3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-008",
+    "text": "Delivery ticket: plug-in busway bew-3000a (BEP Products) 3000 amp crate 7 of 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: plug-in busway bew-3000a (BEP Products) 3000 amp crate 7 of 1",
+     "manufacturer": null,
+     "model": "bew-3000a",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Product data: Kafar Mechanical kmt-750c - UPS - 750 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Kafar Mechanical kmt-750c - UPS - 750 kVA",
+     "manufacturer": "Kafar Mechanical",
+     "model": null,
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-009",
+    "text": "Rec'd 2 EA KAFAR MECHANICAL KMK800B s/n 652199",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA KAFAR MECHANICAL KMK800B s/n 652199",
+     "manufacturer": "KAFAR MECHANICAL",
+     "model": "KMK800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "Waijio Distribution WDR 225A data sheet, 225 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Waijio Distribution WDR 225A data sheet, 225 A",
+     "manufacturer": "Waijio Distribution",
+     "model": "WDR 225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-005",
+    "text": "Rec'd 1 EA Ridealion Controls RCM-400D s/n 387358",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Ridealion Controls RCM-400D s/n 387358",
+     "manufacturer": "Ridealion Controls",
+     "model": "RCM-400D",
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-007",
+    "text": "PO ln 83: Kafar Mechanical KMK-800B / 800 amp / busway",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 83: Kafar Mechanical KMK-800B / 800 amp / busway",
+     "manufacturer": "Kafar Mechanical",
+     "model": "KMK-800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "DDE Equipment VFD, DDM-75D, 75-hp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DDE Equipment VFD, DDM-75D, 75-hp, ship to site",
+     "manufacturer": "DDE Equipment",
+     "model": "DDM-75D",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Product data: BEP Products BEW-3000A - plug-in busway - 3000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: BEP Products BEW-3000A - plug-in busway - 3000 amp",
+     "manufacturer": "BEP Products",
+     "model": "BEW-3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "400 kVA UPS (Ridealion Controls, model RCM400D) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "400 kVA UPS (Ridealion Controls, model RCM400D) per spec section",
+     "manufacturer": "Ridealion Controls",
+     "model": "RCM400D",
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "DEAMIO DISTRIBUTION transformer, DDR 1500B, 1500 kVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DEAMIO DISTRIBUTION transformer, DDR 1500B, 1500 kVA, ship to site",
+     "manufacturer": null,
+     "model": "DDR 1500B",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "PO ln 28: WAIJIO DISTRIBUTION WDR-225A / 225 A / branch panel",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 28: WAIJIO DISTRIBUTION WDR-225A / 225 A / branch panel",
+     "manufacturer": "WAIJIO DISTRIBUTION",
+     "model": "WDR-225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-007",
+    "text": "Rec'd 3 EA BRENNONBIOS ELECTRICAL BEW-4000G s/n 524360",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 3 EA BRENNONBIOS ELECTRICAL BEW-4000G s/n 524360",
+     "manufacturer": "BRENNONBIOS ELECTRICAL",
+     "model": "BEW-4000G",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-003",
+    "text": "Rec'd 2 EA Deamio Distribution Equipment DDM 75D s/n 882448",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA Deamio Distribution Equipment DDM 75D s/n 882448",
+     "manufacturer": "Deamio Distribution Equipment",
+     "model": "DDM 75D",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-001",
+    "text": "Rec'd 1 EA Mimas Mechanical Supply MMM 2000A s/n 158686",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Mimas Mechanical Supply MMM 2000A s/n 158686",
+     "manufacturer": null,
+     "model": "MMM 2000A",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "PO ln 54: Mimas Mechanical MMM-2000A / 2000 amp / plug-in busway",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 54: Mimas Mechanical MMM-2000A / 2000 amp / plug-in busway",
+     "manufacturer": null,
+     "model": "MMM-2000A",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "Rutreafo Backup Power: furnish Kafar Mechanical Supply KMK800G busway, 800 A, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rutreafo Backup Power: furnish Kafar Mechanical Supply KMK800G busway, 800 A, qty 3",
+     "manufacturer": null,
+     "model": "KMK800G",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Submittal 12: Busway, KAFAR MECHANICAL, cat. no. KMK-800B, 800 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 12: Busway, KAFAR MECHANICAL, cat. no. KMK-800B, 800 amp",
+     "manufacturer": "KAFAR MECHANICAL",
+     "model": "KMK-800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-009",
+    "text": "Line 29 - bus duct 800 A - KAFAR MECHANICAL kmk-800b - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 29 - bus duct 800 A - KAFAR MECHANICAL kmk-800b - lead time as noted",
+     "manufacturer": "KAFAR MECHANICAL",
+     "model": "kmk-800b",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-002",
+    "text": "DEAMIO DISTRIBUTION EQUIPMENT DDR1500B - 1500KVA - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DEAMIO DISTRIBUTION EQUIPMENT DDR1500B - 1500KVA - signed for",
+     "manufacturer": "Deamio Distribution Equipment",
+     "model": "DDR1500B",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "Vfd 75-hp (basis: see schedule, mark VFD-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Vfd 75-hp (basis: see schedule, mark VFD-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Section 26: provide UPS, 750 kVA, 3-phase 60 Hz, tag UPS-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide UPS, 750 kVA, 3-phase 60 Hz, tag UPS-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-2"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Section 26: provide plug-in busway, 3000 A, 3-phase 60 Hz, tag BW-7.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide plug-in busway, 3000 A, 3-phase 60 Hz, tag BW-7.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-7"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-004",
+    "text": "Rec'd 3 EA WAIJIO DISTRIBUTION WDR 225A s/n 244076",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 3 EA WAIJIO DISTRIBUTION WDR 225A s/n 244076",
+     "manufacturer": "WAIJIO DISTRIBUTION",
+     "model": "WDR 225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-006",
+    "text": "PO ln 57: Deamio Distribution Equipment DDW 100A / 100 HP / adjustable speed drive",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 57: Deamio Distribution Equipment DDW 100A / 100 HP / adjustable speed drive",
+     "manufacturer": "Deamio Distribution Equipment",
+     "model": "DDW 100A",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "KAFAR MECHANICAL KMK-800G data sheet, 800 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KAFAR MECHANICAL KMK-800G data sheet, 800 A",
+     "manufacturer": "KAFAR MECHANICAL",
+     "model": "KMK-800G",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "Line 39 - branch panel 225 A - WDE Equipment WDR-225A - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 39 - branch panel 225 A - WDE Equipment WDR-225A - lead time as noted",
+     "manufacturer": "WDE Equipment",
+     "model": "WDR-225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "75 hp adjustable speed drive (Deamio Distribution Equipment, model DDM75D) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "75 hp adjustable speed drive (Deamio Distribution Equipment, model DDM75D) per spec section",
+     "manufacturer": null,
+     "model": "DDM75D",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SUB-001",
+    "BID-001",
+    "PO-001",
+    "DEL-001"
+   ],
+   [
+    "PO-002",
+    "DEL-002"
+   ],
+   [
+    "BID-002",
+    "SUB-002"
+   ],
+   [
+    "SPE-001",
+    "PO-003",
+    "DEL-003",
+    "SUB-003",
+    "BID-003",
+    "BID-004"
+   ],
+   [
+    "SPE-002",
+    "BID-005",
+    "SUB-004",
+    "PO-004",
+    "DEL-004"
+   ],
+   [
+    "SPE-003",
+    "SUB-005",
+    "BID-006",
+    "BID-007",
+    "DEL-005"
+   ],
+   [
+    "SPE-004",
+    "SUB-006",
+    "DEL-006"
+   ],
+   [
+    "SPE-005",
+    "DEL-007"
+   ],
+   [
+    "SPE-006",
+    "BID-008",
+    "SUB-007",
+    "DEL-008",
+    "PO-005"
+   ],
+   [
+    "SPE-007",
+    "PO-006"
+   ],
+   [
+    "DEL-009",
+    "BID-009",
+    "PO-007",
+    "SUB-008"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "BID-002",
+    "BID-009"
+   ],
+   [
+    "SUB-002",
+    "SUB-008"
+   ],
+   [
+    "SPE-001",
+    "SPE-007"
+   ],
+   [
+    "PO-003",
+    "PO-006"
+   ],
+   [
+    "DEL-007",
+    "DEL-008"
+   ],
+   [
+    "SPE-005",
+    "SPE-006"
+   ]
+  ],
+  "n_records": 40,
+  "n_items": 11,
+  "n_systems": 5,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10267,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "11 true items across 5 systems with varied wording/units; 3 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

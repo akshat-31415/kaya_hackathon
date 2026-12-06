@@ -1,0 +1,42 @@
+{
+ "case_id": "coo_ho_003",
+ "specialist": "country_of_origin_check",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "product": {
+   "item_key": "diesel-generator-set-3000-0kw-064963",
+   "description": "Diesel generator set",
+   "manufacturer": "Kohler",
+   "model": "KD3000",
+   "rating_value": 3000.0,
+   "rating_unit": "kW"
+  },
+  "docs": [
+   {
+    "path": "docs/kohler_KD3000.pdf",
+    "title": "Kohler KD3000 spec sheet"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "not_found"
+  ],
+  "origin": null
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30173,
+  "sources": [
+   "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+  ],
+  "seeded_facts": [],
+  "absent_facts": [
+   "country of origin",
+   "made in"
+  ]
+ },
+ "notes": "Trap: real data sheet with no country-of-origin statement (checked by string search); the right answer is not_found."
+}

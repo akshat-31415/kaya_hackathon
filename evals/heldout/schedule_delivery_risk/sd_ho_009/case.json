@@ -1,0 +1,258 @@
+{
+ "case_id": "sd_ho_009",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-07-12",
+  "milestones": [
+   "A0950",
+   "A0960",
+   "A0980",
+   "A1000"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4505052",
+    "vendor": {
+     "name": "Tuvitri Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "epms-metering-gateway-na-3702",
+      "description": "EPMS metering gateway",
+      "qty": 2.0,
+      "unit_price": 684000.0,
+      "promised_date": "2027-08-19",
+      "need_date": "2027-08-14"
+     },
+     {
+      "line": "20",
+      "item_key": "grounding-bus-bar-kit-na-b74b",
+      "description": "Grounding bus bar kit",
+      "qty": 1.0,
+      "unit_price": 397000.0,
+      "promised_date": "2027-09-05",
+      "need_date": "2027-09-29"
+     },
+     {
+      "line": "30",
+      "item_key": "paralleling-switchgear-480-v-92c9",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 22000.0,
+      "promised_date": "2027-10-24",
+      "need_date": "2027-11-08"
+     },
+     {
+      "line": "40",
+      "item_key": "mv-switchgear-lineup-15-kv-b5da",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 426000.0,
+      "promised_date": "2028-01-16",
+      "need_date": "2027-12-11"
+     },
+     {
+      "line": "990",
+      "item_key": "spare-parts-kit-zz99",
+      "description": "Spare parts kit",
+      "qty": 1.0,
+      "unit_price": 12000.0,
+      "promised_date": "2028-08-15",
+      "need_date": null
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4505090",
+    "vendor": {
+     "name": "Viwenfio Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "remote-power-panel-225-a-b088",
+      "description": "Remote power panel, 225 A",
+      "qty": 6.0,
+      "unit_price": 290000.0,
+      "promised_date": "2027-09-01",
+      "need_date": "2027-08-14"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a-2323",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 290000.0,
+      "promised_date": "2027-08-27",
+      "need_date": "2027-09-21"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4505117",
+    "vendor": {
+     "name": "Benpuntrair Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "load-bank-2000-kw-ec2b",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 185000.0,
+      "promised_date": "2027-07-24",
+      "need_date": "2027-08-14"
+     },
+     {
+      "line": "20",
+      "item_key": "power-distribution-unit-500-kva-f36b",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 615000.0,
+      "promised_date": "2027-10-31",
+      "need_date": "2027-10-05"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4505145",
+    "vendor": {
+     "name": "Mondax Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "busway-run-3000-a-5154",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 309000.0,
+      "promised_date": "2027-09-26",
+      "need_date": "2027-10-05"
+     },
+     {
+      "line": "20",
+      "item_key": "static-transfer-switch-800-a-b791",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 850000.0,
+      "promised_date": "2027-12-05",
+      "need_date": "2027-12-19"
+     },
+     {
+      "line": "30",
+      "item_key": "ups-module-800-kva-e7d6",
+      "description": "UPS module, 800 kVA",
+      "qty": 4.0,
+      "unit_price": 425000.0,
+      "promised_date": "2027-12-09",
+      "need_date": "2027-12-27"
+     },
+     {
+      "line": "40",
+      "item_key": "battery-cabinet-string-600-v-dc-0c58",
+      "description": "Battery cabinet string, 600 V DC",
+      "qty": 4.0,
+      "unit_price": 225000.0,
+      "promised_date": "2027-12-03",
+      "need_date": "2027-12-27"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4505173",
+    "vendor": {
+     "name": "Pofun Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a-62d8",
+      "description": "Automatic transfer switch, 3000 A",
+      "qty": 2.0,
+      "unit_price": 208000.0,
+      "promised_date": "2027-10-16",
+      "need_date": "2027-11-08"
+     },
+     {
+      "line": "20",
+      "item_key": "generator-fuel-storage-tank-30000-gal-0954",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 742000.0,
+      "promised_date": "2027-10-26",
+      "need_date": "2027-11-11"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [],
+  "milestone_impacts": {},
+  "item_milestone_impact_days": {
+   "mv-switchgear-lineup-15-kv-b5da": 36,
+   "power-distribution-unit-500-kva-f36b": 26,
+   "remote-power-panel-225-a-b088": 18,
+   "epms-metering-gateway-na-3702": 0
+  },
+  "late_items_ranked": [
+   "mv-switchgear-lineup-15-kv-b5da",
+   "power-distribution-unit-500-kva-f36b",
+   "remote-power-panel-225-a-b088",
+   "epms-metering-gateway-na-3702"
+  ],
+  "delay_days": {
+   "mv-switchgear-lineup-15-kv-b5da": 36,
+   "power-distribution-unit-500-kva-f36b": 26,
+   "remote-power-panel-225-a-b088": 18,
+   "epms-metering-gateway-na-3702": 5
+  },
+  "total_float_days": {
+   "mv-switchgear-lineup-15-kv-b5da": 0,
+   "power-distribution-unit-500-kva-f36b": 0,
+   "remote-power-panel-225-a-b088": 0,
+   "epms-metering-gateway-na-3702": 45
+  },
+  "activity_of_item": {
+   "mv-switchgear-lineup-15-kv-b5da": "A0660",
+   "power-distribution-unit-500-kva-f36b": "A0330",
+   "remote-power-panel-225-a-b088": "A0110",
+   "epms-metering-gateway-na-3702": "A0060"
+  },
+  "milestone_baseline_finish_day": {
+   "A0950": 116,
+   "A0960": 205,
+   "A0980": 215,
+   "A1000": 226
+  },
+  "project_duration_days": 226,
+  "n_activities": 100,
+  "trap_reason": "predecessor ids that do not exist and a PO line whose item is not on the schedule",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10249,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. Trap: predecessor ids that do not exist and a PO line whose item is not on the schedule",
+ "trap": true
+}

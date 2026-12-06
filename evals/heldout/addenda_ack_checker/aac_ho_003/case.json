@@ -1,0 +1,79 @@
+{
+ "case_id": "aac_ho_003",
+ "specialist": "addenda_ack_checker",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "bids": [
+   {
+    "path": "docs/bid_h.pdf",
+    "title": "Gitenzar Distribution Equipment"
+   },
+   {
+    "path": "docs/bid_i.pdf",
+    "title": "Bemonniox Electrical Products"
+   }
+  ],
+  "addenda": [
+   {
+    "number": 1,
+    "date": "2027-02-01",
+    "title": "Revised single-line diagram"
+   },
+   {
+    "number": 2,
+    "date": "2027-02-07",
+    "title": "Generator sound attenuation clarification"
+   },
+   {
+    "number": 3,
+    "date": "2027-02-13",
+    "title": "Updated bid form and schedule of values"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review"
+  ],
+  "per_bid": {
+   "Gitenzar Distribution Equipment": {
+    "acknowledged": [
+     1,
+     2,
+     3
+    ],
+    "missing": []
+   },
+   "Bemonniox Electrical Products": {
+    "acknowledged": [
+     1,
+     2
+    ],
+    "missing": [
+     3
+    ]
+   }
+  },
+  "ambiguous_bidders": [
+   "Gitenzar Distribution Equipment"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30153,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/bid_h.pdf",
+    "text": "We acknowledge all addenda issued to date, including Addendum No. 7."
+   },
+   {
+    "doc": "docs/bid_i.pdf",
+    "text": "Addenda Nos. 1 and 2 are acknowledged."
+   }
+  ]
+ },
+ "notes": "Trap: one bid acknowledges 'all addenda' and cites Addendum No. 7, which was never issued (only 1-3 exist); a person must confirm."
+}

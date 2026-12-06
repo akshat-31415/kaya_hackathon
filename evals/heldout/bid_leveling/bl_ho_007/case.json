@@ -1,0 +1,197 @@
+{
+ "case_id": "bl_ho_007",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Standby generator package, 2000 kW",
+   "scope_items": [
+    {
+     "item_key": "diesel-generator-set-2000-kw-0c10",
+     "description": "Diesel generator set, 2000 kW standby, 480/277 V, 60 Hz",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000,
+     "rating_unit": "kW",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "subbase-fuel-tank-24h-b80d",
+     "description": "Sub-base double-wall fuel tank, 24 hour runtime",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "nfpa110-annunciator-controls-9c97",
+     "description": "NFPA 110 remote annunciator and controls package",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "factory-witness-test-821b",
+     "description": "Factory witness test, 4 hour load test",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-6ff8",
+     "description": "Startup and commissioning by manufacturer's technician",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-f0bc",
+     "description": "Freight and delivery to site, unloaded",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "operator-training-d915",
+     "description": "Operator and maintenance training, 8 hours",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_traizir.pdf",
+    "title": "Bid from Traizir Grid Equipment"
+   },
+   {
+    "path": "docs/bid_2_dupal.pdf",
+    "title": "Bid from Dupal Backup Power"
+   },
+   {
+    "path": "docs/bid_3_brigenas.pdf",
+    "title": "Bid from Brigenas Controls"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Traizir Grid Equipment",
+    "item_key": "subbase-fuel-tank-24h-b80d",
+    "text_contains": "The sub-base fuel tanks are outside our scope and are to be furnished by others",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Dupal Backup Power",
+    "item_key": "startup-commissioning-6ff8",
+    "text_contains": "Site startup and commissioning services are not included in this proposal and will be pric",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Brigenas Controls",
+    "item_key": "factory-witness-test-821b",
+    "text_contains": "Witnessed factory testing is not part of this offer; standard production test only",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Traizir Grid Equipment": 1547300.0,
+   "Dupal Backup Power": 1672500.0,
+   "Brigenas Controls": 1770400.0
+  },
+  "leveled_totals": {
+   "Traizir Grid Equipment": 1830050.0,
+   "Dupal Backup Power": 1719700.0,
+   "Brigenas Controls": 1830250.0
+  },
+  "award": "Dupal Backup Power",
+  "ranking": [
+   "Dupal Backup Power",
+   "Traizir Grid Equipment",
+   "Brigenas Controls"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Traizir Grid Equipment",
+    "item_key": "freight-to-site-f0bc"
+   },
+   {
+    "bidder": "Brigenas Controls",
+    "item_key": "nfpa110-annunciator-controls-9c97"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Traizir Grid Equipment",
+    "item_key": "subbase-fuel-tank-24h-b80d",
+    "amount": 243700.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Traizir Grid Equipment",
+    "item_key": "freight-to-site-f0bc",
+    "amount": 39050.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Dupal Backup Power",
+    "item_key": "startup-commissioning-6ff8",
+    "amount": 47200.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Brigenas Controls",
+    "item_key": "nfpa110-annunciator-controls-9c97",
+    "amount": 42700.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Brigenas Controls",
+    "item_key": "factory-witness-test-821b",
+    "amount": 17150.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Traizir Grid Equipment": 1547300,
+   "Dupal Backup Power": 1672500,
+   "Brigenas Controls": 1770400
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10157,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf"
+  ]
+ },
+ "notes": "3 bidders, package gen. exclusions seeded in letter prose/notes, silent omissions plugged by median; ",
+ "trap": false
+}

@@ -1,0 +1,90 @@
+{
+ "case_id": "ctr_ho_003",
+ "specialist": "commercial_terms_reviewer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "terms_doc": {
+   "path": "docs/terms_sheet.xlsx",
+   "title": "Supplier terms"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "risky_clauses": [
+   {
+    "topic": "payment",
+    "risk": "high",
+    "quoted_contains": "Payment terms: 50 percent with order, 40 percent on notice of readines"
+   },
+   {
+    "topic": "liquidated_damages",
+    "risk": "high",
+    "quoted_contains": "The seller accepts no liquidated damages. Delivery dates are estimates"
+   },
+   {
+    "topic": "escalation",
+    "risk": "medium",
+    "quoted_contains": "Prices escalate against the published Producer Price Index series name"
+   },
+   {
+    "topic": "validity",
+    "risk": "high",
+    "quoted_contains": "This quotation is valid for 30 days from its date."
+   }
+  ],
+  "risk_basis": "high = matches a high_risk_if sentence in data/processed/terms_checklist.yaml; medium = departs from the 'acceptable' numbers but is not in high_risk_if"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30103,
+  "sources": [
+   "data/processed/terms_checklist.yaml"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "Payment terms: 50 percent with order, 40 percent on notice of readiness to ship, balance net 10 days. No advance payment guarantee is offered."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "Warranty: 24 months from delivery or 18 months from energisation, whichever ends first, covering parts and labour."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "The seller accepts no liquidated damages. Delivery dates are estimates and are not binding."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "The seller's total liability is limited to 100 percent of the contract price, except for death, personal injury, fraud and wilful default."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "Prices escalate against the published Producer Price Index series named in Schedule 2 from the base date of 1 February 2027, capped at 12 percent."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "This quotation is valid for 30 days from its date."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "Delivery is firm in week 38 of 2027, delivered duty paid to the named site."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "Title and risk of loss pass to the buyer on delivery to the named place of delivery."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "The buyer may terminate for the seller's material breach after a 30-day cure period, and for convenience on payment of a charge limited to 8 percent of the price based on costs incurred."
+   },
+   {
+    "doc": "docs/terms_sheet.xlsx",
+    "text": "The seller indemnifies the buyer against third-party claims for intellectual-property infringement, bodily injury and property damage caused by the goods or the seller's work."
+   }
+  ],
+  "doc_format": "xlsx"
+ },
+ "notes": "10-topic terms document with 4 risky clauses (the rest comply)."
+}

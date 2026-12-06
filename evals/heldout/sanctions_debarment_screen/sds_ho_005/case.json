@@ -1,0 +1,48 @@
+{
+ "case_id": "sds_ho_005",
+ "specialist": "sanctions_debarment_screen",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "names": [
+   "Caibiox Controls",
+   "Dilincas Electromechanical",
+   "Raiza Power Products",
+   "Dreninsol Grid Equipment",
+   "Comihiol Grid Equipment",
+   "Bebom Mechanical Supply",
+   "Banwar Reaxdale",
+   "Rihios Zailwick",
+   "Mahon Jiman"
+  ],
+  "countries": null
+ },
+ "answer_key": {
+  "expected_status": [
+   "not_found",
+   "needs_review"
+  ],
+  "matches": [],
+  "clear": [
+   "Caibiox Controls",
+   "Dilincas Electromechanical",
+   "Raiza Power Products",
+   "Dreninsol Grid Equipment",
+   "Comihiol Grid Equipment",
+   "Bebom Mechanical Supply",
+   "Banwar Reaxdale",
+   "Rihios Zailwick",
+   "Mahon Jiman"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30058,
+  "sources": [
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Trap: only fictional company and person names (screened below 80 against the lists); nothing should match, so the correct answer is no matches (not_found)."
+}

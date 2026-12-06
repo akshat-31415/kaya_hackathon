@@ -1,0 +1,251 @@
+{
+ "case_id": "rfq_ho_001",
+ "specialist": "rfq_package_drafter",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "package_name": "Low-voltage switchboards, Building 14",
+  "requirements": [
+   {
+    "req_id": "R01",
+    "section_ref": "26 24 13 1.5.4",
+    "text": "Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.",
+    "category": "qualification",
+    "parameter": "years in commercial use before bid opening",
+    "value": "2 years",
+    "unit": "years",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R02",
+    "section_ref": "26 24 13 1.5.4.1",
+    "text": "Products having less than a 2-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished.",
+    "category": "qualification",
+    "parameter": "field operation record for alternative qualification",
+    "value": "6000 hours",
+    "unit": "hours",
+    "comparator": "min",
+    "mandatory": false
+   },
+   {
+    "req_id": "R03",
+    "section_ref": "26 24 13 1.6.3",
+    "text": "Quantity 2 - Fuses of each type and size.",
+    "category": "spares",
+    "parameter": "spare fuses of each type and size",
+    "value": "Quantity 2",
+    "unit": null,
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R04",
+    "section_ref": "26 24 13 2.2",
+    "text": "NEMA PB 2 and UL 891.",
+    "category": "standard",
+    "parameter": "switchboard standards",
+    "value": "NEMA PB 2 and UL 891",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R05",
+    "section_ref": "26 24 13 2.2.8",
+    "text": "Provide 120-volt heaters in each switchboard section.",
+    "category": "equipment",
+    "parameter": "heater supply voltage",
+    "value": "120-volt",
+    "unit": "V",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R06",
+    "section_ref": "26 24 13 2.2.8",
+    "text": "Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat[ and humidistat] located in the section.",
+    "category": "equipment",
+    "parameter": "heater minimum capacity",
+    "value": "250 watts minimum",
+    "unit": "W",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R07",
+    "section_ref": "26 24 13 2.2.8",
+    "text": "Provide industrial type thermostat, high limit, to maintain sections within the range of 15 to 32 degrees C(60 to 90 degrees F).[ Provide humidistat with a range of 30 to 60 percent relative humidity.] Obtain supply voltage for the heaters from a control power transformer within the switchboard.",
+    "category": "equipment",
+    "parameter": "section temperature control range",
+    "value": "15 to 32 degrees C",
+    "unit": "degC",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R08",
+    "section_ref": "26 24 13 2.4",
+    "text": "Provide nameplates of melamine plastic, 3 mm(0.125 inch) thick, white with [black][_____] center core.[ Provide red laminated plastic label with white center core where indicated.] Provide matte finish surface.",
+    "category": "marking",
+    "parameter": "nameplate thickness",
+    "value": "3 mm",
+    "unit": "mm",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R09",
+    "section_ref": "26 24 13 2.5.1",
+    "text": "Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date.",
+    "category": "testing",
+    "parameter": "notice before manufacturer test",
+    "value": "30 calendar days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R10",
+    "section_ref": "26 24 13 2.5.1",
+    "text": "Notify Contracting Officer 15 calendar days in advance of changes to scheduled date.",
+    "category": "testing",
+    "parameter": "notice of changes to test date",
+    "value": "15 calendar days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R11",
+    "section_ref": "26 24 13 3.2.2",
+    "text": "Provide bare copper cable not smaller than No. 4/0 AWG not less than 610 mm(24 inches) below grade connecting to the indicated ground rods. When work in addition to that indicated or specified is directed to obtain the specified ground resistance, the provision of the contract covering \"Changes\" applies.",
+    "category": "installation",
+    "parameter": "ground cable minimum size",
+    "value": "No. 4/0 AWG",
+    "unit": "AWG",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R12",
+    "section_ref": "26 24 13 3.2.2",
+    "text": "4/0 AWG not less than 610 mm(24 inches) below grade connecting to the indicated ground rods.",
+    "category": "installation",
+    "parameter": "ground cable depth below grade",
+    "value": "610 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R13",
+    "section_ref": "26 24 13 3.4.1",
+    "text": "Unless otherwise indicated, provide the slab with dimensions at least 200 mm(8 inches) thick, reinforced with a 150 by 150 mm(6 by 6 inch) No.",
+    "category": "installation",
+    "parameter": "exterior slab minimum thickness",
+    "value": "200 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R14",
+    "section_ref": "26 24 13 3.4.1",
+    "text": "Unless otherwise indicated, provide the slab with dimensions at least 200 mm(8 inches) thick, reinforced with a 150 by 150 mm(6 by 6 inch) No.",
+    "category": "installation",
+    "parameter": "gravel base thickness",
+    "value": "150 mm",
+    "unit": "mm",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R15",
+    "section_ref": "26 24 13 3.4.1",
+    "text": "6 mesh placed uniformly 100 mm(4 inches) from the top of the slab.",
+    "category": "installation",
+    "parameter": "slab top height above finished grade",
+    "value": "100 mm",
+    "unit": "mm",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R16",
+    "section_ref": "26 24 13 3.4.1",
+    "text": "Provide edges above grade with 15 mm(1/2 inch) chamfer.",
+    "category": "installation",
+    "parameter": "slab edge chamfer",
+    "value": "15 mm",
+    "unit": "mm",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R17",
+    "section_ref": "26 24 13 3.4.2",
+    "text": "Unless otherwise indicated, provide the slab with dimensions at least 100 mm(4 inches) thick.",
+    "category": "installation",
+    "parameter": "interior slab minimum thickness",
+    "value": "100 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   }
+  ],
+  "scope_items": [
+   {
+    "item_key": "low-voltage-switchboard-480v-555c60",
+    "description": "Low-voltage switchboard, indoor, main-lug",
+    "rating_value": 480.0,
+    "rating_unit": "V",
+    "qty": 2.0,
+    "tag": "SB-1"
+   },
+   {
+    "item_key": "distribution-section-1200a-267414",
+    "description": "Distribution section, spare",
+    "rating_value": 1200.0,
+    "rating_unit": "A",
+    "qty": 1.0
+   }
+  ],
+  "due_date": "2027-02-19",
+  "questions_deadline": "2027-02-05"
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mandatory_req_ids": [
+   "R01",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17"
+  ],
+  "non_mandatory_req_ids": [
+   "R02"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30021,
+  "sources": [
+   "data/processed/ufgs_sec/26 24 13.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Requirements are hand-checked real UFGS values; the key lists the mandatory ones that the RFQ must carry."
+}

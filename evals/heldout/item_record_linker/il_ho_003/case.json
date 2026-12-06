@@ -1,0 +1,1074 @@
+{
+ "case_id": "il_ho_003",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "Zanio Controls busway, ZCR-2000B, 2,000 A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Zanio Controls busway, ZCR-2000B, 2,000 A, ship to site",
+     "manufacturer": null,
+     "model": "ZCR-2000B",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "Line 23 - uninterruptible power supply 500KVA - Sobri Backup Power SBW-500F - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 23 - uninterruptible power supply 500KVA - Sobri Backup Power SBW-500F - lead time as noted",
+     "manufacturer": "Sobri Backup Power",
+     "model": null,
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "JORALAIM MECHANICAL jmx-800e 800 A qty 2 @ $492,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "JORALAIM MECHANICAL jmx-800e 800 A qty 2 @ $492,000",
+     "manufacturer": "JORALAIM MECHANICAL",
+     "model": "jmx-800e",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-010",
+    "text": "T-1 Pad-Mounted Transformer - rated 2,000 kVA. Provide per paragraph 2.1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "T-1 Pad-Mounted Transformer - rated 2,000 kVA. Provide per paragraph 2.1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-013",
+    "text": "Line 4 - busway 1200 amp - Zanio Controls ZCR 1200G - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 4 - busway 1200 amp - Zanio Controls ZCR 1200G - lead time as noted",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCR 1200G",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "Bus duct 3000A (basis: see schedule, mark BW-2)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Bus duct 3000A (basis: see schedule, mark BW-2)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-2"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-007",
+    "text": "PDE Equipment transformer, PDW-2000B, 2,000 kVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PDE Equipment transformer, PDW-2000B, 2,000 kVA, ship to site",
+     "manufacturer": "PDE Equipment",
+     "model": "PDW-2000B",
+     "rating_value": 2000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "LP-1 Panelboard - rated 600 amp. Provide per paragraph 2.6.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "LP-1 Panelboard - rated 600 amp. Provide per paragraph 2.6.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "ATS-2 Automatic Transfer Switch - rated 3000 A. Provide per paragraph 2.7.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS-2 Automatic Transfer Switch - rated 3000 A. Provide per paragraph 2.7.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-2"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "Invoice line: plug-in busway, Zanio Controls, zcr-2000b, 2000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: plug-in busway, Zanio Controls, zcr-2000b, 2000 A",
+     "manufacturer": "Zanio Controls",
+     "model": "zcr-2000b",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "Section 26: provide plug-in busway, 2000A, 3-phase 60 Hz, tag BW-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide plug-in busway, 2000A, 3-phase 60 Hz, tag BW-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "Invoice line: branch panel, DOFIOX POWER, dpt-600d, 600 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: branch panel, DOFIOX POWER, dpt-600d, 600 amp",
+     "manufacturer": "DOFIOX POWER",
+     "model": "dpt-600d",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Submittal 15: Busway, Zanio Controls, cat. no. zcr-1200g, 1200-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 15: Busway, Zanio Controls, cat. no. zcr-1200g, 1200-amp",
+     "manufacturer": "Zanio Controls",
+     "model": "zcr-1200g",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Product data: Zanio Controls ZCX-5000H - switchboard - 5000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Zanio Controls ZCX-5000H - switchboard - 5000 amp",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCX-5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "DPP Products dpt-600d data sheet, 600 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DPP Products dpt-600d data sheet, 600 A",
+     "manufacturer": "DPP Products",
+     "model": "dpt-600d",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-006",
+    "text": "Zanio Controls auto transfer switch, ZCM 600C, 600 A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Zanio Controls auto transfer switch, ZCM 600C, 600 A, ship to site",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCM 600C",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "ATS-1 Automatic Transfer Switch - rated 2000 A. Provide per paragraph 2.1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS-1 Automatic Transfer Switch - rated 2000 A. Provide per paragraph 2.1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-1"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-001",
+    "text": "Rec'd 3 EA DPP Products DPT600D s/n 791283",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 3 EA DPP Products DPT600D s/n 791283",
+     "manufacturer": "DPP Products",
+     "model": "DPT600D",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-010",
+    "text": "Cebiome Power Equipment: furnish Bribriwos Power BPR-3000H busway, 3,000 A, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Cebiome Power Equipment: furnish Bribriwos Power BPR-3000H busway, 3,000 A, qty 1",
+     "manufacturer": "Bribriwos Power",
+     "model": "BPR-3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "LP-2 Panelboard - rated 800 A. Provide per paragraph 2.6.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "LP-2 Panelboard - rated 800 A. Provide per paragraph 2.6.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-2"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "Invoice line: distribution switchboard, BRIBRIWOS POWER, BPW 3000H, 3000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: distribution switchboard, BRIBRIWOS POWER, BPW 3000H, 3000A",
+     "manufacturer": "BRIBRIWOS POWER",
+     "model": "BPW 3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-008",
+    "text": "busway zcr-1200g 1,200 A - progress billing 26%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "busway zcr-1200g 1,200 A - progress billing 26%",
+     "manufacturer": "Zanio Controls",
+     "model": "zcr-1200g",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "2000 amp busway (ZANIO CONTROLS, model zcr-2000b) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "2000 amp busway (ZANIO CONTROLS, model zcr-2000b) per spec section",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "zcr-2000b",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Ups module 500 kVA (basis: see schedule, mark UPS-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Ups module 500 kVA (basis: see schedule, mark UPS-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-015",
+    "text": "Line 4 - switchboard 4,000 A - Zanio Controls ZCK 4000B - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 4 - switchboard 4,000 A - Zanio Controls ZCK 4000B - lead time as noted",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCK 4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "LIGHTING PANELBOARD 600 A DOFIOX POWER DPT-600D",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "LIGHTING PANELBOARD 600 A DOFIOX POWER DPT-600D",
+     "manufacturer": null,
+     "model": "DPT-600D",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-010",
+    "text": "PO ln 59: Zanio Controls ZCK 1200E / 1200 A / transfer switch",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 59: Zanio Controls ZCK 1200E / 1200 A / transfer switch",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCK 1200E",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "DOFIOX POWER transfer switch, dpk-2000d, 2000 amp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DOFIOX POWER transfer switch, dpk-2000d, 2000 amp, ship to site",
+     "manufacturer": "DOFIOX POWER",
+     "model": "dpk-2000d",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "Bribriwos Power Equipment BPW 3000H data sheet, 3,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Bribriwos Power Equipment BPW 3000H data sheet, 3,000 A",
+     "manufacturer": null,
+     "model": "BPW 3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "ATS-3 Automatic Transfer Switch - rated 600 A. Provide per paragraph 2.9.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS-3 Automatic Transfer Switch - rated 600 A. Provide per paragraph 2.9.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-3"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-011",
+    "text": "PO ln 73: ZANIO CONTROLS ZCK 4000B / 4000 amp / SWBD",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 73: ZANIO CONTROLS ZCK 4000B / 4000 amp / SWBD",
+     "manufacturer": null,
+     "model": "ZCK 4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Dofiox Power dpk-2000d data sheet, 2,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Dofiox Power dpk-2000d data sheet, 2,000 A",
+     "manufacturer": null,
+     "model": "dpk-2000d",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-006",
+    "text": "Rec'd 2 EA Zanio Controls zcr-1200g s/n 379986",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA Zanio Controls zcr-1200g s/n 379986",
+     "manufacturer": "Zanio Controls",
+     "model": "zcr-1200g",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "Cansom Mechanical Supply: furnish BPE Equipment BPW 3000H SWBD, 3000-amp, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Cansom Mechanical Supply: furnish BPE Equipment BPW 3000H SWBD, 3000-amp, qty 2",
+     "manufacturer": "BPE Equipment",
+     "model": "BPW 3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-009",
+    "text": "Cansom Mechanical Supply: furnish BRIBRIWOS POWER BPR-3000H plug-in busway, 3000A, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Cansom Mechanical Supply: furnish BRIBRIWOS POWER BPR-3000H plug-in busway, 3000A, qty 3",
+     "manufacturer": "BRIBRIWOS POWER",
+     "model": "BPR-3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-011",
+    "text": "Line 2 - ATS 600A - Zanio Controls ZCM-600C - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 2 - ATS 600A - Zanio Controls ZCM-600C - lead time as noted",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCM-600C",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-009",
+    "text": "switchboard ZCK4000B 4000A - progress billing 28%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "switchboard ZCK4000B 4000A - progress billing 28%",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCK4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-012",
+    "text": "Cebiome Power Equipment: furnish ZANIO CONTROLS ZCX5000H distribution switchboard, 5000-amp, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Cebiome Power Equipment: furnish ZANIO CONTROLS ZCX5000H distribution switchboard, 5000-amp, qty 2",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "ZCX5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Product data: JORALAIM MECHANICAL JMT3000B - transfer switch - 3000-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: JORALAIM MECHANICAL JMT3000B - transfer switch - 3000-amp",
+     "manufacturer": "JORALAIM MECHANICAL",
+     "model": "JMT3000B",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-005",
+    "text": "Rec'd 1 EA Zanio Controls ZCX5000H s/n 106859",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Zanio Controls ZCX5000H s/n 106859",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCX5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "2000 amp busway (Zanio Controls, model zcr-2000b) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "2000 amp busway (Zanio Controls, model zcr-2000b) per spec section",
+     "manufacturer": "Zanio Controls",
+     "model": "zcr-2000b",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-011",
+    "text": "Bus duct 1200A (basis: see schedule, mark BW-7)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Bus duct 1200A (basis: see schedule, mark BW-7)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-7"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-003",
+    "text": "Rec'd 3 EA JORALAIM MECHANICAL jmx-800e s/n 332741",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 3 EA JORALAIM MECHANICAL jmx-800e s/n 332741",
+     "manufacturer": null,
+     "model": "jmx-800e",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-005",
+    "text": "Joralaim Mechanical ATS, JMT-3000B, 3000A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Joralaim Mechanical ATS, JMT-3000B, 3000A, ship to site",
+     "manufacturer": "Joralaim Mechanical",
+     "model": "JMT-3000B",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-008",
+    "text": "SWITCHBOARD 5,000 A ZANIO CONTROLS ZCX 5000H",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SWITCHBOARD 5,000 A ZANIO CONTROLS ZCX 5000H",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "ZCX 5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-014",
+    "text": "Line 28 - distribution switchboard 4,000 A - Zanio Controls ZCK-4000B - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 28 - distribution switchboard 4,000 A - Zanio Controls ZCK-4000B - lead time as noted",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCK-4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "automatic transfer switch jmt-3000b 3000 amp - progress billing 13%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "automatic transfer switch jmt-3000b 3000 amp - progress billing 13%",
+     "manufacturer": "JORALAIM MECHANICAL",
+     "model": "jmt-3000b",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "600 A lighting panelboard (Dofiox Power, model DPT-600D) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "600 A lighting panelboard (Dofiox Power, model DPT-600D) per spec section",
+     "manufacturer": "Dofiox Power",
+     "model": "DPT-600D",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "SWBD 3000A BRIBRIWOS POWER EQUIPMENT BPW-3000H",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SWBD 3000A BRIBRIWOS POWER EQUIPMENT BPW-3000H",
+     "manufacturer": "Bribriwos Power Equipment",
+     "model": "bpw-3000h",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "Invoice line: SWBD, Zanio Controls, ZCX-5000H, 5000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: SWBD, Zanio Controls, ZCX-5000H, 5000 A",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCX-5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "Product data: ZANIO CONTROLS ZCR-2000B - plug-in busway - 2000-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: ZANIO CONTROLS ZCR-2000B - plug-in busway - 2000-amp",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "ZCR-2000B",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "PINPAIS DISTRIBUTION pdw-2000b 2 MVA qty 3 @ $278,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PINPAIS DISTRIBUTION pdw-2000b 2 MVA qty 3 @ $278,000",
+     "manufacturer": "PINPAIS DISTRIBUTION",
+     "model": "pdw-2000b",
+     "rating_value": 2.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-002",
+    "text": "Delivery ticket: SWBD BPW-3000H (Bribriwos Power Equipment) 3000A crate 8 of 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: SWBD BPW-3000H (Bribriwos Power Equipment) 3000A crate 8 of 2",
+     "manufacturer": null,
+     "model": "BPW-3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-007",
+    "text": "ZANIO CONTROLS ZCK-4000B - 4000 amp - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ZANIO CONTROLS ZCK-4000B - 4000 amp - signed for",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "ZCK-4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "SB-1 Switchboard - rated 3000 A. Provide per paragraph 2.2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SB-1 Switchboard - rated 3000 A. Provide per paragraph 2.2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-009",
+    "text": "Zanio Controls busway, ZCR1200G, 1200-amp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Zanio Controls busway, ZCR1200G, 1200-amp, ship to site",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCR1200G",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "Line 13 - lighting panelboard 600A - Dofiox Power Products DPT 600D - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 13 - lighting panelboard 600A - Dofiox Power Products DPT 600D - lead time as noted",
+     "manufacturer": "Dofiox Power Products",
+     "model": "DPT 600D",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Submittal 18: Auto Transfer Switch, ZANIO CONTROLS, cat. no. ZCK-1200E, 1200 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 18: Auto Transfer Switch, ZANIO CONTROLS, cat. no. ZCK-1200E, 1200 A",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "ZCK-1200E",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "3000A ATS (Joralaim Mechanical Supply, model JMT-3000B) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "3000A ATS (Joralaim Mechanical Supply, model JMT-3000B) per spec section",
+     "manufacturer": "Joralaim Mechanical Supply",
+     "model": "JMT-3000B",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-004",
+    "text": "Delivery ticket: padmount transformer pdw-2000b (PDE Equipment) 2000KVA crate 6 of 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: padmount transformer pdw-2000b (PDE Equipment) 2000KVA crate 6 of 2",
+     "manufacturer": "PDE Equipment",
+     "model": "pdw-2000b",
+     "rating_value": 2000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "400-amp lighting panelboard (TOGIX MECHANICAL, model TMK400B) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "400-amp lighting panelboard (TOGIX MECHANICAL, model TMK400B) per spec section",
+     "manufacturer": "TOGIX MECHANICAL",
+     "model": "TMK400B",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001",
+    "INV-001",
+    "PO-001",
+    "DEL-001",
+    "SUB-001",
+    "BID-001",
+    "BID-002"
+   ],
+   [
+    "SPE-002",
+    "DEL-002",
+    "PO-002",
+    "INV-002",
+    "SUB-002",
+    "BID-003"
+   ],
+   [
+    "SPE-003",
+    "INV-003",
+    "DEL-003"
+   ],
+   [
+    "BID-004"
+   ],
+   [
+    "SPE-004",
+    "SUB-003",
+    "PO-003"
+   ],
+   [
+    "SPE-005",
+    "INV-004",
+    "SUB-004",
+    "BID-005",
+    "BID-006",
+    "PO-004"
+   ],
+   [
+    "SPE-006",
+    "SUB-005",
+    "BID-007",
+    "INV-005",
+    "PO-005"
+   ],
+   [
+    "SPE-007",
+    "BID-008"
+   ],
+   [
+    "SPE-008",
+    "BID-009",
+    "BID-010"
+   ],
+   [
+    "SPE-009",
+    "BID-011",
+    "PO-006"
+   ],
+   [
+    "SPE-010",
+    "INV-006",
+    "PO-007",
+    "DEL-004"
+   ],
+   [
+    "DEL-005",
+    "PO-008",
+    "INV-007",
+    "SUB-006",
+    "BID-012"
+   ],
+   [
+    "SPE-011",
+    "BID-013",
+    "PO-009",
+    "DEL-006",
+    "INV-008",
+    "SUB-007"
+   ],
+   [
+    "PO-010",
+    "SUB-008"
+   ],
+   [
+    "BID-014",
+    "BID-015",
+    "PO-011",
+    "INV-009",
+    "DEL-007"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "PO-004",
+    "PO-009"
+   ],
+   [
+    "BID-006",
+    "BID-013"
+   ],
+   [
+    "SUB-004",
+    "SUB-007"
+   ],
+   [
+    "INV-004",
+    "INV-008"
+   ],
+   [
+    "SPE-005",
+    "SPE-011"
+   ],
+   [
+    "PO-006",
+    "PO-010"
+   ],
+   [
+    "DEL-005",
+    "DEL-007"
+   ],
+   [
+    "BID-012",
+    "BID-015"
+   ],
+   [
+    "PO-008",
+    "PO-011"
+   ],
+   [
+    "INV-007",
+    "INV-009"
+   ]
+  ],
+  "n_records": 61,
+  "n_items": 15,
+  "n_systems": 6,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10263,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "15 true items across 6 systems with varied wording/units; 3 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

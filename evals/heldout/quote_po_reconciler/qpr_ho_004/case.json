@@ -1,0 +1,54 @@
+{
+ "case_id": "qpr_ho_004",
+ "specialist": "quote_po_reconciler",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "quote_doc": {
+   "path": "docs/quote.pdf",
+   "title": "Quote"
+  },
+  "po_doc": {
+   "path": "docs/purchase_order_scan.png",
+   "title": "Purchase order"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mismatches": [
+   {
+    "field": "unit_price",
+    "line_refs": [
+     "2"
+    ]
+   },
+   {
+    "field": "extended",
+    "line_refs": [
+     "2"
+    ]
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30114,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/quote.pdf",
+    "text": "39,370.04"
+   },
+   {
+    "doc": "docs/purchase_order_scan.png",
+    "text": "36,614.14"
+   }
+  ],
+  "doc_formats": [
+   "pdf",
+   "png"
+  ]
+ },
+ "notes": "PO derived from the quote with seeded differences. Where qty or unit price differs, the PO extended amount is recomputed, so the key also lists extended. Quote and PO use different layouts, column names and date formats."
+}

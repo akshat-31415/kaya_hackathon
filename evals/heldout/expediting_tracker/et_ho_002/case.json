@@ -1,0 +1,416 @@
+{
+ "case_id": "et_ho_002",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_002_10252",
+  "pos": [
+   {
+    "po_number": "4504401",
+    "vendor": {
+     "name": "Zelas Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "battery-cabinet-string-600-v-dc",
+      "description": "Battery cabinet string 600 V DC",
+      "qty": 2.0,
+      "unit_price": 41000.0,
+      "promised_date": "2027-12-31",
+      "need_date": "2028-01-22"
+     },
+     {
+      "line": "20",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 4.0,
+      "unit_price": 203000.0,
+      "promised_date": "2028-02-14",
+      "need_date": "2028-02-13"
+     }
+    ]
+   },
+   {
+    "po_number": "4504443",
+    "vendor": {
+     "name": "Codim Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw",
+      "description": "Diesel generator set 2000 kW",
+      "qty": 3.0,
+      "unit_price": 708000.0,
+      "promised_date": "2028-02-07",
+      "need_date": "2028-02-29"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a",
+      "description": "Busway run 3000 A",
+      "qty": 4.0,
+      "unit_price": 33000.0,
+      "promised_date": "2028-02-04",
+      "need_date": "2028-03-07"
+     },
+     {
+      "line": "30",
+      "item_key": "static-transfer-switch-800-a",
+      "description": "Static transfer switch 800 A",
+      "qty": 4.0,
+      "unit_price": 742000.0,
+      "promised_date": "2027-11-29",
+      "need_date": "2027-12-02"
+     }
+    ]
+   },
+   {
+    "po_number": "4504461",
+    "vendor": {
+     "name": "Jicajon Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "pad-mounted-transformer-2500-kva",
+      "description": "Pad-mounted transformer 2500 kVA",
+      "qty": 1.0,
+      "unit_price": 210000.0,
+      "promised_date": "2027-12-21",
+      "need_date": "2027-12-18"
+     },
+     {
+      "line": "20",
+      "item_key": "load-bank-2000-kw",
+      "description": "Load bank 2000 kW",
+      "qty": 4.0,
+      "unit_price": 872000.0,
+      "promised_date": "2027-12-12",
+      "need_date": "2028-01-01"
+     },
+     {
+      "line": "30",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 3.0,
+      "unit_price": 254000.0,
+      "promised_date": "2027-10-12",
+      "need_date": "2027-10-19"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<d945d8.1@zelas.example>",
+    "received_at": "2027-04-06T16:44:00Z",
+    "from_addr": "nikas.velton@zelas-mail.example",
+    "subject": "On Hold: PO 4504401",
+    "body": "Automatic transfer switch 3000 A on PO 4504401 (line 20) is on credit hold pending the revised terms; no production until released.\n\nBest regards,\nNikas Velton\nOrder Desk, Zelas Switchgear Works"
+   },
+   {
+    "message_id": "<20030ea.16@buyerco-procurement.example>",
+    "received_at": "2027-04-07T16:46:00Z",
+    "from_addr": "tronde.cexstone@buyerco-procurement.example",
+    "subject": "Chasing 4504443",
+    "body": "Following up on PO 4504443 line 30, please confirm the current ship date.\n\nTronde Cexstone\nProcurement"
+   },
+   {
+    "message_id": "<305ea59.3@codim.example>",
+    "received_at": "2027-04-07T16:48:00Z",
+    "from_addr": "dibro.sexwick@codim-mail.example",
+    "subject": "Revised ship date - PO 4504443",
+    "body": "Hi, quick note. Production slot for Busway run 3000 A on PO 4504443 (line 20) moved. Please change the promise date to March 1, 2028.\n\nBest regards,\nDibro Sexwick\nOrder Desk, Codim Mechanical Supply"
+   },
+   {
+    "message_id": "<1fdb4be.2@codim.example>",
+    "received_at": "2027-04-07T17:51:00Z",
+    "from_addr": "dibro.sexwick@codim-mail.example",
+    "subject": "Revised ship date - PO 4504443",
+    "body": "Per our call, your order 4504443, item 10 (Diesel generator set 2000 kW) is now scheduled for Sat Mar 4 2028. Please update your records.\n\nBest regards,\nDibro Sexwick\nOrder Desk, Codim Mechanical Supply"
+   },
+   {
+    "message_id": "<1945957.14@zelas.example>",
+    "received_at": "2027-04-07T18:00:00Z",
+    "from_addr": "nikas.velton@zelas-mail.example",
+    "subject": "Fwd: ship date PO 5331316",
+    "body": "FYI, see below, not sure if this concerns your job.\n\n---------- Forwarded message ----------\nFrom: logistics@zelas-mail.example\nSubject: ship date PO 5331316\n\nPO 5331316 line 10 now ships March 9, 2028.\n\n\nBest regards,\nNikas Velton\nOrder Desk, Zelas Switchgear Works"
+   },
+   {
+    "message_id": "<45b1bd6.4@zelas.example>",
+    "received_at": "2027-04-08T21:23:00Z",
+    "from_addr": "nikas.velton@zelas-mail.example",
+    "subject": "Quantity amendment 4504401",
+    "body": "Per your change order, PO#4504401 ln 10 is amended to a quantity of 1.\n\nBest regards,\nNikas Velton\nOrder Desk, Zelas Switchgear Works"
+   },
+   {
+    "message_id": "<40c6749.13@zelas.example>",
+    "received_at": "2027-04-09T00:48:00Z",
+    "from_addr": "nikas.velton@zelas-mail.example",
+    "subject": "Where we stand on 4504401",
+    "body": "PO#4504401 ln 10: still waiting on the engine vendor. Possibly Jan 23, 2028, please do not rely on this until we confirm.\n\nBest regards,\nNikas Velton\nOrder Desk, Zelas Switchgear Works"
+   },
+   {
+    "message_id": "<f875ab.5@jicajon.example>",
+    "received_at": "2027-04-11T00:56:00Z",
+    "from_addr": "kovom.poxdale@jicajon-mail.example",
+    "subject": "RE: PO 4504461 status",
+    "body": "Confirming revised delivery for PO#4504461 ln 20: Jan 5, 2028. Order acknowledgement revision to follow.\n\nBest regards,\nKovom Poxdale\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<1196d07.6@jicajon.example>",
+    "received_at": "2027-04-11T20:05:00Z",
+    "from_addr": "kovom.poxdale@jicajon-mail.example",
+    "subject": "Quantity amendment 4504461",
+    "body": "Per your change order, PO#4504461 ln 10 is amended to a quantity of 2.\n\nBest regards,\nKovom Poxdale\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<35f5a39.7@jicajon.example>",
+    "received_at": "2027-04-11T21:14:00Z",
+    "from_addr": "kovom.poxdale@jicajon-mail.example",
+    "subject": "RE: PO 4504461 status",
+    "body": "Hi, quick note. Production slot for PO#4504461 ln 30 moved. Please change the promise date to November 9, 2027.\n\nBest regards,\nKovom Poxdale\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<2c29c24.8@jicajon.example>",
+    "received_at": "2027-04-12T17:15:00Z",
+    "from_addr": "kovom.poxdale@jicajon-mail.example",
+    "subject": "Revised ship date - PO 4504461",
+    "body": "Confirming revised delivery for UPS module 800 kVA on PO 4504461 (line 30): December 20, 2027. Order acknowledgement revision to follow.\n\nBest regards,\nKovom Poxdale\nOrder Desk, Jicajon Fabrication\n\nOn Apr 11, 2027, Kovom Poxdale wrote:\n> Hi, quick note. Production slot for PO#4504461 ln 30 moved. Please change the promise date to November 9, 2027.\n> \n> Best regards,\n> Kovom Poxdale\n> Order Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<12a3173.15@buyerco-procurement.example>",
+    "received_at": "2027-04-13T00:25:00Z",
+    "from_addr": "tronde.cexstone@buyerco-procurement.example",
+    "subject": "Chasing 4504443",
+    "body": "Hi, any update on PO 4504443 line 30? Site needs a firm date this week.\n\nTronde Cexstone\nProcurement"
+   },
+   {
+    "message_id": "<5ca8f1b.9@jicajon.example>",
+    "received_at": "2027-04-13T17:55:00Z",
+    "from_addr": "kovom.poxdale@jicajon-mail.example",
+    "subject": "RE: PO 4504461 status",
+    "body": "Good news, UPS module 800 kVA on PO 4504461 (line 30) is ahead of plan; we can now ship on December 8th, 2027.\n\nBest regards,\nKovom Poxdale\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<4e8617c.10@codim.example>",
+    "received_at": "2027-04-14T21:18:00Z",
+    "from_addr": "dibro.sexwick@codim-mail.example",
+    "subject": "RE: PO 4504443 status",
+    "body": "Confirming revised delivery for Static transfer switch 800 A on PO 4504443 (line 30): Jan 8, 2028. Order acknowledgement revision to follow.\n\nBest regards,\nDibro Sexwick\nOrder Desk, Codim Mechanical Supply"
+   },
+   {
+    "message_id": "<2dfa82c.11@codim.example>",
+    "received_at": "2027-04-16T00:46:00Z",
+    "from_addr": "dibro.sexwick@codim-mail.example",
+    "subject": "Revised ship date - PO 4504443",
+    "body": "Hi, quick note. Production slot for Busway run 3000 A on PO 4504443 (line 20) moved. Please change the promise date to March 29th, 2028.\n\nBest regards,\nDibro Sexwick\nOrder Desk, Codim Mechanical Supply"
+   },
+   {
+    "message_id": "<5080c25.12@jicajon.example>",
+    "received_at": "2027-04-16T01:50:00Z",
+    "from_addr": "kovom.poxdale@jicajon-mail.example",
+    "subject": "Quantity amendment 4504461",
+    "body": "As discussed, we are splitting your order 4504461, item 20 (Load bank 2000 kW): the order quantity is now 3 units under this line.\n\nBest regards,\nKovom Poxdale\nOrder Desk, Jicajon Fabrication"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4504401|10": "2027-12-31",
+   "4504401|20": "2028-02-14",
+   "4504443|10": "2028-03-04",
+   "4504443|20": "2028-03-29",
+   "4504443|30": "2028-01-08",
+   "4504461|10": "2027-12-21",
+   "4504461|20": "2028-01-05",
+   "4504461|30": "2027-12-08"
+  },
+  "slips": [
+   {
+    "po_number": "4504443",
+    "line": "20",
+    "slip_days": 26,
+    "flag_on_message_id": "<305ea59.3@codim.example>",
+    "vs_need_date_days": -6
+   },
+   {
+    "po_number": "4504443",
+    "line": "10",
+    "slip_days": 26,
+    "flag_on_message_id": "<1fdb4be.2@codim.example>",
+    "vs_need_date_days": 4
+   },
+   {
+    "po_number": "4504461",
+    "line": "20",
+    "slip_days": 24,
+    "flag_on_message_id": "<f875ab.5@jicajon.example>",
+    "vs_need_date_days": 4
+   },
+   {
+    "po_number": "4504461",
+    "line": "30",
+    "slip_days": 28,
+    "flag_on_message_id": "<35f5a39.7@jicajon.example>",
+    "vs_need_date_days": 21
+   },
+   {
+    "po_number": "4504461",
+    "line": "30",
+    "slip_days": 41,
+    "flag_on_message_id": "<2c29c24.8@jicajon.example>",
+    "vs_need_date_days": 62
+   },
+   {
+    "po_number": "4504443",
+    "line": "30",
+    "slip_days": 40,
+    "flag_on_message_id": "<4e8617c.10@codim.example>",
+    "vs_need_date_days": 37
+   },
+   {
+    "po_number": "4504443",
+    "line": "20",
+    "slip_days": 28,
+    "flag_on_message_id": "<2dfa82c.11@codim.example>",
+    "vs_need_date_days": 22
+   }
+  ],
+  "restart_after_message": 8,
+  "n_messages": 16,
+  "updates": [
+   {
+    "po_number": "4504401",
+    "line": "20",
+    "field": "status",
+    "old": null,
+    "new": "on hold",
+    "message_id": "<d945d8.1@zelas.example>"
+   },
+   {
+    "po_number": "4504443",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-02-04",
+    "new": "2028-03-01",
+    "message_id": "<305ea59.3@codim.example>"
+   },
+   {
+    "po_number": "4504443",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2028-02-07",
+    "new": "2028-03-04",
+    "message_id": "<1fdb4be.2@codim.example>"
+   },
+   {
+    "po_number": "4504401",
+    "line": "10",
+    "field": "qty",
+    "old": "2",
+    "new": "1",
+    "message_id": "<45b1bd6.4@zelas.example>"
+   },
+   {
+    "po_number": "4504461",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-12-12",
+    "new": "2028-01-05",
+    "message_id": "<f875ab.5@jicajon.example>"
+   },
+   {
+    "po_number": "4504461",
+    "line": "10",
+    "field": "qty",
+    "old": "1",
+    "new": "2",
+    "message_id": "<1196d07.6@jicajon.example>"
+   },
+   {
+    "po_number": "4504461",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-10-12",
+    "new": "2027-11-09",
+    "message_id": "<35f5a39.7@jicajon.example>"
+   },
+   {
+    "po_number": "4504461",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-11-09",
+    "new": "2027-12-20",
+    "message_id": "<2c29c24.8@jicajon.example>"
+   },
+   {
+    "po_number": "4504461",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-12-20",
+    "new": "2027-12-08",
+    "message_id": "<5ca8f1b.9@jicajon.example>"
+   },
+   {
+    "po_number": "4504443",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-11-29",
+    "new": "2028-01-08",
+    "message_id": "<4e8617c.10@codim.example>"
+   },
+   {
+    "po_number": "4504443",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-03-01",
+    "new": "2028-03-29",
+    "message_id": "<2dfa82c.11@codim.example>"
+   },
+   {
+    "po_number": "4504461",
+    "line": "20",
+    "field": "qty",
+    "old": "4",
+    "new": "3",
+    "message_id": "<5080c25.12@jicajon.example>"
+   }
+  ],
+  "final_qty": {
+   "4504401|10": 1.0,
+   "4504401|20": 4.0,
+   "4504443|10": 3.0,
+   "4504443|20": 4.0,
+   "4504443|30": 4.0,
+   "4504461|10": 2.0,
+   "4504461|20": 3.0,
+   "4504461|30": 3.0
+  },
+  "lines_after_need_date": [
+   "4504401|20",
+   "4504443|10",
+   "4504443|20",
+   "4504443|30",
+   "4504461|10",
+   "4504461|20",
+   "4504461|30"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10252,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 16 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

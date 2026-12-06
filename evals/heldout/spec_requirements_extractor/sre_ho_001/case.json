@@ -1,0 +1,149 @@
+{
+ "case_id": "sre_ho_001",
+ "specialist": "spec_requirements_extractor",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "spec_doc": {
+   "path": "docs/26_36_23.SEC",
+   "title": "UFGS 26 36 23"
+  },
+  "focus": null
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "section_number": "26 36 23",
+  "requirements": [
+   {
+    "section_ref": "26 36 23 1.4.1",
+    "parameter": "listing standard",
+    "value": "UL 1008",
+    "unit": null
+   },
+   {
+    "section_ref": "26 36 23 1.4.2",
+    "parameter": "nameplate character height",
+    "value": "3 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 36 23 1.4.4",
+    "parameter": "years in commercial use before bid opening",
+    "value": "2 years",
+    "unit": "years"
+   },
+   {
+    "section_ref": "26 36 23 1.4.4.2",
+    "parameter": "maximum age of equipment at delivery",
+    "value": "1 years",
+    "unit": "years"
+   },
+   {
+    "section_ref": "26 36 23 1.6",
+    "parameter": "operating altitude",
+    "value": "1,000 meters",
+    "unit": "m"
+   },
+   {
+    "section_ref": "26 36 23 1.6",
+    "parameter": "operating relative humidity",
+    "value": "0 to 90 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 36 23 2.1.1",
+    "parameter": "undervoltage dropout adjustment range",
+    "value": "75-98 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 36 23 2.1.1",
+    "parameter": "undervoltage pickup adjustment range",
+    "value": "85-100 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 36 23 2.1.2",
+    "parameter": "commit-to-start delay adjustment range",
+    "value": "0.0-6.0 seconds",
+    "unit": "seconds"
+   },
+   {
+    "section_ref": "26 36 23 2.1.3",
+    "parameter": "frequency pickup adjustment range",
+    "value": "90-97 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 36 23 2.1.4",
+    "parameter": "transfer to alternate source time delay range",
+    "value": "0-5 minutes",
+    "unit": "minutes"
+   },
+   {
+    "section_ref": "26 36 23 2.1.5",
+    "parameter": "re-transfer to normal source time delay range",
+    "value": "0-30 minutes",
+    "unit": "minutes"
+   },
+   {
+    "section_ref": "26 36 23 2.1.6",
+    "parameter": "exerciser running period range",
+    "value": "10-30 minutes",
+    "unit": "minutes"
+   },
+   {
+    "section_ref": "26 36 23 2.1.6",
+    "parameter": "exerciser factory exercise cycle",
+    "value": "7-day exercise cycle",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 36 23 2.5",
+    "parameter": "remote annunciator minimum screen size",
+    "value": "175 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 36 23 2.6.1",
+    "parameter": "prototype factory test standard",
+    "value": "UL 1008",
+    "unit": null
+   },
+   {
+    "section_ref": "26 36 23 3.3",
+    "parameter": "notice to Contracting Officer before tests",
+    "value": "15 days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 36 23 3.3.3",
+    "parameter": "infrared scan deadline after Final Acceptance",
+    "value": "60 days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 36 23 3.3.3",
+    "parameter": "follow-up infrared scan timing",
+    "value": "11 months",
+    "unit": "months"
+   },
+   {
+    "section_ref": "26 36 23 3.4",
+    "parameter": "operator training duration",
+    "value": "4 hours",
+    "unit": "hours"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30001,
+  "sources": [
+   "data/processed/ufgs_sec/26 36 23.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Real held-out UFGS SEC (automatic transfer switches). Key: 20 hand-checked requirements, paragraph refs from deterministic parsing."
+}

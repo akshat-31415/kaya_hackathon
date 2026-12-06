@@ -1,0 +1,182 @@
+{
+ "case_id": "pe_ho_003",
+ "specialist": "product_equivalents_finder",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "specified": {
+   "manufacturer": "Kohler",
+   "model": "KD3000",
+   "category": "diesel engine-generator set"
+  },
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 3000 kW.",
+    "category": "performance",
+    "parameter": "standby kw",
+    "value": "3000",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency hz",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator output must include 480 V three-phase.",
+    "category": "compliance",
+    "parameter": "voltage 480",
+    "value": null,
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.1.4",
+    "text": "Steady-state frequency regulation must not exceed 0.5 percent.",
+    "category": "performance",
+    "parameter": "freq reg pct",
+    "value": "0.5",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.16.1",
+    "text": "Steady-state voltage regulation must not exceed 0.25 percent.",
+    "category": "performance",
+    "parameter": "volt reg pct",
+    "value": "0.25",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.1.4",
+    "text": "Set must accept at least 100 percent block load in one step.",
+    "category": "performance",
+    "parameter": "one step pct",
+    "value": "100",
+    "unit": "%",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 2.16.3",
+    "text": "Alternator insulation must be Class H.",
+    "category": "compliance",
+    "parameter": "insul H",
+    "value": null,
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "candidates": [
+   {
+    "path": "docs/generac_MD2000.pdf",
+    "title": "Generac Power Systems MD 2000"
+   },
+   {
+    "path": "docs/caterpillar_C175-16_LEHE23589-00.pdf",
+    "title": "Caterpillar C175-16"
+   },
+   {
+    "path": "docs/schneider_galaxy_990-91399.pdf",
+    "title": "Schneider Electric Galaxy VL"
+   }
+  ],
+  "k": 5,
+  "use_web": false
+ },
+ "answer_key": {
+  "alternatives": [
+   {
+    "manufacturer": "Generac Power Systems",
+    "model": "MD 2000",
+    "model_aliases": [
+     "MD 2000",
+     "MD2000"
+    ],
+    "source_path": "docs/generac_MD2000.pdf",
+    "per_requirement": {
+     "REQ-01": "falls_short",
+     "REQ-02": "meets",
+     "REQ-03": "meets",
+     "REQ-04": "meets",
+     "REQ-05": "falls_short",
+     "REQ-06": "unknown",
+     "REQ-07": "meets"
+    },
+    "overall": "not_equivalent"
+   },
+   {
+    "manufacturer": "Caterpillar",
+    "model": "C175-16",
+    "model_aliases": [
+     "C175-16"
+    ],
+    "source_path": "docs/caterpillar_C175-16_LEHE23589-00.pdf",
+    "per_requirement": {
+     "REQ-01": "falls_short",
+     "REQ-02": "falls_short",
+     "REQ-03": "falls_short",
+     "REQ-04": "unknown",
+     "REQ-05": "unknown",
+     "REQ-06": "meets",
+     "REQ-07": "unknown"
+    },
+    "overall": "not_equivalent"
+   }
+  ],
+  "not_alternatives_source_paths": [
+   "docs/schneider_galaxy_990-91399.pdf"
+  ],
+  "overall_rule": "not_equivalent if any mandatory requirement falls_short; equivalent if all meets; otherwise partial. unknown = value not on the sheet.",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b9.py",
+  "seed": 10093,
+  "sources": [
+   "data/raw/datasheets/generac_MD2000.pdf",
+   "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf",
+   "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": []
+ },
+ "notes": "Kohler KD3000 as basis; Generac and Cat are candidates; the Schneider UPS sheet is a wrong-category decoy that must not be returned.",
+ "trap": false
+}

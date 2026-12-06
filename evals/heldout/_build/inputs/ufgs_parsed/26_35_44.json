@@ -1,0 +1,808 @@
+{
+ "section_number": "26 35 44",
+ "title": "270 VDC SOLID STATE CONVERTER",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nASTM INTERNATIONAL (ASTM)\nASTM D709 (2017) Standard Specification for Laminated Thermosetting Materials\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 100 (2000; Archived) The Authoritative Dictionary of IEEE Standards Terms\nIEEE 519 (2022) Standard for Harmonic Control in Electrical Power Systems\nIEEE 1159 (2019) Recommended Practice on Monitoring Electric Power Quality\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C62.41.1 (2002; R 2008) Guide on the Surges Environment in Low-Voltage (1000 V and Less) AC Power Circuits\nIEEE C62.41.2 (2002) Recommended Practice on Characterization of Surges in Low-Voltage (1000 V and Less) AC Power Circuits\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nINTERNATIONAL ELECTROTECHNICAL COMMISSION (IEC)\nIEC 60947-4-1 (2023; Corr 1 2026) Low-voltage Switchgear and Controlgear, Part 4-1: Contactors and Motor Starters - Electromechanical Contactor and Motor Starters\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA 250 (2020) Enclosures for Electrical Equipment (1000 Volts Maximum)\nNEMA ST 20 (2014) Dry-Type Transformers for General Applications\nNEMA Z535.4 (2023) Product Safety Signs and Labels\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 70E (2024) Standard for Electrical Safety in the Workplace\nSOCIETY OF AUTOMOTIVE ENGINEERS INTERNATIONAL (SAE)\nSAE AS7974 (2010; Rev A) Cable Assemblies and Attachable Plugs, External Electrical Power, Aircraft\nSAE AS7974/5 (2017; Rev A) Cable Assembly, External Electrical Power, Aircraft, Single-Jacketed 270 VDC, 90 KW\nU.S. DEPARTMENT OF DEFENSE (DOD)\nMIL-STD-704 (2016; Rev F; Change 1; Notice 3 2021) Aircraft Electric Power Characteristics\nUL SOLUTIONS (UL)\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures\nUL 506 (2017; Reprint Jan 2022) UL Standard for Safety Specialty Transformers\nUL 1012 (2010; Reprint Jul 2025) UL Standard for Safety Power Units Other than Class 2\nUL 1449 (2021; Reprint Oct 2025) UL Standard for Safety Surge Protective Devices"
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "RELATED REQUIREMENTS",
+   "text": "Section [26 08 00 APPARATUS INSPECTION AND TESTING] [and 25 05 11 CYBERSECURITY FOR FACILITY-RELATED CONTROL SYSTEMS] applies to this section, with the additions and modifications specified herein."
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "Unless otherwise specified or indicated, electrical and electronics terms used in these specifications, and on the drawings, must be as defined in IEEE 100."
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nConverter Drawings; G, [_____]\nSD-03 Product Data\nConverter; G, [_____]\n270 VDC Aircraft Power Cable Assembly; G, [_____]\n28 VDC Interlock; G, [_____]\nRemote Monitoring and Control Panel; G, [_____]\nSD-06 Test Reports\nWork Plan; G, [_____]\nRoutine Factory Test Plan; G, [_____]\nSpecial Factory Test Plan; G, [_____]\nFactory Test Schedule; G, [_____]\nRoutine Factory Tests Certification; G, [_____]\nSpecial Factory Tests Certification; G, [_____]\nSD-07 Certificates\nQualifications of Manufacturer; G, [_____]\nNationally Recognized Testing Laboratory (NRTL) Listing; G, [_____]\nSD-09 Manufacturer's Field Reports\nField Test Plan; G, [_____]\nField Test Schedule; G, [_____]\nField Test Certification; G, [_____]\nTraining Syllabus; G, [_____]\nSD-10 Operation and Maintenance Data\nConverter O&MM, Data Package 5; G, [_____]\nPreliminary Converter O&MM, Data Package 5; G, [_____]\nRemote Monitoring and Control Panel, Data Package 5; G, [_____]"
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Government Submittal Review",
+   "text": "NAWCAD Air Vehicle Electrical Power Systems Group (AB43), (301) 342-4161 [and Code DC 44, NAVFAC LANT, Naval Facilities Engineering Systems Command] will provide surveillance. If they have comments or concerns, they will contact and coordinate resolution of their comments with the appropriate approving agent.\n[(NAWCAD Air Vehicle Electrical Power Systems Group (AB43), (301) 342-4161][Code DC 44, NAVFAC LANT, Naval Facilities Engineering Systems Command][_____] will review and approve all submittals in this section requiring Government approval."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY ASSURANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "In each of the publications referred to herein, consider the advisory provisions to be mandatory, as though the word, \"must\" had been substituted for \"should\" wherever it appears. Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officer. Equipment, materials, installation, and workmanship must be in accordance with the mandatory and advisory provisions of NFPA 70 unless more stringent requirements are specified or indicated."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship. Products must have been in satisfactory commercial or industrial use for 5 years prior to bid opening. The 5-year period must include applications of equipment and materials under similar circumstances and of similar size. The product must have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 5-year period. Where two or more items of the same class of equipment are required, these items must be products of a single manufacturer; however, the component parts of the item need not be the products of the same manufacturer unless stated in this section."
+  },
+  {
+   "ref": "1.5.2.1",
+   "part": 1,
+   "title": "Alternative Qualifications",
+   "text": "Products having less than a 5-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished."
+  },
+  {
+   "ref": "1.5.2.2",
+   "part": 1,
+   "title": "Material and Equipment Manufacturing Date",
+   "text": "Products manufactured more than 1 year prior to date of delivery to site must not be used, unless specified otherwise."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Converter Drawings",
+   "text": "Furnish scaled drawings of enclosure outline including front, top, side views, and overall dimensions. Include \"maintenance envelope\" dimensions confirming space limitations identified on the drawings[, and surface mounting flush against the wall.[ Rear access for maintenance and repair purposes is prohibited]]. The \"maintenance envelope\" drawings must also indicate adequate clearance for operation, maintenance, and replacement of operating equipment devices. Provide external power and control wiring, cabling, connector, and backplane interconnect drawings. Provide single line, schematic, and wiring diagrams. Drawings must include details of input and output circuit breakers, contactors, rectifiers, surge protectors, control devices and conduit entry and exit locations. If parallel operation is included, provide an interconnection diagram. Submittals must include the nameplate data, size, and capacity."
+  },
+  {
+   "ref": "1.5.4",
+   "part": 1,
+   "title": "Qualifications of Manufacturer",
+   "text": "Submit a certification stating that the manufacturer has a minimum of five years' experience in the design, manufacturing, and testing of a 270 VDC solid state converter at the equivalent or greater kW and voltage ratings for direct connection to aircraft electrical loads. When specifications require multiple converters operating in parallel, the manufacturer must provide specific experience with equal or greater kW rated converters.\nExperience in manufacturing motor generator sets does not qualify as equivalent. Experience in manufacturing portable engine-driven 28 VDC power units does not qualify as equivalent. The manufacturer must be experienced in producing units for installation in permanent buildings, in environmentally closed spaces, or in weatherproof enclosures as applicable. The manufacturer must furnish documented experience with converters in various environmental conditions including exterior flight line, hangar, and environmentally enclosed spaces within buildings."
+  },
+  {
+   "ref": "1.5.5",
+   "part": 1,
+   "title": "Work Plan",
+   "text": "Submit a written work plan with the initial shop drawing submittal, which consists of a schedule of dates of the routine and special factory tests, installation of equipment, field tests, and operator training for the system. Furnish a list of the test instrumentation equipment complete with the documented calibration program, for the factory and the field tests."
+  },
+  {
+   "ref": "1.5.6",
+   "part": 1,
+   "title": "Routine Factory Test Plan",
+   "text": "Submit test plan and procedures at least [21][_____] calendar days prior to the tests being conducted. Provide detailed description of test procedures, including test equipment and setups complete with their current calibration dates, to be used to ensure the converter meets this specification and explain the test methods used. As a minimum, include the tests required under the paragraph ROUTINE FACTORY TESTS."
+  },
+  {
+   "ref": "1.5.7",
+   "part": 1,
+   "title": "Special Factory Test Plan",
+   "text": "Submit the Special Factory Test Plan and procedures with the Routine Factory Test Plan. Provide detailed description of test procedures, including test equipment and setups complete with their calibration dates, used to ensure the converter meets this specification and explain the test methods used. As a minimum, include the tests required under the paragraph SPECIAL FACTORY TESTS."
+  },
+  {
+   "ref": "1.5.8",
+   "part": 1,
+   "title": "Field Test Plan",
+   "text": "Submit test plan and procedures at least [30][15][_____] calendar days prior to the start of field tests. Provide detailed description and dates and times scheduled for performance of tests, and detailed description of test procedures, including test equipment and setups of the tests to be conducted to ensure the system meets this specification. List make, model, and current calibration dates, and provide functional description of the test instruments and accessories. Explain the test methods to be used. As a minimum, include the tests required under the paragraph FIELD QUALITY CONTROL. Test reports must include power quality measurement data collected in accordance with IEEE 1159."
+  },
+  {
+   "ref": "1.5.9",
+   "part": 1,
+   "title": "Nationally Recognized Testing Laboratory (NRTL) Listing",
+   "text": "270 VDC converters must be identified with a nationally recognized testing laboratory (NRTL) label or UL label prior to shipping."
+  },
+  {
+   "ref": "1.5.9.1",
+   "part": 1,
+   "title": "Currently Listed Products",
+   "text": "Submit NRTL or UL certification or UL file number for the actual converter to be shipped with the initial submittal to verify compliance of equipment."
+  },
+  {
+   "ref": "1.5.9.2",
+   "part": 1,
+   "title": "Proposed Listed Products",
+   "text": "Submit NRTL or UL certification or UL file number for same or similar rating or product size range of like design unit with the initial submittal to verify compliance of equipment."
+  },
+  {
+   "ref": "1.5.10",
+   "part": 1,
+   "title": "Routine Factory Tests Certification",
+   "text": "Submit within [45][_____] calendar days after completion of tests. Receive approval of test prior to shipping unit. Certify tests were conducted on each converter in accordance with the requirements set forth in paragraph ROUTINE FACTORY TESTS and certify converter satisfactorily operated within specified limits. Include copies of the test procedures, test configuration diagrams and schematics, test data, and results."
+  },
+  {
+   "ref": "1.5.11",
+   "part": 1,
+   "title": "Special Factory Tests Certification",
+   "text": "Certify tests were conducted on a converter of the same design, construction, kW rating, and voltage rating to be provided. Tests must be in accordance with the requirements set forth in paragraph SPECIAL FACTORY TEST and certify converter operated without malfunctioning within specified limits. Include copies of the test procedures, test configuration diagrams and schematics, test data, and results."
+  },
+  {
+   "ref": "1.5.12",
+   "part": 1,
+   "title": "Field Test Certification",
+   "text": "Submit report of test results as specified by paragraph FIELD QUALITY CONTROL within [15][_____] calendar days after completion of tests. Certify tests were conducted on each converter in accordance with the paragraph FIELD QUALITY CONTROL and certify converter satisfactorily operated within specified limits. Include copies of the test procedures, test configuration diagrams and schematics, test data, and results."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "OPERATION AND MAINTENANCE MANUALS",
+   "text": "Submit converter Operation and Maintenance Manuals (O&MM) in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA."
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "Additions to Converter O&MM",
+   "text": "In addition to requirements of Data Package 5, include the following on the actual converter provided:\na. A \"one-line diagram\" from the building service entrance panel to the converter and out to the end utilization point(s).\nb. A concise, duplicatable, single page data sheet with operating instructions for each unit including startup[, paralleling,] and shutdown procedures.\nc. Routine and field test reports.\nd. NRTL or UL certification or UL file number.\ne. A list of all code required identification and warning signage and labels that have been provided on the converter."
+  },
+  {
+   "ref": "1.6.2",
+   "part": 1,
+   "title": "Preliminary Converter O&MM",
+   "text": "Prior to scheduling Field Tests, two bound copies of a Preliminary O&MM must be submitted to and approved by the Contracting Officer."
+  },
+  {
+   "ref": "1.6.3",
+   "part": 1,
+   "title": "Spare Parts Information",
+   "text": "Furnish recommended manufacturer's spare parts list, quantities, lead time to receive after ordering, and a schedule of prices,(guaranteed for one year after warranty expires), for each type of converter and other equipment specified in this section. Include the following:\na. Fuses\nb. Human Machine Interface (HMI)\nc. Indicator lamp/LED\nd. Output switching modules\ne. Plug-in logic cards\nf. Power filter capacitors\ng. Power semi-conductors\nh. Ventilation system filters\ni. 270 VDC Aircraft Power Cable Assembly\nj. 28 VDC Aircraft Power Cable Assembly"
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "WARRANTY",
+   "text": "The equipment items must be supported by service organizations which are most convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract in accordance with Section 01 78 23 OPERATION AND MAINTENANCE DATA."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "270 VDC CONVERTER",
+   "text": "Provide converter consisting of modular construction solid-state components for [50][60] Hz to 270 VDC conversion, input/output devices, and ancillary control devices. Converter must be a standard product of the manufacturer and the manufacturer's latest design that complies with the specification requirements. The converters provided under this contract must be products of the same manufacturer. Each unit must have a calculated Mean Time Between Failures (MTBF) exceeding [24,000][_____] hours as calculated when the converter is provided with yearly servicing and maintenance. Provide converter with NRTL or UL listing complying with UL 1012. The converter must have minimum 12 pulse, active input rectification circuit or a demonstrated design achieving equal or better performance characteristics. Circuit breakers operating at 270 VDC and 28 VDC must be designed and UL tested for [50][60] Hz operation [and derated] for the applicable VDC operation, as appropriate. Provide startup and shutdown instructions posted on the front of the unit using engraved plastic or aluminum plate. Provide a plastic encapsulated schematic diagram attached to the inside of the unit in clear view of maintenance personnel."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Electrical Characteristics",
+   "text": "The 270 VDC output and the associated 28 VDC Interlock voltage, measured at the aircraft end of the servicing cable, must be in accordance with MIL-STD-704, must be controlled to the voltage regulation requirements within this document throughout all loadings defined, and must comply with the additional modifications identified herein."
+  },
+  {
+   "ref": "2.1.1.1",
+   "part": 2,
+   "title": "Input Voltage",
+   "text": "[480][380][_____] V, three phase, three wire, grounded, [60][50] Hz. Converter must provide rated output voltage when input voltage is varied plus or minus [10][_____] percent. A voltage changing transformer is not permitted at the input of the converter unit."
+  },
+  {
+   "ref": "2.1.1.2",
+   "part": 2,
+   "title": "Input Power Factor",
+   "text": "Between 0.8 lagging and unity, under all conditions of steady state line and load variations specified herein."
+  },
+  {
+   "ref": "2.1.1.3",
+   "part": 2,
+   "title": "Surge Protection",
+   "text": "Provide converter capable of sustaining an input surge described in and tested in accordance with UL 1449, and IEEE C62.41.1 and IEEE C62.41.2, Location Category [B][C], and continue to operate with no alarms within the specified tolerance."
+  },
+  {
+   "ref": "2.1.1.4",
+   "part": 2,
+   "title": "Inrush Current",
+   "text": "The inrush current must not exceed 100 percent of the rated full load input current."
+  },
+  {
+   "ref": "2.1.1.5",
+   "part": 2,
+   "title": "Input Current Distortion",
+   "text": "Input current Total Harmonic Distortion (THD) must not exceed [12][5] percent of the fundamental frequency with nominal input voltage at full load. Individual harmonic content must not exceed [8][3] percent of the fundamental frequency."
+  },
+  {
+   "ref": "2.1.1.6",
+   "part": 2,
+   "title": "Output Voltage",
+   "text": "As an exception to the requirements of MIL-STD-704, the 270 VDC converter must simultaneously provide and regulate (when measured at the cable head) to the following steady state voltage limits:\na. 270 VDC (plus or minus 3 VDC).\nb. 28 VDC (plus 1 VDC or minus 2 VDC)."
+  },
+  {
+   "ref": "2.1.1.7",
+   "part": 2,
+   "title": "Power Output",
+   "text": "The 270 VDC converter must have a power output rating of:\na. 270 VDC: 267 amperes (72 kW) with overload / transient capability as defined herein.\nb. 28 VDC: 15 amperes (0.42 kW) with overload / transient capability as defined herein."
+  },
+  {
+   "ref": "2.1.1.8",
+   "part": 2,
+   "title": "Load Range",
+   "text": "The 270 VDC converter must be capable of meeting the following load ranges:\na. 270 VDC: 0 to 72 kW of any combination of resistive and constant power loads with overload / transient capability as defined herein, in parallel with up to 2,500 microfarads of capacitance, with a minimum current demand rate of 200 Amperes per millisecond.\nb. 28 VDC: 0 to 0.42 kW of any combination of resistive and constant power loads with overload / transient capability as defined herein, in parallel with up to 100 microfarads of capacitance, with a minimum current demand rate of 60 Amperes per millisecond."
+  },
+  {
+   "ref": "2.1.1.9",
+   "part": 2,
+   "title": "Efficiency",
+   "text": "Provide 72 kW units with a minimum efficiency of 89 percent at 50 percent load and 92 percent at 100 percent load."
+  },
+  {
+   "ref": "2.1.1.10",
+   "part": 2,
+   "title": "No Load Input Losses",
+   "text": "Provide converter with no-load input losses no greater than 7 percent of the output kW rating."
+  },
+  {
+   "ref": "2.1.1.11",
+   "part": 2,
+   "title": "Overload",
+   "text": "The converter outputs, both 270 VDC and 28 VDC, must have overload capabilities in accordance with the following table. The satisfactory overload operating time is based on no more than one overload of the same or longer conditions, within the following specified time between overloads.\nAfter minimum operating time is achieved, unit must interrupt output power. Unit must be capable of sustaining the overload without damage until the protective device interrupts the overload."
+  },
+  {
+   "ref": "2.1.1.12",
+   "part": 2,
+   "title": "Short Circuit",
+   "text": "When a bolted positive to negative fault is applied to the unit, unit must be capable of sustaining the short circuit current without damage until the protective device interrupts the fault. The output transient voltage recovery time and thresholds are more stringent than those required by MIL-STD-704, and must comply with the following:\na. During a bolted fault the current output must be regulated between 485 and 550 Amps for 5 seconds. If the fault condition clears in less than 5 seconds, the power source must recover to the voltage range of 250 to 280 volts within 40 milliseconds, and then settling out to the regulated voltage levels of 270 VDC (plus or minus 3 VDC) within 10 milliseconds, as shown in Figure 263544-1: Transient Voltage Recovery Limits for 270 VDC.\nb. During this 270 VDC bolted fault condition, as well as for any high di/dt load or overload condition (e.g. over voltage, over current, under voltage, ripple), the 28 VDC interlock power output must not be disrupted and power quality must remain as defined in Figure 263544-2: Transient Voltage Recovery Limits for 28 VDC, throughout the fault isolation event."
+  },
+  {
+   "ref": "2.1.1.13",
+   "part": 2,
+   "title": "Ripple Amplitude",
+   "text": "Ripple amplitude is the maximum absolute value of the difference between the steady state and the instantaneous DC voltage. The maximum allowable ripple amplitude for the 270 VDC output is more stringent than what is required by MIL-STD-704. The maximum allowable ripple amplitude for the 28 VDC output must be in accordance with MIL-STD-704 These must comply with the following:\na. 270 VDC output: 1.5V (peak to mean).\nb. 28 VDC output: 1.5V (peak to mean)."
+  },
+  {
+   "ref": "2.1.1.14",
+   "part": 2,
+   "title": "Distortion Spectrum",
+   "text": "The converter output distortion spectrum must meet the following requirements:\na. 270 VDC: MIL-STD-704 Figure 18, inclusive of the fundamental voltage ripple component.\nb. 28 VDC: MIL-STD-704 Figure 15."
+  },
+  {
+   "ref": "2.1.1.15",
+   "part": 2,
+   "title": "Distortion Factor",
+   "text": "The DC distortion factor is the ratio of the DC distortion to the DC steady state voltage. The maximum allowable distortion factor for the 270 VDC converter must be as follows per Table IV of MIL-STD-704:\na. 270 VDC output: 0.015.\nb. 28 VDC output: 0.035."
+  },
+  {
+   "ref": "2.1.1.16",
+   "part": 2,
+   "title": "Transient Output Voltage Recovery",
+   "text": "The transient output voltage recovery time and thresholds are more stringent than those required by MIL-STD-704 . Monitor and record output voltage at the load end of the cable. Comply with the following:\na. The 270 VDC output must remain within the range of 220 to 330 VDC for any step load change as defined in paragraph LOAD RANGE herein.\nb. The 270 VDC output must begin recovery from the worst case transient excursion within 10 milliseconds and must be recovered to within the steady-state operating range specified in paragraph OUTPUT VOLTAGE within 40 milliseconds per Figure 263544-1: Transient Voltage Recovery Limits for 270 VDC.\nc. The 28 VDC output must remain within a range of 26 to 40 VDC for any step load change as defined in paragraph LOAD RANGE herein. The voltage must not drop below 26 VDC for more than 50 microseconds.\nd. The 28 VDC output must begin recovery from the worst case transient excursion within 15 milliseconds and must be recovered to within the steady-state operating range specified in paragraph OUTPUT VOLTAGE within 100 milliseconds per Figure 263544-2: Transient Voltage Recovery Limits for 28 VDC."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Environmental Rating",
+   "text": "The converter must be rated for continuous operation from no load to rated full load under the following conditions:\na. Ambient temperatures ranging from -20 to [55][60][65] degrees C.(-4 to [130][140][150] degrees F.)\nb. Relative humidity from [0 to 95] [_____] percent noncondensing.\nc. Ambient pressures from sea level to [915] [_____] meters([3,000] [_____] feet)"
+  },
+  {
+   "ref": "2.1.3",
+   "part": 2,
+   "title": "Monitoring and Control Panel",
+   "text": "Provide converter with a control panel that is equipped with the following controls, indicators, instrumentation, data logging, diagnostics, and alarm functions."
+  },
+  {
+   "ref": "2.1.3.1",
+   "part": 2,
+   "title": "Controls",
+   "text": "Controls must be mounted on the front of the control panel, accessible without opening any doors or covers. Specific sequencing, or the requirement for simultaneous pushbutton operation, is not acceptable for any input or output control.\na. Start/stop pushbutton for input device control (circuit breaker or contactor).\nb. Lamp/light emitting diode (LED) test - A push-to-test button or switch to test indicator lamps/LEDs. If panel lights all blink as part of the startup Built-in-Test (BIT) sequence, then a separate push to test button is not required.\nc. Emergency power off - A separate pushbutton for emergency power off.\nd. Output device ON/OFF.\ne. Alarm silence and \"silence\" indicator - A switch that must disable the audible alarm without clearing the alarm codes.\nf. Additional individual controls for the following functions (Note - these may be included as part of the Human-Machine Interface (HMI) as described in paragraph HUMAN MACHINE INTERFACE REQUIREMENTS):\ng. - Output voltage adjust\nh. - Alarm reset - resets and clears the silenced audible alarm."
+  },
+  {
+   "ref": "2.1.3.2",
+   "part": 2,
+   "title": "Indicators",
+   "text": "a. The following are mandatory indicators. They must be included on the control panel on the exterior of the unit[, and on the exterior of the remote control panel] in addition to any that are included in the HMI:\nb. - Input power available - Lamp/LED to indicate that the supply voltage is available.\nc. - Output power On/Off - Lamp/LED to indicate that the converter output voltage is available.\nd. - Output device \"ON\".\ne. - Audible alarm.\nf. - Aircraft interlock bypass - Lamp/LED to indicate that the Aircraft Interlock has been bypassed.\ng. In addition, include the following additional indicators, if they are not included in the HMI:\nh. - System alarm - Lamp/LED to indicate that a fault has been detected. This indicator must be latched in the \"ON\" position whenever an alarm condition described in paragraph ALARM ANNUNCIATOR, is detected and must remain \"ON\" until the alarm reset pushbutton is pressed.\ni. - Indicating lamp/LED to indicate that the alarm silence switch is in the disable position.\nj. - Elapsed time meter in hours; (may be internal or visible externally)."
+  },
+  {
+   "ref": "2.1.3.3",
+   "part": 2,
+   "title": "Human Machine Interface (HMI) Requirements",
+   "text": "Provide an HMI with a minimum of four by twenty (4 x 20) character backlit LED display for presenting the digital instrumentation, diagnostic system, and fault indicating system data. The HMI display must be viewable in direct sunlight and the HMI must be rated for harsh environments.\na. Digital Instrumentation. Provide true RMS, plus/minus one percent accuracy, microprocessor-based readings that include the following functions:\nb. Output voltage.\nc. Output current.\nd. Inverter temperature. This function is desired for field diagnostics, but is not mandatory.\ne. Alarm Annunciator. The unit must be capable of detecting and displaying the following abnormal conditions:\nf. Input overvoltage.\ng. Input undervoltage.\nh. Output undervoltage.\ni. Output overvoltage.\nj. Output overload.\nk. System alarm.\nl. Control logic failure.\nm. Over-temperature.\nn. Logic power supply failure."
+  },
+  {
+   "ref": "2.1.4",
+   "part": 2,
+   "title": "Input/Output Devices",
+   "text": "Provide fully-rated, UL approved devices for control of [60][50] Hz input and for control of DC outputs from the converter. Derate devices and cables operating at 270 VDC in accordance with IEEE 519."
+  },
+  {
+   "ref": "2.1.4.1",
+   "part": 2,
+   "title": "Input Device",
+   "text": "Provide converter with a UL listed input device (circuit breaker conforming to requirements of UL 489 or contactor) as an integral part of the converter. Device must be operable from the front of the converter. Device must have a short-circuit current rating of [_____] amperes symmetrical minimum."
+  },
+  {
+   "ref": "2.1.4.2",
+   "part": 2,
+   "title": "Output Contactor",
+   "text": "Provide converter output with an automatic magnetically-held contactor with interlock circuit. Output contactor must have sufficient capacity to handle rated load, overload, and available short circuit current. Contactor must additionally be rated for make / break operation into a 2,500 microfarads capacitance without damage to the converter.\nContactor must open when any circuit identified in the paragraph SAFETY FUNCTIONS causes the system to shut down. Electrically interlock contactor with ON/OFF circuitry so that when the converter is shut down, the contactor opens immediately and remains open.[ Conform to the requirements of IEC 60947-4-1.]"
+  },
+  {
+   "ref": "2.1.4.3",
+   "part": 2,
+   "title": "Output Circuit Breaker",
+   "text": "Provide converter output(s) with non-automatic manual circuit breaker(s), with appropriate frame size and a shunt trip coil rated for DC operation. Trip circuit breaker by the unit's OFF circuit [local or remotely activated] and when any circuit identified in the paragraph SAFETY FUNCTIONS causes the system to shut down. Output breaker(s) must be operable from the front of the unit."
+  },
+  {
+   "ref": "2.1.4.4",
+   "part": 2,
+   "title": "Aircraft Interlock Circuit",
+   "text": "The 270 VDC output power contactors must be interlocked with the unit's fault indicators, alarms, and the 28 VDC interlock power circuit. When the 28 VDC interlock power source is \"broken\" (e.g. when the power cord is removed from the aircraft receptacle), the 270 VDC output power source must be disabled."
+  },
+  {
+   "ref": "2.1.5",
+   "part": 2,
+   "title": "Safety Functions",
+   "text": ""
+  },
+  {
+   "ref": "2.1.5.1",
+   "part": 2,
+   "title": "270 VDC Power Source",
+   "text": "The 270 VDC power source internal 270 VDC buss must automatically discharge to below 12 VDC within 2 seconds after the following:\na. 270 VDC power source has been turned off.\nb. Whenever any access panel is opened on the equipment. Under this condition, the interlock circuitry must open the input device and the 270 VDC output device, and not allow the input or output device to close. For maintenance purposes, provide an internal bypass switch to defeat the interlock circuitry.\nc. Detection of system fault that results in a converter shut down condition, including the following:\nd. Input undervoltage.\ne. Input overvoltage.\nf. Loss of input phase.\ng. Loss of input power."
+  },
+  {
+   "ref": "2.1.5.2",
+   "part": 2,
+   "title": "270 VDC Output Cable",
+   "text": "The 270 VDC power must be removed from the output cable within 100 milliseconds after one of the following occurs:\na. Receiving a stop command.\nb. Loss of 28 VDC interlock power.\nc. Detection of a fault that results in an output shut down, including the following:\nd. Output overvoltage - Protect by tripping output devices for instantaneous overvoltage of 30 percent or more and for 10 to 30 percent overvoltage lasting more than 0.25 seconds.\ne. Output undervoltage - Protect by preventing the closing of the output disconnect until the output voltage is 95 percent of the rated output. If, after closing, the voltage decreases to below 90 percent for longer than 5 seconds, provide relaying to trip output devices utilizing a field-adjustable time-delayed circuit with a range of 4 to 10 seconds.\nf. Output overload.\ng. Converter overtemperature protection."
+  },
+  {
+   "ref": "2.1.6",
+   "part": 2,
+   "title": "Automatic Line Drop Compensation",
+   "text": "Provide automatic line drop compensation (ALDC) from zero to ten percent adjustable internally. Separate ALDC functions are required for the 270 VDC power source and for the 28 VDC interlock power source."
+  },
+  {
+   "ref": "2.1.7",
+   "part": 2,
+   "title": "Auto Restart",
+   "text": "After a total input power outage the unit must be capable of automatically restarting and re-energizing loads upon restoration of normal power. Provide units with a manual/auto restart switch and with backup battery power supply if it is needed to meet the auto restart requirement. When interlock circuit has been interrupted or when interlock is in the maintenance position (manual restart), the system should not restart."
+  },
+  {
+   "ref": "2.1.8",
+   "part": 2,
+   "title": "Built-In Test Equipment",
+   "text": "Converter must include Built-in test equipment(BIT), which monitors both primary circuits and protection circuits of the unit. Provide visual indication to assist diagnosis of unit failures to a modular level. Provide visual indication of converter status using cabinet mounted light emitting diodes and Human Machine Interface (HMI). As a minimum the indicator lights must include a \"machine on\" light, and an \"output faulted\" indicator light that comes on when the unit has shut down."
+  },
+  {
+   "ref": "2.1.9",
+   "part": 2,
+   "title": "Magnetic Components",
+   "text": "Provide Class 180 power magnetic transformer and inductors in accordance with NEMA ST 20 and UL 506. The limits of Class 180 must not be exceeded at the maximum specified ambient temperature and at 100 percent load."
+  },
+  {
+   "ref": "2.1.10",
+   "part": 2,
+   "title": "Acoustical Noise",
+   "text": "Provide unit with a maximum continuous acoustical noise level less than [72][68] dBa (A weighted scale)."
+  },
+  {
+   "ref": "2.1.11",
+   "part": 2,
+   "title": "Assembly Construction",
+   "text": "Provide enclosures suitable for [indoor][outdoor][corrosive][_____] environments in accordance with NEMA 250, Type [l][2][3R][3RX]. Arrange to provide required louvers, cooling air, entry and exit provisions for equipment within enclosures.\na. [Units must be mounted flush against the wall, must not require back access for maintenance, and must comply with the \"Maintenance Envelopes\" identified on the drawings.][Units must be [pedestal][floor] mounted as indicated and comply with the \"Maintenance Envelopes\" identified on the drawings.]\nb. Construct unit(s) so that components, with the exception of control and monitoring components, are totally enclosed within the enclosure. Electronic circuits including power circuits must be modular construction readily accessible for maintenance, repair and module replacement from the front of the enclosure.[ For units installed outdoors or in corrosive environments, [provide a conformal (rust-inhibiting) coating for the printed circuit boards][enclose electronic circuits in a sealed electronics compartment that is not provided with direct cooling ventilation or forced air cooling].]\nc. Provide permanent identification tags for wiring. Uniquely identify each wire. Use the same identification system in the wiring diagrams in the Operation and Maintenance Manual. Enclosures must be painted in accordance with paragraph FACTORY APPLIED FINISH and as specified herein. Provide each enclosure with a finish coat over a rust inhibiting substrate or a substrate that has been provided with a rust inhibiting treatment.[ For outdoor enclosures, if the unit is not painted using the powder coating process, provide two finish coats on the unit.]\nd. Provide units with a Mean Time To Repair (MTTR) of 30 minutes from the time of the diagnosed failure based on documented manufacturer's historical data for the average time of repair for their top ten faults. Provide the supporting data with the equipment submittal."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "AIRCRAFT POWER CABLE ASSEMBLY",
+   "text": "Provide a single-jacketed 270 VDC aircraft power cable assembly in compliance with SAE AS7974 and SAE AS7974/5 . The 270 VDC output cable assembly must be constructed and tested to meet the power requirements of this specification, to minimize cross coupling, to meet current demand rates and to ensure power regulation, ripple, distortion, and transient voltage recovery, as defined herein, is not exceeded.\nRate cable for [333][_____] amperes. Cable length must be [43][_____]meters([83][_____]feet). Provide control cabling included within the jacket for interlock circuit. Terminate control wiring on accessible terminal blocks in unit. Provide cable assembly with integrally molded 270 VDC connector capable of connecting to the aircraft receptacle. Provide cable/connector assembly suitable for severe duty, with crimped contact terminations. Banded cables are not permitted. In addition, the assembly must comply with the following:\na. The 270 VDC and 28 VDC returns must be tied together only on the aircraft side of the on-aircraft external power receptacle.\nb. The 28 VDC interlock output positive will be on pin \"1\" and output negative voltage will be on pin \"2\".\nc. Pins \"3\" and \"4\" must be internally connected within the cable connector end to provide a \"jumper\" for interlock control (less than 0.1 ohms).\nd. The contact section of the molded aircraft servicing connector must be capable of being repaired in the field. The contact section must be a one-piece, molded, replacement section or have individually replaceable pins and a molded one-piece cover. Installation of the replacement contact section must restore watertight integrity to the molded aircraft servicing connector. Repair must not include replacement of the entire aircraft servicing connector."
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "28 VDC Interlock",
+   "text": "The 28 VDC interlock power must be within MIL-STD-704 \"Normal Operating Limits\", be available on power initiation, and must remain present throughout the duration of connection of power to the aircraft.\na. The 28 VDC interlock power must provide at least 15 amps of power capacity for aircraft equipment use.\nb. The 270 VDC output must only be enabled when the 28 VDC interlock is present.\nc. Power must only be available when the plug is fully seated in the aircraft receptacle.\nd. The sensing back of the 28 VDC interlock from the aircraft must indicate a proper connection of the receptacle."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "REMOTE MONITORING AND CONTROL PANEL",
+   "text": "Provide remote monitoring and control panel and circuitry. Connect to clearly and permanently labeled terminal blocks located inside the converter's enclosure. Provide the circuitry such that indicator lamp/LED information and control function(s) can be extended from the terminals to a remote location in the future.\na. Pushbutton or switch for de-energizing the output terminals.\nb. Indicator lamp/LED showing the unit status (energized or not energized).\nc. Indicator lamp/LED showing the output control device position (open or closed).\nd. System alarm."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "MANUFACTURER'S NAMEPLATE",
+   "text": "Each frequency converter, each major component within the frequency converter, and each item of other equipment must have a nameplate bearing the manufacturer's name, address, model number, and serial number securely affixed in a conspicuous place; the nameplate of the distributing agent will not be acceptable."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "FACTORY APPLIED FINISH",
+   "text": "Electrical equipment must have factory-applied painting systems which must, as a minimum, meet the requirements of NEMA 250 corrosion-resistance test and the additional requirements as specified herein. Interior and exterior steel surfaces of equipment enclosures must be thoroughly cleaned and then receive a rust-inhibitive phosphatizing treatment, a primer powder coat, or equivalent treatment prior to painting. Exterior surfaces must be free from holes, seams, dents, weld marks, loose scale or other imperfections. Interior surfaces must receive not less than one coat of corrosion-resisting paint or powder coating process in accordance with the manufacturer's standard practice. When enclosure is aluminum, interior may optionally be coated with rust inhibiting treated film. Exterior surfaces must be primed, filled where necessary, and given not less than two coats baked enamel with semigloss finish, or finished with a powder coating process.[ Color must be the manufacturer's standard color.][ Equipment located indoors must be ANSI Light Gray,[ and equipment located outdoors must be ANSI[ Light Gray][ Dark Gray]].] Provide manufacturer's coatings for touch-up work and as specified in paragraph FIELD APPLIED PAINTING."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "SOURCE QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "Factory Test Schedule",
+   "text": "The Government reserves the right to witness tests and reserves the right to request the raw data from the tests whether witnessed or not. Provide the converter test schedule for tests to be performed at the manufacturer's test facility. Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date. Notify Contracting Officer 15 calendar days in advance of changes to scheduled date.\nTest Instrument Calibration.\na. The manufacturer must have a documented calibration program which assures that all applicable test instruments are maintained within rated accuracy.\nb. The accuracy must be directly traceable to the National Institute of Standards and Technology.\nc. Instrument calibration frequency schedule must not exceed 12 months for both test floor instruments and leased specialty equipment.\nd. Provide dated calibration labels, that are visible on all test equipment.\ne. Calibrating standard must be of higher accuracy than that of the instrument tested.\nf. Keep up-to-date records that indicate dates and test results of instruments calibrated or tested. For instruments calibrated by the manufacturer on a routine basis, in lieu of third party calibration, include the following:\ng. Maintain up-to-date instrument calibration instructions and procedures for each test instrument.\nh. Identify the third party/laboratory calibrated instrument to verify that calibrating standard is met."
+  },
+  {
+   "ref": "2.6.2",
+   "part": 2,
+   "title": "Routine Factory Tests",
+   "text": "Perform routine tests by the manufacturer at the factory, on each of the actual converter(s) prepared for this project to ensure that the design performance is maintained in production.[ As an exception, test automatic line drop compensation on only one unit on multiple unit orders of the same kW rating. If there are multiple units with different kW ratings, then testing one of each of the kW ratings is acceptable.] Submit test reports, by serial number and receive approval before delivery of equipment to the project site. Include a list of the current test equipment calibration dates. Required tests, test conditions, and testing sequence is as follows:\na. For tests which require full load, use the nameplate full load kW of the unit being tested unless otherwise noted.\nb. All measurements must be true RMS measurements. Obtain measurements in accordance with IEEE 1159. Monitor and record all data at the load end of the cable.\nc. Connect loads to the converter with the specified aircraft power cable assembly.\nd. No adjustments to the frequency converter are allowed between load tests."
+  },
+  {
+   "ref": "2.6.2.1",
+   "part": 2,
+   "title": "Test Conditions",
+   "text": "Tests must include the following conditions:\na. Initial Safety Verification: Perform tests and checks to validate the safe and timely shutdown for each condition (for the power source and the output cable) identified in paragraph SAFETY FUNCTIONS.\nb. Input current and power factor: Operate converter at low, nominal and high input voltage at full load. Measure and record input voltage, input power factor and input current in each phase.\nc. Output voltage, output current, and voltage regulation. Operate converter at nominal input voltage unless otherwise specified.\nd. 50 percent of rated capacity.\ne. 100 percent of rated capacity.\nf. 50 percent of rated capacity with the loads as specified in the paragraph LOAD RANGE.\ng. 100 percent of rated capacity at low and high input voltage.\nh. 100 percent of rated capacity with the loads as specified in the paragraph LOAD RANGE.\ni. Note - Operate for not less than 10 minutes at each test condition in (1), (2), (3) and (4) above, and for not less than 30 minutes at test condition in (5) above.\nj. Note - Monitor and record each of the following at the beginning and end of each test condition: output voltage, output voltage waveform, output voltage ripple (peak-to-peak, distortion factor and distortion spectrum), output current, output current waveform, output current ripple (peak-to-peak, distortion factor and distortion spectrum). Verify output remains within specified regulation limits at each load level by overlaying the graphs of Figure 263544 - 1 with the 270 VDC test data, and Figure 263544 - 2 with the 28 VDC test data.\nk. Efficiency: Operate at nominal input voltage at half load and full load. Measure and record input voltage, input current, output voltage, and output current. Calculate the unit efficiency.\nl. No load losses: Operate at no load and nominal input voltage. Measure and record input voltage, input current, input power, input power factor, and output voltage. Calculate the no load losses.\nm. Monitor output to confirm there is no 270 VDC power interruption.\nn. Provide graph showing current magnitude over time[ in accordance with NAVAIR Digital File Information] for each condition above.\no. Provide graph showing Output Voltage Response is in accordance with paragraph TRANSIENT OUTPUT VOLTAGE RECOVERY time and thresholds.\np. After minimum operating time is achieved, unit must interrupt output power.\nq. Burn-in Test: Before delivery, burn-in all units[ under full load conditions for at least [24][_____] hours][ by cycling units [6][_____] hours \"ON\" under full load conditions and [3][_____] hours \"OFF\" at no load conditions for at least [4][_____] complete \"ON\" cycles]. Perform burn-in test with the converter enclosure doors closed, load connected directly to the output terminals, and all ventilation in the final operating condition. The specified aircraft cable is not required to be used for this test.\nr. Include harmonic frequency spectrum analysis depicting harmonic order across the range of individual harmonic occurrence, and harmonic magnitude for each load condition in the test reports. Conduct tests at the unit's input terminals (to the 37th harmonic) per IEEE standards. Output voltage distortion spectrum analysis must be measured out to 16,000 Hz.\ns. Automatic line drop compensation: Operate converter at nominal voltage and verify specified performance of the line drop compensation at the following loads.\nt. No-load.\nu. 50 percent of rated capacity.\nv. 100 percent of rated capacity.\nw. 28 VDC Interlock. Perform each of the above tests (a through h) at 50 percent and 100 percent of full 28 VDC load. Verify operation within specified limits. However, the burn-in test (item g) must be performed only at full load, and not at 50 percent load of 28 VDC.\nx. Post Routine Test Safety Verification: Repeat tests conducted under item a. Initial Safety Validation to confirm safety features were not affected by previous tests."
+  },
+  {
+   "ref": "2.6.3",
+   "part": 2,
+   "title": "Special Factory Tests (Design Tests)",
+   "text": "Submit special factory test (design test) reports (complete with test data, explanations, formulas, results, setup and cable information, and the list of the calibration dates of the test equipment used), in the same submittal package as the catalog data and drawings for [each of] the specified converter(s). Tests must be certified and signed by a registered professional engineer or by a \"company certified professional designee\" within the manufacturers' organization. Submit designee's credentials with the initial design test report for approval. Tests must be on file based on a production model of converters of the same design, construction and kW rating provided.\n[As an exception, when the manufacturer does not have the special factory tests for the specific unit characteristics already on file, the manufacturer may conduct the special factory tests on the first \"production unit\" along with the routine tests.][ The manufacturer must test [one][_____] unit[s] at the same time scheduled for routine tests, of each rating and size converter.] To assure compliance with the specification, these tests are also subject to government witnessing at the same time as the routine tests. For all tests which require full load, use the nameplate full load kW of the unit being tested, unless otherwise noted. For all tests that are \"not already on file\", connect loads to the converter with an aircraft power cable assembly, 43 meters(140 feet) long, similar to the specified project aircraft power cable assembly. Monitor and record all data at the load end of the cable, unless otherwise noted. The tests conducted on the unit must include the following:\na. Initial Safety Verification: Perform tests and checks to validate the safe and timely shutdown for each condition (for the power source and the output cable) identified in paragraph SAFETY FUNCTIONS.\nb. Surge protection: Apply input surges in accordance with IEEE C62.41.1 and IEEE C62.41.2, Location Category [B][C] and monitor output. Conduct a minimum of three consecutive successful tests on each unit listed. Confirm there is no interruption to 270 VDC output power and voltage stays within specified regulation tolerances. Surge protection tests must be applicable on all converter units utilizing same surge protection device by manufacturer and part number regardless of converter kW size.\nc. Input current distortion: Operate at nominal input voltage at 0, 25, 50, 75, and 100 percent of rated full load. Measure and record the input current THD for the current in each phase.\nd. Input current and power factor: Operate converter at low, nominal and high input voltage at full load. Measure and record input voltage, input power factor and input current in each phase and neutral if the neutral conductor is connected to the converter input.\ne. Output voltage, output current, and voltage regulation. Operate converter at nominal input voltage unless otherwise specified.\nf. 50 percent of rated capacity.\ng. 100 percent of rated capacity.\nh. 50 percent of rated capacity with the loads as specified in the paragraph LOAD RANGE.\ni. 100 percent of rated capacity at low and high input voltage.\nj. 100 percent of rated capacity with the loads as specified in the paragraph LOAD RANGE.\nk. Note - Operate for not less than 10 minutes at each test condition in (1), (2), (3) and (4) above, and for not less than 30 minutes at test condition in (5) above.\nl. Note - Monitor and record each of the following at the beginning and end of each test condition: output voltage, output voltage waveform, output voltage ripple (peak-to-peak, distortion factor and distortion spectrum), output current, output current waveform, output current ripple (peak-to-peak, distortion factor and distortion spectrum). Verify converter is operating within specified regulation limits at each load level by overlaying the graph of Figure 263544 - 1 with the 270 VDC test data, and Figure 263544 - 2 with the 28 VDC test data.\nm. Include harmonic frequency spectrum analysis depicting harmonic order across the range of individual harmonic occurrence, and harmonic magnitude for each load condition in the test reports. Conduct tests at the unit's input terminals (to the 37th harmonic) per IEEE standards. Output voltage distortion spectrum analysis must be measured out to 500,000 Hz per MIL-STD-704.\nn. Monitor output to confirm there is no 270 VDC power interruption. After minimum operating time is achieved, unit must interrupt output power. Provide voltage and current waveforms [in accordance with NAVAIR Digital File Information] documenting the unit's response for each test.\no. Short-circuit: Apply a bolted positive to negative fault directly to the output terminals of the unit. Conduct a minimum of three consecutive successful tests on each unit. Provide unit capable of carrying the fault current until the integral system protective devices interrupts the fault with no damage to the unit. Provide waveforms of short circuit current during short circuit tests.\np. Transient Output Voltage Recovery: Operate at the following load steps: 0 to 100 percent, 0 to 50 percent, 100 to 0 percent and 50 to 0 percent. Measure and record recovery time and output voltage deviation limits. Provide recordings or display of output voltage during transient recovery test. Verify converter is operating within specified regulation limits at each load level by overlaying the graph of Figure 263544 - 1 with the 270 VDC test data, and Figure 263544 - 2 with the 28 VDC test data.\nq. Acoustical noise: Operate at no load, 50 percent and 100 percent of full load. Measure continuous steady sound pressure level 1525 mm(5 feet) horizontally from the center of each side of the converter at a point 1525 mm(5 feet) above the floor. Decibels (dB) are referenced to 20 micropascal.\nr. Post Special Test Safety Verification: Repeat tests conducted under item a. Initial Safety Verification, to confirm safety features were not affected by previous tests."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "ARC FLASH WARNING LABEL",
+   "text": "Provide arc flash warning labels for arc flash protection in accordance with NFPA 70E and NEMA Z535.4 for the enclosures of electrical equipment that are likely to require examination, adjustment, servicing, or maintenance while energized. Locate this self-adhesive warning label on the outside of the equipment compartment doors warning of potential electrical arc flash hazards and appropriate PPE required. Provide label format as indicated. The marking must be clearly visible to everyone, including qualified persons, before examination, adjustment, servicing, or maintenance of the equipment."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "FIELD FABRICATED NAMEPLATES",
+   "text": "ASTM D709. Provide laminated plastic nameplates for each equipment enclosure, relay, switch, and device; as specified or as indicated on the drawings. Each nameplate inscription must identify the function and, when applicable, the position. Nameplates must be melamine plastic, 3 mm(0.125 inch) thick, white with [black] [_____] center core. Surface must be matte finish. Corners must be square. Accurately align lettering and engrave into the core. Minimum size of nameplates must be 25 by 65 mm(1 by 2.5 inches). Lettering must be a minimum of 6.35 mm(0.25 inch) high normal block style."
+  },
+  {
+   "ref": "2.9",
+   "part": 2,
+   "title": "GROUNDING AND BONDING",
+   "text": "UL 467. Provide grounding and bonding as specified in Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM[ and for exterior work, in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION]."
+  },
+  {
+   "ref": "2.10",
+   "part": 2,
+   "title": "CAST-IN-PLACE CONCRETE",
+   "text": "Provide concrete associated with electrical work for other than encasement of underground ducts rated for 30 MPa(4000 psi) minimum 28-day compressive strength unless specified otherwise. Conform to the requirements of Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Install products to operate at 270 VDC in the same manner as specified in other sections of this specification for products operating at [50] [60] Hz, unless indicated or specified otherwise. Conform to the requirements of NFPA 70 and IEEE C2 and to manufacturer's instructions and recommendations."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "EQUIPMENT",
+   "text": ""
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Floor Mounted",
+   "text": "Provide proper floor mounting channels and install in accordance with the manufacturer's drawings and instructions and as indicated. Align, level, and bolt units to channels to allow easy withdrawal or insertion of removable components and to permit proper operation and maintenance of equipment. When in a Class 1, Division 2 area, mount units at least 18 inches above finished floor."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Wall Mounted",
+   "text": "Bracket mount, but otherwise install as required for floor-mounted units."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Maintenance Platform Mounted",
+   "text": "Install as required for floor-mounted units."
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Grounding and Bonding",
+   "text": "In accordance with NFPA 70 and as specified in Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM."
+  },
+  {
+   "ref": "3.2.5",
+   "part": 3,
+   "title": "Grounding and Bonding - Exterior Equipment",
+   "text": "NFPA 70 and IEEE C2, except provide grounding systems with a resistance to solid earth ground not exceeding [25][_____] ohms."
+  },
+  {
+   "ref": "3.2.5.1",
+   "part": 3,
+   "title": "Grounding Electrodes",
+   "text": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "3.2.5.2",
+   "part": 3,
+   "title": "Pad-Mounted Equipment Grounding",
+   "text": "Provide a ground ring around the equipment pad with 4/0 AWG bare copper.[ Provide two ground rods in the ground ring at opposite corners.][ Provide one ground rod in the ground ring with the ground rod located in the equipment cabinet.] Install the ground rods at least 3000 mm(10 feet) apart from each other. Provide separate copper grounding conductors and connect them to the ground loop as indicated. When work in addition to that indicated or specified is required to obtain the specified ground resistance, the provision of the contract covering \"Changes\" applies."
+  },
+  {
+   "ref": "3.2.5.3",
+   "part": 3,
+   "title": "Connections",
+   "text": "Connect ground conductors to the upper end of ground rods by exothermic weld or compression connector. Provide compression connectors at equipment end of ground conductors. Make joints in grounding conductors and loops by exothermic weld or compression connector. Install exothermic welds and compression connectors as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "3.2.6",
+   "part": 3,
+   "title": "Foundation for Equipment and Assemblies",
+   "text": "Mount equipment on concrete slab as follows:\na. Unless otherwise indicated, provide the slab with dimensions at least 200 mm(8 inches) thick, reinforced with a 152 by 152 mm MW19 by MW19(6 by 6 inches - W2.9 by W2.9) mesh placed uniformly 100 mm(4 inches) from the top of the slab.\nb. Place slab on a 150 mm(6 inch) thick, well-compacted gravel base.\nc. Install slab such that top of concrete slab is approximately 100 mm(4 inches) above the finished grade with gradual slope for drainage.\nd. Provide edges above grade with 15 mm(1/2 inch) chamfer.\ne. Provide slab of adequate size to project at least 200 mm(8 inches) beyond the equipment.\nStub up conduits, with bushings, 50 mm(2 inches) into cable wells in the concrete pad. Coordinate dimensions of cable wells with equipment cable training areas."
+  },
+  {
+   "ref": "3.2.6.1",
+   "part": 3,
+   "title": "Cast-In-Place Concrete",
+   "text": "Provide cast-in-place concrete work in accordance with the requirements of Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.2.6.2",
+   "part": 3,
+   "title": "Sealing",
+   "text": "When the installation is complete, seal all entries into the equipment enclosure with an approved sealing method. Provide seals of sufficient strength and durability to protect all energized live parts of the equipment from rodents, insects, or other foreign matter."
+  },
+  {
+   "ref": "3.2.7",
+   "part": 3,
+   "title": "Wiring and Conduit",
+   "text": "Provide wiring and conduit as specified in Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM. Use copper conductors for DC systems."
+  },
+  {
+   "ref": "3.2.8",
+   "part": 3,
+   "title": "Manufacturer's Representative",
+   "text": "The manufacturer's representative must place the system in operation and make necessary adjustments to ensure optimum operation of the equipment. The manufacturer's representative must have at least 2 years of practical experience in the installation and testing of 270 VDC solid state converters."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "FIELD FABRICATED NAMEPLATE MOUNTING",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "WARNING SIGN MOUNTING",
+   "text": "Provide the number of signs required to be readable from each accessible side. Space the signs in accordance with NFPA 70E."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD APPLIED PAINTING",
+   "text": "Where field painting of enclosures is required to correct damage to the manufacturer's factory applied coatings, provide manufacturer's recommended coatings and apply in accordance to manufacturer's instructions."
+  },
+  {
+   "ref": "3.6",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "3.6.1",
+   "part": 3,
+   "title": "Field Test Schedule",
+   "text": "Give Contracting Officer[ and (NAWCAD Air Vehicle Electrical Power Systems Group (AB43) (301) 342-4161] 30 days notice of dates, times and scheduled tests which require the presence of the Contracting Officer. The Contracting Officer will coordinate with the using activity[ and NAVAIR / NAVFAC LANT,] and schedule a time that will eliminate or minimize interruptions and interference with the activity operations."
+  },
+  {
+   "ref": "3.6.2",
+   "part": 3,
+   "title": "Instruments",
+   "text": "Provide test instruments capable of measuring and recording or displaying test data at a higher resolution and greater accuracy than specified for the converter's performance. The test instruments used in the field tests must have current valid calibration stickers issued by an approved calibration laboratory. Verify calibration and adjustments of converter instruments provided prior to field tests. Calibrate instruments for 270 VDC operation when measuring 270 VDC signals."
+  },
+  {
+   "ref": "3.6.3",
+   "part": 3,
+   "title": "Initial Inspection and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations and include the following visual and mechanical inspections and electrical tests.[ In addition, coordinate with the NETA ATS representative to witness, document, and validate the converter Field Quality Control.]\na. Compare equipment nameplate information with specifications and approved shop drawings.\nb. Inspect physical and mechanical condition. Inspect cables and wiring harnesses for damage and strain relief.\nc. Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey. Perform thermographic survey while the unit is at full load during the loadbank test.\nd. Perform specific inspections and mechanical tests as recommended by manufacturer.\ne. Verify correct equipment grounding."
+  },
+  {
+   "ref": "3.6.4",
+   "part": 3,
+   "title": "Field Performance Checks and Tests",
+   "text": "Conduct converter field checks and tests under the supervision of the manufacturer's representative. Provide labor, equipment, test instruments, and incidentals required for the tests including load banks, except the Government will furnish the electricity.\nAll tests must be performed with the load connected to the load end of the specified aircraft cable assembly. The cable must be laid out / uncoiled to provide heat dissipation. No adjustment to the converter is allowed between tests. Successfully complete the safety verification, preliminary operation, and the control and protective devices check prior to performing load and transient tests. Load tests must be performed with the converter doors closed and the 28 VDC at full load. If the converter fails to operate within the specified limits during any of the tests, discontinue the test, make necessary repairs to correct the failure, and restart testing of the converter. Repeat all previously completed tests and document the respective failed test data and new data."
+  },
+  {
+   "ref": "3.6.4.1",
+   "part": 3,
+   "title": "Initial Safety Verification",
+   "text": "Perform tests and checks to validate the safe and timely shutdown for each condition (for the power source and the output cable) identified in paragraph SAFETY FUNCTIONS. As an exception, a representative fault test will be sufficient at this time."
+  },
+  {
+   "ref": "3.6.4.2",
+   "part": 3,
+   "title": "Preliminary Operation",
+   "text": ""
+  },
+  {
+   "ref": "3.6.4.3",
+   "part": 3,
+   "title": "Control and Protective Device Checks",
+   "text": "Operate each control, switch, input/output device that is capable of being operated manually a minimum of three times, demonstrating satisfactory operation each time. Perform operation test on each protective device to ensure that devices function properly. After each operation measure and record the converter output voltage and current. Verify converter is operating within specified limits."
+  },
+  {
+   "ref": "3.6.4.4",
+   "part": 3,
+   "title": "Load (Burn-in) Test",
+   "text": "Operate each unit continuously a minimum of 1 hour at 100 percent rated full load. Perform a concurrent load (burn in) test for the 270 VDC and the 28 VDC loads. Measure and record the converter output voltage and current (both 270 VDC and the 28 VDC Interlock Power), at beginning, 30 minutes, and 1 hour. Verify converter is operating within specified limits. Load test must be performed with the converter doors closed and the test load connected to the converter at the cable head with specified aircraft cable assembly.[ For converters used to supply test bench loads, perform load tests with the converter doors closed at the output of the converter.]"
+  },
+  {
+   "ref": "3.6.4.5",
+   "part": 3,
+   "title": "Post Load Test Verification",
+   "text": "Repeat tests identified in paragraph PRELIMINARY OPERATION, to validate converter was not affected by the Load test. However apply loads in the reverse order (e.g. 100, 75, 50, 25, and 0 percent of the rated full load).\nConduct tests on each converter with the load connected to the load end of the specified aircraft power cable assembly. No adjustment to the converter is allowed between load tests. Monitor and record output voltage at the load end of the cable. Verify converter is operating within specified regulation limits at each load level by overlaying the graph of Figure 263544 - 1 with the 270 VDC test data, and Figure 263544 - 2 with the 28 VDC test data. In addition, verify specified performance of the line drop compensation."
+  },
+  {
+   "ref": "3.6.4.6",
+   "part": 3,
+   "title": "Final Safety Verification",
+   "text": "Repeat tests conducted under paragraph INITIAL SAFETY VERIFICATION to confirm safety features were not affected by previous tests."
+  },
+  {
+   "ref": "3.6.5",
+   "part": 3,
+   "title": "Grounding System",
+   "text": "Inspect grounding system for compliance with contract plans and specifications."
+  },
+  {
+   "ref": "3.7",
+   "part": 3,
+   "title": "DEMONSTRATION",
+   "text": ""
+  },
+  {
+   "ref": "3.7.1",
+   "part": 3,
+   "title": "Instructing Government Personnel",
+   "text": "Provide field training to Government personnel on the operation and maintenance of the converter provided at the same time as the Field Acceptance Testing.[ For Navy projects contact NAWCAD Air Vehicle Electrical Power Systems Group (AB43) at (301) 342-4161 to obtain the name and e-mail of the NAVAIR point-of-contact so they can attend the training. Coordinate with the Activity to establish availability and non-availability to train on actual aircraft.] Include up to a maximum of 2 hours of instruction on operation and up to a maximum of 4 hours of repair and maintenance of the converters. The instructor must be approved by the manufacturer of the unit provided. Submit training syllabus including each topic of training and a brief outline of each topic to the Contracting Officer at least 4 weeks prior to training for approval.\nTraining must be approved by the Contracting Officer at least 2 weeks in advance. The Government may record, video and audio, the training sessions and use these recordings to train personnel on the operation and maintenance of the converter system. Provide two copies of video or audio DVDs, and of any supplemental information and examples covered in the training sessions, to the Contracting Officer."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Converter Drawings",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Converter",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "270 VDC Aircraft Power Cable Assembly",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "28 VDC Interlock",
+   "government_approval": true,
+   "paragraph_ref": "2.2"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Remote Monitoring and Control Panel",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Work Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Routine Factory Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Special Factory Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Factory Test Schedule",
+   "government_approval": true,
+   "paragraph_ref": "2.6"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Routine Factory Tests Certification",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Special Factory Tests Certification",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Qualifications of Manufacturer",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Nationally Recognized Testing Laboratory (NRTL) Listing",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Field Test Plan",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Field Test Schedule",
+   "government_approval": true,
+   "paragraph_ref": "3.6"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Field Test Certification",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-09",
+   "sd_title": "Manufacturer's Field Reports",
+   "description": "Training Syllabus",
+   "government_approval": true,
+   "paragraph_ref": "3.7"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Converter O&MM, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Preliminary Converter O&MM, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-10",
+   "sd_title": "Operation and Maintenance Data",
+   "description": "Remote Monitoring and Control Panel, Data Package 5",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  }
+ ]
+}

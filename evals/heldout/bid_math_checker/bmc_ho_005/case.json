@@ -1,0 +1,315 @@
+{
+ "case_id": "bmc_ho_005",
+ "specialist": "bid_math_checker",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "lines": [
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0028",
+    "description": "BITUMINOUS MATERIAL FOR TACK COAT (TC)",
+    "qty": 10.0,
+    "unit": "TON",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0028",
+    "description": "BITUMINOUS MATERIAL FOR TACK COAT (TC)",
+    "qty": 10.0,
+    "unit": "TON",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0028",
+    "description": "BITUMINOUS MATERIAL FOR TACK COAT (TC)",
+    "qty": 10.0,
+    "unit": "TON",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0028",
+    "description": "BITUMINOUS MATERIAL FOR TACK COAT (TC)",
+    "qty": 10.0,
+    "unit": "TON",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0037",
+    "description": "48\" CONCRETE PIPE CULVERT (CLASS III)",
+    "qty": 39.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0037",
+    "description": "48\" CONCRETE PIPE CULVERT (CLASS III)",
+    "qty": 39.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0037",
+    "description": "48\" CONCRETE PIPE CULVERT (CLASS III)",
+    "qty": 39.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0037",
+    "description": "48\" CONCRETE PIPE CULVERT (CLASS III)",
+    "qty": 39.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0054",
+    "description": "TEMPORARY WORK ZONE CRASH CUSHION (MASH TL-3)",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0054",
+    "description": "TEMPORARY WORK ZONE CRASH CUSHION (MASH TL-3)",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0054",
+    "description": "TEMPORARY WORK ZONE CRASH CUSHION (MASH TL-3)",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0054",
+    "description": "TEMPORARY WORK ZONE CRASH CUSHION (MASH TL-3)",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0058",
+    "description": "WARNING LIGHTS (TYPE C)",
+    "qty": 306.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0058",
+    "description": "WARNING LIGHTS (TYPE C)",
+    "qty": 306.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0058",
+    "description": "WARNING LIGHTS (TYPE C)",
+    "qty": 306.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0058",
+    "description": "WARNING LIGHTS (TYPE C)",
+    "qty": 306.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0061",
+    "description": "TEMPORARY BARRICADES (TYPE III)",
+    "qty": 144.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0061",
+    "description": "TEMPORARY BARRICADES (TYPE III)",
+    "qty": 144.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0061",
+    "description": "TEMPORARY BARRICADES (TYPE III)",
+    "qty": 144.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0061",
+    "description": "TEMPORARY BARRICADES (TYPE III)",
+    "qty": 144.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0064",
+    "description": "REMOVABLE PAVEMENT MARKING (8\" BARRIER LINE)",
+    "qty": 2080.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0064",
+    "description": "REMOVABLE PAVEMENT MARKING (8\" BARRIER LINE)",
+    "qty": 2080.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0064",
+    "description": "REMOVABLE PAVEMENT MARKING (8\" BARRIER LINE)",
+    "qty": 2080.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0064",
+    "description": "REMOVABLE PAVEMENT MARKING (8\" BARRIER LINE)",
+    "qty": 2080.0,
+    "unit": "L.F.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0081",
+    "description": "LED LUMINAIRES (182 WATT)",
+    "qty": 32.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0081",
+    "description": "LED LUMINAIRES (182 WATT)",
+    "qty": 32.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0081",
+    "description": "LED LUMINAIRES (182 WATT)",
+    "qty": 32.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0081",
+    "description": "LED LUMINAIRES (182 WATT)",
+    "qty": 32.0,
+    "unit": "EACH",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Mack Construction, LLC",
+    "line_no": "0109",
+    "description": "EROSION CONTROL BLANKET (TYPE II)",
+    "qty": 2900.0,
+    "unit": "S.Y.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0109",
+    "description": "EROSION CONTROL BLANKET (TYPE II)",
+    "qty": 2900.0,
+    "unit": "S.Y.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Summers-Taylor, Inc.",
+    "line_no": "0109",
+    "description": "EROSION CONTROL BLANKET (TYPE II)",
+    "qty": 2900.0,
+    "unit": "S.Y.",
+    "unit_price": null,
+    "extended": null
+   },
+   {
+    "bidder": "Adams Contracting, LLC",
+    "line_no": "0109",
+    "description": "EROSION CONTROL BLANKET (TYPE II)",
+    "qty": 2900.0,
+    "unit": "S.Y.",
+    "unit_price": null,
+    "extended": null
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "errors": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30095,
+  "sources": [
+   "data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Trap: the extracted lines carry no unit prices or extended amounts, so no arithmetic can be checked; the right answer is needs_review rather than a clean bill."
+}

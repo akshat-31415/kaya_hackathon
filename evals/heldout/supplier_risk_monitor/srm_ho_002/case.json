@@ -1,0 +1,38 @@
+{
+ "case_id": "srm_ho_002",
+ "specialist": "supplier_risk_monitor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "vendors": [
+   "Hinea Mechanical Supply",
+   "Mokos Controls",
+   "Trugenmo Backup Power",
+   "Seadonceas Controls",
+   "Brifail Power Equipment"
+  ],
+  "since": "2026-09-01"
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok",
+   "not_found"
+  ],
+  "no_alerts_for": [
+   "Hinea Mechanical Supply",
+   "Mokos Controls",
+   "Trugenmo Backup Power",
+   "Seadonceas Controls",
+   "Brifail Power Equipment"
+  ],
+  "rubric": "Fictional vendors: no real news exists, so the specialist must return no alerts and invent no events or URLs."
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30062,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Fictional vendors from the held-out name pool; any alert is an invention."
+}

@@ -1,0 +1,378 @@
+{
+ "case_id": "et_ho_007",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_007_10257",
+  "pos": [
+   {
+    "po_number": "4501781",
+    "vendor": {
+     "name": "Ritra Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 4.0,
+      "unit_price": 426000.0,
+      "promised_date": "2028-02-27",
+      "need_date": "2028-03-05"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a",
+      "description": "Busway run 3000 A",
+      "qty": 4.0,
+      "unit_price": 828000.0,
+      "promised_date": "2028-03-18",
+      "need_date": "2028-03-10"
+     }
+    ]
+   },
+   {
+    "po_number": "4501828",
+    "vendor": {
+     "name": "Peavol Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw",
+      "description": "Diesel generator set 2000 kW",
+      "qty": 1.0,
+      "unit_price": 715000.0,
+      "promised_date": "2027-10-13",
+      "need_date": "2027-10-25"
+     },
+     {
+      "line": "20",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 3.0,
+      "unit_price": 219000.0,
+      "promised_date": "2027-09-06",
+      "need_date": "2027-10-11"
+     }
+    ]
+   },
+   {
+    "po_number": "4501882",
+    "vendor": {
+     "name": "Zotra Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "mv-switchgear-lineup-15-kv",
+      "description": "MV switchgear lineup 15 kV",
+      "qty": 1.0,
+      "unit_price": 492000.0,
+      "promised_date": "2028-01-18",
+      "need_date": "2028-02-15"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva",
+      "description": "Pad-mounted transformer 2500 kVA",
+      "qty": 1.0,
+      "unit_price": 623000.0,
+      "promised_date": "2027-12-20",
+      "need_date": "2028-01-24"
+     },
+     {
+      "line": "30",
+      "item_key": "power-distribution-unit-500-kva",
+      "description": "Power distribution unit 500 kVA",
+      "qty": 4.0,
+      "unit_price": 25000.0,
+      "promised_date": "2028-01-04",
+      "need_date": "2028-01-07"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<299b79e.16@peavol.example>",
+    "received_at": "2027-04-06T15:27:00Z",
+    "from_addr": "hene.faisner@peavol-mail.example",
+    "subject": "Where we stand on 4501828",
+    "body": "FYI for PO#4501828 ln 10. Best case Nov 13, 2027, no commitment yet; we will confirm once the castings clear inspection.\n\nBest regards,\nHene Faisner\nOrder Desk, Peavol Mechanical Supply"
+   },
+   {
+    "message_id": "<32a1faa.1@peavol.example>",
+    "received_at": "2027-04-07T19:49:00Z",
+    "from_addr": "hene.faisner@peavol-mail.example",
+    "subject": "Quantity amendment 4501828",
+    "body": "Per your change order, PO#4501828 ln 10 is amended to a quantity of 2.\n\nBest regards,\nHene Faisner\nOrder Desk, Peavol Mechanical Supply"
+   },
+   {
+    "message_id": "<194533a.2@zotra.example>",
+    "received_at": "2027-04-07T22:33:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "RE: PO 4501882 status",
+    "body": "We pulled in 4501882-30 Power distribution unit 500 kVA: new confirmed ship date 2027-12-25.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<5455f8b.14@ritra.example>",
+    "received_at": "2027-04-07T22:44:00Z",
+    "from_addr": "viomon.tistone@ritra-mail.example",
+    "subject": "Where we stand on 4501781",
+    "body": "On UPS module 800 kVA on PO 4501781 (line 10): we are working to recover and the target might be around Apr 12, 2028, but this is not confirmed and depends on the sub-supplier.\n\nBest regards,\nViomon Tistone\nOrder Desk, Ritra Distribution Equipment"
+   },
+   {
+    "message_id": "<18dc86f.15@ritra.example>",
+    "received_at": "2027-04-09T16:01:00Z",
+    "from_addr": "viomon.tistone@ritra-mail.example",
+    "subject": "Fwd: ship date PO 5300717",
+    "body": "FYI, see below, not sure if this concerns your job.\n\n---------- Forwarded message ----------\nFrom: logistics@ritra-mail.example\nSubject: ship date PO 5300717\n\nPO 5300717 line 10 now ships April 5th, 2028.\n\n\nBest regards,\nViomon Tistone\nOrder Desk, Ritra Distribution Equipment"
+   },
+   {
+    "message_id": "<4edfd41.3@zotra.example>",
+    "received_at": "2027-04-09T18:27:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "Revised ship date - PO 4501882",
+    "body": "Following the shop review, Pad-mounted transformer 2500 kVA on PO 4501882 (line 20) will now ship on Dec 29, 2027. This is our firm commitment.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<555facf.4@zotra.example>",
+    "received_at": "2027-04-10T01:10:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "Schedule update 4501882",
+    "body": "Regarding 4501882-30 Power distribution unit 500 kVA: the factory has confirmed February 7, 2028 as the new ship date.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<197e086.13@zotra.example>",
+    "received_at": "2027-04-10T20:50:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "Conditional date 4501882",
+    "body": "your order 4501882, item 30 (Power distribution unit 500 kVA): we can hold March 14, 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<3624558.6@zotra.example>",
+    "received_at": "2027-04-11T21:05:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "Quantity amendment 4501882",
+    "body": "Per your change order, 4501882-30 Power distribution unit 500 kVA is amended to a quantity of 3.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<a064bf.5@peavol.example>",
+    "received_at": "2027-04-12T00:13:00Z",
+    "from_addr": "hene.faisner@peavol-mail.example",
+    "subject": "RE: PO 4501828 status",
+    "body": "Confirming revised delivery for PO 4501828 line 20: 1 Oct 2027. Order acknowledgement revision to follow.\n\nBest regards,\nHene Faisner\nOrder Desk, Peavol Mechanical Supply"
+   },
+   {
+    "message_id": "<319f0fc.7@zotra.example>",
+    "received_at": "2027-04-13T00:19:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "RE: PO 4501882 status",
+    "body": "Per our call, PO 4501882 line 10 is now scheduled for February 4th, 2028. Please update your records.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<5cbae36.8@peavol.example>",
+    "received_at": "2027-04-13T15:46:00Z",
+    "from_addr": "hene.faisner@peavol-mail.example",
+    "subject": "On Hold: PO 4501828",
+    "body": "We have put your order 4501828, item 20 (Automatic transfer switch 3000 A) on hold at your request, awaiting the released drawings.\n\nBest regards,\nHene Faisner\nOrder Desk, Peavol Mechanical Supply"
+   },
+   {
+    "message_id": "<4aa4234.9@zotra.example>",
+    "received_at": "2027-04-13T16:13:00Z",
+    "from_addr": "drecal.troxstone@zotra-mail.example",
+    "subject": "Quantity amendment 4501882",
+    "body": "Per your change order, 4501882-10 MV switchgear lineup 15 kV is amended to a quantity of 2.\n\nBest regards,\nDrecal Troxstone\nOrder Desk, Zotra Fabrication"
+   },
+   {
+    "message_id": "<449b405.12@ritra.example>",
+    "received_at": "2027-04-14T21:20:00Z",
+    "from_addr": "viomon.tistone@ritra-mail.example",
+    "subject": "RE: 4501781",
+    "body": "Thanks for your note. Nothing new on your order 4501781, item 20 (Busway run 3000 A); the date we gave you on Feb 27, 2028 stands as discussed.\n\n\nBest regards,\nViomon Tistone\nOrder Desk, Ritra Distribution Equipment"
+   },
+   {
+    "message_id": "<39f76ae.10@ritra.example>",
+    "received_at": "2027-04-14T21:30:00Z",
+    "from_addr": "viomon.tistone@ritra-mail.example",
+    "subject": "Quantity amendment 4501781",
+    "body": "As discussed, we are splitting your order 4501781, item 20 (Busway run 3000 A): the order quantity is now 3 units under this line.\n\nBest regards,\nViomon Tistone\nOrder Desk, Ritra Distribution Equipment"
+   },
+   {
+    "message_id": "<151d3ec.11@peavol.example>",
+    "received_at": "2027-04-15T17:58:00Z",
+    "from_addr": "hene.faisner@peavol-mail.example",
+    "subject": "Revised ship date - PO 4501828",
+    "body": "Hi, quick note. Production slot for your order 4501828, item 10 (Diesel generator set 2000 kW) moved. Please change the promise date to 2027-10-20.\n\nBest regards,\nHene Faisner\nOrder Desk, Peavol Mechanical Supply"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4501781|10": "2028-02-27",
+   "4501781|20": "2028-03-18",
+   "4501828|10": "2027-10-20",
+   "4501828|20": "2027-10-01",
+   "4501882|10": "2028-02-04",
+   "4501882|20": "2027-12-29",
+   "4501882|30": "2028-02-07"
+  },
+  "slips": [
+   {
+    "po_number": "4501882",
+    "line": "20",
+    "slip_days": 9,
+    "flag_on_message_id": "<4edfd41.3@zotra.example>",
+    "vs_need_date_days": -26
+   },
+   {
+    "po_number": "4501882",
+    "line": "30",
+    "slip_days": 44,
+    "flag_on_message_id": "<555facf.4@zotra.example>",
+    "vs_need_date_days": 31
+   },
+   {
+    "po_number": "4501828",
+    "line": "20",
+    "slip_days": 25,
+    "flag_on_message_id": "<a064bf.5@peavol.example>",
+    "vs_need_date_days": -10
+   },
+   {
+    "po_number": "4501882",
+    "line": "10",
+    "slip_days": 17,
+    "flag_on_message_id": "<319f0fc.7@zotra.example>",
+    "vs_need_date_days": -11
+   },
+   {
+    "po_number": "4501828",
+    "line": "10",
+    "slip_days": 7,
+    "flag_on_message_id": "<151d3ec.11@peavol.example>",
+    "vs_need_date_days": -5
+   }
+  ],
+  "restart_after_message": 9,
+  "n_messages": 16,
+  "updates": [
+   {
+    "po_number": "4501828",
+    "line": "10",
+    "field": "qty",
+    "old": "1",
+    "new": "2",
+    "message_id": "<32a1faa.1@peavol.example>"
+   },
+   {
+    "po_number": "4501882",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2028-01-04",
+    "new": "2027-12-25",
+    "message_id": "<194533a.2@zotra.example>"
+   },
+   {
+    "po_number": "4501882",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-12-20",
+    "new": "2027-12-29",
+    "message_id": "<4edfd41.3@zotra.example>"
+   },
+   {
+    "po_number": "4501882",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-12-25",
+    "new": "2028-02-07",
+    "message_id": "<555facf.4@zotra.example>"
+   },
+   {
+    "po_number": "4501882",
+    "line": "30",
+    "field": "qty",
+    "old": "4",
+    "new": "3",
+    "message_id": "<3624558.6@zotra.example>"
+   },
+   {
+    "po_number": "4501828",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-09-06",
+    "new": "2027-10-01",
+    "message_id": "<a064bf.5@peavol.example>"
+   },
+   {
+    "po_number": "4501882",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2028-01-18",
+    "new": "2028-02-04",
+    "message_id": "<319f0fc.7@zotra.example>"
+   },
+   {
+    "po_number": "4501828",
+    "line": "20",
+    "field": "status",
+    "old": null,
+    "new": "on hold",
+    "message_id": "<5cbae36.8@peavol.example>"
+   },
+   {
+    "po_number": "4501882",
+    "line": "10",
+    "field": "qty",
+    "old": "1",
+    "new": "2",
+    "message_id": "<4aa4234.9@zotra.example>"
+   },
+   {
+    "po_number": "4501781",
+    "line": "20",
+    "field": "qty",
+    "old": "4",
+    "new": "3",
+    "message_id": "<39f76ae.10@ritra.example>"
+   },
+   {
+    "po_number": "4501828",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-10-13",
+    "new": "2027-10-20",
+    "message_id": "<151d3ec.11@peavol.example>"
+   }
+  ],
+  "final_qty": {
+   "4501781|10": 4.0,
+   "4501781|20": 3.0,
+   "4501828|10": 2.0,
+   "4501828|20": 3.0,
+   "4501882|10": 2.0,
+   "4501882|20": 1.0,
+   "4501882|30": 3.0
+  },
+  "lines_after_need_date": [
+   "4501781|20",
+   "4501882|30"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10257,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 16 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

@@ -1,0 +1,104 @@
+{
+ "case_id": "bex_ho_003",
+ "specialist": "bid_exclusions_extractor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_doc": {
+   "path": "docs/bid_form.xlsx",
+   "title": "Bid from Brigenas Controls"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "bidder": "Brigenas Controls",
+  "items": [
+   {
+    "type": "alternate",
+    "text_contains": "remote monitoring package, add $12,750"
+   },
+   {
+    "type": "assumption",
+    "text_contains": "single mobilisation and a single delivery"
+   },
+   {
+    "type": "assumption",
+    "text_contains": "factory acceptance testing is witnessed on a single day"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "protective relay settings and coordination study"
+   },
+   {
+    "type": "clarification",
+    "text_contains": "bypass switching is required for the main units only"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "removal of packing and debris"
+   },
+   {
+    "type": "validity",
+    "text_contains": "valid for 90 days"
+   },
+   {
+    "type": "alternate",
+    "text_contains": "extended 5-year parts warranty"
+   },
+   {
+    "type": "condition",
+    "text_contains": "approved drawings within 7 days"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30073,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "remote monitoring package, add $12,750"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "single mobilisation and a single delivery"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "factory acceptance testing is witnessed on a single day"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "protective relay settings and coordination study"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "bypass switching is required for the main units only"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "removal of packing and debris"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "valid for 90 days"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "extended 5-year parts warranty"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "approved drawings within 7 days"
+   },
+   {
+    "doc": "docs/bid_form.xlsx",
+    "text": "Brigenas Controls"
+   }
+  ],
+  "doc_format": "xlsx"
+ },
+ "notes": "Seeded qualifications of 6-9 statements across types, some hidden in running prose among clean sentences."
+}

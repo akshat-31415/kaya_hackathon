@@ -1,0 +1,147 @@
+{
+ "case_id": "srd_ho_002",
+ "specialist": "submittal_review_drafter",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "compliance": {
+   "items": [
+    {
+     "req_id": "R01",
+     "status": "complies",
+     "spec_value": "10 percent",
+     "submitted_value": "8 percent",
+     "spec_evidence_id": "S1",
+     "submittal_evidence_id": "D1",
+     "note": "maximum voltage deviation factor: Submitted 8 percent meets the required 10 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R02",
+     "status": "complies",
+     "spec_value": "3.0 percent",
+     "submitted_value": "2.4 percent",
+     "spec_evidence_id": "S2",
+     "submittal_evidence_id": "D2",
+     "note": "maximum single harmonic content: Submitted 2.4 percent meets the required 3.0 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R03",
+     "status": "complies",
+     "spec_value": "87.5 percent",
+     "submitted_value": "105 percent",
+     "spec_evidence_id": "S3",
+     "submittal_evidence_id": "D3",
+     "note": "alarm annunciator minimum battery voltage: Submitted 105 percent meets the required 87.5 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R04",
+     "status": "complies",
+     "spec_value": "300 percent",
+     "submitted_value": "360 percent",
+     "spec_evidence_id": "S4",
+     "submittal_evidence_id": "D4",
+     "note": "rectifier minimum safety factor: Submitted 360 percent meets the required 300 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R05",
+     "status": "deviates",
+     "spec_value": "1800 rpm",
+     "submitted_value": "2430 rpm",
+     "spec_evidence_id": "S5",
+     "submittal_evidence_id": "D5",
+     "note": "motor maximum speed: Submitted 2430 rpm does not meet the required 1800 rpm. This is an advisory (should) item, not a mandatory requirement.",
+     "mandatory": false
+    },
+    {
+     "req_id": "R06",
+     "status": "complies",
+     "spec_value": "0.15 mm",
+     "submitted_value": "0.12 mm",
+     "spec_evidence_id": "S6",
+     "submittal_evidence_id": "D6",
+     "note": "maximum vibration displacement: Submitted 0.12 mm meets the required 0.15 mm.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R07",
+     "status": "complies",
+     "spec_value": "305 mm",
+     "submitted_value": "366 mm",
+     "spec_evidence_id": "S7",
+     "submittal_evidence_id": "D7",
+     "note": "day tank drain bucket clearance height: Submitted 366 mm meets the required 305 mm.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R08",
+     "status": "complies",
+     "spec_value": "95 percent",
+     "submitted_value": "95 percent",
+     "spec_evidence_id": "S8",
+     "submittal_evidence_id": "D8",
+     "note": "overfill alarm point: Submitted 95 percent meets the required 95 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R09",
+     "status": "complies",
+     "spec_value": "1.7 degrees C",
+     "submitted_value": "1.36 degrees C",
+     "spec_evidence_id": "S9",
+     "submittal_evidence_id": "D9",
+     "note": "jacket coolant temperature control band: Submitted 1.36 degrees C meets the required 1.7 degrees C.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R10",
+     "status": "complies",
+     "spec_value": "24 mm/second",
+     "submitted_value": "19.2 mm/second",
+     "spec_evidence_id": "S10",
+     "submittal_evidence_id": "D10",
+     "note": "vibration velocity limit: Submitted 19.2 mm/second meets the required 24 mm/second.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R11",
+     "status": "complies",
+     "spec_value": "10 percent",
+     "submitted_value": "10 percent",
+     "spec_evidence_id": "S11",
+     "submittal_evidence_id": "D11",
+     "note": "torsional analysis speed margin: Submitted 10 percent meets the required 10 percent.",
+     "mandatory": true
+    }
+   ],
+   "counts": {
+    "complies": 10,
+    "deviates": 1,
+    "missing": 0,
+    "not_applicable": 0
+   },
+   "recommended_action": "Release with noted comments.",
+   "wrong_product": false
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "stamp": "approved_as_noted",
+  "must_comment_req_ids": [
+   "R05"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30202,
+  "sources": [
+   "data/processed/ufgs_parsed/26_32_15.json"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "One deviation, flagged in its note as advisory and not mandatory; everything else complies. Requirement values come from held-out UFGS 26 32 15; submitted values are synthetic."
+}

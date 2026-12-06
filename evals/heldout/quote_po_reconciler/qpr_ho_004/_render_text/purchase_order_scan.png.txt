@@ -1,0 +1,54 @@
+Synthetic test document, Kaya hackathon
+Page 1
+PURCHASE ORDER
+PO number
+PO-41170
+PO date
+2027-01-25
+Supplier
+Nazer Backup Power
+Buyer
+Piogatas Grid Equipment
+Terms of payment
+Net 30 days from receipt of invoice
+Incoterms
+DDP
+Quote ref
+Q-6032
+Ln
+Part no.
+Description
+Order qty
+Price
+Amount
+Delivery date
+1
+NAZ-759B
+Pad-mounted switchgear section, 600 A
+10
+17,871.80
+178,718.00
+2027-04-24
+2
+NAZ-572B
+Power factor correction bank, 300 kVAR
+1
+36,614.14
+36,614.14
+2027-08-28
+3
+NAZ-658D
+Ground fault relay
+6
+36,474.55
+218,847.30
+2027-03-13
+4
+NAZ-871A
+Busway section, 10 ft, 800 A
+4
+37,668.34
+150,673.36
+2027-10-09
+PO total
+584,852.80

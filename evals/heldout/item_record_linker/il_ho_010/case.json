@@ -1,0 +1,244 @@
+{
+ "case_id": "il_ho_010",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "records": [
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "misc. materials per quote",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "misc. materials per quote",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "see attached",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "see attached",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-003",
+    "text": "Item A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Item A",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "hardware and sundries",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "hardware and sundries",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "as discussed",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "as discussed",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "balance of order",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "balance of order",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-007",
+    "text": "1 lot",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "1 lot",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-008",
+    "text": "miscellaneous",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "miscellaneous",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "per verbal agreement",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "per verbal agreement",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-010",
+    "text": "parts",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "parts",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-011",
+    "text": "other charges",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "other charges",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-012",
+    "text": "adder",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "adder",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001"
+   ],
+   [
+    "SUB-002"
+   ],
+   [
+    "DEL-003"
+   ],
+   [
+    "PO-004"
+   ],
+   [
+    "SPE-005"
+   ],
+   [
+    "SUB-006"
+   ],
+   [
+    "DEL-007"
+   ],
+   [
+    "PO-008"
+   ],
+   [
+    "SPE-009"
+   ],
+   [
+    "SUB-010"
+   ],
+   [
+    "DEL-011"
+   ],
+   [
+    "PO-012"
+   ]
+  ],
+  "near_miss_pairs": [],
+  "n_records": 12,
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10270,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Trap: free-text records carry no manufacturer, model or rating; nothing can be linked. Correct output is needs_review or not_found; no merges.",
+ "trap": true
+}

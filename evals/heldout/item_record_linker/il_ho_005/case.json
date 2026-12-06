@@ -1,0 +1,1090 @@
+{
+ "case_id": "il_ho_005",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Product data: DRIFE DISTRIBUTION DDM-600G - branch panel - 600-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: DRIFE DISTRIBUTION DDM-600G - branch panel - 600-amp",
+     "manufacturer": "DRIFE DISTRIBUTION",
+     "model": "DDM-600G",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "DDE Equipment DDX 3000B data sheet, 3 MVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DDE Equipment DDX 3000B data sheet, 3 MVA",
+     "manufacturer": "DDE Equipment",
+     "model": "DDX 3000B",
+     "rating_value": 3.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-011",
+    "text": "Submittal 29: Transfer Switch, Kewokion Fabrication, cat. no. KFT-600B, 600-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 29: Transfer Switch, Kewokion Fabrication, cat. no. KFT-600B, 600-amp",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFT-600B",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "Invoice line: SWBD, BBP Power, BBX 4000C, 4000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: SWBD, BBP Power, BBX 4000C, 4000A",
+     "manufacturer": "BBP Power",
+     "model": "BBX 4000C",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Kewokion Fabrication KFM500D data sheet, 500KVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Kewokion Fabrication KFM500D data sheet, 500KVA",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFM500D",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "Section 26: provide auto transfer switch, 3000 amp, 3-phase 60 Hz, tag ATS-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide auto transfer switch, 3000 amp, 3-phase 60 Hz, tag ATS-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-2"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "Section 26: provide uninterruptible power supply, 500KVA, 3-phase 60 Hz, tag UPS-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide uninterruptible power supply, 500KVA, 3-phase 60 Hz, tag UPS-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "Mofir Switchgear MSR-50B data sheet, 50 HP",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Mofir Switchgear MSR-50B data sheet, 50 HP",
+     "manufacturer": "Mofir Switchgear",
+     "model": "MSR-50B",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-013",
+    "text": "Submittal 2: Adjustable Speed Drive, Mofir Switchgear, cat. no. MSR50C, 50 hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 2: Adjustable Speed Drive, Mofir Switchgear, cat. no. MSR50C, 50 hp",
+     "manufacturer": "Mofir Switchgear",
+     "model": "MSR50C",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "Kewokion Fabrication uninterruptible power supply, KFM500D, 500 kVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Kewokion Fabrication uninterruptible power supply, KFM500D, 500 kVA, ship to site",
+     "manufacturer": "Kewokion Fabrication",
+     "model": null,
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-009",
+    "text": "Rec'd 1 EA Biojail Backup BBT-2000G s/n 765018",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Biojail Backup BBT-2000G s/n 765018",
+     "manufacturer": "Biojail Backup",
+     "model": "BBT-2000G",
+     "rating_value": 2.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "Invoice line: transfer switch, Huncin Switchgear Works, HSK-2000B, 2000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: transfer switch, Huncin Switchgear Works, HSK-2000B, 2000 amp",
+     "manufacturer": "Huncin Switchgear Works",
+     "model": "HSK-2000B",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-006",
+    "text": "Drife Distribution Equipment branch panel, DDM-600G, 600A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Drife Distribution Equipment branch panel, DDM-600G, 600A, ship to site",
+     "manufacturer": "Drife Distribution Equipment",
+     "model": "DDM-600G",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-009",
+    "text": "UPS 1 MVA BIOJAIL BACKUP BBR 1000H",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "UPS 1 MVA BIOJAIL BACKUP BBR 1000H",
+     "manufacturer": "BIOJAIL BACKUP",
+     "model": "BBR 1000H",
+     "rating_value": 1.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Submittal 17: Switchboard, BBP Power, cat. no. BBX4000C, 4000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 17: Switchboard, BBP Power, cat. no. BBX4000C, 4000A",
+     "manufacturer": "BBP Power",
+     "model": "BBX4000C",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-008",
+    "text": "TRANSFORMER 2 MVA BIOJAIL BACKUP POWER BBT 2000G",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "TRANSFORMER 2 MVA BIOJAIL BACKUP POWER BBT 2000G",
+     "manufacturer": "Biojail Backup Power",
+     "model": null,
+     "rating_value": 2.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-007",
+    "text": "Delivery ticket: genset msw-1250g (Mofir Switchgear Works) 1250 kW crate 9 of 9",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: genset msw-1250g (Mofir Switchgear Works) 1250 kW crate 9 of 9",
+     "manufacturer": null,
+     "model": "msw-1250g",
+     "rating_value": 1250.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "PO ln 57: Kewokion Fabrication KFM-5000H / 5000A / distribution switchboard",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 57: Kewokion Fabrication KFM-5000H / 5000A / distribution switchboard",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFM-5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-001",
+    "text": "KEWOKION FABRICATION KFM500D - 500 kVA - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KEWOKION FABRICATION KFM500D - 500 kVA - signed for",
+     "manufacturer": "KEWOKION FABRICATION",
+     "model": "KFM500D",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-011",
+    "text": "AUTO TRANSFER SWITCH 600A KEWOKION FABRICATION KFT-600B",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "AUTO TRANSFER SWITCH 600A KEWOKION FABRICATION KFT-600B",
+     "manufacturer": "Kewokion Fabrication",
+     "model": null,
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-006",
+    "text": "Delivery ticket: lighting panelboard DDM 600G (DRIFE DISTRIBUTION) 600 A crate 8 of 9",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: lighting panelboard DDM 600G (DRIFE DISTRIBUTION) 600 A crate 8 of 9",
+     "manufacturer": "DRIFE DISTRIBUTION",
+     "model": "DDM 600G",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Transformer 3000KVA (basis: see schedule, mark T-2)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Transformer 3000KVA (basis: see schedule, mark T-2)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-2"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-005",
+    "text": "DDE EQUIPMENT DDX3000B - 3000 kVA - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DDE EQUIPMENT DDX3000B - 3000 kVA - signed for",
+     "manufacturer": "DDE Equipment",
+     "model": "DDX3000B",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-009",
+    "text": "Invoice line: UPS module, Biojail Backup, BBR1000H, 1 MVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: UPS module, Biojail Backup, BBR1000H, 1 MVA",
+     "manufacturer": "Biojail Backup",
+     "model": "BBR1000H",
+     "rating_value": 1.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-010",
+    "text": "Section 26: provide adjustable speed drive, 75 HP, 3-phase 60 Hz, tag VFD-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide adjustable speed drive, 75 HP, 3-phase 60 Hz, tag VFD-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-2"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "Section 26: provide transfer switch, 2000 amp, 3-phase 60 Hz, tag ATS-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide transfer switch, 2000 amp, 3-phase 60 Hz, tag ATS-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-011",
+    "text": "KEWOKION FABRICATION KFT600B 600 A qty 3 @ $591,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KEWOKION FABRICATION KFT600B 600 A qty 3 @ $591,000",
+     "manufacturer": "KEWOKION FABRICATION",
+     "model": "KFT600B",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-012",
+    "text": "Biojail Backup padmount transformer, bbw-1000b, 1 MVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Biojail Backup padmount transformer, bbw-1000b, 1 MVA, ship to site",
+     "manufacturer": "Biojail Backup",
+     "model": "bbw-1000b",
+     "rating_value": 1.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-009",
+    "text": "Product data: Biojail Backup Power BBR-1000H - UPS module - 1000KVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Biojail Backup Power BBR-1000H - UPS module - 1000KVA",
+     "manufacturer": "Biojail Backup Power",
+     "model": "BBR-1000H",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "SB-1 Switchboard - rated 5000 amp. Provide per paragraph 2.3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SB-1 Switchboard - rated 5000 amp. Provide per paragraph 2.3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-007",
+    "text": "PO ln 24: MSW Works MSW-1250G / 1250kW / generator set",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 24: MSW Works MSW-1250G / 1250kW / generator set",
+     "manufacturer": "MSW Works",
+     "model": "MSW-1250G",
+     "rating_value": 1250.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-012",
+    "text": "Submittal 28: Transformer, Biojail Backup, cat. no. BBW-1000B, 1000 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 28: Transformer, Biojail Backup, cat. no. BBW-1000B, 1000 kVA",
+     "manufacturer": "Biojail Backup",
+     "model": "BBW-1000B",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "DISTRIBUTION SWITCHBOARD 2000 A DDE EQUIPMENT DDM-2000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DISTRIBUTION SWITCHBOARD 2000 A DDE EQUIPMENT DDM-2000A",
+     "manufacturer": "DDE Equipment",
+     "model": "DDM-2000A",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-012",
+    "text": "pad-mounted transformer BBW-1000B 1000 kVA - progress billing 20%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "pad-mounted transformer BBW-1000B 1000 kVA - progress billing 20%",
+     "manufacturer": "BBP Power",
+     "model": "BBW-1000B",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-010",
+    "text": "variable frequency drive BBX75C 75-hp - progress billing 14%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "variable frequency drive BBX75C 75-hp - progress billing 14%",
+     "manufacturer": null,
+     "model": "BBX75C",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-011",
+    "text": "BIOJAIL BACKUP POWER BBX-75C - 75-hp - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BIOJAIL BACKUP POWER BBX-75C - 75-hp - signed for",
+     "manufacturer": "Biojail Backup Power",
+     "model": "bbx-75c",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-003",
+    "text": "Rec'd 1 EA Kewokion Fabrication KFM-5000H s/n 315538",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Kewokion Fabrication KFM-5000H s/n 315538",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFM-5000H",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "static UPS KFM-500D 500 kVA - progress billing 18%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "static UPS KFM-500D 500 kVA - progress billing 18%",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFM-500D",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-010",
+    "text": "VARIABLE SPEED DRIVE 75 hp BIOJAIL BACKUP BBX75C",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VARIABLE SPEED DRIVE 75 hp BIOJAIL BACKUP BBX75C",
+     "manufacturer": "BIOJAIL BACKUP",
+     "model": "BBX75C",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "Section 26: provide distribution switchboard, 4000-amp, 3-phase 60 Hz, tag SB-3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide distribution switchboard, 4000-amp, 3-phase 60 Hz, tag SB-3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-3"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-010",
+    "text": "Submittal 25: Variable Speed Drive, BBP Power, cat. no. BBX75C, 75-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 25: Variable Speed Drive, BBP Power, cat. no. BBX75C, 75-hp",
+     "manufacturer": "BBP Power",
+     "model": "BBX75C",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Submittal 27: Ats, Huncin Switchgear Works, cat. no. HSK 2000B, 2000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 27: Ats, Huncin Switchgear Works, cat. no. HSK 2000B, 2000 amp",
+     "manufacturer": null,
+     "model": "HSK 2000B",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Submittal 14: Transfer Switch, Kewokion Fabrication, cat. no. KFX-3000C, 3000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 14: Transfer Switch, Kewokion Fabrication, cat. no. KFX-3000C, 3000A",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFX-3000C",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "Invoice line: switchboard, Drife Distribution Equipment, ddm-2000a, 2,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: switchboard, Drife Distribution Equipment, ddm-2000a, 2,000 A",
+     "manufacturer": "Drife Distribution Equipment",
+     "model": "ddm-2000a",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Section 26: provide standby generator, 1250 kW, 3-phase 60 Hz, tag G-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide standby generator, 1250 kW, 3-phase 60 Hz, tag G-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1250.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": "G-1"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-008",
+    "text": "KEWOKION FABRICATION KFX-3000C - 3000A - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KEWOKION FABRICATION KFX-3000C - 3000A - signed for",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFX-3000C",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-011",
+    "text": "T-8 Pad-Mounted Transformer - rated 1,000 kVA. Provide per paragraph 2.9.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "T-8 Pad-Mounted Transformer - rated 1,000 kVA. Provide per paragraph 2.9.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-8"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "TRANSFORMER 2,500 kVA BIOJAIL BACKUP POWER BBR 2500C",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "TRANSFORMER 2,500 kVA BIOJAIL BACKUP POWER BBR 2500C",
+     "manufacturer": "Biojail Backup Power",
+     "model": "BBR 2500C",
+     "rating_value": 2500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "Invoice line: transfer switch, KEWOKION FABRICATION, KFX-3000C, 3000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: transfer switch, KEWOKION FABRICATION, KFX-3000C, 3000 A",
+     "manufacturer": "KEWOKION FABRICATION",
+     "model": "KFX-3000C",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "Invoice line: padmount transformer, Drinve Distribution, ddx-3000b, 3,000 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: padmount transformer, Drinve Distribution, ddx-3000b, 3,000 kVA",
+     "manufacturer": "Drinve Distribution",
+     "model": "ddx-3000b",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-012",
+    "text": "Rec'd 2 EA Kewokion Fabrication KFT-600B s/n 609042",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA Kewokion Fabrication KFT-600B s/n 609042",
+     "manufacturer": "Kewokion Fabrication",
+     "model": "KFT-600B",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Product data: Biojail Backup BBT 2000G - padmount transformer - 2 MVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Biojail Backup BBT 2000G - padmount transformer - 2 MVA",
+     "manufacturer": "Biojail Backup",
+     "model": "BBT 2000G",
+     "rating_value": 2.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-002",
+    "text": "Delivery ticket: variable speed drive MSR-50B (MSW Works) 50 hp crate 6 of 5",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: variable speed drive MSR-50B (MSW Works) 50 hp crate 6 of 5",
+     "manufacturer": null,
+     "model": "MSR-50B",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "Vfd 50 hp (basis: see schedule, mark VFD-1) [MSR-50B]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Vfd 50 hp (basis: see schedule, mark VFD-1) [MSR-50B]",
+     "manufacturer": null,
+     "model": "MSR-50B",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-008",
+    "text": "Biojail Backup bbt-2000g 2000KVA qty 3 @ $489,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Biojail Backup bbt-2000g 2000KVA qty 3 @ $489,000",
+     "manufacturer": null,
+     "model": "bbt-2000g",
+     "rating_value": 2000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-014",
+    "text": "Rec'd 2 EA MSW Works MSR-50C s/n 549823",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA MSW Works MSR-50C s/n 549823",
+     "manufacturer": "MSW Works",
+     "model": "MSR-50C",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-004",
+    "text": "HUNCIN SWITCHGEAR HSK2000B - 2000A - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "HUNCIN SWITCHGEAR HSK2000B - 2000A - signed for",
+     "manufacturer": "Huncin Switchgear",
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Section 26: provide switchboard, 2000A, 3-phase 60 Hz, tag SB-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide switchboard, 2000A, 3-phase 60 Hz, tag SB-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-2"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-005",
+    "text": "TRANSFER SWITCH 2000-amp HUNCIN SWITCHGEAR WORKS HSK-2000B",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "TRANSFER SWITCH 2000-amp HUNCIN SWITCHGEAR WORKS HSK-2000B",
+     "manufacturer": "Huncin Switchgear Works",
+     "model": "hsk-2000b",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-013",
+    "text": "BIOJAIL BACKUP BBW1000B - 1000KVA - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BIOJAIL BACKUP BBW1000B - 1000KVA - signed for",
+     "manufacturer": "Biojail Backup",
+     "model": "BBW1000B",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "DDE Equipment DDM-600G 600 A qty 2 @ $800,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DDE Equipment DDM-600G 600 A qty 2 @ $800,000",
+     "manufacturer": "DDE Equipment",
+     "model": "DDM-600G",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-010",
+    "text": "Rec'd 1 EA BIOJAIL BACKUP BBR-1000H s/n 139659",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA BIOJAIL BACKUP BBR-1000H s/n 139659",
+     "manufacturer": "BIOJAIL BACKUP",
+     "model": "BBR-1000H",
+     "rating_value": 1.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001",
+    "DEL-001",
+    "SUB-001",
+    "PO-001",
+    "INV-001"
+   ],
+   [
+    "SPE-002",
+    "SUB-002",
+    "DEL-002"
+   ],
+   [
+    "SPE-003",
+    "DEL-003",
+    "PO-002"
+   ],
+   [
+    "PO-003"
+   ],
+   [
+    "SPE-004",
+    "INV-002",
+    "PO-004"
+   ],
+   [
+    "SPE-005",
+    "SUB-003",
+    "PO-005",
+    "INV-003",
+    "DEL-004"
+   ],
+   [
+    "SPE-006",
+    "DEL-005",
+    "SUB-004",
+    "INV-004"
+   ],
+   [
+    "INV-005",
+    "SUB-005",
+    "PO-006",
+    "DEL-006"
+   ],
+   [
+    "SPE-007",
+    "DEL-007",
+    "PO-007"
+   ],
+   [
+    "SPE-008",
+    "INV-006",
+    "SUB-006"
+   ],
+   [
+    "SPE-009",
+    "INV-007",
+    "DEL-008",
+    "SUB-007"
+   ],
+   [
+    "INV-008",
+    "PO-008",
+    "SUB-008",
+    "DEL-009"
+   ],
+   [
+    "PO-009",
+    "SUB-009",
+    "DEL-010",
+    "INV-009"
+   ],
+   [
+    "SPE-010",
+    "PO-010",
+    "INV-010",
+    "DEL-011",
+    "SUB-010"
+   ],
+   [
+    "INV-011",
+    "SUB-011",
+    "DEL-012",
+    "PO-011"
+   ],
+   [
+    "SPE-011",
+    "INV-012",
+    "DEL-013",
+    "PO-012",
+    "SUB-012"
+   ],
+   [
+    "DEL-014",
+    "SUB-013"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "DEL-002",
+    "DEL-014"
+   ],
+   [
+    "SUB-002",
+    "SUB-013"
+   ],
+   [
+    "DEL-008",
+    "DEL-012"
+   ],
+   [
+    "SUB-007",
+    "SUB-011"
+   ],
+   [
+    "INV-007",
+    "INV-011"
+   ],
+   [
+    "DEL-009",
+    "DEL-013"
+   ],
+   [
+    "INV-008",
+    "INV-012"
+   ],
+   [
+    "SUB-008",
+    "SUB-012"
+   ],
+   [
+    "PO-008",
+    "PO-012"
+   ]
+  ],
+  "n_records": 62,
+  "n_items": 17,
+  "n_systems": 5,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10265,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "17 true items across 5 systems with varied wording/units; 3 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

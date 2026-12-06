@@ -1,0 +1,206 @@
+{
+ "case_id": "bl_ho_005",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Static UPS package, 800 kVA",
+   "scope_items": [
+    {
+     "item_key": "ups-module-800-kva-f55e",
+     "description": "UPS module, 800 kVA, 480 V, double-conversion",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800,
+     "rating_unit": "kVA",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "battery-cabinets-15min-b902",
+     "description": "Battery cabinets, 15 minute runtime at full load",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 4.0,
+     "tag": null
+    },
+    {
+     "item_key": "maintenance-bypass-cabinet-5755",
+     "description": "External maintenance bypass cabinet",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "remote-monitoring-card-73a4",
+     "description": "Network management and remote monitoring",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-59dd",
+     "description": "Startup and load bank commissioning",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-bb0d",
+     "description": "Freight and delivery to site",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "seismic-anchorage-kit-0e50",
+     "description": "Seismic anchorage kit with certification",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_cantreagox.pdf",
+    "title": "Bid from Cantreagox Distribution Equipment"
+   },
+   {
+    "path": "docs/bid_2_faimam.pdf",
+    "title": "Bid from Faimam Switchgear Works"
+   },
+   {
+    "path": "docs/bid_3_jioru.pdf",
+    "title": "Bid from Jioru Fabrication"
+   },
+   {
+    "path": "docs/bid_4_tranbex.xlsx",
+    "title": "Bid from Tranbex Power Equipment"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Cantreagox Distribution Equipment",
+    "item_key": "startup-commissioning-59dd",
+    "text_contains": "Startup and commissioning is by others and is not included in our scope",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Faimam Switchgear Works",
+    "item_key": "startup-commissioning-59dd",
+    "text_contains": "Startup and commissioning is by others and is not included in our scope",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Faimam Switchgear Works",
+    "item_key": null,
+    "text_contains": "Price assumes a single delivery to a loading dock with a level approach",
+    "type": "condition"
+   }
+  ],
+  "base_totals": {
+   "Cantreagox Distribution Equipment": 915200.0,
+   "Faimam Switchgear Works": 1166400.0,
+   "Jioru Fabrication": 698100.0,
+   "Tranbex Power Equipment": 1006200.0
+  },
+  "leveled_totals": {
+   "Cantreagox Distribution Equipment": 1035150.0,
+   "Faimam Switchgear Works": 1202950.0,
+   "Jioru Fabrication": 970900.0,
+   "Tranbex Power Equipment": 1006200.0
+  },
+  "award": "Jioru Fabrication",
+  "ranking": [
+   "Jioru Fabrication",
+   "Tranbex Power Equipment",
+   "Cantreagox Distribution Equipment",
+   "Faimam Switchgear Works"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Cantreagox Distribution Equipment",
+    "item_key": "maintenance-bypass-cabinet-5755"
+   },
+   {
+    "bidder": "Jioru Fabrication",
+    "item_key": "battery-cabinets-15min-b902"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Cantreagox Distribution Equipment",
+    "item_key": "maintenance-bypass-cabinet-5755",
+    "amount": 83400.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Cantreagox Distribution Equipment",
+    "item_key": "startup-commissioning-59dd",
+    "amount": 36550.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Faimam Switchgear Works",
+    "item_key": "startup-commissioning-59dd",
+    "amount": 36550.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Jioru Fabrication",
+    "item_key": "battery-cabinets-15min-b902",
+    "amount": 272800.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [
+   {
+    "bidder": "Jioru Fabrication",
+    "line_no": null,
+    "kind": "sum"
+   }
+  ],
+  "stated_totals": {
+   "Cantreagox Distribution Equipment": 915200,
+   "Faimam Switchgear Works": 1166400,
+   "Jioru Fabrication": 686100,
+   "Tranbex Power Equipment": 1006200
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10155,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "4 bidders, package ups. exclusions seeded in letter prose/notes, silent omissions plugged by median; math errors seeded: [{'bidder': 'Jioru Fabrication', 'line_no': None, 'kind': 'sum'}]",
+ "trap": false
+}

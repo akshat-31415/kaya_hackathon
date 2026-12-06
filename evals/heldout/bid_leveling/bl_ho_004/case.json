@@ -1,0 +1,268 @@
+{
+ "case_id": "bl_ho_004",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Standby generator package, 2000 kW",
+   "scope_items": [
+    {
+     "item_key": "diesel-generator-set-2000-kw-8993",
+     "description": "Diesel generator set, 2000 kW standby, 480/277 V, 60 Hz",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000,
+     "rating_unit": "kW",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "subbase-fuel-tank-24h-916b",
+     "description": "Sub-base double-wall fuel tank, 24 hour runtime",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "nfpa110-annunciator-controls-3079",
+     "description": "NFPA 110 remote annunciator and controls package",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "factory-witness-test-5fee",
+     "description": "Factory witness test, 4 hour load test",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-2fdf",
+     "description": "Startup and commissioning by manufacturer's technician",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-fdb9",
+     "description": "Freight and delivery to site, unloaded",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "operator-training-4945",
+     "description": "Operator and maintenance training, 8 hours",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_zeanziopi.pdf",
+    "title": "Bid from Zeanziopi Power Equipment"
+   },
+   {
+    "path": "docs/bid_2_kifario.pdf",
+    "title": "Bid from Kifario Fabrication"
+   },
+   {
+    "path": "docs/bid_3_dreninsol.xlsx",
+    "title": "Bid from Dreninsol Grid Equipment"
+   },
+   {
+    "path": "docs/bid_4_trugenmo.pdf",
+    "title": "Bid from Trugenmo Backup Power"
+   },
+   {
+    "path": "docs/bid_5_driokiben.pdf",
+    "title": "Bid from Driokiben Electromechanical"
+   },
+   {
+    "path": "docs/bid_6_ceatra.xlsx",
+    "title": "Bid from Ceatra Switchgear Works"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Kifario Fabrication",
+    "item_key": "nfpa110-annunciator-controls-3079",
+    "text_contains": "Remote annunciators are excluded and may be quoted as an option",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Kifario Fabrication",
+    "item_key": null,
+    "text_contains": "Alternate 1: add $8,000.00 for expedited delivery of the mai",
+    "type": "alternate"
+   },
+   {
+    "bidder": "Trugenmo Backup Power",
+    "item_key": "subbase-fuel-tank-24h-916b",
+    "text_contains": "Fuel tanks are not included in our price; the Owner will procure tankage locally",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": "nfpa110-annunciator-controls-3079",
+    "text_contains": "Remote annunciators are excluded and may be quoted as an option",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": "operator-training-4945",
+    "text_contains": "Owner training is excluded",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": null,
+    "text_contains": "Alternate 1: add $8,000.00 for expedited delivery of the mai",
+    "type": "alternate"
+   },
+   {
+    "bidder": "Ceatra Switchgear Works",
+    "item_key": "operator-training-4945",
+    "text_contains": "Owner training is excluded",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Zeanziopi Power Equipment": 1520400.0,
+   "Kifario Fabrication": 1645200.0,
+   "Dreninsol Grid Equipment": 1743200.0,
+   "Trugenmo Backup Power": 1465200.0,
+   "Driokiben Electromechanical": 1610200.0,
+   "Ceatra Switchgear Works": 1774100.0
+  },
+  "leveled_totals": {
+   "Zeanziopi Power Equipment": 1582200.0,
+   "Kifario Fabrication": 1689400.0,
+   "Dreninsol Grid Equipment": 1743200.0,
+   "Trugenmo Backup Power": 1706800.0,
+   "Driokiben Electromechanical": 1702450.0,
+   "Ceatra Switchgear Works": 1781650.0
+  },
+  "award": "Zeanziopi Power Equipment",
+  "ranking": [
+   "Zeanziopi Power Equipment",
+   "Kifario Fabrication",
+   "Driokiben Electromechanical",
+   "Trugenmo Backup Power",
+   "Dreninsol Grid Equipment",
+   "Ceatra Switchgear Works"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "startup-commissioning-2fdf"
+   },
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "factory-witness-test-5fee"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": "freight-to-site-fdb9"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "factory-witness-test-5fee",
+    "amount": 16800.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "startup-commissioning-2fdf",
+    "amount": 45000.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Kifario Fabrication",
+    "item_key": "nfpa110-annunciator-controls-3079",
+    "amount": 44200.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Trugenmo Backup Power",
+    "item_key": "subbase-fuel-tank-24h-916b",
+    "amount": 241600.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": "nfpa110-annunciator-controls-3079",
+    "amount": 44200.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": "freight-to-site-fdb9",
+    "amount": 40500.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Driokiben Electromechanical",
+    "item_key": "operator-training-4945",
+    "amount": 7550.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Ceatra Switchgear Works",
+    "item_key": "operator-training-4945",
+    "amount": 7550.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Zeanziopi Power Equipment": 1520400,
+   "Kifario Fabrication": 1645200,
+   "Dreninsol Grid Equipment": 1743200,
+   "Trugenmo Backup Power": 1465200,
+   "Driokiben Electromechanical": 1610200,
+   "Ceatra Switchgear Works": 1774100
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10154,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "6 bidders, package gen. exclusions seeded in letter prose/notes, silent omissions plugged by median; ",
+ "trap": false
+}

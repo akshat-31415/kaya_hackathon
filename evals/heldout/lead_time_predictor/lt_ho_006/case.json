@@ -1,0 +1,53 @@
+{
+ "case_id": "lt_ho_006",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "item": {
+   "item_key": "dgs-2000kw-f1a7",
+   "description": "Diesel generator set, 2000 kW standby, data center",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 2000,
+   "rating_unit": "kW",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": "generator",
+  "region": "US",
+  "order_date": "2026-12-20"
+ },
+ "answer_key": {
+  "category": "generator",
+  "published_value_weeks": 104.3,
+  "excluded_source_url": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/",
+  "published_range_weeks": [
+   null,
+   null
+  ],
+  "published_row_categories": [
+   "generator"
+  ],
+  "reference_rows_remaining_family": 2,
+  "reference_rows_remaining_exact_category": 1,
+  "coverage_rule": "published_value_weeks must lie inside [p10_weeks, p90_weeks] of the specialist output; P50 error is reported as |p50 - published|",
+  "expected_status": [
+   "ok",
+   "needs_review"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10056,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Leave one source out.",
+ "eval_env": {
+  "KAYA_LEADTIME_EXCLUDE_URLS": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/"
+ },
+ "trap": false
+}

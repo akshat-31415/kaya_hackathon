@@ -1,0 +1,53 @@
+{
+ "case_id": "lt_ho_004",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "item": {
+   "item_key": "lpt-75mva-b3f8",
+   "description": "Large power transformer, 75 MVA, 230/34.5 kV substation",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 75,
+   "rating_unit": "MVA",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": null,
+  "region": "US",
+  "order_date": "2027-02-01"
+ },
+ "answer_key": {
+  "category": "power_transformer",
+  "published_value_weeks": 128.0,
+  "excluded_source_url": "https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf",
+  "published_range_weeks": [
+   null,
+   null
+  ],
+  "published_row_categories": [
+   "power_transformer"
+  ],
+  "reference_rows_remaining_family": 4,
+  "reference_rows_remaining_exact_category": 0,
+  "coverage_rule": "published_value_weeks must lie inside [p10_weeks, p90_weeks] of the specialist output; P50 error is reported as |p50 - published|",
+  "expected_status": [
+   "ok",
+   "needs_review"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10054,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Leave one source out.",
+ "eval_env": {
+  "KAYA_LEADTIME_EXCLUDE_URLS": "https://www.powermag.com/wp-content/uploads/2026/01/making-the-connection-executive-summary-september-2025.pdf"
+ },
+ "trap": false
+}

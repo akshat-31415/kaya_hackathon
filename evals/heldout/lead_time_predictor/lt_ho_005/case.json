@@ -1,0 +1,53 @@
+{
+ "case_id": "lt_ho_005",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "item": {
+   "item_key": "hv-xfmr-138kv-6c2e",
+   "description": "High-voltage transformer for 138 kV interconnection",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 100,
+   "rating_unit": "MVA",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": null,
+  "region": "US",
+  "order_date": "2027-03-01"
+ },
+ "answer_key": {
+  "category": "hv_transformer",
+  "published_value_weeks": 65.15,
+  "excluded_source_url": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/",
+  "published_range_weeks": [
+   52.1,
+   78.2
+  ],
+  "published_row_categories": [
+   "hv_transformer"
+  ],
+  "reference_rows_remaining_family": 3,
+  "reference_rows_remaining_exact_category": 0,
+  "coverage_rule": "published_value_weeks must lie inside [p10_weeks, p90_weeks] of the specialist output; P50 error is reported as |p50 - published|",
+  "expected_status": [
+   "ok",
+   "needs_review"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10055,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Leave-one-source-out: the anecdote source is excluded; no hv_transformer row remains, only related transformer rows.",
+ "eval_env": {
+  "KAYA_LEADTIME_EXCLUDE_URLS": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/"
+ },
+ "trap": false
+}

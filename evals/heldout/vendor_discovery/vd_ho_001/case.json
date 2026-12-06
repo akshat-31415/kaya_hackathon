@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_001",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Manufacturers of medium-voltage metal-clad switchgear (5-15 kV) with a manufacturing plant located in Texas",
+  "category": "medium-voltage switchgear",
+  "region": "Texas, USA",
+  "k": 10,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: the company itself manufactures medium-voltage metal-clad (or metal-enclosed) switchgear in the 5-15 kV class and the fetched page places a manufacturing plant or factory in Texas. Partly relevant: manufactures MV switchgear but the Texas plant is not shown on the page. Not relevant: distributors, contractors, service-only firms, or low-voltage-only makers.",
+  "category": "medium-voltage switchgear",
+  "region": "Texas, USA",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10061,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Manufacturers of medium-voltage metal-clad switchgear (5-15 kV) with a manufacturing plant located in Texas",
+ "trap": false
+}

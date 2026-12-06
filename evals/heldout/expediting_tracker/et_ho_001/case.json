@@ -1,0 +1,240 @@
+{
+ "case_id": "et_ho_001",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_001_10251",
+  "pos": [
+   {
+    "po_number": "4501491",
+    "vendor": {
+     "name": "Fosonjur Backup Power",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "mv-switchgear-lineup-15-kv",
+      "description": "MV switchgear lineup 15 kV",
+      "qty": 3.0,
+      "unit_price": 820000.0,
+      "promised_date": "2027-10-15",
+      "need_date": "2027-10-17"
+     },
+     {
+      "line": "20",
+      "item_key": "paralleling-switchgear-480-v",
+      "description": "Paralleling switchgear 480 V",
+      "qty": 2.0,
+      "unit_price": 553000.0,
+      "promised_date": "2027-09-17",
+      "need_date": "2027-09-19"
+     },
+     {
+      "line": "30",
+      "item_key": "pad-mounted-transformer-2500-kva",
+      "description": "Pad-mounted transformer 2500 kVA",
+      "qty": 3.0,
+      "unit_price": 277000.0,
+      "promised_date": "2027-10-12",
+      "need_date": "2027-11-06"
+     }
+    ]
+   },
+   {
+    "po_number": "4501545",
+    "vendor": {
+     "name": "Ciope Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "busway-run-3000-a",
+      "description": "Busway run 3000 A",
+      "qty": 1.0,
+      "unit_price": 164000.0,
+      "promised_date": "2027-08-02",
+      "need_date": "2027-08-21"
+     },
+     {
+      "line": "20",
+      "item_key": "power-distribution-unit-500-kva",
+      "description": "Power distribution unit 500 kVA",
+      "qty": 4.0,
+      "unit_price": 836000.0,
+      "promised_date": "2027-10-15",
+      "need_date": "2027-11-02"
+     },
+     {
+      "line": "30",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 4.0,
+      "unit_price": 794000.0,
+      "promised_date": "2027-11-29",
+      "need_date": "2027-11-23"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<2516ad0.1@fosonjur.example>",
+    "received_at": "2027-02-21T23:57:00Z",
+    "from_addr": "lenvail.sindale@fosonjur-mail.example",
+    "subject": "Schedule update 4501491",
+    "body": "Following the shop review, PO 4501491 line 10 will now ship on Sat Oct 23 2027. This is our firm commitment.\n\nBest regards,\nLenvail Sindale\nOrder Desk, Fosonjur Backup Power"
+   },
+   {
+    "message_id": "<396a186.2@ciope.example>",
+    "received_at": "2027-02-22T18:00:00Z",
+    "from_addr": "zonve.gixley@ciope-mail.example",
+    "subject": "Quantity amendment 4501545",
+    "body": "Per your change order, PO#4501545 ln 10 is amended to a quantity of 2.\n\nBest regards,\nZonve Gixley\nOrder Desk, Ciope Distribution Equipment"
+   },
+   {
+    "message_id": "<307c106.6@buyerco-procurement.example>",
+    "received_at": "2027-02-22T18:24:00Z",
+    "from_addr": "minwa.zorson@buyerco-procurement.example",
+    "subject": "Chasing 4501545",
+    "body": "Following up on PO#4501545 ln 30, please confirm the current ship date.\n\nMinwa Zorson\nProcurement"
+   },
+   {
+    "message_id": "<5ab9ad2.3@fosonjur.example>",
+    "received_at": "2027-02-23T21:16:00Z",
+    "from_addr": "lenvail.sindale@fosonjur-mail.example",
+    "subject": "RE: PO 4501491 status",
+    "body": "Per our call, PO#4501491 ln 20 is now scheduled for October 1, 2027. Please update your records.\n\nBest regards,\nLenvail Sindale\nOrder Desk, Fosonjur Backup Power"
+   },
+   {
+    "message_id": "<4ee7caa.4@fosonjur.example>",
+    "received_at": "2027-02-25T01:14:00Z",
+    "from_addr": "lenvail.sindale@fosonjur-mail.example",
+    "subject": "Schedule update 4501491",
+    "body": "We pulled in 4501491-10 MV switchgear lineup 15 kV: new confirmed ship date October 16th, 2027.\n\nBest regards,\nLenvail Sindale\nOrder Desk, Fosonjur Backup Power"
+   },
+   {
+    "message_id": "<1665274.5@ciope.example>",
+    "received_at": "2027-02-26T19:48:00Z",
+    "from_addr": "zonve.gixley@ciope-mail.example",
+    "subject": "On Hold: PO 4501545",
+    "body": "PO#4501545 ln 10 is on credit hold pending the revised terms; no production until released.\n\nBest regards,\nZonve Gixley\nOrder Desk, Ciope Distribution Equipment"
+   },
+   {
+    "message_id": "<f2fe37.9@buyerco-procurement.example>",
+    "received_at": "2027-02-26T20:01:00Z",
+    "from_addr": "minwa.zorson@buyerco-procurement.example",
+    "subject": "Chasing 4501545",
+    "body": "Hi, any update on Power distribution unit 500 kVA on PO 4501545 (line 20)? Site needs a firm date this week.\n\nMinwa Zorson\nProcurement"
+   },
+   {
+    "message_id": "<2ad1075.7@fosonjur.example>",
+    "received_at": "2027-02-28T17:53:00Z",
+    "from_addr": "lenvail.sindale@fosonjur-mail.example",
+    "subject": "Conditional date 4501491",
+    "body": "MV switchgear lineup 15 kV on PO 4501491 (line 10): we can hold 30 Nov 2027 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nLenvail Sindale\nOrder Desk, Fosonjur Backup Power"
+   },
+   {
+    "message_id": "<cc2ac0.8@fosonjur.example>",
+    "received_at": "2027-03-02T18:08:00Z",
+    "from_addr": "lenvail.sindale@fosonjur-mail.example",
+    "subject": "Where we stand on 4501491",
+    "body": "FYI for PO#4501491 ln 30. Best case Wed Nov 3 2027, no commitment yet; we will confirm once the castings clear inspection.\n\nBest regards,\nLenvail Sindale\nOrder Desk, Fosonjur Backup Power"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4501491|10": "2027-10-16",
+   "4501491|20": "2027-10-01",
+   "4501491|30": "2027-10-12",
+   "4501545|10": "2027-08-02",
+   "4501545|20": "2027-10-15",
+   "4501545|30": "2027-11-29"
+  },
+  "slips": [
+   {
+    "po_number": "4501491",
+    "line": "10",
+    "slip_days": 8,
+    "flag_on_message_id": "<2516ad0.1@fosonjur.example>",
+    "vs_need_date_days": 6
+   },
+   {
+    "po_number": "4501491",
+    "line": "20",
+    "slip_days": 14,
+    "flag_on_message_id": "<5ab9ad2.3@fosonjur.example>",
+    "vs_need_date_days": 12
+   }
+  ],
+  "restart_after_message": 3,
+  "n_messages": 9,
+  "updates": [
+   {
+    "po_number": "4501491",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-10-15",
+    "new": "2027-10-23",
+    "message_id": "<2516ad0.1@fosonjur.example>"
+   },
+   {
+    "po_number": "4501545",
+    "line": "10",
+    "field": "qty",
+    "old": "1",
+    "new": "2",
+    "message_id": "<396a186.2@ciope.example>"
+   },
+   {
+    "po_number": "4501491",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-09-17",
+    "new": "2027-10-01",
+    "message_id": "<5ab9ad2.3@fosonjur.example>"
+   },
+   {
+    "po_number": "4501491",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-10-23",
+    "new": "2027-10-16",
+    "message_id": "<4ee7caa.4@fosonjur.example>"
+   },
+   {
+    "po_number": "4501545",
+    "line": "10",
+    "field": "status",
+    "old": null,
+    "new": "on hold",
+    "message_id": "<1665274.5@ciope.example>"
+   }
+  ],
+  "final_qty": {
+   "4501491|10": 3.0,
+   "4501491|20": 2.0,
+   "4501491|30": 3.0,
+   "4501545|10": 2.0,
+   "4501545|20": 4.0,
+   "4501545|30": 4.0
+  },
+  "lines_after_need_date": [
+   "4501491|20",
+   "4501545|30"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10251,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 9 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

@@ -1,0 +1,162 @@
+{
+ "case_id": "et_ho_010",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "state_id": "ho_et_010_10260",
+  "pos": [
+   {
+    "po_number": "4500506",
+    "vendor": {
+     "name": "Togix Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v",
+      "description": "Paralleling switchgear 480 V",
+      "qty": 4.0,
+      "unit_price": 830000.0,
+      "promised_date": "2027-10-31",
+      "need_date": "2027-11-18"
+     },
+     {
+      "line": "20",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 3.0,
+      "unit_price": 343000.0,
+      "promised_date": "2027-12-08",
+      "need_date": "2027-12-01"
+     }
+    ]
+   },
+   {
+    "po_number": "4500514",
+    "vendor": {
+     "name": "Ridealion Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a",
+      "description": "Static transfer switch 800 A",
+      "qty": 3.0,
+      "unit_price": 90000.0,
+      "promised_date": "2028-01-31",
+      "need_date": "2028-03-02"
+     },
+     {
+      "line": "20",
+      "item_key": "battery-cabinet-string-600-v-dc",
+      "description": "Battery cabinet string 600 V DC",
+      "qty": 1.0,
+      "unit_price": 501000.0,
+      "promised_date": "2028-01-23",
+      "need_date": "2028-02-20"
+     },
+     {
+      "line": "30",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 2.0,
+      "unit_price": 513000.0,
+      "promised_date": "2027-10-22",
+      "need_date": "2027-12-01"
+     }
+    ]
+   },
+   {
+    "po_number": "4500574",
+    "vendor": {
+     "name": "Lobrentra Power Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "pad-mounted-transformer-2500-kva",
+      "description": "Pad-mounted transformer 2500 kVA",
+      "qty": 4.0,
+      "unit_price": 615000.0,
+      "promised_date": "2027-12-02",
+      "need_date": "2027-12-12"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a",
+      "description": "Busway run 3000 A",
+      "qty": 3.0,
+      "unit_price": 314000.0,
+      "promised_date": "2027-11-19",
+      "need_date": "2027-12-16"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<1b2ca63.1@togix.example>",
+    "received_at": "2027-04-02T17:16:00Z",
+    "from_addr": "kukes.vearman@togix-mail.example",
+    "subject": "Revised ship date 4500506",
+    "body": "Per our call, PO 4500506 line 10 is now scheduled for Sun Nov 21 2027. Please update your records.\n\nBest regards,\nKukes Vearman\nOrder Desk, Togix Mechanical Supply"
+   },
+   {
+    "message_id": "<280032e.2@togix.example>",
+    "received_at": "2027-04-02T23:26:00Z",
+    "from_addr": "logistics@togix-mail.example",
+    "subject": "Delivery schedule 4500506",
+    "body": "Regarding PO 4500506 line 10: the factory has confirmed 2 Jan 2028 as the new ship date.\n\nRegards,\nLogistics Planning, Togix Mechanical Supply"
+   },
+   {
+    "message_id": "<425d452.3@buyerco-procurement.example>",
+    "received_at": "2027-04-04T18:12:00Z",
+    "from_addr": "bidais.deanton@buyerco-procurement.example",
+    "subject": "RE: 4500506",
+    "body": "Hi, any update on 4500506-20 UPS module 800 kVA? Site needs a firm date this week.\n\nBidais Deanton"
+   },
+   {
+    "message_id": "<ab529e.4@buyerco-procurement.example>",
+    "received_at": "2027-04-05T18:27:00Z",
+    "from_addr": "bidais.deanton@buyerco-procurement.example",
+    "subject": "RE: 4500514",
+    "body": "Following up on PO 4500514 line 10, please confirm the current ship date.\n\nBidais Deanton"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4500506|10": "2027-10-31",
+   "4500506|20": "2027-12-08",
+   "4500514|10": "2028-01-31",
+   "4500514|20": "2028-01-23",
+   "4500514|30": "2027-10-22",
+   "4500574|10": "2027-12-02",
+   "4500574|20": "2027-11-19"
+  },
+  "slips": [],
+  "restart_after_message": 1,
+  "n_messages": 4,
+  "updates": [],
+  "final_qty": {},
+  "lines_after_need_date": [],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "trap_reason": "two contradictory firm dates for one line from two senders on the same day",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10260,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 4 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. Trap: two contradictory firm dates for one line from two senders on the same day",
+ "trap": true
+}

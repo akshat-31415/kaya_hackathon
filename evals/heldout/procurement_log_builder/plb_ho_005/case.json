@@ -1,0 +1,84 @@
+{
+ "case_id": "plb_ho_005",
+ "specialist": "procurement_log_builder",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "items": [
+   {
+    "item_key": "switchgear-2000a-512771",
+    "description": "Switchgear lineup, 2000 A",
+    "rating_value": 2000,
+    "rating_unit": "A",
+    "qty": 1,
+    "need_on_site_date": "2027-10-01"
+   },
+   {
+    "item_key": "generator-1000kw-34c3e5",
+    "description": "Generator set, 1000 kW",
+    "rating_value": 1000,
+    "rating_unit": "kW",
+    "qty": 1,
+    "need_on_site_date": "2027-09-15"
+   },
+   {
+    "item_key": "controls-e78125",
+    "description": "Special controls cabinet",
+    "qty": 1
+   }
+  ],
+  "lead_times": [
+   {
+    "item_key": "switchgear-2000a-512771",
+    "p10_weeks": 36,
+    "p50_weeks": 44,
+    "p90_weeks": 56,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "generator-1000kw-34c3e5",
+    "p10_weeks": 44,
+    "p50_weeks": 52,
+    "p90_weeks": 60,
+    "as_of": "2027-01-11"
+   }
+  ],
+  "submittal_review_days": 14,
+  "shipping_days": 14,
+  "today": "2027-01-11"
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review"
+  ],
+  "log": {
+   "switchgear-2000a-512771": {
+    "need_by": "2027-10-01",
+    "order_by_p50": "2026-10-30",
+    "order_by_p90": "2026-08-07",
+    "days_of_float_today": -73,
+    "long_lead": true,
+    "status": "late"
+   },
+   "generator-1000kw-34c3e5": {
+    "need_by": "2027-09-15",
+    "order_by_p50": "2026-08-19",
+    "order_by_p90": "2026-06-24",
+    "days_of_float_today": -145,
+    "long_lead": true,
+    "status": "late"
+   }
+  },
+  "unresolvable_items": [
+   "controls-e78125"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_time_vendor.py",
+  "seed": 30045,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Trap: the third item has neither a need date, an activity id, a schedule nor a lead time, so no order-by date can be computed; the right answer flags it for a person. The other two rows are still computable."
+}

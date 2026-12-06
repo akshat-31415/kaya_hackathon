@@ -1,0 +1,288 @@
+{
+ "case_id": "sd_ho_006",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-02-01",
+  "milestones": [
+   "A1250",
+   "A1260",
+   "A1280",
+   "A1300"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4501134",
+    "vendor": {
+     "name": "Kilean Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "ups-module-800-kva-2ad7",
+      "description": "UPS module, 800 kVA",
+      "qty": 4.0,
+      "unit_price": 755000.0,
+      "promised_date": "2027-02-24",
+      "need_date": "2027-03-17"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva-bb8b",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 137000.0,
+      "promised_date": "2027-05-28",
+      "need_date": "2027-05-31"
+     },
+     {
+      "line": "30",
+      "item_key": "power-distribution-unit-500-kva-b992",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 34000.0,
+      "promised_date": "2027-07-15",
+      "need_date": "2027-08-02"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501135",
+    "vendor": {
+     "name": "Jifan Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "generator-fuel-storage-tank-30000-gal-1fa5",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 478000.0,
+      "promised_date": "2027-02-27",
+      "need_date": "2027-03-25"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a-5c54",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 574000.0,
+      "promised_date": "2027-03-24",
+      "need_date": "2027-04-15"
+     },
+     {
+      "line": "30",
+      "item_key": "remote-power-panel-225-a-992b",
+      "description": "Remote power panel, 225 A",
+      "qty": 6.0,
+      "unit_price": 15000.0,
+      "promised_date": "2027-05-15",
+      "need_date": "2027-05-31"
+     },
+     {
+      "line": "40",
+      "item_key": "diesel-generator-set-2000-kw-bd05",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 285000.0,
+      "promised_date": "2027-07-26",
+      "need_date": "2027-08-06"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501155",
+    "vendor": {
+     "name": "Pocanren Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "load-bank-2000-kw-c2d3",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 473000.0,
+      "promised_date": "2027-03-31",
+      "need_date": "2027-04-11"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501157",
+    "vendor": {
+     "name": "Gajebox Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a-e351",
+      "description": "Automatic transfer switch, 3000 A",
+      "qty": 2.0,
+      "unit_price": 602000.0,
+      "promised_date": "2027-04-07",
+      "need_date": "2027-04-15"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a-e406",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 87000.0,
+      "promised_date": "2027-06-17",
+      "need_date": "2027-06-09"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501184",
+    "vendor": {
+     "name": "Linse Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v-75e6",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 640000.0,
+      "promised_date": "2027-04-15",
+      "need_date": "2027-04-22"
+     },
+     {
+      "line": "20",
+      "item_key": "mv-switchgear-lineup-15-kv-146c",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 432000.0,
+      "promised_date": "2027-08-20",
+      "need_date": "2027-08-02"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501189",
+    "vendor": {
+     "name": "Tinsenvom Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "epms-metering-gateway-na-c22a",
+      "description": "EPMS metering gateway",
+      "qty": 2.0,
+      "unit_price": 852000.0,
+      "promised_date": "2027-05-26",
+      "need_date": "2027-06-09"
+     }
+    ]
+   }
+  ],
+  "updates": [
+   {
+    "updates": [
+     {
+      "po_number": "PO-4501135",
+      "line": "10",
+      "field": "promised_date",
+      "old": "2027-02-27",
+      "new": "2027-03-28",
+      "message_id": "<msg-2161@jifan-mail.example>",
+      "evidence_id": null
+     },
+     {
+      "po_number": "PO-4501135",
+      "line": "20",
+      "field": "promised_date",
+      "old": "2027-03-24",
+      "new": "2027-04-17",
+      "message_id": "<msg-2316@jifan-mail.example>",
+      "evidence_id": null
+     },
+     {
+      "po_number": "PO-4501157",
+      "line": "20",
+      "field": "promised_date",
+      "old": "2027-06-17",
+      "new": "2027-06-29",
+      "message_id": "<msg-7685@gajebox-mail.example>",
+      "evidence_id": null
+     }
+    ],
+    "slips": [],
+    "chase_emails": [],
+    "state_version": 3
+   }
+  ],
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "mv-switchgear-lineup-15-kv-146c",
+   "busway-run-3000-a-e406"
+  ],
+  "milestone_impacts": {
+   "A1250": 0,
+   "A1260": 18,
+   "A1280": 18,
+   "A1300": 18
+  },
+  "item_milestone_impact_days": {
+   "mv-switchgear-lineup-15-kv-146c": 18,
+   "busway-run-3000-a-e406": 11,
+   "generator-fuel-storage-tank-30000-gal-1fa5": 0,
+   "low-voltage-switchboard-4000-a-5c54": 0
+  },
+  "late_items_ranked": [
+   "mv-switchgear-lineup-15-kv-146c",
+   "busway-run-3000-a-e406",
+   "generator-fuel-storage-tank-30000-gal-1fa5",
+   "low-voltage-switchboard-4000-a-5c54"
+  ],
+  "delay_days": {
+   "mv-switchgear-lineup-15-kv-146c": 18,
+   "busway-run-3000-a-e406": 20,
+   "generator-fuel-storage-tank-30000-gal-1fa5": 3,
+   "low-voltage-switchboard-4000-a-5c54": 2
+  },
+  "total_float_days": {
+   "mv-switchgear-lineup-15-kv-146c": 0,
+   "busway-run-3000-a-e406": 9,
+   "generator-fuel-storage-tank-30000-gal-1fa5": 30,
+   "low-voltage-switchboard-4000-a-5c54": 110
+  },
+  "activity_of_item": {
+   "mv-switchgear-lineup-15-kv-146c": "A0670",
+   "busway-run-3000-a-e406": "A0550",
+   "generator-fuel-storage-tank-30000-gal-1fa5": "A0100",
+   "low-voltage-switchboard-4000-a-5c54": "A0230"
+  },
+  "milestone_baseline_finish_day": {
+   "A1250": 112,
+   "A1260": 212,
+   "A1280": 225,
+   "A1300": 231
+  },
+  "project_duration_days": 231,
+  "n_activities": 130,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10246,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 2 seeded critical items, 2 late-but-absorbed, rest on time.",
+ "trap": false
+}

@@ -1,0 +1,37 @@
+{
+ "case_id": "bqr_ho_002",
+ "specialist": "bidder_question_responder",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "question": "What adjustment range is required for the re-transfer to normal source time delay on the automatic transfer switch?",
+  "spec_docs": [
+   {
+    "path": "docs/26_36_23.SEC",
+    "title": "UFGS 26 36 23"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "needs_addendum": false,
+  "answer_contains": [
+   "30 minutes"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30032,
+  "sources": [
+   "data/processed/ufgs_sec/26 36 23.SEC"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/26_36_23.SEC",
+    "text": "adjustable 0-30 minutes"
+   }
+  ]
+ },
+ "notes": "Answerable from paragraph 2.1.5."
+}

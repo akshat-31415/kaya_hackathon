@@ -1,0 +1,44 @@
+{
+ "case_id": "vp_ho_002",
+ "specialist": "vendor_prequalification",
+ "split": "heldout",
+ "kind": "seeded",
+ "input": {
+  "vendor": {
+   "name": "Nicest Electric Technology HK Co",
+   "website": null,
+   "country": "China",
+   "state": null,
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions"
+  ]
+ },
+ "answer_key": {
+  "overall": "fail",
+  "checks": {
+   "sanctions": "fail"
+  },
+  "screening_top_match": {
+   "score_token_set": 100.0,
+   "score_wratio": 95.0,
+   "score_token_sort": 100.0,
+   "listed_name": "HK NICEST ELECTRIC TECHNOLOGY CO LIMITED",
+   "list": "SDN",
+   "list_country_or_program": "RUSSIA-EO14024"
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b7.py",
+  "seed": 10072,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "SDN entity name with dropped legal suffix and token changes (strong match, score >= 95). Expect fail.",
+ "trap": false
+}

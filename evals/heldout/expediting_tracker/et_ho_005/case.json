@@ -1,0 +1,470 @@
+{
+ "case_id": "et_ho_005",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_005_10255",
+  "pos": [
+   {
+    "po_number": "4503878",
+    "vendor": {
+     "name": "Jicajon Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v",
+      "description": "Paralleling switchgear 480 V",
+      "qty": 4.0,
+      "unit_price": 16000.0,
+      "promised_date": "2027-11-22",
+      "need_date": "2027-11-15"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva",
+      "description": "Pad-mounted transformer 2500 kVA",
+      "qty": 3.0,
+      "unit_price": 794000.0,
+      "promised_date": "2027-11-04",
+      "need_date": "2027-12-03"
+     }
+    ]
+   },
+   {
+    "po_number": "4503901",
+    "vendor": {
+     "name": "Wicilaim Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "battery-cabinet-string-600-v-dc",
+      "description": "Battery cabinet string 600 V DC",
+      "qty": 2.0,
+      "unit_price": 859000.0,
+      "promised_date": "2027-11-06",
+      "need_date": "2027-11-06"
+     },
+     {
+      "line": "20",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 4.0,
+      "unit_price": 673000.0,
+      "promised_date": "2027-08-21",
+      "need_date": "2027-09-01"
+     }
+    ]
+   },
+   {
+    "po_number": "4503951",
+    "vendor": {
+     "name": "Pongil Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a",
+      "description": "Static transfer switch 800 A",
+      "qty": 4.0,
+      "unit_price": 368000.0,
+      "promised_date": "2027-11-28",
+      "need_date": "2027-12-09"
+     },
+     {
+      "line": "20",
+      "item_key": "power-distribution-unit-500-kva",
+      "description": "Power distribution unit 500 kVA",
+      "qty": 1.0,
+      "unit_price": 775000.0,
+      "promised_date": "2027-07-16",
+      "need_date": "2027-08-18"
+     },
+     {
+      "line": "30",
+      "item_key": "mv-switchgear-lineup-15-kv",
+      "description": "MV switchgear lineup 15 kV",
+      "qty": 1.0,
+      "unit_price": 321000.0,
+      "promised_date": "2027-09-27",
+      "need_date": "2027-11-04"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<4f10c84.1@jicajon.example>",
+    "received_at": "2027-04-06T19:35:00Z",
+    "from_addr": "raitum.reaman@jicajon-mail.example",
+    "subject": "Schedule update 4503878",
+    "body": "Per our call, 4503878-20 Pad-mounted transformer 2500 kVA is now scheduled for 2027-12-01. Please update your records.\n\nBest regards,\nRaitum Reaman\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<591189b.2@pongil.example>",
+    "received_at": "2027-04-08T20:24:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "Revised ship date - PO 4503951",
+    "body": "Confirming revised delivery for Power distribution unit 500 kVA on PO 4503951 (line 20): Sat Aug 21 2027. Order acknowledgement revision to follow.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works"
+   },
+   {
+    "message_id": "<3afe7a3.4@pongil.example>",
+    "received_at": "2027-04-09T21:03:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "RE: PO 4503951 status",
+    "body": "Per our call, PO 4503951 line 30 is now scheduled for November 2nd, 2027. Please update your records.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works"
+   },
+   {
+    "message_id": "<48b3658.3@wicilaim.example>",
+    "received_at": "2027-04-10T01:49:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "Quantity amendment 4503901",
+    "body": "As discussed, we are splitting Automatic transfer switch 3000 A on PO 4503901 (line 20): the order quantity is now 3 units under this line.\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<4776bbb.19@wicilaim.example>",
+    "received_at": "2027-04-10T17:19:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "RE: 4503901",
+    "body": "Thanks for your note. Nothing new on PO 4503901 line 20; the date we gave you on September 15, 2027 stands as discussed.\n\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<4c65774.6@wicilaim.example>",
+    "received_at": "2027-04-10T19:05:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "RE: PO 4503901 status",
+    "body": "Hi, quick note. Production slot for Automatic transfer switch 3000 A on PO 4503901 (line 20) moved. Please change the promise date to October 5, 2027.\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<25d2c7b.5@jicajon.example>",
+    "received_at": "2027-04-10T21:45:00Z",
+    "from_addr": "raitum.reaman@jicajon-mail.example",
+    "subject": "Revised ship date - PO 4503878",
+    "body": "Confirming revised delivery for your order 4503878, item 20 (Pad-mounted transformer 2500 kVA): 7 Jan 2028. Order acknowledgement revision to follow.\n\nBest regards,\nRaitum Reaman\nOrder Desk, Jicajon Fabrication\n\nOn Apr 6, 2027, Raitum Reaman wrote:\n> Per our call, 4503878-20 Pad-mounted transformer 2500 kVA is now scheduled for 2027-12-01. Please update your records.\n> \n> Best regards,\n> Raitum Reaman\n> Order Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<3c9b0ac.18@wicilaim.example>",
+    "received_at": "2027-04-11T01:02:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "Where we stand on 4503901",
+    "body": "PO#4503901 ln 10: still waiting on the engine vendor. Possibly Jan 11, 2028, please do not rely on this until we confirm.\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<3bc014e.8@wicilaim.example>",
+    "received_at": "2027-04-11T21:55:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "On Hold: PO 4503901",
+    "body": "We have put PO#4503901 ln 20 on hold at your request, awaiting the released drawings.\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<45c7595.17@jicajon.example>",
+    "received_at": "2027-04-12T00:37:00Z",
+    "from_addr": "raitum.reaman@jicajon-mail.example",
+    "subject": "Conditional date 4503878",
+    "body": "your order 4503878, item 20 (Pad-mounted transformer 2500 kVA): we can hold February 16th, 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nRaitum Reaman\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<54644d9.9@pongil.example>",
+    "received_at": "2027-04-12T01:17:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "RE: PO 4503951 status",
+    "body": "Per our call, 4503951-20 Power distribution unit 500 kVA is now scheduled for September 29, 2027. Please update your records.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works"
+   },
+   {
+    "message_id": "<2a9e514.7@jicajon.example>",
+    "received_at": "2027-04-12T01:43:00Z",
+    "from_addr": "raitum.reaman@jicajon-mail.example",
+    "subject": "RE: PO 4503878 status",
+    "body": "We pulled in PO#4503878 ln 20: new confirmed ship date December 31st, 2027.\n\nBest regards,\nRaitum Reaman\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<1022819.10@jicajon.example>",
+    "received_at": "2027-04-12T20:15:00Z",
+    "from_addr": "raitum.reaman@jicajon-mail.example",
+    "subject": "Revised ship date - PO 4503878",
+    "body": "We pulled in PO#4503878 ln 10: new confirmed ship date Nov 9, 2027.\n\nBest regards,\nRaitum Reaman\nOrder Desk, Jicajon Fabrication"
+   },
+   {
+    "message_id": "<2284849.11@pongil.example>",
+    "received_at": "2027-04-13T01:52:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "Schedule update 4503951",
+    "body": "We pulled in your order 4503951, item 10 (Static transfer switch 800 A): new confirmed ship date November 23rd, 2027.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works"
+   },
+   {
+    "message_id": "<206611e.12@wicilaim.example>",
+    "received_at": "2027-04-13T23:34:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "Revised ship date - PO 4503901",
+    "body": "Following the shop review, your order 4503901, item 10 (Battery cabinet string 600 V DC) will now ship on 21 Dec 2027. This is our firm commitment.\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<152d7a1.13@wicilaim.example>",
+    "received_at": "2027-04-14T20:42:00Z",
+    "from_addr": "dero.destone@wicilaim-mail.example",
+    "subject": "RE: PO 4503901 status",
+    "body": "We pulled in Battery cabinet string 600 V DC on PO 4503901 (line 10): new confirmed ship date 2027-12-10.\n\nBest regards,\nDero Destone\nOrder Desk, Wicilaim Switchgear Works\n\nOn Apr 13, 2027, Dero Destone wrote:\n> Following the shop review, your order 4503901, item 10 (Battery cabinet string 600 V DC) will now ship on 21 Dec 2027. This is our firm commitment.\n> \n> Best regards,\n> Dero Destone\n> Order Desk, Wicilaim Switchgear Works"
+   },
+   {
+    "message_id": "<41a6c0b.16@pongil.example>",
+    "received_at": "2027-04-15T19:18:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "Schedule update 4503951",
+    "body": "Update on your order 4503951, item 30 (MV switchgear lineup 15 kV): we have re-baselined the ship date. The new confirmed ship date is 14 Dec 2027. Apologies for the change.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works\n\nOn Apr 9, 2027, Londrea Bedale wrote:\n> Per our call, PO 4503951 line 30 is now scheduled for November 2nd, 2027. Please update your records.\n> \n> Best regards,\n> Londrea Bedale\n> Order Desk, Pongil Switchgear Works"
+   },
+   {
+    "message_id": "<191ebf5.15@pongil.example>",
+    "received_at": "2027-04-15T22:47:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "Revised ship date - PO 4503951",
+    "body": "Regarding your order 4503951, item 20 (Power distribution unit 500 kVA): the factory has confirmed 2027-11-12 as the new ship date.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works\n\nOn Apr 12, 2027, Londrea Bedale wrote:\n> Per our call, 4503951-20 Power distribution unit 500 kVA is now scheduled for September 29, 2027. Please update your records.\n> \n> Best regards,\n> Londrea Bedale\n> Order Desk, Pongil Switchgear Works"
+   },
+   {
+    "message_id": "<383ec74.14@pongil.example>",
+    "received_at": "2027-04-15T23:17:00Z",
+    "from_addr": "londrea.bedale@pongil-mail.example",
+    "subject": "Quantity amendment 4503951",
+    "body": "Per your change order, PO 4503951 line 10 is amended to a quantity of 3.\n\nBest regards,\nLondrea Bedale\nOrder Desk, Pongil Switchgear Works"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4503878|10": "2027-11-09",
+   "4503878|20": "2027-12-31",
+   "4503901|10": "2027-12-10",
+   "4503901|20": "2027-10-05",
+   "4503951|10": "2027-11-23",
+   "4503951|20": "2027-11-12",
+   "4503951|30": "2027-12-14"
+  },
+  "slips": [
+   {
+    "po_number": "4503878",
+    "line": "20",
+    "slip_days": 27,
+    "flag_on_message_id": "<4f10c84.1@jicajon.example>",
+    "vs_need_date_days": -2
+   },
+   {
+    "po_number": "4503951",
+    "line": "20",
+    "slip_days": 36,
+    "flag_on_message_id": "<591189b.2@pongil.example>",
+    "vs_need_date_days": 3
+   },
+   {
+    "po_number": "4503951",
+    "line": "30",
+    "slip_days": 36,
+    "flag_on_message_id": "<3afe7a3.4@pongil.example>",
+    "vs_need_date_days": -2
+   },
+   {
+    "po_number": "4503901",
+    "line": "20",
+    "slip_days": 45,
+    "flag_on_message_id": "<4c65774.6@wicilaim.example>",
+    "vs_need_date_days": 34
+   },
+   {
+    "po_number": "4503878",
+    "line": "20",
+    "slip_days": 37,
+    "flag_on_message_id": "<25d2c7b.5@jicajon.example>",
+    "vs_need_date_days": 35
+   },
+   {
+    "po_number": "4503951",
+    "line": "20",
+    "slip_days": 39,
+    "flag_on_message_id": "<54644d9.9@pongil.example>",
+    "vs_need_date_days": 42
+   },
+   {
+    "po_number": "4503901",
+    "line": "10",
+    "slip_days": 45,
+    "flag_on_message_id": "<206611e.12@wicilaim.example>",
+    "vs_need_date_days": 45
+   },
+   {
+    "po_number": "4503951",
+    "line": "30",
+    "slip_days": 42,
+    "flag_on_message_id": "<41a6c0b.16@pongil.example>",
+    "vs_need_date_days": 40
+   },
+   {
+    "po_number": "4503951",
+    "line": "20",
+    "slip_days": 44,
+    "flag_on_message_id": "<191ebf5.15@pongil.example>",
+    "vs_need_date_days": 86
+   }
+  ],
+  "restart_after_message": 10,
+  "n_messages": 19,
+  "updates": [
+   {
+    "po_number": "4503878",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-11-04",
+    "new": "2027-12-01",
+    "message_id": "<4f10c84.1@jicajon.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-07-16",
+    "new": "2027-08-21",
+    "message_id": "<591189b.2@pongil.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-09-27",
+    "new": "2027-11-02",
+    "message_id": "<3afe7a3.4@pongil.example>"
+   },
+   {
+    "po_number": "4503901",
+    "line": "20",
+    "field": "qty",
+    "old": "4",
+    "new": "3",
+    "message_id": "<48b3658.3@wicilaim.example>"
+   },
+   {
+    "po_number": "4503901",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-08-21",
+    "new": "2027-10-05",
+    "message_id": "<4c65774.6@wicilaim.example>"
+   },
+   {
+    "po_number": "4503878",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-12-01",
+    "new": "2028-01-07",
+    "message_id": "<25d2c7b.5@jicajon.example>"
+   },
+   {
+    "po_number": "4503901",
+    "line": "20",
+    "field": "status",
+    "old": null,
+    "new": "on hold",
+    "message_id": "<3bc014e.8@wicilaim.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-08-21",
+    "new": "2027-09-29",
+    "message_id": "<54644d9.9@pongil.example>"
+   },
+   {
+    "po_number": "4503878",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-01-07",
+    "new": "2027-12-31",
+    "message_id": "<2a9e514.7@jicajon.example>"
+   },
+   {
+    "po_number": "4503878",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-11-22",
+    "new": "2027-11-09",
+    "message_id": "<1022819.10@jicajon.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-11-28",
+    "new": "2027-11-23",
+    "message_id": "<2284849.11@pongil.example>"
+   },
+   {
+    "po_number": "4503901",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-11-06",
+    "new": "2027-12-21",
+    "message_id": "<206611e.12@wicilaim.example>"
+   },
+   {
+    "po_number": "4503901",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-12-21",
+    "new": "2027-12-10",
+    "message_id": "<152d7a1.13@wicilaim.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-11-02",
+    "new": "2027-12-14",
+    "message_id": "<41a6c0b.16@pongil.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-09-29",
+    "new": "2027-11-12",
+    "message_id": "<191ebf5.15@pongil.example>"
+   },
+   {
+    "po_number": "4503951",
+    "line": "10",
+    "field": "qty",
+    "old": "4",
+    "new": "3",
+    "message_id": "<383ec74.14@pongil.example>"
+   }
+  ],
+  "final_qty": {
+   "4503878|10": 4.0,
+   "4503878|20": 3.0,
+   "4503901|10": 2.0,
+   "4503901|20": 3.0,
+   "4503951|10": 3.0,
+   "4503951|20": 1.0,
+   "4503951|30": 1.0
+  },
+  "lines_after_need_date": [
+   "4503878|20",
+   "4503901|10",
+   "4503901|20",
+   "4503951|20",
+   "4503951|30"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10255,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 19 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

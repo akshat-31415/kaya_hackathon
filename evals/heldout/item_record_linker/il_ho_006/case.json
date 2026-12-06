@@ -1,0 +1,854 @@
+{
+ "case_id": "il_ho_006",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "spec",
+    "record_id": "SPE-010",
+    "text": "VFD-7 Variable Frequency Drive - rated 50 hp. Provide per paragraph 2.6.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-7 Variable Frequency Drive - rated 50 hp. Provide per paragraph 2.6.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-7"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-009",
+    "text": "Delivery ticket: adjustable speed drive NBM50G (Nazer Backup Power) 50 HP crate 9 of 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: adjustable speed drive NBM50G (Nazer Backup Power) 50 HP crate 9 of 2",
+     "manufacturer": null,
+     "model": "NBM50G",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-004",
+    "text": "NAZER BACKUP NBX-150C - 150-hp - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "NAZER BACKUP NBX-150C - 150-hp - signed for",
+     "manufacturer": "Nazer Backup",
+     "model": null,
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-005",
+    "text": "Rec'd 1 EA Faitrix Fabrication FFM-500A s/n 171078",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Faitrix Fabrication FFM-500A s/n 171078",
+     "manufacturer": null,
+     "model": "FFM-500A",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "150 HP adjustable speed drive (Nazer Backup, model NBX 150C) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "150 HP adjustable speed drive (Nazer Backup, model NBX 150C) per spec section",
+     "manufacturer": "Nazer Backup",
+     "model": "NBX 150C",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-007",
+    "text": "POFOS CONTROLS PCK1200F - 1200A - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "POFOS CONTROLS PCK1200F - 1200A - signed for",
+     "manufacturer": "Pofos Controls",
+     "model": "PCK1200F",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-009",
+    "text": "1200 A ATS (Pofos Controls, model PCK-1200F) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "1200 A ATS (Pofos Controls, model PCK-1200F) per spec section",
+     "manufacturer": null,
+     "model": "PCK-1200F",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Faitrix Fabrication FFM 500A data sheet, 500 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Faitrix Fabrication FFM 500A data sheet, 500 kVA",
+     "manufacturer": "Faitrix Fabrication",
+     "model": "FFM 500A",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "SB-1 Switchboard - rated 3000-amp. Provide per paragraph 2.2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SB-1 Switchboard - rated 3000-amp. Provide per paragraph 2.2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-012",
+    "text": "Line 19 - VFD 50 hp - NBP Power NBM-50G - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 19 - VFD 50 hp - NBP Power NBM-50G - lead time as noted",
+     "manufacturer": "NBP Power",
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "Line 4 - pad mount xfmr 1,500 kVA - CBP Power cbw-1500c - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 4 - pad mount xfmr 1,500 kVA - CBP Power cbw-1500c - lead time as noted",
+     "manufacturer": "CBP Power",
+     "model": "cbw-1500c",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Adjustable speed drive 150 HP (basis: see schedule, mark VFD-2)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Adjustable speed drive 150 HP (basis: see schedule, mark VFD-2)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-2"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "Branch panel 400-amp (basis: see schedule, mark LP-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Branch panel 400-amp (basis: see schedule, mark LP-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "KILEAN DISTRIBUTION KDX-400D 400 A qty 3 @ $850,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KILEAN DISTRIBUTION KDX-400D 400 A qty 3 @ $850,000",
+     "manufacturer": "KILEAN DISTRIBUTION",
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-003",
+    "text": "POFOS CONTROLS PCX 3000H - 3000 amp - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "POFOS CONTROLS PCX 3000H - 3000 amp - signed for",
+     "manufacturer": "Pofos Controls",
+     "model": "PCX 3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "Mionhal Backup Power: furnish Ceapom Backup Power cbr-2000c transfer switch, 2,000 A, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Mionhal Backup Power: furnish Ceapom Backup Power cbr-2000c transfer switch, 2,000 A, qty 1",
+     "manufacturer": "Ceapom Backup Power",
+     "model": "cbr-2000c",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "variable frequency drive nbx-150c 150 hp - progress billing 28%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "variable frequency drive nbx-150c 150 hp - progress billing 28%",
+     "manufacturer": "Nazer Backup Power",
+     "model": "nbx-150c",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Product data: NAZER BACKUP NBM50G - adjustable speed drive - 50 HP",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: NAZER BACKUP NBM50G - adjustable speed drive - 50 HP",
+     "manufacturer": "NAZER BACKUP",
+     "model": "NBM50G",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-008",
+    "text": "Delivery ticket: pad mount xfmr CBT 1000D (CBP Power) 1000KVA crate 9 of 4",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: pad mount xfmr CBT 1000D (CBP Power) 1000KVA crate 9 of 4",
+     "manufacturer": "CBP Power",
+     "model": "CBT 1000D",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Section 26: provide adjustable speed drive, 400-hp, 3-phase 60 Hz, tag VFD-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide adjustable speed drive, 400-hp, 3-phase 60 Hz, tag VFD-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "Nazer Backup Power NBM 50G 50-hp qty 1 @ $138,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Nazer Backup Power NBM 50G 50-hp qty 1 @ $138,000",
+     "manufacturer": "Nazer Backup Power",
+     "model": "NBM 50G",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Section 26: provide padmount transformer, 1,500 kVA, 3-phase 60 Hz, tag T-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide padmount transformer, 1,500 kVA, 3-phase 60 Hz, tag T-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-011",
+    "text": "1,000 kVA padmount transformer (Ceapom Backup Power, model CBT-1000D) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "1,000 kVA padmount transformer (Ceapom Backup Power, model CBT-1000D) per spec section",
+     "manufacturer": "Ceapom Backup Power",
+     "model": null,
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "Faitrix Fabrication UPS module, FFM-500A, 500 kVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Faitrix Fabrication UPS module, FFM-500A, 500 kVA, ship to site",
+     "manufacturer": "Faitrix Fabrication",
+     "model": "FFM-500A",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Product data: Pofos Controls PCK1200F - ATS - 1200 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Pofos Controls PCK1200F - ATS - 1200 A",
+     "manufacturer": "Pofos Controls",
+     "model": "PCK1200F",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "Ceapom Backup Power CBR2000C data sheet, 2000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Ceapom Backup Power CBR2000C data sheet, 2000 amp",
+     "manufacturer": "Ceapom Backup Power",
+     "model": "CBR2000C",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "Line 11 - SWBD 3000 amp - Pofos Controls PCX-3000H - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 11 - SWBD 3000 amp - Pofos Controls PCX-3000H - lead time as noted",
+     "manufacturer": "Pofos Controls",
+     "model": "PCX-3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "Product data: NBP Power NBT400C - VFD - 400 hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: NBP Power NBT400C - VFD - 400 hp",
+     "manufacturer": "NBP Power",
+     "model": "NBT400C",
+     "rating_value": 400.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "Invoice line: transformer, Ceapom Backup, CBT-1000D, 1,000 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: transformer, Ceapom Backup, CBT-1000D, 1,000 kVA",
+     "manufacturer": null,
+     "model": "CBT-1000D",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "Section 26: provide pad mount xfmr, 1000KVA, 3-phase 60 Hz, tag T-8.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide pad mount xfmr, 1000KVA, 3-phase 60 Hz, tag T-8.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-8"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "Midol Power Products: furnish Faitrix Fabrication ffm-500a uninterruptible power supply, 500 kVA, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Midol Power Products: furnish Faitrix Fabrication ffm-500a uninterruptible power supply, 500 kVA, qty 2",
+     "manufacturer": null,
+     "model": "ffm-500a",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-002",
+    "text": "CBP POWER CBR600D - 600 A - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CBP POWER CBR600D - 600 A - signed for",
+     "manufacturer": "CBP Power",
+     "model": "CBR600D",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "AUTO TRANSFER SWITCH 2000 A CEAPOM BACKUP CBR-2000C",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "AUTO TRANSFER SWITCH 2000 A CEAPOM BACKUP CBR-2000C",
+     "manufacturer": "CEAPOM BACKUP",
+     "model": "CBR-2000C",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "static UPS ffm-500a 500 kVA - progress billing 40%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "static UPS ffm-500a 500 kVA - progress billing 40%",
+     "manufacturer": "Faitrix Fabrication",
+     "model": "ffm-500a",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-010",
+    "text": "Line 13 - padmount transformer 1 MVA - CBP Power CBT-1000D - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 13 - padmount transformer 1 MVA - CBP Power CBT-1000D - lead time as noted",
+     "manufacturer": "CBP Power",
+     "model": "CBT-1000D",
+     "rating_value": 1.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "Pofos Controls auto transfer switch, PCK1200F, 1,200 A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Pofos Controls auto transfer switch, PCK1200F, 1,200 A, ship to site",
+     "manufacturer": "Pofos Controls",
+     "model": "PCK1200F",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-006",
+    "text": "CBP POWER CBR-75F - 75 HP - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CBP POWER CBR-75F - 75 HP - signed for",
+     "manufacturer": "CBP Power",
+     "model": "CBR-75F",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "CEAPOM BACKUP panelboard, CBR 600D, 600-amp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CEAPOM BACKUP panelboard, CBR 600D, 600-amp, ship to site",
+     "manufacturer": "CEAPOM BACKUP",
+     "model": "CBR 600D",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "VFD-3 Variable Frequency Drive - rated 75-hp. Provide per paragraph 2.1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-3 Variable Frequency Drive - rated 75-hp. Provide per paragraph 2.1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-3"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "Section 26: provide auto transfer switch, 2000-amp, 3-phase 60 Hz, tag ATS-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide auto transfer switch, 2000-amp, 3-phase 60 Hz, tag ATS-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Submittal 23: Swbd, Pofos Controls, cat. no. PCX 3000H, 3000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 23: Swbd, Pofos Controls, cat. no. PCX 3000H, 3000 amp",
+     "manufacturer": "Pofos Controls",
+     "model": "PCX 3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-013",
+    "text": "50 HP variable speed drive (NBP Power, model NBM-50G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "50 HP variable speed drive (NBP Power, model NBM-50G) per spec section",
+     "manufacturer": "NBP Power",
+     "model": "NBM-50G",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "75-hp variable speed drive (Ceapom Backup Power, model CBR-75F) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "75-hp variable speed drive (Ceapom Backup Power, model CBR-75F) per spec section",
+     "manufacturer": "Ceapom Backup Power",
+     "model": "CBR-75F",
+     "rating_value": 75.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Submittal 17: Panelboard, KDE Equipment, cat. no. KDX-400D, 400 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 17: Panelboard, KDE Equipment, cat. no. KDX-400D, 400 A",
+     "manufacturer": null,
+     "model": "KDX-400D",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-001",
+    "text": "Delivery ticket: ATS CBR-2000C (Ceapom Backup Power) 2000-amp crate 6 of 8",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: ATS CBR-2000C (Ceapom Backup Power) 2000-amp crate 6 of 8",
+     "manufacturer": null,
+     "model": "CBR-2000C",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "Section 26: provide bus duct, 4000-amp, 3-phase 60 Hz, tag BW-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide bus duct, 4000-amp, 3-phase 60 Hz, tag BW-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "Line 37 - SWBD 3,000 A - Pofos Controls PCX-3000H - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 37 - SWBD 3,000 A - Pofos Controls PCX-3000H - lead time as noted",
+     "manufacturer": "Pofos Controls",
+     "model": "PCX-3000H",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "Invoice line: busway, CEAPOM BACKUP, CBK-4000E, 4,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: busway, CEAPOM BACKUP, CBK-4000E, 4,000 A",
+     "manufacturer": "CEAPOM BACKUP",
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "Midol Power Products: furnish Faitrix Fabrication ffm-500a UPS module, 500KVA, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Midol Power Products: furnish Faitrix Fabrication ffm-500a UPS module, 500KVA, qty 1",
+     "manufacturer": "Faitrix Fabrication",
+     "model": "ffm-500a",
+     "rating_value": 500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001",
+    "INV-001",
+    "SUB-001"
+   ],
+   [
+    "SPE-002",
+    "INV-002"
+   ],
+   [
+    "SPE-003",
+    "BID-001",
+    "DEL-001",
+    "SUB-002",
+    "PO-001"
+   ],
+   [
+    "SPE-004",
+    "BID-002"
+   ],
+   [
+    "DEL-002",
+    "PO-002"
+   ],
+   [
+    "SPE-005",
+    "SUB-003",
+    "BID-003",
+    "BID-004",
+    "DEL-003"
+   ],
+   [
+    "SPE-006",
+    "SUB-004"
+   ],
+   [
+    "SPE-007",
+    "BID-005",
+    "INV-003",
+    "DEL-004"
+   ],
+   [
+    "INV-004",
+    "SUB-005",
+    "PO-003",
+    "BID-006",
+    "BID-007",
+    "DEL-005"
+   ],
+   [
+    "SPE-008",
+    "BID-008",
+    "DEL-006"
+   ],
+   [
+    "PO-004",
+    "BID-009",
+    "DEL-007",
+    "SUB-006"
+   ],
+   [
+    "SPE-009",
+    "INV-005",
+    "BID-010",
+    "BID-011",
+    "DEL-008"
+   ],
+   [
+    "SPE-010",
+    "INV-006",
+    "BID-012",
+    "BID-013",
+    "SUB-007",
+    "DEL-009"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "SPE-004",
+    "SPE-009"
+   ],
+   [
+    "BID-002",
+    "BID-011"
+   ],
+   [
+    "SPE-006",
+    "SPE-010"
+   ],
+   [
+    "SUB-004",
+    "SUB-007"
+   ]
+  ],
+  "n_records": 49,
+  "n_items": 13,
+  "n_systems": 6,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10266,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "13 true items across 6 systems with varied wording/units; 2 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

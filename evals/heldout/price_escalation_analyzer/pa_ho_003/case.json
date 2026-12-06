@@ -1,0 +1,55 @@
+{
+ "case_id": "pa_ho_003",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "po_line": {
+   "original_price": 1372000.0,
+   "currency": "USD",
+   "base_date": "2025-04-04"
+  },
+  "claim": {
+   "requested_pct": 2.53,
+   "requested_amount": null,
+   "claim_date": "2025-10-11",
+   "cited_index": "Producer Price Index by industry: Motor and Generator Manufacturing (NAICS 335312)"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.pdf",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "not_justified",
+  "justified_pct": 0.0,
+  "justified_amount": 0.0,
+  "series_id": "PCU335312335312",
+  "base_value": 301.144,
+  "adjustment_value": 310.829,
+  "index_move_pct": 3.216069,
+  "requested_amount": 34711.6,
+  "difference": 34711.6,
+  "formula": "justified_pct = clip((I_adj/I_base - 1)*100 * share/100, floor, cap), applied only if |index move| >= threshold; amount = original_price * pct/100",
+  "clause_terms": {
+   "series_id": "PCU335312335312",
+   "base_period": "2025-04",
+   "adjustment_period": "2025-09",
+   "adjustable_share_pct": 50,
+   "cap_pct": 10,
+   "floor_pct": 0,
+   "threshold_pct": 6
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10293,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style C; claim mode pct_high. ",
+ "trap": false
+}

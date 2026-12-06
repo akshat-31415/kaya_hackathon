@@ -1,0 +1,179 @@
+{
+ "case_id": "srb_ho_004",
+ "specialist": "submittal_register_builder",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "spec_docs": [
+   {
+    "path": "docs/26_13_14.SEC",
+    "title": "UFGS 26 13 14"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "submittals": [
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-01",
+    "description": "Manufacturer's Qualifications",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-02",
+    "description": "Switchgear House Drawings",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Coil Stock",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Roof Panels",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Wall Panels",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Fasteners",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Metal Closure Strips",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Insulation, approximately",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Vapor Barrier",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-04",
+    "description": "Manufacturer's Color Charts and Chips",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-05",
+    "description": "Manufacturer's Descriptive and Technical Literature",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-05",
+    "description": "Manufacturer's Building Design Analysis",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-06",
+    "description": "Test Reports",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-06",
+    "description": "Coatings",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-06",
+    "description": "Finishes",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-07",
+    "description": "Coil Stock Certification",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-07",
+    "description": "Aluminized Steel Repair Paint",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-07",
+    "description": "Galvanizing Repair Paint",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-07",
+    "description": "Enamel Repair Paint",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-07",
+    "description": "Manufacturer's Qualifications",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-07",
+    "description": "Qualification of Erection Contractor",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-08",
+    "description": "Installation of Roof and Wall Panels",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-08",
+    "description": "Shipping, Handling, and Storage",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-11",
+    "description": "Manufacturer's Warranty",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 14",
+    "sd_type": "SD-11",
+    "description": "Contractor's Warranty for Installation",
+    "government_approval": true
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30014,
+  "sources": [
+   "data/processed/ufgs_sec/26 13 14.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Key is the deterministic parse of the SUBMITTALS paragraph of real held-out UFGS sections (data/processed/ufgs_parsed)."
+}

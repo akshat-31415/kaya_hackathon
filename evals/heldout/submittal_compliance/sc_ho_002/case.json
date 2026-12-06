@@ -1,0 +1,291 @@
+{
+ "case_id": "sc_ho_002",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 3000 kW.",
+    "category": "performance",
+    "parameter": "standby output power",
+    "value": "3000",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator voltage must include 480 V three-phase.",
+    "category": "performance",
+    "parameter": "output voltage",
+    "value": "480",
+    "unit": "V",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.1.1",
+    "text": "Engine rated speed must not exceed 1800 rpm.",
+    "category": "performance",
+    "parameter": "rated engine speed",
+    "value": "1800",
+    "unit": "rpm",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.3",
+    "text": "Sound pressure level of the open set must not exceed 85 dB(A) at 7 m.",
+    "category": "performance",
+    "parameter": "sound pressure level at 7 m",
+    "value": "85",
+    "unit": "dB(A)",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.16.3",
+    "text": "RMS of all harmonics must be less than 5.0 percent of the fundamental.",
+    "category": "performance",
+    "parameter": "total harmonic distortion",
+    "value": "5.0",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 3.15",
+    "text": "Standby warranty must be not less than 3 years.",
+    "category": "performance",
+    "parameter": "standby warranty",
+    "value": "3",
+    "unit": "years",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 32 15 2.1.2.1",
+    "text": "Engine must meet EPA Tier 2 emission standards.",
+    "category": "compliance",
+    "parameter": "EPA emissions certification",
+    "value": "Tier 2",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 32 15 2.16.1",
+    "text": "Steady-state voltage regulation must not exceed plus or minus 0.5 percent.",
+    "category": "performance",
+    "parameter": "voltage regulation",
+    "value": "0.5",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 32 15 2.14",
+    "text": "Generator set must meet NFPA 110 Level 1.",
+    "category": "compliance",
+    "parameter": "NFPA 110 level",
+    "value": "Level 1",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-11",
+    "section_ref": "26 32 15 2.8.2",
+    "text": "Engine-generator set must operate at a maximum ambient temperature of at least 55 degrees C.",
+    "category": "performance",
+    "parameter": "maximum operating ambient temperature",
+    "value": "55",
+    "unit": "degC",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-12",
+    "section_ref": "26 32 15 2.1.7",
+    "text": "Equipment must carry IBC seismic certification.",
+    "category": "compliance",
+    "parameter": "seismic certification",
+    "value": "IBC",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-13",
+    "section_ref": "26 32 15 2.16.3",
+    "text": "Any one harmonic must be less than 3.0 percent of the fundamental.",
+    "category": "performance",
+    "parameter": "individual harmonic distortion",
+    "value": "3.0",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/kohler_g5-589_KD3000.pdf",
+    "title": "kohler_g5-589_KD3000.pdf"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "parameter": "standby output power",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "parameter": "frequency",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2",
+    "parameter": "output voltage",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.1.1",
+    "parameter": "rated engine speed",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.3",
+    "parameter": "sound pressure level at 7 m",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "total harmonic distortion",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 3.15",
+    "parameter": "standby warranty",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 32 15 2.1.2.1",
+    "parameter": "EPA emissions certification",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 32 15 2.16.1",
+    "parameter": "voltage regulation",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 32 15 2.14",
+    "parameter": "NFPA 110 level",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-11",
+    "section_ref": "26 32 15 2.8.2",
+    "parameter": "maximum operating ambient temperature",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-12",
+    "section_ref": "26 32 15 2.1.7",
+    "parameter": "seismic certification",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-13",
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "individual harmonic distortion",
+    "status": "missing"
+   }
+  ],
+  "wrong_product": false,
+  "counts": {
+   "complies": 9,
+   "deviates": 2,
+   "missing": 2,
+   "not_applicable": 0
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10212,
+  "sources": [
+   "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": [
+   "harmonic|distortion|THD",
+   "any one harmonic|individual harmonic"
+  ]
+ },
+ "notes": "Real Kohler KD3000 sheet, no edits. Statuses fixed by reading the sheet (sound level and ambient deviate; harmonics absent).",
+ "trap": false
+}

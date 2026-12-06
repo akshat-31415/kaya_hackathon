@@ -1,0 +1,58 @@
+{
+ "case_id": "pa_ho_005",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "po_line": {
+   "original_price": 357000.0,
+   "currency": "USD",
+   "base_date": "2024-09-10"
+  },
+  "claim": {
+   "requested_pct": 5.05,
+   "requested_amount": null,
+   "claim_date": "2026-01-17",
+   "cited_index": "Producer Price Index, Switchgear, switchboard, and industrial controls"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.pdf",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "justified",
+  "justified_pct": 5.051478,
+  "justified_amount": 18033.78,
+  "series_id": "WPU102502",
+  "base_value": 622.693,
+  "adjustment_value": 712.565,
+  "index_move_pct": 14.432794,
+  "requested_amount": 18028.5,
+  "difference": -5.28,
+  "formula": "justified_pct = clip((I_adj/I_base - 1)*100 * share/100, floor, cap), applied only if |index move| >= threshold; amount = original_price * pct/100",
+  "clause_terms": {
+   "series_id": "WPU102502",
+   "base_period": "2024-09",
+   "adjustment_period": "2025-12",
+   "adjustable_share_pct": 35,
+   "cap_pct": 20,
+   "floor_pct": 0,
+   "threshold_pct": 4
+  },
+  "claim_issues": [
+   "supplier cites a different index (switchgear PPI) than the one named in the clause"
+  ],
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10295,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style B; claim mode pct_exact. Claim issue: supplier cites a different index (switchgear PPI) than the one named in the clause",
+ "trap": false
+}

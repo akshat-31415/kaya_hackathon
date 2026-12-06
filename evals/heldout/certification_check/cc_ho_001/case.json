@@ -1,0 +1,69 @@
+{
+ "case_id": "cc_ho_001",
+ "specialist": "certification_check",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "product": {
+   "item_key": "diesel-generator-set-2000-0kw-b66004",
+   "description": "Diesel generator set",
+   "manufacturer": "Generac",
+   "model": "MD2000",
+   "rating_value": 2000.0,
+   "rating_unit": "kW"
+  },
+  "claimed": [
+   "UL 2200",
+   "CSA C22.2",
+   "NFPA 110",
+   "ISO 9001",
+   "EPA certified for prime power ratings in the US"
+  ],
+  "docs": [
+   {
+    "path": "docs/generac_MD2000.pdf",
+    "title": "Generac MD2000 spec sheet"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "certs": {
+   "UL 2200": "confirmed",
+   "CSA C22.2": "confirmed",
+   "NFPA 110": "confirmed",
+   "ISO 9001": "not_found",
+   "EPA certified for prime power ratings in the US": "contradicted"
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30161,
+  "sources": [
+   "data/raw/datasheets/generac_MD2000.pdf"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/generac_MD2000.pdf",
+    "text": "UL2200"
+   },
+   {
+    "doc": "docs/generac_MD2000.pdf",
+    "text": "CSA C22.2"
+   },
+   {
+    "doc": "docs/generac_MD2000.pdf",
+    "text": "NFPA 37, 70, 99, 110"
+   },
+   {
+    "doc": "docs/generac_MD2000.pdf",
+    "text": "EPA Certified Prime Ratings are not available in the US"
+   }
+  ],
+  "absent_facts": [
+   "ISO 9001"
+  ]
+ },
+ "notes": "Real held-out data sheet. Three confirmed, one not found (ISO 9001 absent from the sheet) and one contradicted (sheet says prime EPA ratings are not available in the US)."
+}

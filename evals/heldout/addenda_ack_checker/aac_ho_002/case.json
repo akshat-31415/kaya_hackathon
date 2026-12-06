@@ -1,0 +1,125 @@
+{
+ "case_id": "aac_ho_002",
+ "specialist": "addenda_ack_checker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bids": [
+   {
+    "path": "docs/bid_d.xlsx",
+    "title": "Siobrem Fabrication"
+   },
+   {
+    "path": "docs/bid_e.json",
+    "title": "Braingar Controls"
+   },
+   {
+    "path": "docs/bid_f.pdf",
+    "title": "Raita Fabrication"
+   },
+   {
+    "path": "docs/bid_g.pdf",
+    "title": "Tutream Grid Equipment"
+   }
+  ],
+  "addenda": [
+   {
+    "number": 1,
+    "date": "2027-02-01",
+    "title": "Revised single-line diagram"
+   },
+   {
+    "number": 2,
+    "date": "2027-02-07",
+    "title": "Generator sound attenuation clarification"
+   },
+   {
+    "number": 3,
+    "date": "2027-02-13",
+    "title": "Updated bid form and schedule of values"
+   },
+   {
+    "number": 4,
+    "date": "2027-02-19",
+    "title": "Switchgear short-circuit rating change"
+   },
+   {
+    "number": 5,
+    "date": "2027-02-25",
+    "title": "Extension of bid due date"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "per_bid": {
+   "Siobrem Fabrication": {
+    "acknowledged": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "missing": [
+     4
+    ]
+   },
+   "Braingar Controls": {
+    "acknowledged": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "missing": []
+   },
+   "Raita Fabrication": {
+    "acknowledged": [],
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "Tutream Grid Equipment": {
+    "acknowledged": [
+     2,
+     4
+    ],
+    "missing": [
+     1,
+     3,
+     5
+    ]
+   }
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30152,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/bid_d.xlsx",
+    "text": "Siobrem Fabrication"
+   },
+   {
+    "doc": "docs/bid_e.json",
+    "text": "Addenda 1-5"
+   },
+   {
+    "doc": "docs/bid_f.pdf",
+    "text": "Raita Fabrication"
+   },
+   {
+    "doc": "docs/bid_g.pdf",
+    "text": "Addenda Nos. 2 and 4 are acknowledged."
+   }
+  ]
+ },
+ "notes": "Four bids in XLSX, email-style JSON and PDF; one is silent about addenda (all missing), one uses 'Addenda 1-5'."
+}

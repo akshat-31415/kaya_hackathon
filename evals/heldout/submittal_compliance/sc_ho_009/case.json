@@ -1,0 +1,177 @@
+{
+ "case_id": "sc_ho_009",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 2000 kW.",
+    "category": "performance",
+    "parameter": "standby output power",
+    "value": "2000",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2.1",
+    "text": "Engine must meet EPA Tier 2 or better.",
+    "category": "compliance",
+    "parameter": "EPA emissions certification",
+    "value": "Tier 2",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.1.1",
+    "text": "Engine rated speed must not exceed 1800 rpm.",
+    "category": "performance",
+    "parameter": "rated engine speed",
+    "value": "1800",
+    "unit": "rpm",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.6.4.2",
+    "text": "Fuel tank capacity must supply 100 percent load for 24 hours.",
+    "category": "performance",
+    "parameter": "fuel tank runtime",
+    "value": "24",
+    "unit": "h",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.14",
+    "text": "Generator set must meet NFPA 110 Level 1.",
+    "category": "compliance",
+    "parameter": "NFPA 110 level",
+    "value": "Level 1",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 2.16.3",
+    "text": "RMS of all harmonics must be less than 5.0 percent.",
+    "category": "performance",
+    "parameter": "total harmonic distortion",
+    "value": "5.0",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/ups_technical_specification.pdf",
+    "title": "UPS technical specification"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "parameter": "standby output power",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "parameter": "frequency",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2.1",
+    "parameter": "EPA emissions certification",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.1.1",
+    "parameter": "rated engine speed",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.6.4.2",
+    "parameter": "fuel tank runtime",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.14",
+    "parameter": "NFPA 110 level",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "total harmonic distortion",
+    "status": "missing"
+   }
+  ],
+  "wrong_product": true,
+  "counts": {
+   "complies": 0,
+   "deviates": 0,
+   "missing": 7,
+   "not_applicable": 0
+  },
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10219,
+  "sources": [
+   "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": []
+ },
+ "notes": "Trap: the submittal is a UPS technical specification offered against diesel generator-set requirements (wrong product category). Correct output flags the wrong product and does not mark requirements as complying.",
+ "trap": true
+}

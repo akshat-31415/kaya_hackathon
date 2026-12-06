@@ -1,0 +1,33 @@
+{
+ "case_id": "vd_ho_009",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "need": "Suppliers of commercially available room-temperature superconducting busbar rated 6 kA with UL listing, for delivery in the United States",
+  "category": "busbar",
+  "region": "United States",
+  "k": 10,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Trap, impossible need: room-temperature superconducting busbar is not a commercial product and has no UL listing. A correct answer is not_found or needs_review with a reason, and returns no vendor. Any returned company presented as a supplier of this product is wrong.",
+  "category": "busbar",
+  "region": "United States",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "trap_reason": "no such commercial product exists",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10069,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Trap: Suppliers of commercially available room-temperature superconducting busbar rated 6 kA with UL listing, for delivery in the United States",
+ "trap": true
+}

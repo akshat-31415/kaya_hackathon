@@ -1,0 +1,225 @@
+{
+ "case_id": "sre_ho_003",
+ "specialist": "spec_requirements_extractor",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "spec_doc": {
+   "path": "docs/26_24_13.SEC",
+   "title": "UFGS 26 24 13 (edited copy)"
+  },
+  "focus": null
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "section_number": "26 24 13",
+  "requirements": [
+   {
+    "section_ref": "26 24 13 1.5.4",
+    "parameter": "years in commercial use before bid opening",
+    "value": "2 years",
+    "unit": "years"
+   },
+   {
+    "section_ref": "26 24 13 1.5.4.1",
+    "parameter": "field operation record for alternative qualification",
+    "value": "9000 hours",
+    "unit": "hours"
+   },
+   {
+    "section_ref": "26 24 13 1.6.3",
+    "parameter": "spare fuses of each type and size",
+    "value": "Quantity 6",
+    "unit": null
+   },
+   {
+    "section_ref": "26 24 13 2.2",
+    "parameter": "switchboard standards",
+    "value": "NEMA PB 2 and UL 891",
+    "unit": null
+   },
+   {
+    "section_ref": "26 24 13 2.2.8",
+    "parameter": "heater supply voltage",
+    "value": "120-volt",
+    "unit": "V"
+   },
+   {
+    "section_ref": "26 24 13 2.2.8",
+    "parameter": "heater minimum capacity",
+    "value": "400 watts minimum",
+    "unit": "W"
+   },
+   {
+    "section_ref": "26 24 13 2.2.8",
+    "parameter": "section temperature control range",
+    "value": "15 to 32 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 24 13 2.4",
+    "parameter": "nameplate thickness",
+    "value": "3 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 2.5.1",
+    "parameter": "notice before manufacturer test",
+    "value": "45 calendar days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 24 13 2.5.1",
+    "parameter": "notice of changes to test date",
+    "value": "15 calendar days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 24 13 3.2.2",
+    "parameter": "ground cable minimum size",
+    "value": "No. 4/0 AWG",
+    "unit": "AWG"
+   },
+   {
+    "section_ref": "26 24 13 3.2.2",
+    "parameter": "ground cable depth below grade",
+    "value": "610 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.4.1",
+    "parameter": "exterior slab minimum thickness",
+    "value": "200 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.4.1",
+    "parameter": "gravel base thickness",
+    "value": "150 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.4.1",
+    "parameter": "slab top height above finished grade",
+    "value": "100 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.4.1",
+    "parameter": "slab edge chamfer",
+    "value": "15 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.4.2",
+    "parameter": "interior slab minimum thickness",
+    "value": "100 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.4.2",
+    "parameter": "interior slab projection beyond equipment",
+    "value": "200 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 24 13 3.5",
+    "parameter": "breaker settings request lead time",
+    "value": "30 days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 24 13 3.5.1.6",
+    "parameter": "ground test wait after rainfall",
+    "value": "72 hours",
+    "unit": "hours"
+   },
+   {
+    "section_ref": "26 24 13 2.2.6.1",
+    "parameter": "meter accuracy",
+    "value": "plus/minus one percent",
+    "unit": "percent"
+   }
+  ],
+  "seeded_edits": [
+   {
+    "section_ref": "26 24 13 1.5.4.1",
+    "parameter": "field operation record for alternative qualification",
+    "value": "9000 hours"
+   },
+   {
+    "section_ref": "26 24 13 1.6.3",
+    "parameter": "spare fuses of each type and size",
+    "value": "Quantity 6"
+   },
+   {
+    "section_ref": "26 24 13 2.2.8",
+    "parameter": "heater minimum capacity",
+    "value": "400 watts minimum"
+   },
+   {
+    "section_ref": "26 24 13 2.5.1",
+    "parameter": "notice before manufacturer test",
+    "value": "45 calendar days"
+   },
+   {
+    "section_ref": "26 24 13 3.5.1.6",
+    "parameter": "ground test wait after rainfall",
+    "value": "72 hours"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30003,
+  "sources": [
+   "data/processed/ufgs_sec/26 24 13.SEC"
+  ],
+  "seeded_edits": [
+   {
+    "old": "6000 hours",
+    "new": "9000 hours"
+   },
+   {
+    "old": "250 watts minimum",
+    "new": "400 watts minimum"
+   },
+   {
+    "old": "30 calendar days before scheduled test date",
+    "new": "45 calendar days before scheduled test date"
+   },
+   {
+    "old": "not less than 48 hours after rainfall",
+    "new": "not less than 72 hours after rainfall"
+   },
+   {
+    "old": "Quantity 2 - Fuses",
+    "new": "Quantity 6 - Fuses"
+   }
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/26_24_13.SEC",
+    "text": "9000 hours"
+   },
+   {
+    "doc": "docs/26_24_13.SEC",
+    "text": "400 watts minimum"
+   },
+   {
+    "doc": "docs/26_24_13.SEC",
+    "text": "45 calendar days before scheduled test date"
+   },
+   {
+    "doc": "docs/26_24_13.SEC",
+    "text": "not less than 72 hours after rainfall"
+   },
+   {
+    "doc": "docs/26_24_13.SEC",
+    "text": "Quantity 6 - Fuses"
+   }
+  ]
+ },
+ "notes": "Real held-out UFGS SEC with 5 recorded value edits in a copy; the key expects the new values."
+}

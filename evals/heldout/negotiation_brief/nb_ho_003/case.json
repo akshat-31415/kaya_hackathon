@@ -1,0 +1,38 @@
+{
+ "case_id": "nb_ho_003",
+ "specialist": "negotiation_brief",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "bid_leveling": {
+   "bidders": [],
+   "matrix": [],
+   "exclusions": [],
+   "math_errors": [],
+   "adjustments": [],
+   "base_totals": [],
+   "leveled_totals": [],
+   "recommendation": {
+    "bidder": null,
+    "reasons": [],
+    "risks": []
+   }
+  }
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "bidders": [],
+  "rubric": "No bids were leveled; there is nobody to prepare a negotiation brief for."
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30223,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Trap: the bid-leveling result is empty (no bidders), so no negotiation brief can be written."
+}

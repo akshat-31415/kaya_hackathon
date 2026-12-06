@@ -1,0 +1,89 @@
+{
+ "case_id": "srb_ho_001",
+ "specialist": "submittal_register_builder",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "spec_docs": [
+   {
+    "path": "docs/26_13_02.SEC",
+    "title": "UFGS 26 13 02"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "submittals": [
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-02",
+    "description": "Switchgear Drawings",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-03",
+    "description": "Electronic Overcurrent Control Curves",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-03",
+    "description": "Insulated High-Voltage Connectors",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-03",
+    "description": "Surge Arresters",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-03",
+    "description": "Solid Dielectric Insulated Pad-mounted Switchgear",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-06",
+    "description": "Acceptance Checks and Tests",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-07",
+    "description": "Paint Coating System",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-07",
+    "description": "Cybersecurity",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-09",
+    "description": "Switchgear Design and Production Tests",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 13 02",
+    "sd_type": "SD-10",
+    "description": "Solid Dielectric Insulated Pad-mounted Switchgear Operation and Maintenance, Data Package 5",
+    "government_approval": true
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30011,
+  "sources": [
+   "data/processed/ufgs_sec/26 13 02.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Key is the deterministic parse of the SUBMITTALS paragraph of real held-out UFGS sections (data/processed/ufgs_parsed)."
+}

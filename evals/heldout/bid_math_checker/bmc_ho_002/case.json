@@ -1,0 +1,86 @@
+{
+ "case_id": "bmc_ho_002",
+ "specialist": "bid_math_checker",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "bids": [
+   {
+    "path": "docs/bid_1.xlsx",
+    "title": "Manafort Brothers Inc"
+   },
+   {
+    "path": "docs/bid_2.xlsx",
+    "title": "Rizzo Corporation"
+   },
+   {
+    "path": "docs/bid_3.xlsx",
+    "title": "Railroad Construction Co. Inc."
+   },
+   {
+    "path": "docs/bid_4.xlsx",
+    "title": "Walsh Construction Company II LLC"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "errors": [
+   {
+    "bidder": "Manafort Brothers Inc",
+    "line_no": "0640",
+    "kind": "extension"
+   },
+   {
+    "bidder": "Railroad Construction Co. Inc.",
+    "line_no": null,
+    "kind": "sum"
+   },
+   {
+    "bidder": "Rizzo Corporation",
+    "line_no": "1330",
+    "kind": "outlier"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30092,
+  "sources": [
+   "data/raw/bidtabs/ctdot_0320-0017.pdf"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/bid_1.xlsx",
+    "text": "Manafort Brothers Inc"
+   },
+   {
+    "doc": "docs/bid_2.xlsx",
+    "text": "Rizzo Corporation"
+   },
+   {
+    "doc": "docs/bid_3.xlsx",
+    "text": "Railroad Construction Co. Inc."
+   },
+   {
+    "doc": "docs/bid_4.xlsx",
+    "text": "Walsh Construction Company II LLC"
+   },
+   {
+    "doc": "docs/bid_1.xlsx",
+    "text": "24370"
+   },
+   {
+    "doc": "docs/bid_2.xlsx",
+    "text": "23590.4"
+   },
+   {
+    "doc": "docs/bid_3.xlsx",
+    "text": "876658"
+   }
+  ],
+  "seeded_errors": "1 extension (+1000.00), 1 outlier (unit price x3.2, extension consistent), 1 total off by +5000.00"
+ },
+ "notes": "Real CT DOT lines re-rendered as one XLSX per bidder, with 3 seeded errors."
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": "pa_ho_010",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "po_line": {
+   "original_price": 1360000.0,
+   "currency": "USD",
+   "base_date": "2025-03-02"
+  },
+  "claim": {
+   "requested_pct": null,
+   "requested_amount": 103845.79,
+   "claim_date": "2026-07-09",
+   "cited_index": "Lumber PPI"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.pdf",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "cannot_determine",
+  "justified_pct": null,
+  "justified_amount": null,
+  "series_id": null,
+  "trap_reason": "clause index is not in bls_series.json",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10300,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style C; claim mode pct_high. Trap: clause index is not in bls_series.json",
+ "trap": true
+}

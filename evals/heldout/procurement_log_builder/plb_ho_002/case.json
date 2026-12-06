@@ -1,0 +1,193 @@
+{
+ "case_id": "plb_ho_002",
+ "specialist": "procurement_log_builder",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "items": [
+   {
+    "item_key": "ats-1200a-fb52af",
+    "description": "Automatic transfer switch, 1200 A",
+    "rating_value": 1200,
+    "rating_unit": "A",
+    "qty": 2,
+    "tag": "ATS-1",
+    "need_on_site_date": "2027-08-09"
+   },
+   {
+    "item_key": "pdu-150kva-949695",
+    "description": "Power distribution unit, 150 kVA",
+    "rating_value": 150,
+    "rating_unit": "kVA",
+    "qty": 6,
+    "need_on_site_date": "2027-10-02"
+   },
+   {
+    "item_key": "switchboard-3000a-3e0344",
+    "description": "Main switchboard, 3000 A",
+    "rating_value": 3000,
+    "rating_unit": "A",
+    "qty": 1,
+    "tag": "MSB",
+    "need_on_site_date": "2028-06-02"
+   },
+   {
+    "item_key": "cable-500kcmil-24bf39",
+    "description": "Medium-voltage cable, 15 kV, 500 kcmil",
+    "rating_value": 500,
+    "rating_unit": "kcmil",
+    "qty": 3200,
+    "need_on_site_date": "2027-04-11"
+   },
+   {
+    "item_key": "transformer-2500kva-5f647f",
+    "description": "Pad-mounted transformer, 2500 kVA",
+    "rating_value": 2500,
+    "rating_unit": "kVA",
+    "qty": 2,
+    "tag": "TX-1",
+    "need_on_site_date": "2029-05-10"
+   },
+   {
+    "item_key": "lighting-598e5a",
+    "description": "LED high-bay luminaires",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 240,
+    "need_on_site_date": "2027-03-24"
+   },
+   {
+    "item_key": "breaker-250a-a3fdc2",
+    "description": "Molded-case breakers, 250 A frame",
+    "rating_value": 250,
+    "rating_unit": "A",
+    "qty": 30,
+    "need_on_site_date": "2027-08-06"
+   }
+  ],
+  "lead_times": [
+   {
+    "item_key": "ats-1200a-fb52af",
+    "p10_weeks": 14,
+    "p50_weeks": 18,
+    "p90_weeks": 24,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "pdu-150kva-949695",
+    "p10_weeks": 10,
+    "p50_weeks": 14,
+    "p90_weeks": 20,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "switchboard-3000a-3e0344",
+    "p10_weeks": 34,
+    "p50_weeks": 42,
+    "p90_weeks": 52,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "cable-500kcmil-24bf39",
+    "p10_weeks": 8,
+    "p50_weeks": 10,
+    "p90_weeks": 14,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "transformer-2500kva-5f647f",
+    "p10_weeks": 70,
+    "p50_weeks": 96,
+    "p90_weeks": 128,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "lighting-598e5a",
+    "p10_weeks": 4,
+    "p50_weeks": 6,
+    "p90_weeks": 10,
+    "as_of": "2027-01-11"
+   },
+   {
+    "item_key": "breaker-250a-a3fdc2",
+    "p10_weeks": 6,
+    "p50_weeks": 9,
+    "p90_weeks": 12,
+    "as_of": "2027-01-11"
+   }
+  ],
+  "submittal_review_days": 21,
+  "shipping_days": 35,
+  "today": "2027-01-11"
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "log": {
+   "ats-1200a-fb52af": {
+    "need_by": "2027-08-09",
+    "order_by_p50": "2027-02-08",
+    "order_by_p90": "2026-12-28",
+    "days_of_float_today": 28,
+    "long_lead": false,
+    "status": "at_risk"
+   },
+   "pdu-150kva-949695": {
+    "need_by": "2027-10-02",
+    "order_by_p50": "2027-05-01",
+    "order_by_p90": "2027-03-20",
+    "days_of_float_today": 110,
+    "long_lead": false,
+    "status": "on_track"
+   },
+   "switchboard-3000a-3e0344": {
+    "need_by": "2028-06-02",
+    "order_by_p50": "2027-06-18",
+    "order_by_p90": "2027-04-09",
+    "days_of_float_today": 158,
+    "long_lead": true,
+    "status": "on_track"
+   },
+   "cable-500kcmil-24bf39": {
+    "need_by": "2027-04-11",
+    "order_by_p50": "2026-12-06",
+    "order_by_p90": "2026-11-08",
+    "days_of_float_today": -36,
+    "long_lead": false,
+    "status": "late"
+   },
+   "transformer-2500kva-5f647f": {
+    "need_by": "2029-05-10",
+    "order_by_p50": "2027-05-13",
+    "order_by_p90": "2026-10-01",
+    "days_of_float_today": 122,
+    "long_lead": true,
+    "status": "at_risk"
+   },
+   "lighting-598e5a": {
+    "need_by": "2027-03-24",
+    "order_by_p50": "2026-12-16",
+    "order_by_p90": "2026-11-18",
+    "days_of_float_today": -26,
+    "long_lead": false,
+    "status": "late"
+   },
+   "breaker-250a-a3fdc2": {
+    "need_by": "2027-08-06",
+    "order_by_p50": "2027-04-09",
+    "order_by_p90": "2027-03-19",
+    "days_of_float_today": 88,
+    "long_lead": false,
+    "status": "on_track"
+   }
+  },
+  "rules": "order_by = need_by - (weeks*7 + review_days + shipping_days); long_lead if p50 >= 26 weeks; late if today > order_by_p50; at_risk if order_by_p90 < today <= order_by_p50; else on_track"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_time_vendor.py",
+  "seed": 30042,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "7 items, 21-day review and 35-day shipping overrides; mix of statuses."
+}

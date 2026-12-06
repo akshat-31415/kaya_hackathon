@@ -1,0 +1,1078 @@
+{
+ "case_id": "il_ho_008",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "invoice",
+    "record_id": "INV-008",
+    "text": "switchboard BFW4000F 4000-amp - progress billing 16%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "switchboard BFW4000F 4000-amp - progress billing 16%",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Product data: LACION SWITCHGEAR LSX400C - auto transfer switch - 400 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: LACION SWITCHGEAR LSX400C - auto transfer switch - 400 A",
+     "manufacturer": "LACION SWITCHGEAR",
+     "model": "LSX400C",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "Invoice line: pad mount xfmr, Lacion Switchgear, lsw-1500d, 1,500 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: pad mount xfmr, Lacion Switchgear, lsw-1500d, 1,500 kVA",
+     "manufacturer": "Lacion Switchgear",
+     "model": "lsw-1500d",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "variable frequency drive WST-50E 50-hp - progress billing 13%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "variable frequency drive WST-50E 50-hp - progress billing 13%",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-013",
+    "text": "Line 37 - variable speed drive 150 hp - HANSEA DISTRIBUTION HDX-150E - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 37 - variable speed drive 150 hp - HANSEA DISTRIBUTION HDX-150E - lead time as noted",
+     "manufacturer": "HANSEA DISTRIBUTION",
+     "model": "HDX-150E",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-018",
+    "text": "225 A branch panel (Traizir Grid, model TGK225B) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "225 A branch panel (Traizir Grid, model TGK225B) per spec section",
+     "manufacturer": null,
+     "model": "TGK225B",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-012",
+    "text": "static UPS BFX-300B 300 kVA - progress billing 17%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "static UPS BFX-300B 300 kVA - progress billing 17%",
+     "manufacturer": "Brioki Fabrication",
+     "model": "BFX-300B",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "LACION SWITCHGEAR LSX 400C 400 A qty 1 @ $34,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "LACION SWITCHGEAR LSX 400C 400 A qty 1 @ $34,000",
+     "manufacturer": "LACION SWITCHGEAR",
+     "model": "LSX 400C",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-009",
+    "text": "Line 40 - panelboard 225 amp - TGE Equipment TGK-225A - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 40 - panelboard 225 amp - TGE Equipment TGK-225A - lead time as noted",
+     "manufacturer": "TGE Equipment",
+     "model": "TGK-225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-013",
+    "text": "TGE Equipment TGK-225B data sheet, 225A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "TGE Equipment TGK-225B data sheet, 225A",
+     "manufacturer": "TGE Equipment",
+     "model": "TGK-225B",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "Swbd 1200 amp (basis: see schedule, mark SB-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Swbd 1200 amp (basis: see schedule, mark SB-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-015",
+    "text": "Product data: Lacion Switchgear LSW-1500B - transformer - 1,500 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Lacion Switchgear LSW-1500B - transformer - 1,500 kVA",
+     "manufacturer": null,
+     "model": "LSW-1500B",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Section 26: provide branch panel, 225A, 3-phase 60 Hz, tag LP-2. [TGK-225A]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide branch panel, 225A, 3-phase 60 Hz, tag LP-2. [TGK-225A]",
+     "manufacturer": null,
+     "model": "TGK-225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-2"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "400 amp auto transfer switch (Lacion Switchgear Works, model LSX-400C) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "400 amp auto transfer switch (Lacion Switchgear Works, model LSX-400C) per spec section",
+     "manufacturer": "Lacion Switchgear Works",
+     "model": "LSX-400C",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-010",
+    "text": "Meamengion Mechanical Supply: furnish Brioki Fabrication BFX-300E UPS module, 300 kVA, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Meamengion Mechanical Supply: furnish Brioki Fabrication BFX-300E UPS module, 300 kVA, qty 2",
+     "manufacturer": "Brioki Fabrication",
+     "model": "BFX-300E",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "Brifail Power Equipment: furnish WICILAIM SWITCHGEAR WST50E variable speed drive, 50 hp, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Brifail Power Equipment: furnish WICILAIM SWITCHGEAR WST50E variable speed drive, 50 hp, qty 2",
+     "manufacturer": "WICILAIM SWITCHGEAR",
+     "model": "WST50E",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "FUNPUBROX BACKUP fbm-500f data sheet, 0.5 MW",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "FUNPUBROX BACKUP fbm-500f data sheet, 0.5 MW",
+     "manufacturer": "FUNPUBROX BACKUP",
+     "model": null,
+     "rating_value": 0.5,
+     "rating_unit": "MW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "variable frequency drive HDX 150E 150-hp - progress billing 34%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "variable frequency drive HDX 150E 150-hp - progress billing 34%",
+     "manufacturer": "Hansea Distribution",
+     "model": "HDX 150E",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-012",
+    "text": "Submittal 26: Variable Speed Drive, WICILAIM SWITCHGEAR, cat. no. WST-100G, 100-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 26: Variable Speed Drive, WICILAIM SWITCHGEAR, cat. no. WST-100G, 100-hp",
+     "manufacturer": "WICILAIM SWITCHGEAR",
+     "model": "WST-100G",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "Invoice line: lighting panelboard, HDE Equipment, HDM-800B, 800A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: lighting panelboard, HDE Equipment, HDM-800B, 800A",
+     "manufacturer": "HDE Equipment",
+     "model": "HDM-800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Section 26: provide pad mount xfmr, 1.5 MVA, 3-phase 60 Hz, tag T-1. [LSW-1500D]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide pad mount xfmr, 1.5 MVA, 3-phase 60 Hz, tag T-1. [LSW-1500D]",
+     "manufacturer": null,
+     "model": "LSW-1500D",
+     "rating_value": 1.5,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": "T-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-012",
+    "text": "Section 26: provide variable speed drive, 100 hp, 3-phase 60 Hz, tag VFD-8.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide variable speed drive, 100 hp, 3-phase 60 Hz, tag VFD-8.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-8"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-019",
+    "text": "300 kVA UPS module (Brioki Fabrication, model BFX300B) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "300 kVA UPS module (Brioki Fabrication, model BFX300B) per spec section",
+     "manufacturer": "Brioki Fabrication",
+     "model": "BFX300B",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Product data: Traizir Grid Equipment TGK-225A - lighting panelboard - 225-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Traizir Grid Equipment TGK-225A - lighting panelboard - 225-amp",
+     "manufacturer": "Traizir Grid Equipment",
+     "model": "TGK-225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "Adjustable speed drive 50 HP (basis: see schedule, mark VFD-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Adjustable speed drive 50 HP (basis: see schedule, mark VFD-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-009",
+    "text": "Product data: HDE Equipment HDX-150E - adjustable speed drive - 150-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: HDE Equipment HDX-150E - adjustable speed drive - 150-hp",
+     "manufacturer": "HDE Equipment",
+     "model": "HDX-150E",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-010",
+    "text": "SB-2 Switchboard - rated 4000 A. Provide per paragraph 2.9.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SB-2 Switchboard - rated 4000 A. Provide per paragraph 2.9.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-2"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "HANSEA DISTRIBUTION HDR1200B 1200-amp qty 3 @ $584,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "HANSEA DISTRIBUTION HDR1200B 1200-amp qty 3 @ $584,000",
+     "manufacturer": "HANSEA DISTRIBUTION",
+     "model": "HDR1200B",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "HDE Equipment HDR1200B data sheet, 1200 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "HDE Equipment HDR1200B data sheet, 1200 amp",
+     "manufacturer": "HDE Equipment",
+     "model": "HDR1200B",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-011",
+    "text": "Section 26: provide pad mount xfmr, 3,000 kVA, 3-phase 60 Hz, tag T-3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide pad mount xfmr, 3,000 kVA, 3-phase 60 Hz, tag T-3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-3"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-010",
+    "text": "Submittal 16: Switchboard, BRIOKI FABRICATION, cat. no. BFW-4000F, 4,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 16: Switchboard, BRIOKI FABRICATION, cat. no. BFW-4000F, 4,000 A",
+     "manufacturer": "BRIOKI FABRICATION",
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "UPS-1 Static Ups - rated 300 kVA. Provide per paragraph 2.8. [BFX-300E]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "UPS-1 Static Ups - rated 300 kVA. Provide per paragraph 2.8. [BFX-300E]",
+     "manufacturer": null,
+     "model": "BFX-300E",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "Line 33 - branch panel 800 amp - HDE Equipment hdm-800b - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 33 - branch panel 800 amp - HDE Equipment hdm-800b - lead time as noted",
+     "manufacturer": "HDE Equipment",
+     "model": "hdm-800b",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "Ats 400 A (basis: see schedule, mark ATS-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Ats 400 A (basis: see schedule, mark ATS-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Section 26: provide lighting panelboard, 800A, 3-phase 60 Hz, tag LP-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide lighting panelboard, 800A, 3-phase 60 Hz, tag LP-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "HDE Equipment HDM-800B data sheet, 800-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "HDE Equipment HDM-800B data sheet, 800-amp",
+     "manufacturer": "HDE Equipment",
+     "model": "HDM-800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "Brifail Power Equipment: furnish Lacion Switchgear Works lsw-1500d transformer, 1,500 kVA, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Brifail Power Equipment: furnish Lacion Switchgear Works lsw-1500d transformer, 1,500 kVA, qty 3",
+     "manufacturer": "Lacion Switchgear Works",
+     "model": "lsw-1500d",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-011",
+    "text": "Lacion Switchgear Works lsw-3000g data sheet, 3 MVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Lacion Switchgear Works lsw-3000g data sheet, 3 MVA",
+     "manufacturer": "Lacion Switchgear Works",
+     "model": "lsw-3000g",
+     "rating_value": 3.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "Meamengion Mechanical Supply: furnish Wicilaim Switchgear Works WST-50E variable speed drive, 50 hp, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Meamengion Mechanical Supply: furnish Wicilaim Switchgear Works WST-50E variable speed drive, 50 hp, qty 1",
+     "manufacturer": "Wicilaim Switchgear Works",
+     "model": "WST-50E",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-021",
+    "text": "Line 38 - pad mount xfmr 1.5 MVA - LSW Works LSW-1500B - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 38 - pad mount xfmr 1.5 MVA - LSW Works LSW-1500B - lead time as noted",
+     "manufacturer": "LSW Works",
+     "model": "LSW-1500B",
+     "rating_value": 1.5,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-009",
+    "text": "Lacion Switchgear Works LSW-3000G 3000KVA qty 1 @ $477,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Lacion Switchgear Works LSW-3000G 3000KVA qty 1 @ $477,000",
+     "manufacturer": "Lacion Switchgear Works",
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "Line 9 - auto transfer switch 400-amp - Lacion Switchgear Works LSX400C - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 9 - auto transfer switch 400-amp - Lacion Switchgear Works LSX400C - lead time as noted",
+     "manufacturer": "Lacion Switchgear Works",
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-011",
+    "text": "2500KVA transformer (LSW Works, model lst-2500d) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "2500KVA transformer (LSW Works, model lst-2500d) per spec section",
+     "manufacturer": "LSW Works",
+     "model": "lst-2500d",
+     "rating_value": 2500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Lacion Switchgear LST-2500D data sheet, 2,500 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Lacion Switchgear LST-2500D data sheet, 2,500 kVA",
+     "manufacturer": null,
+     "model": "LST-2500D",
+     "rating_value": 2500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-013",
+    "text": "pad-mounted transformer lsw-1500b 1500KVA - progress billing 36%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "pad-mounted transformer lsw-1500b 1500KVA - progress billing 36%",
+     "manufacturer": "LSW Works",
+     "model": "lsw-1500b",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Product data: Brioki Fabrication BFX300E - UPS - 300 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Brioki Fabrication BFX300E - UPS - 300 kVA",
+     "manufacturer": "Brioki Fabrication",
+     "model": "BFX300E",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-015",
+    "text": "3,000 kVA padmount transformer (LSW Works, model LSW3000G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "3,000 kVA padmount transformer (LSW Works, model LSW3000G) per spec section",
+     "manufacturer": "LSW Works",
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "WICILAIM SWITCHGEAR wsm-4000d data sheet, 4000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "WICILAIM SWITCHGEAR wsm-4000d data sheet, 4000 amp",
+     "manufacturer": "WICILAIM SWITCHGEAR",
+     "model": "wsm-4000d",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "Traizir Grid Equipment TGK-225A 225 A qty 2 @ $871,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Traizir Grid Equipment TGK-225A 225 A qty 2 @ $871,000",
+     "manufacturer": "Traizir Grid Equipment",
+     "model": "TGK-225A",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-014",
+    "text": "Line 18 - distribution switchboard 4,000 A - Brioki Fabrication bfw-4000f - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 18 - distribution switchboard 4,000 A - Brioki Fabrication bfw-4000f - lead time as noted",
+     "manufacturer": "Brioki Fabrication",
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-011",
+    "text": "panelboard TGK225B 225 amp - progress billing 36%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "panelboard TGK225B 225 amp - progress billing 36%",
+     "manufacturer": "Traizir Grid Equipment",
+     "model": "TGK225B",
+     "rating_value": 225.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-016",
+    "text": "100-hp variable speed drive (Wicilaim Switchgear Works, model wst-100g) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "100-hp variable speed drive (Wicilaim Switchgear Works, model wst-100g) per spec section",
+     "manufacturer": "Wicilaim Switchgear Works",
+     "model": "wst-100g",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "G-1 Diesel Generator Set - rated 0.5 MW. Provide per paragraph 2.9.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "G-1 Diesel Generator Set - rated 0.5 MW. Provide per paragraph 2.9.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 0.5,
+     "rating_unit": "MW",
+     "qty": null,
+     "tag": "G-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-020",
+    "text": "Vocea Grid Equipment: furnish LACION SWITCHGEAR LSW-1500B padmount transformer, 1.5 MVA, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Vocea Grid Equipment: furnish LACION SWITCHGEAR LSW-1500B padmount transformer, 1.5 MVA, qty 2",
+     "manufacturer": "LACION SWITCHGEAR",
+     "model": "LSW-1500B",
+     "rating_value": 1.5,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "T-2 Pad-Mounted Transformer - rated 2500 kVA. Provide per paragraph 2.4.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "T-2 Pad-Mounted Transformer - rated 2500 kVA. Provide per paragraph 2.4.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-2"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "Line 24 - switchboard 1200 amp - Hansea Distribution Equipment HDR1200B - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 24 - switchboard 1200 amp - Hansea Distribution Equipment HDR1200B - lead time as noted",
+     "manufacturer": null,
+     "model": "HDR1200B",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "500 kW engine-generator (FBP Power, model FBM-500F) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "500 kW engine-generator (FBP Power, model FBM-500F) per spec section",
+     "manufacturer": "FBP Power",
+     "model": "FBM-500F",
+     "rating_value": 500.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-014",
+    "text": "Product data: Brioki Fabrication BFX 300B - uninterruptible power supply - 300 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Brioki Fabrication BFX 300B - uninterruptible power supply - 300 kVA",
+     "manufacturer": "Brioki Fabrication",
+     "model": "BFX 300B",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-017",
+    "text": "100-hp variable speed drive (Wicilaim Switchgear, model WST100G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "100-hp variable speed drive (Wicilaim Switchgear, model WST100G) per spec section",
+     "manufacturer": "Wicilaim Switchgear",
+     "model": "WST100G",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-012",
+    "text": "Meamengion Mechanical Supply: furnish Hansea Distribution Equipment HDX 150E adjustable speed drive, 150-hp, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Meamengion Mechanical Supply: furnish Hansea Distribution Equipment HDX 150E adjustable speed drive, 150-hp, qty 3",
+     "manufacturer": null,
+     "model": "HDX 150E",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-010",
+    "text": "Invoice line: adjustable speed drive, WSW Works, WST 100G, 100-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: adjustable speed drive, WSW Works, WST 100G, 100-hp",
+     "manufacturer": "WSW Works",
+     "model": "WST 100G",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001",
+    "BID-001",
+    "INV-001",
+    "SUB-001"
+   ],
+   [
+    "SPE-002",
+    "SUB-002",
+    "BID-002"
+   ],
+   [
+    "SPE-003",
+    "BID-003",
+    "BID-004",
+    "INV-002",
+    "SUB-003"
+   ],
+   [
+    "SPE-004",
+    "BID-005",
+    "INV-003",
+    "SUB-004"
+   ],
+   [
+    "SPE-005",
+    "INV-004",
+    "BID-006",
+    "BID-007"
+   ],
+   [
+    "SUB-005"
+   ],
+   [
+    "SPE-006",
+    "BID-008",
+    "INV-005"
+   ],
+   [
+    "SPE-007",
+    "SUB-006",
+    "BID-009",
+    "INV-006"
+   ],
+   [
+    "SPE-008",
+    "BID-010",
+    "SUB-007"
+   ],
+   [
+    "SPE-009",
+    "SUB-008",
+    "BID-011"
+   ],
+   [
+    "BID-012",
+    "BID-013",
+    "INV-007",
+    "SUB-009"
+   ],
+   [
+    "SPE-010",
+    "BID-014",
+    "SUB-010",
+    "INV-008"
+   ],
+   [
+    "SPE-011",
+    "INV-009",
+    "BID-015",
+    "SUB-011"
+   ],
+   [
+    "SPE-012",
+    "SUB-012",
+    "INV-010",
+    "BID-016",
+    "BID-017"
+   ],
+   [
+    "SUB-013",
+    "BID-018",
+    "INV-011"
+   ],
+   [
+    "INV-012",
+    "BID-019",
+    "SUB-014"
+   ],
+   [
+    "SUB-015",
+    "INV-013",
+    "BID-020",
+    "BID-021"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "SPE-005",
+    "SPE-012"
+   ],
+   [
+    "BID-007",
+    "BID-017"
+   ],
+   [
+    "INV-004",
+    "INV-010"
+   ],
+   [
+    "BID-008",
+    "BID-021"
+   ],
+   [
+    "INV-005",
+    "INV-013"
+   ],
+   [
+    "BID-009",
+    "BID-018"
+   ],
+   [
+    "SUB-006",
+    "SUB-013"
+   ],
+   [
+    "INV-006",
+    "INV-011"
+   ],
+   [
+    "BID-010",
+    "BID-019"
+   ],
+   [
+    "SUB-007",
+    "SUB-014"
+   ]
+  ],
+  "n_records": 61,
+  "n_items": 17,
+  "n_systems": 4,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10268,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "17 true items across 4 systems with varied wording/units; 4 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

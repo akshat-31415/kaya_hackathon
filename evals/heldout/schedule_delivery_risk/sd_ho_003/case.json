@@ -1,0 +1,185 @@
+{
+ "case_id": "sd_ho_003",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-06-05",
+  "milestones": [
+   "A0800",
+   "A0810",
+   "A0830",
+   "A0850"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4508666",
+    "vendor": {
+     "name": "Peavol Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "pad-mounted-transformer-2500-kva-07fc",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 414000.0,
+      "promised_date": "2027-08-05",
+      "need_date": "2027-07-04"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508696",
+    "vendor": {
+     "name": "Hionen Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "generator-fuel-storage-tank-30000-gal-e7d5",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 411000.0,
+      "promised_date": "2027-06-29",
+      "need_date": "2027-07-04"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508718",
+    "vendor": {
+     "name": "Vocea Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "power-distribution-unit-500-kva-f77a",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 294000.0,
+      "promised_date": "2027-07-07",
+      "need_date": "2027-07-04"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a-6e6e",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 604000.0,
+      "promised_date": "2027-11-22",
+      "need_date": "2027-10-19"
+     },
+     {
+      "line": "30",
+      "item_key": "load-bank-2000-kw-3cbf",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 868000.0,
+      "promised_date": "2027-10-15",
+      "need_date": "2027-10-26"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508728",
+    "vendor": {
+     "name": "Gubum Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "low-voltage-switchboard-4000-a-944e",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 313000.0,
+      "promised_date": "2027-08-25",
+      "need_date": "2027-08-28"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508732",
+    "vendor": {
+     "name": "Vonva Switchgear Works",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a-79b5",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 102000.0,
+      "promised_date": "2027-09-01",
+      "need_date": "2027-09-06"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "busway-run-3000-a-6e6e",
+   "pad-mounted-transformer-2500-kva-07fc"
+  ],
+  "milestone_impacts": {
+   "A0800": 19,
+   "A0810": 34,
+   "A0830": 34,
+   "A0850": 34
+  },
+  "item_milestone_impact_days": {
+   "busway-run-3000-a-6e6e": 34,
+   "pad-mounted-transformer-2500-kva-07fc": 19,
+   "power-distribution-unit-500-kva-f77a": 0
+  },
+  "late_items_ranked": [
+   "busway-run-3000-a-6e6e",
+   "pad-mounted-transformer-2500-kva-07fc",
+   "power-distribution-unit-500-kva-f77a"
+  ],
+  "delay_days": {
+   "busway-run-3000-a-6e6e": 34,
+   "pad-mounted-transformer-2500-kva-07fc": 32,
+   "power-distribution-unit-500-kva-f77a": 3
+  },
+  "total_float_days": {
+   "busway-run-3000-a-6e6e": 0,
+   "pad-mounted-transformer-2500-kva-07fc": 13,
+   "power-distribution-unit-500-kva-f77a": 7
+  },
+  "activity_of_item": {
+   "busway-run-3000-a-6e6e": "A0350",
+   "pad-mounted-transformer-2500-kva-07fc": "A0060",
+   "power-distribution-unit-500-kva-f77a": "A0140"
+  },
+  "milestone_baseline_finish_day": {
+   "A0800": 115,
+   "A0810": 167,
+   "A0830": 177,
+   "A0850": 188
+  },
+  "project_duration_days": 188,
+  "n_activities": 85,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10243,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 2 seeded critical items, 1 late-but-absorbed, rest on time.",
+ "trap": false
+}

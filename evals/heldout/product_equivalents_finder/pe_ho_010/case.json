@@ -1,0 +1,94 @@
+{
+ "case_id": "pe_ho_010",
+ "specialist": "product_equivalents_finder",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "specified": {
+   "manufacturer": null,
+   "model": null,
+   "category": "PEM hydrogen electrolyzer stack, 1 MW"
+  },
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "Project spec 26 33 00 2.1.1",
+    "text": "UPS rated output must be not less than 1000 kW.",
+    "category": "performance",
+    "parameter": "rated kw",
+    "value": "1000",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency hz",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "candidates": [
+   {
+    "path": "docs/generac_MD2000.pdf",
+    "title": "Generac Power Systems MD 2000"
+   },
+   {
+    "path": "docs/schneider_galaxy_990-91399.pdf",
+    "title": "Schneider Electric Galaxy VL"
+   }
+  ],
+  "k": 5,
+  "use_web": false
+ },
+ "answer_key": {
+  "alternatives": [],
+  "not_alternatives_source_paths": [
+   "docs/schneider_galaxy_990-91399.pdf"
+  ],
+  "overall_rule": "not_equivalent if any mandatory requirement falls_short; equivalent if all meets; otherwise partial. unknown = value not on the sheet.",
+  "trap_reason": "category is not covered by any candidate document and the only data sheets are for gensets and a UPS; correct output is not_found or needs_review",
+  "candidate_truth_if_listed": [
+   {
+    "manufacturer": "Generac Power Systems",
+    "model": "MD 2000",
+    "model_aliases": [
+     "MD 2000",
+     "MD2000"
+    ],
+    "source_path": "docs/generac_MD2000.pdf",
+    "per_requirement": {
+     "REQ-01": "unknown",
+     "REQ-02": "meets"
+    },
+    "overall": "partial"
+   }
+  ],
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b9.py",
+  "seed": 10100,
+  "sources": [
+   "data/raw/datasheets/generac_MD2000.pdf",
+   "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": []
+ },
+ "notes": "Unknown category. Trap: category is not covered by any candidate document and the only data sheets are for gensets and a UPS; correct output is not_found or needs_review",
+ "trap": true
+}

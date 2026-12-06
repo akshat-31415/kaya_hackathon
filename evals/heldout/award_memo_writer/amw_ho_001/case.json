@@ -1,0 +1,336 @@
+{
+ "case_id": "amw_ho_001",
+ "specialist": "award_memo_writer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_leveling": {
+   "bidders": [
+    "Danrundar Power Products",
+    "Jangur Grid Equipment",
+    "Driobrol Distribution Equipment"
+   ],
+   "matrix": [
+    {
+     "item_key": "main-switchgear-lineup-589e49",
+     "cells": [
+      {
+       "bidder": "Danrundar Power Products",
+       "status": "included",
+       "price": 292000.0,
+       "evidence_id": "E1"
+      },
+      {
+       "bidder": "Jangur Grid Equipment",
+       "status": "included",
+       "price": 323700.0,
+       "evidence_id": "E2"
+      },
+      {
+       "bidder": "Driobrol Distribution Equipment",
+       "status": "included",
+       "price": 311100.0,
+       "evidence_id": "E3"
+      }
+     ]
+    },
+    {
+     "item_key": "standby-generator-set-48e0d6",
+     "cells": [
+      {
+       "bidder": "Danrundar Power Products",
+       "status": "included",
+       "price": 332900.0,
+       "evidence_id": "E4"
+      },
+      {
+       "bidder": "Jangur Grid Equipment",
+       "status": "included",
+       "price": 369000.0,
+       "evidence_id": "E5"
+      },
+      {
+       "bidder": "Driobrol Distribution Equipment",
+       "status": "included",
+       "price": 354600.0,
+       "evidence_id": "E6"
+      }
+     ]
+    },
+    {
+     "item_key": "automatic-transfer-switch-cab30b",
+     "cells": [
+      {
+       "bidder": "Danrundar Power Products",
+       "status": "included",
+       "price": 203400.0,
+       "evidence_id": "E7"
+      },
+      {
+       "bidder": "Jangur Grid Equipment",
+       "status": "included",
+       "price": 225400.0,
+       "evidence_id": "E8"
+      },
+      {
+       "bidder": "Driobrol Distribution Equipment",
+       "status": "included",
+       "price": 216600.0,
+       "evidence_id": "E9"
+      }
+     ]
+    },
+    {
+     "item_key": "distribution-transformer-4a449f",
+     "cells": [
+      {
+       "bidder": "Danrundar Power Products",
+       "status": "included",
+       "price": 185600.0,
+       "evidence_id": "E10"
+      },
+      {
+       "bidder": "Jangur Grid Equipment",
+       "status": "included",
+       "price": 205700.0,
+       "evidence_id": "E11"
+      },
+      {
+       "bidder": "Driobrol Distribution Equipment",
+       "status": "included",
+       "price": 197700.0,
+       "evidence_id": "E12"
+      }
+     ]
+    },
+    {
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "cells": [
+      {
+       "bidder": "Danrundar Power Products",
+       "status": "included",
+       "price": 287900.0,
+       "evidence_id": "E13"
+      },
+      {
+       "bidder": "Jangur Grid Equipment",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E14"
+      },
+      {
+       "bidder": "Driobrol Distribution Equipment",
+       "status": "included",
+       "price": 306700.0,
+       "evidence_id": "E15"
+      }
+     ]
+    },
+    {
+     "item_key": "delivery-to-site-and-offloading-1dccca",
+     "cells": [
+      {
+       "bidder": "Danrundar Power Products",
+       "status": "included",
+       "price": 135100.0,
+       "evidence_id": "E16"
+      },
+      {
+       "bidder": "Jangur Grid Equipment",
+       "status": "included",
+       "price": 149700.0,
+       "evidence_id": "E17"
+      },
+      {
+       "bidder": "Driobrol Distribution Equipment",
+       "status": "included",
+       "price": 143900.0,
+       "evidence_id": "E18"
+      }
+     ]
+    }
+   ],
+   "exclusions": [
+    {
+     "bidder": "Danrundar Power Products",
+     "items": []
+    },
+    {
+     "bidder": "Jangur Grid Equipment",
+     "items": [
+      {
+       "type": "exclusion",
+       "text": "Price excludes factory acceptance test and commissioning.",
+       "affects": "Factory acceptance test and commissioning",
+       "evidence_id": "E14"
+      }
+     ]
+    },
+    {
+     "bidder": "Driobrol Distribution Equipment",
+     "items": []
+    }
+   ],
+   "math_errors": [],
+   "adjustments": [
+    {
+     "bidder": "Jangur Grid Equipment",
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "amount": 297300.0,
+     "basis": "median of the other bidders' prices for this item"
+    }
+   ],
+   "base_totals": [
+    {
+     "bidder": "Danrundar Power Products",
+     "total": 1436900.0
+    },
+    {
+     "bidder": "Jangur Grid Equipment",
+     "total": 1273500.0
+    },
+    {
+     "bidder": "Driobrol Distribution Equipment",
+     "total": 1530600.0
+    }
+   ],
+   "leveled_totals": [
+    {
+     "bidder": "Danrundar Power Products",
+     "total": 1436900.0
+    },
+    {
+     "bidder": "Jangur Grid Equipment",
+     "total": 1570800.0
+    },
+    {
+     "bidder": "Driobrol Distribution Equipment",
+     "total": 1530600.0
+    }
+   ],
+   "recommendation": {
+    "bidder": "Danrundar Power Products",
+    "reasons": [
+     "Lowest leveled total at $1,436,900.00 after adjustments."
+    ],
+    "risks": [
+     "Jangur Grid Equipment excluded scope that was priced at the median of the other bids."
+    ]
+   }
+  },
+  "prequal": [
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Danrundar Power Products.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Danrundar Power Products.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Danrundar Power Products shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Danrundar Power Products: pass."
+    ]
+   },
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Jangur Grid Equipment.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Jangur Grid Equipment.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Jangur Grid Equipment shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Jangur Grid Equipment: pass."
+    ]
+   },
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Driobrol Distribution Equipment.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Driobrol Distribution Equipment.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Driobrol Distribution Equipment shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Driobrol Distribution Equipment: pass."
+    ]
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "recommended_bidder": "Danrundar Power Products",
+  "leveled_totals": {
+   "Danrundar Power Products": 1436900.0,
+   "Jangur Grid Equipment": 1570800.0,
+   "Driobrol Distribution Equipment": 1530600.0
+  },
+  "base_totals": {
+   "Danrundar Power Products": 1436900.0,
+   "Jangur Grid Equipment": 1273500.0,
+   "Driobrol Distribution Equipment": 1530600.0
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30211,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Three bidders, one excluded item plugged at the median; the lowest leveled bidder is recommended and all pre-qualify."
+}

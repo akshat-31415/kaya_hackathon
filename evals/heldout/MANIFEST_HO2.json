@@ -1,0 +1,954 @@
+{
+ "builder": "WP-HO2",
+ "generated_by": "evals/heldout/_build_ho2/build_all.py",
+ "seed_range": [
+  30001,
+  30300
+ ],
+ "specialists": {
+  "spec_requirements_extractor": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "sre_ho_001",
+     "kind": "real",
+     "trap": false,
+     "seed": 30001,
+     "sources": [
+      "data/processed/ufgs_sec/26 36 23.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "sre_ho_002",
+     "kind": "real",
+     "trap": false,
+     "seed": 30002,
+     "sources": [
+      "data/raw/specs/UFGS_26_32_15.pdf"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "sre_ho_003",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30003,
+     "sources": [
+      "data/processed/ufgs_sec/26 24 13.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "sre_ho_004",
+     "kind": "real",
+     "trap": false,
+     "seed": 30004,
+     "sources": [
+      "data/processed/ufgs_sec/26 12 19.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "sre_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30005,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "submittal_register_builder": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "srb_ho_001",
+     "kind": "real",
+     "trap": false,
+     "seed": 30011,
+     "sources": [
+      "data/processed/ufgs_sec/26 13 02.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "srb_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30012,
+     "sources": [
+      "data/processed/ufgs_sec/26 12 19.SEC",
+      "data/processed/ufgs_sec/26 35 43.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "srb_ho_003",
+     "kind": "real",
+     "trap": false,
+     "seed": 30013,
+     "sources": [
+      "data/processed/ufgs_sec/26 20 00.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "srb_ho_004",
+     "kind": "real",
+     "trap": false,
+     "seed": 30014,
+     "sources": [
+      "data/processed/ufgs_sec/26 13 14.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "srb_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30015,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "procurement_log_builder": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "plb_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30041,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "plb_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30042,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "plb_ho_003",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30043,
+     "sources": [],
+     "doc_formats": [
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "plb_ho_004",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30044,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "plb_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30045,
+     "sources": [],
+     "doc_formats": []
+    }
+   ]
+  },
+  "sanctions_debarment_screen": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "sds_ho_001",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30054,
+     "sources": [
+      "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "sds_ho_002",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30055,
+     "sources": [
+      "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "sds_ho_003",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30056,
+     "sources": [
+      "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "sds_ho_004",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30057,
+     "sources": [
+      "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "sds_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30058,
+     "sources": [
+      "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+     ],
+     "doc_formats": []
+    }
+   ]
+  },
+  "rfq_package_drafter": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "rfq_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30021,
+     "sources": [
+      "data/processed/ufgs_sec/26 24 13.SEC"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "rfq_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30022,
+     "sources": [
+      "data/processed/ufgs_sec/26 36 23.SEC"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "rfq_ho_003",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30023,
+     "sources": [
+      "data/processed/ufgs_sec/26 32 15.SEC"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "rfq_ho_004",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30024,
+     "sources": [
+      "data/processed/ufgs_sec/26 12 19.SEC"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "rfq_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30025,
+     "sources": [
+      "data/processed/ufgs_sec/26 24 13.SEC"
+     ],
+     "doc_formats": []
+    }
+   ]
+  },
+  "bid_exclusions_extractor": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "bex_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30071,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "bex_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30072,
+     "sources": [],
+     "doc_formats": [
+      "json"
+     ]
+    },
+    {
+     "case_id": "bex_ho_003",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30073,
+     "sources": [],
+     "doc_formats": [
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "bex_ho_004",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30074,
+     "sources": [],
+     "doc_formats": [
+      "png"
+     ]
+    },
+    {
+     "case_id": "bex_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30080,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "bid_math_checker": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "bmc_ho_001",
+     "kind": "real",
+     "trap": false,
+     "seed": 30091,
+     "sources": [
+      "data/raw/bidtabs/ctdot_0320-0017.pdf"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "bmc_ho_002",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30092,
+     "sources": [
+      "data/raw/bidtabs/ctdot_0320-0017.pdf"
+     ],
+     "doc_formats": [
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "bmc_ho_003",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30093,
+     "sources": [
+      "data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "bmc_ho_004",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30094,
+     "sources": [
+      "data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "bmc_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30095,
+     "sources": [
+      "data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf"
+     ],
+     "doc_formats": []
+    }
+   ]
+  },
+  "commercial_terms_reviewer": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "ctr_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30101,
+     "sources": [
+      "data/processed/terms_checklist.yaml"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "ctr_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30102,
+     "sources": [
+      "data/processed/terms_checklist.yaml"
+     ],
+     "doc_formats": [
+      "json"
+     ]
+    },
+    {
+     "case_id": "ctr_ho_003",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30103,
+     "sources": [
+      "data/processed/terms_checklist.yaml"
+     ],
+     "doc_formats": [
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "ctr_ho_004",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30104,
+     "sources": [
+      "data/processed/terms_checklist.yaml"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "ctr_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30105,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "submittal_review_drafter": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "srd_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30201,
+     "sources": [
+      "data/processed/ufgs_parsed/26_32_15.json"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "srd_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30202,
+     "sources": [
+      "data/processed/ufgs_parsed/26_32_15.json"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "srd_ho_003",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30203,
+     "sources": [
+      "data/processed/ufgs_parsed/26_32_15.json"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "srd_ho_004",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30204,
+     "sources": [
+      "data/processed/ufgs_parsed/26_32_15.json"
+     ],
+     "doc_formats": []
+    },
+    {
+     "case_id": "srd_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30205,
+     "sources": [],
+     "doc_formats": []
+    }
+   ]
+  },
+  "quote_po_reconciler": {
+   "n_cases": 5,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "qpr_ho_001",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30111,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "qpr_ho_002",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30112,
+     "sources": [],
+     "doc_formats": [
+      "pdf",
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "qpr_ho_003",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30113,
+     "sources": [],
+     "doc_formats": [
+      "json",
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "qpr_ho_004",
+     "kind": "seeded",
+     "trap": false,
+     "seed": 30114,
+     "sources": [],
+     "doc_formats": [
+      "pdf",
+      "png"
+     ]
+    },
+    {
+     "case_id": "qpr_ho_005",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30115,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "equipment_schedule_extractor": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "ese_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30141,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "ese_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30142,
+     "sources": [],
+     "doc_formats": [
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "ese_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30143,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "certification_check": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "cc_ho_001",
+     "kind": "real",
+     "trap": false,
+     "seed": 30161,
+     "sources": [
+      "data/raw/datasheets/generac_MD2000.pdf"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "cc_ho_002",
+     "kind": "real",
+     "trap": false,
+     "seed": 30162,
+     "sources": [
+      "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "cc_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30163,
+     "sources": [
+      "data/raw/datasheets/caterpillar_C175-16_LEHE23589-00.pdf"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "country_of_origin_check": {
+   "n_cases": 3,
+   "n_traps": 2,
+   "cases": [
+    {
+     "case_id": "coo_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30171,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "coo_ho_002",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30172,
+     "sources": [],
+     "doc_formats": [
+      "json"
+     ]
+    },
+    {
+     "case_id": "coo_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30173,
+     "sources": [
+      "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+     ],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "bidder_question_responder": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "bqr_ho_001",
+     "kind": "real",
+     "trap": false,
+     "seed": 30031,
+     "sources": [
+      "data/processed/ufgs_sec/26 24 13.SEC",
+      "data/processed/ufgs_sec/26 20 00.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "bqr_ho_002",
+     "kind": "real",
+     "trap": false,
+     "seed": 30032,
+     "sources": [
+      "data/processed/ufgs_sec/26 36 23.SEC"
+     ],
+     "doc_formats": [
+      "sec"
+     ]
+    },
+    {
+     "case_id": "bqr_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30033,
+     "sources": [
+      "data/raw/specs/UFGS_26_32_15.pdf",
+      "data/processed/ufgs_sec/26 36 23.SEC"
+     ],
+     "doc_formats": [
+      "pdf",
+      "sec"
+     ]
+    }
+   ]
+  },
+  "addenda_ack_checker": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "aac_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30151,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "aac_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30152,
+     "sources": [],
+     "doc_formats": [
+      "json",
+      "pdf",
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "aac_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30153,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    }
+   ]
+  },
+  "award_memo_writer": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "amw_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30211,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "amw_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30212,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "amw_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30213,
+     "sources": [],
+     "doc_formats": []
+    }
+   ]
+  },
+  "negotiation_brief": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "nb_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30221,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "nb_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30222,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "nb_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30223,
+     "sources": [],
+     "doc_formats": []
+    }
+   ]
+  },
+  "delivery_document_matcher": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "ddm_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30121,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "ddm_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30122,
+     "sources": [],
+     "doc_formats": [
+      "png"
+     ]
+    },
+    {
+     "case_id": "ddm_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30123,
+     "sources": [],
+     "doc_formats": [
+      "png"
+     ]
+    }
+   ]
+  },
+  "invoice_three_way_match": {
+   "n_cases": 3,
+   "n_traps": 1,
+   "cases": [
+    {
+     "case_id": "itm_ho_001",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30131,
+     "sources": [],
+     "doc_formats": [
+      "pdf"
+     ]
+    },
+    {
+     "case_id": "itm_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30132,
+     "sources": [],
+     "doc_formats": [
+      "xlsx"
+     ]
+    },
+    {
+     "case_id": "itm_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30133,
+     "sources": [],
+     "doc_formats": [
+      "png"
+     ]
+    }
+   ]
+  },
+  "supplier_risk_monitor": {
+   "n_cases": 3,
+   "n_traps": 2,
+   "cases": [
+    {
+     "case_id": "srm_ho_001",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30061,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "srm_ho_002",
+     "kind": "synthetic",
+     "trap": false,
+     "seed": 30062,
+     "sources": [],
+     "doc_formats": []
+    },
+    {
+     "case_id": "srm_ho_003",
+     "kind": "trap",
+     "trap": true,
+     "seed": 30063,
+     "sources": [],
+     "doc_formats": []
+    }
+   ]
+  }
+ },
+ "total_cases": 80
+}

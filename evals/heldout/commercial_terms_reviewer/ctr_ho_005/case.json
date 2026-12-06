@@ -1,0 +1,32 @@
+{
+ "case_id": "ctr_ho_005",
+ "specialist": "commercial_terms_reviewer",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "terms_doc": {
+   "path": "docs/tech_summary.pdf",
+   "title": "Technical data"
+  }
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "risky_clauses": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30105,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/tech_summary.pdf",
+    "text": "Technical data summary"
+   }
+  ]
+ },
+ "notes": "Trap: a technical data summary with no commercial terms; no clauses can be reviewed."
+}

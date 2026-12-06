@@ -1,0 +1,29 @@
+Synthetic test document, Kaya hackathon
+Page 1
+DELIVERY TICKET / PACKING LIST
+Delivery ticket
+DT-77001
+Ship date
+2027-04-09
+Shipper
+Waver Power Products
+Consignee
+Bemonniox Electrical Products
+Carrier
+Contract freight
+Line
+Your PO
+Description of goods
+Qty shipped
+1
+PO-0000
+Automatic transfer switch, 800 A, model WAV-192E
+10
+2
+PO-0000
+Power factor correction bank, 300 kVAR, model WAV-664A
+2
+3
+PO-0000
+Metering cubicle, 600 A, model WAV-644B
+1

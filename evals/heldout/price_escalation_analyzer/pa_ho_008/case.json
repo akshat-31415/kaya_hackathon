@@ -1,0 +1,55 @@
+{
+ "case_id": "pa_ho_008",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "po_line": {
+   "original_price": 864000.0,
+   "currency": "USD",
+   "base_date": "2025-01-23"
+  },
+  "claim": {
+   "requested_pct": null,
+   "requested_amount": 201783.44,
+   "claim_date": "2026-10-05",
+   "cited_index": "Producer Price Index, Switchgear, switchboard, and industrial controls"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.png",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "partially_justified",
+  "justified_pct": 12.856104,
+  "justified_amount": 111076.74,
+  "series_id": "WPU1175",
+  "base_value": 351.358,
+  "adjustment_value": 433.487,
+  "index_move_pct": 23.374735,
+  "requested_amount": 201783.44,
+  "difference": 90706.7,
+  "formula": "justified_pct = clip((I_adj/I_base - 1)*100 * share/100, floor, cap), applied only if |index move| >= threshold; amount = original_price * pct/100",
+  "clause_terms": {
+   "series_id": "WPU1175",
+   "base_period": "2025-01",
+   "adjustment_period": "2026-09",
+   "adjustable_share_pct": 55,
+   "cap_pct": 18,
+   "floor_pct": 0,
+   "threshold_pct": 2.5
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10298,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style B (PNG); claim mode amount_high. ",
+ "trap": false
+}

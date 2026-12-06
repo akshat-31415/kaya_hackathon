@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_007",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Manufacturers of 15 kV shielded medium-voltage power cable with US production",
+  "category": "medium-voltage power cable",
+  "region": "United States",
+  "k": 10,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: the company manufactures 5-35 kV (at least 15 kV) shielded power cable and the page states US manufacturing locations. Not relevant: wire distributors, building-wire-only makers, cable assemblers.",
+  "category": "medium-voltage power cable",
+  "region": "United States",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10067,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Manufacturers of 15 kV shielded medium-voltage power cable with US production",
+ "trap": false
+}

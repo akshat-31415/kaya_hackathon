@@ -1,0 +1,810 @@
+{
+ "case_id": "il_ho_002",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "spec",
+    "record_id": "SPE-012",
+    "text": "VFD-7 Variable Frequency Drive - rated 150 HP. Provide per paragraph 2.8.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-7 Variable Frequency Drive - rated 150 HP. Provide per paragraph 2.8.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-7"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "Submittal 6: Switchboard, Zonpo Fabrication, cat. no. zfk-5000g, 5000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 6: Switchboard, Zonpo Fabrication, cat. no. zfk-5000g, 5000 A",
+     "manufacturer": "Zonpo Fabrication",
+     "model": "zfk-5000g",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "800 amp busway (Ritra Distribution, model RDK 800G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "800 amp busway (Ritra Distribution, model RDK 800G) per spec section",
+     "manufacturer": "Ritra Distribution",
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "Invoice line: bus duct, Ritra Distribution Equipment, RDK800G, 800-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: bus duct, Ritra Distribution Equipment, RDK800G, 800-amp",
+     "manufacturer": "Ritra Distribution Equipment",
+     "model": "RDK800G",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-011",
+    "text": "Section 26: provide distribution switchboard, 4,000 A, 3-phase 60 Hz, tag SB-7.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide distribution switchboard, 4,000 A, 3-phase 60 Hz, tag SB-7.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-7"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "Invoice line: padmount transformer, Zonpo Fabrication, ZFX-3000A, 3,000 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: padmount transformer, Zonpo Fabrication, ZFX-3000A, 3,000 kVA",
+     "manufacturer": "Zonpo Fabrication",
+     "model": "ZFX-3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "Adjustable speed drive 100 HP (basis: see schedule, mark VFD-2)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Adjustable speed drive 100 HP (basis: see schedule, mark VFD-2)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-2"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "DMS Supply plug-in busway, DMW3000G, 3000 A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DMS Supply plug-in busway, DMW3000G, 3000 A, ship to site",
+     "manufacturer": "DMS Supply",
+     "model": "DMW3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Section 26: provide padmount transformer, 3,000 kVA, 3-phase 60 Hz, tag T-3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide padmount transformer, 3,000 kVA, 3-phase 60 Hz, tag T-3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-3"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-009",
+    "text": "3,000 A bus duct (Dairaim Mechanical, model DMW-3000G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "3,000 A bus duct (Dairaim Mechanical, model DMW-3000G) per spec section",
+     "manufacturer": "Dairaim Mechanical",
+     "model": "DMW-3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "Section 26: provide padmount transformer, 1.5 MVA, 3-phase 60 Hz, tag T-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide padmount transformer, 1.5 MVA, 3-phase 60 Hz, tag T-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1.5,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": "T-2"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Submittal 15: Bus Duct, DAIRAIM MECHANICAL, cat. no. dmk-1200c, 1200 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 15: Bus Duct, DAIRAIM MECHANICAL, cat. no. dmk-1200c, 1200 amp",
+     "manufacturer": "DAIRAIM MECHANICAL",
+     "model": "dmk-1200c",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "Lighting panelboard 800 amp (basis: see schedule, mark LP-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Lighting panelboard 800 amp (basis: see schedule, mark LP-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-010",
+    "text": "Bus duct 3000 A (basis: see schedule, mark BW-3)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Bus duct 3000 A (basis: see schedule, mark BW-3)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-3"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "Line 17 - bus duct 3000 A - Dairaim Mechanical Supply dmw-3000g - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 17 - bus duct 3000 A - Dairaim Mechanical Supply dmw-3000g - lead time as noted",
+     "manufacturer": "Dairaim Mechanical Supply",
+     "model": "dmw-3000g",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "pad-mounted transformer RDM-750F 750KVA - progress billing 47%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "pad-mounted transformer RDM-750F 750KVA - progress billing 47%",
+     "manufacturer": null,
+     "model": "RDM-750F",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "Dairaim Mechanical dmk-1200c 1200 A qty 1 @ $417,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Dairaim Mechanical dmk-1200c 1200 A qty 1 @ $417,000",
+     "manufacturer": "Dairaim Mechanical",
+     "model": "dmk-1200c",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "Gobrapu Grid Equipment: furnish Dairaim Mechanical Supply DMX-800B branch panel, 800A, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Gobrapu Grid Equipment: furnish Dairaim Mechanical Supply DMX-800B branch panel, 800A, qty 2",
+     "manufacturer": "Dairaim Mechanical Supply",
+     "model": "DMX-800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "VIRIN CONTROLS padmount transformer, vck-1500b, 1,500 kVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VIRIN CONTROLS padmount transformer, vck-1500b, 1,500 kVA, ship to site",
+     "manufacturer": "VIRIN CONTROLS",
+     "model": "vck-1500b",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "switchboard ZFX-4000A 4000A - progress billing 45%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "switchboard ZFX-4000A 4000A - progress billing 45%",
+     "manufacturer": "Zonpo Fabrication",
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "SWITCHBOARD 5000 A ZONPO FABRICATION ZFK-5000G",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SWITCHBOARD 5000 A ZONPO FABRICATION ZFK-5000G",
+     "manufacturer": null,
+     "model": "zfk-5000g",
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Product data: DMS Supply DMW 3000G - plug-in busway - 3,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: DMS Supply DMW 3000G - plug-in busway - 3,000 A",
+     "manufacturer": "DMS Supply",
+     "model": "DMW 3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-010",
+    "text": "4000A switchboard (Zonpo Fabrication, model zfx-4000a) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "4000A switchboard (Zonpo Fabrication, model zfx-4000a) per spec section",
+     "manufacturer": "Zonpo Fabrication",
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-005",
+    "text": "PO ln 59: Zonpo Fabrication zfx-4000a / 4,000 A / distribution switchboard",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 59: Zonpo Fabrication zfx-4000a / 4,000 A / distribution switchboard",
+     "manufacturer": "Zonpo Fabrication",
+     "model": "zfx-4000a",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "SB-1 Switchboard - rated 5000 A. Provide per paragraph 2.3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SB-1 Switchboard - rated 5000 A. Provide per paragraph 2.3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 5000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-009",
+    "text": "Zonpo Fabrication ZFX-4000A data sheet, 4,000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Zonpo Fabrication ZFX-4000A data sheet, 4,000 A",
+     "manufacturer": "Zonpo Fabrication",
+     "model": "ZFX-4000A",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "T-1 Pad-Mounted Transformer - rated 750 kVA. Provide per paragraph 2.1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "T-1 Pad-Mounted Transformer - rated 750 kVA. Provide per paragraph 2.1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "Jibear Distribution Equipment: furnish Ritra Distribution RDK800G plug-in busway, 800 amp, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Jibear Distribution Equipment: furnish Ritra Distribution RDK800G plug-in busway, 800 amp, qty 1",
+     "manufacturer": "Ritra Distribution",
+     "model": "RDK800G",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Bus duct 1200 amp (basis: see schedule, mark BW-2)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Bus duct 1200 amp (basis: see schedule, mark BW-2)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-2"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Submittal 13: Pad Mount Xfmr, RDE Equipment, cat. no. RDM-750F, 750 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 13: Pad Mount Xfmr, RDE Equipment, cat. no. RDM-750F, 750 kVA",
+     "manufacturer": "RDE Equipment",
+     "model": "RDM-750F",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "Ronrobai Distribution Equipment: furnish Zonpo Fabrication ZFX-3000A transformer, 3000 kVA, qty 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Ronrobai Distribution Equipment: furnish Zonpo Fabrication ZFX-3000A transformer, 3000 kVA, qty 2",
+     "manufacturer": "Zonpo Fabrication",
+     "model": "ZFX-3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "busway DMW-3000G 3000 amp - progress billing 33%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "busway DMW-3000G 3000 amp - progress billing 33%",
+     "manufacturer": "Dairaim Mechanical Supply",
+     "model": "DMW-3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "VFD-1 Variable Frequency Drive - rated 400-hp. Provide per paragraph 2.5.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-1 Variable Frequency Drive - rated 400-hp. Provide per paragraph 2.5.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "1200 A busway (Dairaim Mechanical, model DMK 1200C) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "1200 A busway (Dairaim Mechanical, model DMK 1200C) per spec section",
+     "manufacturer": "Dairaim Mechanical",
+     "model": "DMK 1200C",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-007",
+    "text": "VARIABLE SPEED DRIVE 50 HP RITRA DISTRIBUTION EQUIPMENT RDK-50C",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VARIABLE SPEED DRIVE 50 HP RITRA DISTRIBUTION EQUIPMENT RDK-50C",
+     "manufacturer": "Ritra Distribution Equipment",
+     "model": "rdk-50c",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-006",
+    "text": "PO ln 89: Jeandux Fabrication JFT-150A / 150 hp / adjustable speed drive",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 89: Jeandux Fabrication JFT-150A / 150 hp / adjustable speed drive",
+     "manufacturer": null,
+     "model": "JFT-150A",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Section 26: provide bus duct, 800 A, 3-phase 60 Hz, tag BW-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide bus duct, 800 A, 3-phase 60 Hz, tag BW-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Product data: Virin Controls VCK-1500B - transformer - 1.5 MVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Virin Controls VCK-1500B - transformer - 1.5 MVA",
+     "manufacturer": "Virin Controls",
+     "model": "VCK-1500B",
+     "rating_value": 1.5,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "PADMOUNT TRANSFORMER 3000KVA ZONPO FABRICATION ZFX-3000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PADMOUNT TRANSFORMER 3000KVA ZONPO FABRICATION ZFX-3000A",
+     "manufacturer": "ZONPO FABRICATION",
+     "model": "zfx-3000a",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Submittal 10: Adjustable Speed Drive, RDE Equipment, cat. no. RDK-400D, 400-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 10: Adjustable Speed Drive, RDE Equipment, cat. no. RDK-400D, 400-hp",
+     "manufacturer": "RDE Equipment",
+     "model": "RDK-400D",
+     "rating_value": 400.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "JEANDUX FABRICATION JFT100D 100-hp qty 3 @ $135,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "JEANDUX FABRICATION JFT100D 100-hp qty 3 @ $135,000",
+     "manufacturer": "JEANDUX FABRICATION",
+     "model": "JFT100D",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "Line 18 - transformer 1,500 kVA - VIRIN CONTROLS VCK-1500B - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 18 - transformer 1,500 kVA - VIRIN CONTROLS VCK-1500B - lead time as noted",
+     "manufacturer": "VIRIN CONTROLS",
+     "model": "VCK-1500B",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "RITRA DISTRIBUTION RDK 800G data sheet, 800A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "RITRA DISTRIBUTION RDK 800G data sheet, 800A",
+     "manufacturer": "RITRA DISTRIBUTION",
+     "model": "RDK 800G",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "1500KVA padmount transformer (Virin Controls, model VCK-1500B) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "1500KVA padmount transformer (Virin Controls, model VCK-1500B) per spec section",
+     "manufacturer": "Virin Controls",
+     "model": "VCK-1500B",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-013",
+    "text": "VFD-9 Variable Frequency Drive - rated 50 HP. Provide per paragraph 2.5.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-9 Variable Frequency Drive - rated 50 HP. Provide per paragraph 2.5.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-9"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Zonpo Fabrication ZFX3000A data sheet, 3000KVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Zonpo Fabrication ZFX3000A data sheet, 3000KVA",
+     "manufacturer": "Zonpo Fabrication",
+     "model": "ZFX3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001",
+    "INV-001",
+    "SUB-001"
+   ],
+   [
+    "SPE-002",
+    "PO-001",
+    "SUB-002"
+   ],
+   [
+    "SPE-003",
+    "SUB-003",
+    "PO-002",
+    "BID-001",
+    "BID-002"
+   ],
+   [
+    "SPE-004",
+    "SUB-004",
+    "INV-002",
+    "BID-003",
+    "BID-004"
+   ],
+   [
+    "SPE-005",
+    "SUB-005"
+   ],
+   [
+    "SPE-006",
+    "BID-005",
+    "INV-003",
+    "SUB-006"
+   ],
+   [
+    "SPE-007",
+    "PO-003",
+    "BID-006",
+    "SUB-007",
+    "INV-004"
+   ],
+   [
+    "SPE-008",
+    "INV-005"
+   ],
+   [
+    "SPE-009",
+    "BID-007"
+   ],
+   [
+    "SPE-010",
+    "BID-008",
+    "BID-009",
+    "INV-006",
+    "SUB-008",
+    "PO-004"
+   ],
+   [
+    "SPE-011",
+    "SUB-009",
+    "INV-007",
+    "BID-010",
+    "PO-005"
+   ],
+   [
+    "SPE-012",
+    "PO-006"
+   ],
+   [
+    "SPE-013",
+    "PO-007"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "SPE-002",
+    "SPE-011"
+   ],
+   [
+    "SUB-002",
+    "SUB-009"
+   ],
+   [
+    "PO-001",
+    "PO-005"
+   ],
+   [
+    "SPE-005",
+    "SPE-013"
+   ],
+   [
+    "SPE-008",
+    "SPE-012"
+   ]
+  ],
+  "n_records": 46,
+  "n_items": 13,
+  "n_systems": 5,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10262,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "13 true items across 5 systems with varied wording/units; 3 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

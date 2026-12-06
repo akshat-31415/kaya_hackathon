@@ -1,0 +1,114 @@
+{
+ "case_id": "itm_ho_002",
+ "specialist": "invoice_three_way_match",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "invoice_doc": {
+   "path": "docs/invoice.xlsx",
+   "title": "Invoice"
+  },
+  "po": {
+   "po_number": "PO-46433",
+   "vendor": {
+    "name": "Feagon Backup Power"
+   },
+   "lines": [
+    {
+     "line": "1",
+     "item_key": "panelboard-42-circuit-225a-90b5c3",
+     "description": "Panelboard, 42 circuit, 225 A, model FEA-832G",
+     "qty": 3.0,
+     "unit_price": 6670.63,
+     "promised_date": "2027-09-27",
+     "need_date": "2027-10-11"
+    },
+    {
+     "line": "2",
+     "item_key": "pad-mounted-switchgear-section-600a-8abeb5",
+     "description": "Pad-mounted switchgear section, 600 A, model FEA-655F",
+     "qty": 2.0,
+     "unit_price": 25719.29,
+     "promised_date": "2027-06-14",
+     "need_date": "2027-06-28"
+    },
+    {
+     "line": "3",
+     "item_key": "ground-fault-relay-c68444",
+     "description": "Ground fault relay, model FEA-818G",
+     "qty": 2.0,
+     "unit_price": 7617.1,
+     "promised_date": "2027-11-08",
+     "need_date": "2027-11-22"
+    },
+    {
+     "line": "4",
+     "item_key": "power-factor-correction-bank-300kvar-eea302",
+     "description": "Power factor correction bank, 300 kVAR, model FEA-335C",
+     "qty": 12.0,
+     "unit_price": 24474.25,
+     "promised_date": "2027-10-18",
+     "need_date": "2027-11-01"
+    }
+   ]
+  },
+  "receipt": {
+   "lines": [
+    {
+     "po_line": "1",
+     "qty_received": 2.0
+    },
+    {
+     "po_line": "2",
+     "qty_received": 2.0
+    },
+    {
+     "po_line": "3",
+     "qty_received": 2.0
+    }
+   ]
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "discrepancy_kinds": [
+   "qty_over_received",
+   "price_mismatch",
+   "extension_error",
+   "unreceived_line"
+  ],
+  "approve": false,
+  "line_refs": {
+   "qty_over_received": "1",
+   "price_mismatch": "2",
+   "extension_error": "3",
+   "unreceived_line": "4"
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30132,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/invoice.xlsx",
+    "text": "PO-46433"
+   },
+   {
+    "doc": "docs/invoice.xlsx",
+    "text": "384,970.75"
+   },
+   {
+    "doc": "docs/invoice.xlsx",
+    "text": "27,776.83"
+   },
+   {
+    "doc": "docs/invoice.xlsx",
+    "text": "15,714.20"
+   }
+  ],
+  "doc_format": "xlsx"
+ },
+ "notes": "Invoice with four seeded discrepancies of different kinds, one per PO line; total equals the sum of the stated line amounts."
+}

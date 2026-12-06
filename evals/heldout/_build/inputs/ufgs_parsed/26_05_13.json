@@ -1,0 +1,653 @@
+{
+ "section_number": "26 05 13",
+ "title": "MEDIUM-VOLTAGE CABLES",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "DEFINITIONS",
+   "text": "Medium-voltage power cables include all cables rated above 2,000 volts up to 35,000 volts."
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nASTM INTERNATIONAL (ASTM)\nASTM B3 (2013; R 2024) Standard Specification for Soft or Annealed Copper Wire\nASTM B8 (2023) Standard Specification for Concentric-Lay-Stranded Copper Conductors, Hard, Medium-Hard, or Soft\nASTM B33 (2010; R 2020) Standard Specification for Tinned Soft or Annealed Copper Wire for Electrical Purposes\nASTM B172 (2017; R 2024) Standard Specification for Rope-Lay-Stranded Copper Conductors Having Bunch-Stranded Members, for Electrical Conductors\nASTM B174 (2017; R 2024) Standard Specification for Bunch-Stranded Copper Conductors for Electrical Conductors\nASTM D746 (2024) Standard Test Method for Brittleness Temperature of Plastics and Elastomers by Impact\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 48 (2020) Test Procedures and Requirements for Alternating-Current Cable Terminations Used on Shielded Cables Having Laminated Insulation Rated 2.5 kV through 765 kV or Extruded Insulation Rated 2.5 kV through 500 kV\nIEEE 386 (2016) Separable Insulated Connector Systems for Power Distribution Systems Rated 2.5 kV through 35 kV\nIEEE 400 (2023) Guide for Field Testing and Evaluation of the Insulation of Shielded Power Cable Systems Rated 5 kV and Above\nIEEE 400.2 (2024) Guide for Field Testing of Shielded Power Cable Systems Using Very Low Frequency (VLF)\nIEEE 404 (2012) Standard for Extruded and Laminated Dielectric Shielded Cable Joints Rated 2500 V to 500,000 V\nIEEE 1202 (2006; R 2012; CORR 1 2012) Flame-Propagation Testing of Wire and Cable\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nINSULATED CABLE ENGINEERS ASSOCIATION (ICEA)\nICEA T-29-520 (1986) Conducting Vertical Cable Tray Flame Tests with Theoretical Heat Input Rate of 210,000 B.T.U./Hour\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nANSI C119.1 (2023) Electric Connectors - Sealed Insulated Underground Connector Systems Rated 600 Volts\nANSI/NEMA WC 71/ICEA S-96-659 (2014; R 2022) Standard for Nonshielded Cables Rated 2001-5000 Volts for use in the Distribution of Electric Energy\nNEMA BI 50018 (2024) Cable Cleats\nNEMA WC 58/ICEA S-75-381 (2008) Portable and Power Feeder Cables for Use in Mines and Similar Applications\nNEMA WC 74/ICEA S-93-639 (2022) 5-46 kV Shielded Power Cable for Use in the Transmission and Distribution of Electric Energy\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nNFPA 70E (2024) Standard for Electrical Safety in the Workplace\nU.S. NATIONAL ARCHIVES AND RECORDS ADMINISTRATION (NARA)\n30 CFR 7.407 Test for Flame Resistance of Electric Cables and Cable Splices\nUL SOLUTIONS (UL)\nUL 4 (2026) UL Standard for Safety Armored Cable\nUL 1072 (2006; Reprint Oct 2024) Medium-Voltage Power Cables\nUL 1581 (2019; Reprint Nov 2023) UL Standard for Safety Reference Standard for Electrical Wires, Cables, and Flexible Cords\nUL 1685 (2015) UL Standard for Safety Vertical-Tray Fire-Propagation and Smoke-Release Test for Electrical and Optical-Fiber Cables"
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-01 Preconstruction Submittals\nList of Splices and Terminations to be Installed by Splicer/Terminator; G, [_____]\nSD-02 Shop Drawings\nPulling Plan; G, [_____]\nSD-03 Product Data\nMultiple-Conductor Shielded Cables; G, [_____]\nMultiple-Conductor Nonshielded Cables; G, [_____]\nSingle-Conductor Shielded Cables; G, [_____]\nSingle-Conductor Nonshielded Cables; G, [_____]\nGround Conductors; G, [_____]\nCable Cleats; G, [_____]\nFlexible and Portable Cable; G, [_____]\nCable Supports and Fittings; G, [_____]\nCable Grips; G, [_____]\nCable Tags; G, [_____]\nFireproof Tape; G, [_____]\nSplices; G, [_____]\nTerminations; G, [_____]\nMetal-Clad and Armored Cable; G, [_____]\nJumper Cables; G, [_____]\nCable Identification; G, [_____]\nSD-05 Design Data\nSubmit within 90 calendar days of Notice to Proceed.\nCable Pulling Calculations; G, [_____]\nCleat Manufacturer's Calculations; G, [_____]\nSD-06 Test Reports\nFactory Inspection and Tests; G, [_____]\nField Acceptance Testing; G, [_____]\nWire And Cable Test Record Form; G, [_____]\nPhase Rotation Test Record Form; G, [_____]\nSD-07 Certificates\nSplicer/Terminator Certifications; G, [_____]\nSD-08 Manufacturer's Instructions\nTerminations; G, [_____]\nSplices; G, [_____]"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "ADMINISTRATIVE REQUIREMENTS",
+   "text": ""
+  },
+  {
+   "ref": "1.4.1",
+   "part": 1,
+   "title": "Pre-Installation Meetings",
+   "text": "No later than [30][_____] days after Notice to Proceed, coordinate with the Contracting Officer to schedule a pre-installation meeting. Submit the following for review and approval prior to the meeting:\na. Pulling Plan. Do not perform any pull until Government reviews and approves the pulling plan, pulling calculations, and cable factory test certificates.\nb. Splicer/Terminator Certifications\nc. List of Splices and Terminations to be Installed by Splicer/Terminator\nd. Manufacturer's catalog data for all cables, cable supports and fittings, cable tags, fireproof tape, splice kits, terminations, and any other product data required to complete the work."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "QUALITY CONTROL",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Regulatory Requirements",
+   "text": "In each of the publications referred to herein, consider the advisory provisions to be mandatory. Interpret references in these publications to the \"authority having jurisdiction,\" or words of similar meaning, to mean the Contracting Officer. Ensure equipment, materials, installation, and workmanship are in accordance with the mandatory and advisory provisions of NFPA 70, IEEE C2 unless more stringent requirements are specified or indicated."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Standard Products",
+   "text": "Provide materials and equipment that are products of manufacturers regularly engaged in the production of such products which are of equal material, design and workmanship. Provide products which have been in satisfactory commercial or industrial use for 2 years prior to bid opening. Ensure the 2-year period includes applications of equipment and materials under similar circumstances and of similar size. Ensure the product has been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period. Where two or more items of the same class of equipment are required, these items must be products of a single manufacturer."
+  },
+  {
+   "ref": "1.5.3",
+   "part": 1,
+   "title": "Qualifications",
+   "text": "Verify personnel performing Medium Voltage (MV) splicing or terminations have [5][_____] years minimum experience in cable splicing and terminations of the type used in this project. Submit splicer/terminator certifications issued by the cable splice and termination manufacturer who has examined and tested a test splice or termination of each type required by this contract for each cable splicer. Ensure the certification identifies which splices and terminations it applies to.[ Require each individual, certified or not, with the required medium voltage splicing and terminating experience, who is to perform cable splicing or terminating, to perform a minimum of one splice or termination of each type in the presence of the manufacturer's[ and Government's] representative. Supply all materials and tools required for the demonstration splices and terminations.][ Submit each splice or termination performed by individuals without manufacturer's certification to the manufacturer for testing and subsequent certification.][ Certification is not required for load break elbows and dead break connectors.]\nOnce a splice or termination has been started by a splicer, ensure the same splicer completes that particular splice, and that each termination and splice is started and completed in one continuous work period.\nMaintain and submit a list of splices and terminations to be installed by splicer/terminator. Ensure the list includes the following for each splice or termination completed.\na. Name of splicer/terminator.\nb. Date splice or termination was performed.\nc. Location of splice or termination. For terminations at equipment indicate equipment number as required to completely define the location.\nd. Feeder number, as applicable."
+  },
+  {
+   "ref": "1.6",
+   "part": 1,
+   "title": "FACTORY INSPECTION AND TESTS",
+   "text": ""
+  },
+  {
+   "ref": "1.6.1",
+   "part": 1,
+   "title": "General",
+   "text": "Perform factory inspection and tests of wire and cable by and at the plant of the manufacturer. Ensure testing complies with Section 7 of ANSI/NEMA WC 71/ICEA S-96-659 and Section 9 of NEMA WC 74/ICEA S-93-639 as applicable. Include specific tests required for particular materials, components, and completed cables as specified in the sections of the above standards applicable to those materials, components, and cable types. Also perform tests in accordance with the additional requirements specified below. In addition to the manufacturer's routine sample testing, for each reel perform an insulation resistance test, and a shield continuity test as applicable. Do not ship cable until after the manufacturer's test reports have been submitted and approved."
+  },
+  {
+   "ref": "1.6.2",
+   "part": 1,
+   "title": "Flame Tests",
+   "text": "Provide multiple-conductor and single-conductor cable assemblies for cable trays and risers that have passed IEEE 1202 (FT4), UL 1685, or ICEA T-29-520 flame tests. For all other single-conductor cables and individual conductors of multiple-conductor cables, provide cables that have at least passed UL 1581 (VW-1 or FT1) flame tests. If such tests have previously been performed on identical cables of the same design and is indicated in the product data, these tests need not be repeated."
+  },
+  {
+   "ref": "1.7",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING",
+   "text": "a. Ship cables on reels in a way that protects the cable from mechanical injury. Hermetically seal end of each cable length using heat-shrinkable molded cable end caps to exclude moisture and securely attached to the reel.\nb. Store cables on reels with the axis hole parallel to the horizontal plane. Cables on reels stored laying flat on the side of the reel will not be accepted. Roll reels in the direction indicated by the manufacturer.\nc. Make the minimum reel drum diameter a minimum of 14 times the overall diameter of the cable. Ensure that each cable length is installed with a pulling eye installed by the manufacturer, for installation in ducts, manholes, and utility tunnels.\nd. Unreel or uncoil cables slowly to prevent damage to the sheath by sudden bending. Stop unreeling or uncoiling if kinks appear and do not proceed until kinks have been removed. Kinked cable will be rejected. Improperly handled cable may be rejected."
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "MEDIUM-VOLTAGE CABLE",
+   "text": ""
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Wire and Cable Schedule",
+   "text": "Provide cable [in accordance with the requirements of the Conduit and Cable Schedules][, and][ as indicated on the drawings]. Estimated quantities [listed in the Conduit and Cable Schedules][shown on the drawings ]are approximate for bidding purposes and must be verified by the Contractor."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Governing Standards",
+   "text": "Provide materials, construction, and tests, unless otherwise specified, conforming to the applicable requirements of ANSI/NEMA WC 71/ICEA S-96-659 and NEMA WC 74/ICEA S-93-639 as applicable, for the following:\na. Multiple-Conductor Shielded Cables\nb. Multiple-Conductor Nonshielded Cables\nc. Single-Conductor Shielded Cables\nd. Single-Conductor Nonshielded Cables"
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "MATERIALS",
+   "text": ""
+  },
+  {
+   "ref": "2.2.1",
+   "part": 2,
+   "title": "Submittal Requirements",
+   "text": "Submit catalog data sufficient to demonstrate compliance with the specifications requirements for all cable types provided."
+  },
+  {
+   "ref": "2.2.2",
+   "part": 2,
+   "title": "Rated Circuit Voltages",
+   "text": "Provide cables with minimum rated circuit voltages in accordance with ANSI/NEMA WC 71/ICEA S-96-659, and NEMA WC 74/ICEA S-93-639 as applicable."
+  },
+  {
+   "ref": "2.2.3",
+   "part": 2,
+   "title": "Conductors",
+   "text": ""
+  },
+  {
+   "ref": "2.2.3.1",
+   "part": 2,
+   "title": "Material for Conductors",
+   "text": "Provide conductors that in accordance with Section 2 of ANSI/NEMA WC 71/ICEA S-96-659, and NEMA WC 74/ICEA S-93-639 , annealed copper conforming to ASTM B3 or ASTM B8 unless specified otherwise. Copper conductors must be bare, or tin- or lead-alloy-coated, if required by the type of insulation used. Tin-coated copper conductors must conform to ASTM B33.[ Ensure that aluminum conductors, if permitted, are Type AA-8000 aluminum conductors. Do not use Type 1350 aluminum conductors.]"
+  },
+  {
+   "ref": "2.2.3.2",
+   "part": 2,
+   "title": "Conductor Size",
+   "text": "Minimum wire sizes are No. 6 AWG for 5kV cable and and No. 2 AWG for 15kV cable."
+  },
+  {
+   "ref": "2.2.3.3",
+   "part": 2,
+   "title": "Stranding",
+   "text": "Provide class B stranding as defined in Table G-2 of ANSI/NEMA WC 71/ICEA S-96-659, and Table H-2 of NEMA WC 74/ICEA S-93-639 , as applicable."
+  },
+  {
+   "ref": "2.2.4",
+   "part": 2,
+   "title": "Insulation",
+   "text": ""
+  },
+  {
+   "ref": "2.2.4.1",
+   "part": 2,
+   "title": "Insulation Material",
+   "text": "Except as otherwise specified, provide cross-linked thermosetting type (XLPE or XLPO) or an ethylene-propylene rubber (EPR) type insulation meeting the requirements of Section 4 of ANSI/NEMA WC 71/ICEA S-96-659 and NEMA WC 74/ICEA S-93-639 as applicable. Polyvinyl Chloride (PVC) insulation will not be accepted."
+  },
+  {
+   "ref": "2.2.4.2",
+   "part": 2,
+   "title": "Insulation Thickness",
+   "text": "Provide minimum insulation thickness for each conductor based on its rated voltage and insulation material for [100][133][172] percent insulation levels. For both single-conductor cables and individual conductors of multiconductor cables, provide insulation thickness per Table 4-2 of ANSI/NEMA WC 71/ICEA S-96-659 and per Table 4-4 of NEMA WC 74/ICEA S-93-639 as applicable. Thicknesses shown below are nominal, ranging from -5 mils below nominal to +30 mils above nominal. Acceptable nominal thicknesses are:"
+  },
+  {
+   "ref": "2.2.4.3",
+   "part": 2,
+   "title": "Insulation Shielding",
+   "text": "Provide shielding that complies with Sections 5 and 6 of NEMA WC 74/ICEA S-93-639 for all cables rated 5kV and higher."
+  },
+  {
+   "ref": "2.2.4.4",
+   "part": 2,
+   "title": "Concentric Neutral Shield",
+   "text": "Provide [copper][aluminum] wires helically applied over the insulation shield, where the minimum total cross sectional area, of the shield wires, is [1/3 of the core][full core] conductor for the cable. Minimum size of an individual shield wire is 1.6 millimeter(No. 14 AWG)."
+  },
+  {
+   "ref": "2.2.5",
+   "part": 2,
+   "title": "Jackets",
+   "text": "Provide jackets meeting the requirements of Section 5.1 of ANSI/NEMA WC 71/ICEA S-96-659 and Section 7.1 of NEMA WC 74/ICEA S-93-639 as applicable for all cables. Individual conductors of multiple-conductor cables are required to have jackets only if they are necessary for the conductor to meet other specifications herein. For single-conductor cables and individual conductors of multiple-conductor cables, except for shielded cables, provide jackets in direct contact and adhered or vulcanized to the conductor insulation. For multiple-conductor cables and shielded single-conductor cables, provide a common overall jacket, tightly and concentrically formed around the core. Repaired jacket defects found and corrected during manufacturing are permitted if the cable, including jacket, afterward fully meets these specifications and the requirements of the applicable standards."
+  },
+  {
+   "ref": "2.2.5.1",
+   "part": 2,
+   "title": "Jacket Material",
+   "text": "Provide jackets of one of the materials listed below, in accordance with Section 5 of ANSI/NEMA WC 71/ICEA S-96-659 and Section 7 of NEMA WC 74/ICEA S-93-639 as applicable. Polyvinyl chloride compounds will not be permitted.\na. Black neoprene (CR).\nb. Chlorosulfonated polyethylene (CSPE)\nc. Chlorinated polyethylene (CPE)\nd. Low smoke zero halogen (LSZH)\ne. Crosslinked polyolefin (XLPO)\nf. Medium-density polyethylene (MDPE)"
+  },
+  {
+   "ref": "2.2.5.2",
+   "part": 2,
+   "title": "Jacket Thickness",
+   "text": "Ensure the minimum thickness of the jackets at any point is not less than 80 percent of the nominal thicknesses specified in Tables 5-2 and 5-3 of ANSI/NEMA WC 71/ICEA S-96-659 and Table 7-4 of NEMA WC 74/ICEA S-93-639 as applicable."
+  },
+  {
+   "ref": "2.2.6",
+   "part": 2,
+   "title": "Cabling",
+   "text": "Assemble individual conductors of multiple-conductor cables with flame-and moisture-resistant fillers, binders, and a lay in accordance with Section 8 of NEMA WC 74/ICEA S-93-639 as applicable. Provide non-hygroscopic fillers compatible with the cable insulation, jacket, and other components of the cable in the interstices of multiple-conductor round cables, with a common covering where necessary to give the completed cable a substantially circular cross section. Provide rubber-filled or other approved type of binding tape that is compatible with the other components of the cable and lapped at least 10 percent of its width."
+  },
+  {
+   "ref": "2.2.7",
+   "part": 2,
+   "title": "Dimensional Tolerance",
+   "text": "Ensure outside diameters of single-conductor cables and of multiple-conductor cables do not vary more than 5 percent and 10 percent, respectively, from the manufacturer's published catalog data."
+  },
+  {
+   "ref": "2.2.8",
+   "part": 2,
+   "title": "Cable Identification",
+   "text": "Provide cables with printing on the outer jacket showing the name of the manufacturer, conductor size and material, type of insulation and nominal thickness, and the year in which the cable was manufactured. Closely group the information on the tape at 1.8 meters(3.3-foot (1 meter)) maximum intervals to permit complete identification."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "SPECIAL WIRE AND CABLE",
+   "text": ""
+  },
+  {
+   "ref": "2.3.1",
+   "part": 2,
+   "title": "Ground Conductors",
+   "text": "Provide ground conductors that are bare, soft-drawn, Class A or B stranded copper cables sized in accordance with NFPA 70, or NEMA WC 74/ICEA S-93-639 Section 8 as applicable. The ground conductor may be integral to a 3-conductor cable assembly where applicable."
+  },
+  {
+   "ref": "2.3.2",
+   "part": 2,
+   "title": "Metal-Clad and Armored Cable",
+   "text": "Provide [metal-clad Type MC][armored Type AC] cables where indicated to be armored or metal-clad. Ensure the metallic covering is a continuous sheath of interlocked steel strip, interlocked aluminum alloy strip, or a corrugated aluminum-base alloy tube conforming to the requirements NEMA WC 74/ICEA S-93-639 Section 7.2, or [UL 1072, Section 28 for Type MC][UL 4 Section 7 for Type AC]. Galvanized steel wire armor will not be accepted. Unless indicated otherwise, ensure [metal-clad Type MC][armored Type AC] cables have insulation as described in paragraph INSULATION, and outer jackets as described in paragraph JACKETS. Provide individual conductors and cable assemblies that also have passed the flame tests described in paragraph FLAME TESTS."
+  },
+  {
+   "ref": "2.3.3",
+   "part": 2,
+   "title": "Flexible and Portable Cable",
+   "text": "Provide type SH or type SHD cables rated for 5000 volts minimum, conforming to the requirements of NEMA WC 58/ICEA S-75-381 , for cables indicated to be flexible or portable. Ensure stranding complies with ASTM B172 or ASTM B174. Provide individual conductors and cables that also have passed the flame tests described in paragraph FLAME TESTS or the MSHA flame test of 30 CFR 7.407. Cables listed as Welding Cable will not be accepted."
+  },
+  {
+   "ref": "2.3.4",
+   "part": 2,
+   "title": "Jumper Cables",
+   "text": "Unshielded jumper cables may be used only for internal direct connection of bus to surge protection devices within a circuit breaker enclosure or transformer enclosure. Cables listed as Jumper Cable with the appropriate voltage rating may be used. Cables listed as Welding Cable will not be accepted."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "SPLICES, CONNECTIONS, AND TERMINATIONS",
+   "text": ""
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Load Break and Nonload Break Connectors",
+   "text": "Provide [load-break][ and ][nonload-break] terminations that comply with IEEE 386 requirements where the drawings indicate plug-type field connections to equipment terminals, or where otherwise specified. Provide connector with a steel reinforced hook-stick eye, grounding eye, test point, and arc-quenching contact material. Ensure connections are compatible with equipment bushings."
+  },
+  {
+   "ref": "2.4.2",
+   "part": 2,
+   "title": "Splices",
+   "text": "Provide [heat][cold] shrink splice kits which are the product of a single manufacturer. Ensure the power cable splice meets the requirements of IEEE 404 for a [5][15][_____] kV rating, and are rated by the manufacturer for use on [5][15][_____] kV class cable systems. Ensure splices are rated for continuous operation at 105 degrees C(221 degrees F), with an emergency overload temperature rating of 140 degrees C(284 degrees F). Ensure the kit is capable of splicing cables with copper[ or aluminum] conductors sized as indicated in the contract drawings or accommodate a conductor size transition. Provide splices specifically designed for the cable and grounding provisions.\nProvide heat shrink splices which include but are not limited to the following:\na. Inner heat shrink stress control tube with external end sealant, additional heat shrink tube over inner tube and inner tube end sealant.\nb. Heat shrink outer wraparound sleeve with heat sensitive indications on both the tube and rail/channel area to indicate proper torch heating, stress relief material, mastic, sealant, shielding mesh, and silicone grease.\nProvide splices of a cold shrink design which does not require any additional heat source for installation. The cold shrink splice body must be of a molded design made of silicone rubber with splice jacketing made of EPDM rubber."
+  },
+  {
+   "ref": "2.4.3",
+   "part": 2,
+   "title": "Terminations",
+   "text": "Provide Class [1A][2][3] terminations per IEEE 48."
+  },
+  {
+   "ref": "2.4.4",
+   "part": 2,
+   "title": "Cable Cleats",
+   "text": "Provide cable cleats meeting the requirements of NEMA BI 50018, designed specifically to secure cables from the electromagnetic forces of a short circuit. The peak short circuit current available is [_____]kA. Submit cleat manufacturer's calculations showing cleat or grip spacing for short circuit restraint in horizontal runs, and install cleats or grips at spacing no further than the calculated value. Include provision for intermediate supports or unattached cleats for short circuit forces that will allow thermal flexing of the cable bundle."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "SUPPORTS, TAGS, AND ACCESSORIES",
+   "text": ""
+  },
+  {
+   "ref": "2.5.1",
+   "part": 2,
+   "title": "Cable Supports and Fittings",
+   "text": "Provide cable supports, related fittings, and accessories for use in corrosive underground locations, such as manholes and utility tunnels, with a factory-applied coating of PVC of at least [0.51][_____] millimeter([20][_____] mils) thick. Provide PVC coated items that have a uniform thickness and are free of blisters, breaks, and holidays. Provide PVC compound that conforms to ASTM D746.\nProvide cable racks, cable tray supports and related fittings that are UL-listed [standard][heavy]-duty nonmetallic [glass-reinforced nylon] [polycarbonate]."
+  },
+  {
+   "ref": "2.5.2",
+   "part": 2,
+   "title": "Cable Tags",
+   "text": "Provide cable identification tags of polyethylene or polypropylene that are non-corrosive. Ensure tags are resistive to acids, alkalis, organic solvents, salt water, and are distortion resistant to 149 degrees C. Tags must be suitable for contact with the type of insulation or jacket material used, and be composed of block letters, numbers, and symbols 1 inch high on a yellow background. Ensure letters, numbers, and symbols do not fall off or change positions regardless of the cable tags orientation. Markings must have been tested by an independent testing laboratory or by the manufacturer to indicate that the markings will not stain or discolor when subjected to an accelerated aging test while in contact with the cable materials and ultraviolet light exposure. Provide a one-piece nylon, self-locking tie at each end of the cable tag. Ensure ties have a minimum loop tensile strength of 175 pounds."
+  },
+  {
+   "ref": "2.5.3",
+   "part": 2,
+   "title": "Fireproof Tape",
+   "text": "Provide fireproof tape approximately 0.8 millimeter(30 mils) thick by 76 millimeters(3 inches) wide, consisting of a flexible, unsupported elastomer that expands in fire to provide a thick char buildup between the flame and the cable. Ensure the tape does not give off a smoke when subjected to flames or support combustion. Also, ensure tape does not deteriorate when subjected to oil, water, gases, salt water, sewage and fungus."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": ""
+  },
+  {
+   "ref": "3.1.1",
+   "part": 3,
+   "title": "General",
+   "text": "Install medium-voltage cables in accordance with NFPA 70, NFPA 70E; and IEEE C2. Refer to contract provisions for safety submittals and requirements associated with working in the vicinity of energized cables and equipment. The use of arc-flash and shock prevention equipment and personal protective equipment is mandatory. Prior to starting work on a medium-voltage cable system, the Contractor must identify and tag the phasing of equipment with a phase rotation meter, and submitting a Phase Rotation Test Record Form. The Contractor is responsible for maintaining the phasing, and matching the existing phase rotation and phasing when installing conductors in existing electrical systems. Install the cables in the following locations:\nExterior:\na. In underground duct banks\nb. In conduit above and below grade\nc. In manholes\nd. By direct burial\nInside Buildings:\na. In conduits, exposed or embedded/concealed\nb. On insulator hooks\nc. On racks\nd. In wall-mounted and ceiling-mounted mounted cable trays\nSecure cables with heavy-duty cable ties [and][or cleats] in existing or new trays mounted horizontally, where the cable rests on the tray bottom. Install cable ties at a minimum of [3000][_____] millimeter([10][_____] foot) intervals.[ Install cleats at intervals as recommended by the cable cleat manufacturer's force calculations.] Secure cables with [PVC-coated][metallic][non-metallic] cable clamps, straps, hangers, or other approved supporting devices to tunnel walls and ceilings, where not installed in cable trays. Immediately seal cut ends of cables cut in the field to prevent entrance of moisture with heat-shrinkable molded cable end caps."
+  },
+  {
+   "ref": "3.1.2",
+   "part": 3,
+   "title": "Cable Pulling Calculations",
+   "text": "Cable pulling calculations must be performed by the cable manufacturer's Field Engineer or by another qualified engineer and approved by the cable manufacturer's Field Engineer. Provide calculations that show the cable manufacturer's maximum allowed pulling force and maximum allowed sidewall pressure are not exceeded, and that cables do not require splices. If the calculations show that a splice is required at any point to avoid damage to the cable, immediately bring to the attention of the Government."
+  },
+  {
+   "ref": "3.1.3",
+   "part": 3,
+   "title": "Pulling Cables in Conduits, Ducts, Manholes and Utility Tunnels",
+   "text": "Thoroughly clean ducts before installation of power cables. Pull a standard flexible mandrel through each duct to loosen particles of earth, sand, or foreign material in the line. Use a mandrel that is not less than [300][_____] millimeter([12][_____] inches) long with a diameter 13 millimeter(1/2 inch) less than the inside diameter of the duct. Then pull a brush with stiff bristles through each duct to remove the loosened particles. Use a brush with a diameter that is the same as or slightly larger than the diameter of the duct. Cable pulling using a vehicle is not be permitted.\nSubmit a Pulling Plan including staging provisions, known splice [and][or] termination points, calculations of pulling tension and side wall pressure anticipated, the maximum allowable pulling tension for each pull, and the method of measuring pulling tension throughout the pull. Do not perform any pull until Government reviews and approves the pulling plan and the cable pulling calculations. Cables may only be pulled manually, or by use of a tugger designed for cable pulling. Either method must employ a dynamometer to measure pulling tension throughout the pull."
+  },
+  {
+   "ref": "3.1.3.1",
+   "part": 3,
+   "title": "Staging",
+   "text": "Pull medium-voltage cables into ducts and utility tunnels with equipment designed for this purpose, including a power-driven winch, cable-feeding flexible tube guide, cable grips, and lubricants. Employ a sufficient number of trained personnel and equipment to ensure correct installation of the cable.\nSet up the cable reel at the side of the manhole or tunnel hatch opening and above the duct or hatch level, allowing the cable to enter through the opening without reverse bending. Install a flexible tube guide through the opening in a manner that prevents the cable from rubbing against the edges of structural members."
+  },
+  {
+   "ref": "3.1.3.2",
+   "part": 3,
+   "title": "Allowable Sidewall Pressure",
+   "text": "The allowable sidewall pressure is the smaller of 7300 newtons per meter(500 pounds per foot) of bend radius for 5-15kV shielded cable, (300 pounds per foot) for interlocked armored cable and cable rated above 15kV, or the cable manufacturer's recommended maximum value. Show in the pulling plan submittal the calculations for allowable tension and sidewall pressure as well as the anticipated tension and sidewall pressure for each pull in the project.\nUnreel cable from the top of the reel, carefully controlling payout. Attach cable to be pulled through a swivel to the main pulling wire by means of a [pulling eye installed by the factory or approved cable splicer] [suitable cable grip permitted only on cables less than 60 meter(200 feet) long and less than 50 millimeter(2 inches) in diameter]. Attach pulling eyes to the cable conductors of the 3-1/c circuit to prevent damage to the cable structure. Pull the entire 3-1/c circuit simultaneously."
+  },
+  {
+   "ref": "3.1.3.3",
+   "part": 3,
+   "title": "Minimum Bending Radius",
+   "text": "Minimum bending radius during cable pulling operations is 760 millimeter(30 inches). For permanent cable [bending][racking] the minimum bending radius is 12 times cable diameter."
+  },
+  {
+   "ref": "3.1.3.4",
+   "part": 3,
+   "title": "Coating of Cables",
+   "text": "Liberally coat cables with a suitable cable-pulling lubricant as it enters the tube guide or duct. Do not use greaser and oil lubricants. Cover nonmetallic sheathed cables with wire-pulling compounds, when required, which have no deleterious effects on the cable. Use rollers, sheaves or tube guides, around which the cable is pulled, conforming to the 760 millimeter(30 inches) minimum bending radius of the cable during the pulling operations."
+  },
+  {
+   "ref": "3.1.3.5",
+   "part": 3,
+   "title": "Pulling Speed",
+   "text": "Pull cables into ducts at a speed not to exceed [15][_____] meters per minute(50 feet per minute)and not in excess of maximum permissible pulling tension specified by the cable manufacturer. Stop pulling operations immediately with any indication of binding or obstruction and do not resume until such difficulty is corrected. Provide sufficient slack for free movement of cable due to expansion or contraction."
+  },
+  {
+   "ref": "3.1.4",
+   "part": 3,
+   "title": "Ventilation",
+   "text": "Provide a blower to force fresh air into manholes or confined areas where free movement or circulation of air is obstructed."
+  },
+  {
+   "ref": "3.1.4.1",
+   "part": 3,
+   "title": "Moisture Control and Water Intrusion",
+   "text": "Have waterproof protective coverings available on the work site to protect against moisture while a splice is being made. Use pumps to keep manholes dry during splicing operations. Never make a splice or termination with the interior of a cable exposed to moisture. Use a manhole ring at least [150][_____] millimeter([6][_____] inches) above ground around the manhole entrance to keep surface water from entering the manhole. Before starting the splice, plug unused ducts and stop water seepage through ducts in use."
+  },
+  {
+   "ref": "3.1.5",
+   "part": 3,
+   "title": "Installation in Cable Trays",
+   "text": ""
+  },
+  {
+   "ref": "3.1.5.1",
+   "part": 3,
+   "title": "General",
+   "text": "Use cable pulling sheaves of adequate size where necessary to prevent damage to the cable. Place cables straight and parallel in the trays in a [flat spaced][trefoil] arrangement with a minimum crossing of cables. Secure cables to the tray as specified. Install identification markers at intervals not to exceed [_____](18 feet). After all work in the area containing new cables is complete, clean the trays of all dirt and trash generated by the new cable installation. If cable is moved in the cleaning process, reposition to the correct final cable positions in the trays."
+  },
+  {
+   "ref": "3.1.5.2",
+   "part": 3,
+   "title": "Bends",
+   "text": "The minimum radius to which an insulated conductor or a multiconductor cable may be bent, without specific approval, whether permanently or temporarily during installation, is 12 times the overall diameter of the completed cable for tape shielded cables and 10 times the overall diameter for other cables, or as otherwise recommended by the manufacturer. For multiconductor cable, follow manufacturer's recommendation for type of cable involved."
+  },
+  {
+   "ref": "3.1.5.3",
+   "part": 3,
+   "title": "Cable Grips",
+   "text": "For cables installed in vertical wireways, provide supports or grips that provide adequate support of the weight of cables as described in NFPA 70 Table 300.19(A). Determine the size of each support or grip in accordance with the manufacturer's recommendations for each diameter and weight of cable to be secured or supported."
+  },
+  {
+   "ref": "3.1.5.4",
+   "part": 3,
+   "title": "Cable Cleats",
+   "text": "Install fixed cleats and unattached cleats at spacing no further than the calculated values as provided by the manufacturer."
+  },
+  {
+   "ref": "3.1.6",
+   "part": 3,
+   "title": "Splices",
+   "text": "Make splices in manholes or tunnels except where cable terminations are specifically indicated. Expedite splicing and terminating of cables in order to minimize exposure and cable deterioration. If cable splices in the tunnel are not installed in cable trays, install the cable splices on cable racks or by other approved methods that minimize physical stress on the splice connections. Support splices at approximately the same elevation as the installed cable except where space limitations or existing cable length limitations make this method impractical or impossible."
+  },
+  {
+   "ref": "3.1.6.1",
+   "part": 3,
+   "title": "Materials",
+   "text": "Use only equipment and materials recommended by the splice manufacturer including calibrated cutting equipment to ensure consistent cut depths when preparing cable ends for the application of the splice kit. Use the cable manufacturer's recommended splice kit. Alternatively, if a kit is not available, connect the cable concentric neutral/shield wires across one side of the splice by split bundling the splice neutral wiring and connecting each bundle set to a continuous No. 4 AWG solid bare copper conductor via two compression conductors. Ensure the No. 4 AWG conductor extrudes from the cable splice jacket and connects to the manholes grounding system. Make all connections within the splice utilizing long barrel-type compression connectors and appropriate compression tools with proper size dies to ensure a satisfactory mechanical and electrical joint. Ensure bare connections of concentric neutral/shield wires are either contained within the splice kit or sealed via an additional outer covering,consisting of a heavy wall, heat-shrinkable tubing containing adhesive material (mastic) that melts as heat is applied and the outer tubing shrinks to form a moisture proof environmental seal. Provide outer tubing conforming to ANSI C119.1. Ensure splice meets the requirements of IEEE 404 matching the voltage rating of the cable, and is rated by the manufacturer for use on the same voltage rating as the cable. Take extra precautions to seal around the exit area of the bare copper jumpers with an additional mastic per the splice manufacturer's recommendations."
+  },
+  {
+   "ref": "3.1.6.2",
+   "part": 3,
+   "title": "Splice Support",
+   "text": "Firmly support cable splices made up in manholes on cable racks as indicated. Do not pull cable splices in ducts. Overlap cable ends at the ends of a section to provide sufficient undamaged cable for splicing. Overlap cables to be spliced in manholes to the centerline of the proposed joint by not less than [600][_____] millimeters(2 feet).\nLocate cable splices in manholes midway between the cable racks on the walls of the manholes and supported with cable arms at approximately the same elevation as the enclosing duct. Support each cable end termination using a pair of saddle supports under the cable end termination or cable with a minimum [300][_____] millimeter([12][_____] inches) and a maximum [750][_____] millimeter([30][_____] inches) separation between the supports. Secure the cable end termination and cable to the supports in a manner that prevents movement of termination or cable at the support. Install saddle supports on a galvanized steel framing channel that is anchored to the wall, securely fastened to the cable tray, or installed by other approved methods."
+  },
+  {
+   "ref": "3.1.7",
+   "part": 3,
+   "title": "Terminations",
+   "text": "Terminate cables in approved cable termination kits. Provide terminations with adequate means for making external connections to the cable conductors of single-conductor cables (phase and concentric neutral if applicable), as well as the single cables of multi-conductor cables. Protect the cable insulation against moisture, oil, or other contaminants. Take extra precautions in physically protecting and supporting cables, and maintaining the insulation level of the cable."
+  },
+  {
+   "ref": "3.1.8",
+   "part": 3,
+   "title": "Cable Identification",
+   "text": "Provide identification of all cables on both ends using the designations shown on the Contract drawings or as otherwise shown on approved shop drawings. Display the designation by tags conforming to Paragraph 2.5.2 Cable Tags. Install markers in uniform positions on the cables, and where the legends are visible where conductors are terminated at the equipment. Fasten the tags or band markers at each termination, junction or pull box, where cables enter or leave cable trays, manholes, and at other points of access. Install cable tags over the fireproofing as needed. Position the tags so that they are clearly visible without disturbing any cabling or wiring."
+  },
+  {
+   "ref": "3.1.9",
+   "part": 3,
+   "title": "Fireproofing",
+   "text": "Provide fireproofing (Arc Proofing) for individual cable conductor in manholes, handholes and vaults which carry current at 2200 volts or more. Tightly wrap strips of fireproofing tape around each cable spirally in half-lapped wrapping. Extend the tape 25 millimeter(1 inch) into the ducts. To prevent unraveling, random wrap the fireproofing tape the entire length of the fireproofing with pressure-sensitive glass cloth tape."
+  },
+  {
+   "ref": "3.1.10",
+   "part": 3,
+   "title": "Grounding",
+   "text": "Include a separate ground conductor in all circuits unless the drawings indicate equipment grounding at both ends to the embedded grounding grid of the facility if available, or unless the ground conductor is an integral part of a multiple conductor cable. Support exposed ground cable runs to follow conduit, equipment or concrete wall contours using corrosion resistant clamps or clips. Drilling of equipment housings or frames will be permitted only when approved. Use concrete anchors for fastening to concrete surfaces."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "DEMOLITION OR CABLE CUTTING",
+   "text": "Notify the Contracting Officer 14 working days prior to an outage for demolition or cable cutting of medium voltage electrical system. The Government has established a mandatory inspection point prior to Contractor performing any medium voltage cable cuts or demolition. Notify the Contracting Officer 48 hours in advance of this mandatory inspection point.\nAs part of the mandatory inspection point, positively identify and label the medium voltage cable to be worked utilizing an electronic cable identifier. Ensure the process of identifying and labeling the cable to be worked is witnessed by the Government. Cable cutting and demolition of any medium voltage cable can occur only after approval by the Contracting Officer. Cut medium voltage cables and conductors by indirect means using cable cutters specifically designed to be operated remotely only. Cutting of medium voltage cables and conductors by direct means is not permitted."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "FIELD ACCEPTANCE TESTING",
+   "text": ""
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Testing",
+   "text": "Test per IEEE 400 and NETA ATS recommended procedures.\na. Submit Test Reports in accordance with referenced standards in this section.\nb. After completion of the installation and prior to energizing the conductors, perform wire and cable continuity and insulation tests as herein specified.\nc. Provide all necessary test equipment, labor, and personnel to perform the tests, as herein specified.\nd. Perform all Field Acceptance Testing and submittals as described herein.\ne. Isolate completely all wire and cable from all extraneous electrical connections at cable terminations and joints. Use substation and switchboard feeder breakers, disconnects in combination motor starters, circuit breakers in panel boards, and other disconnecting devices to isolate the circuits under test.\nf. Retain suitable and complete records indicating the insulation-resistance tests, high voltage tests, continuity tests, phase rotation tests, high potential tests, and conductor identification markings. Provide a duplicate record of all tests to the Contracting Officer. Prior to testing, submit the wire and cable test record form for approval. Provide room for the Contracting Officer's signature on the test report."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Tests to be Performed",
+   "text": "After installation, but just prior to terminal connection, perform as a minimum the following tests:\na. Perform a Conductor Continuity Test on each wire and each individual conductor of a multiconductor cable to insure correct connections end-to-end.\nb. Perform a Shield Continuity Test on each cable shield.\nc. Perform a Shield Resistance Test on each cable shield. Shield resistance must be less than 10 ohms per 1000 feet of cable.\nd. Perform an Insulation Resistance Test on each field-installed conductor with respect to ground and adjacent conductors in a cable assembly. Perform applied potential test at 2500 volts DC for 5kV and 15kV rated cable. Minimum insulation resistance values must not be less than 1500 Megohms for 5kV rated cable, and 5000 Megohms for 15kV rated cable.\ne. Perform a VLF AC High Potential Test on each shielded cable in accordance with IEEE 400.2. Test each field-installed conductor with respect to ground and adjacent conductors. If the Contractor believes that VLF AC testing is not feasible or not recommended for any given situation, the Contractor may instead perform DC testing with the explicit approval of both the cable manufacturer and the Contracting Officer on an individual case basis. If approved, perform the DC test at the voltage recommended by the cable manufacturer. In lieu of the cable manufacturer's recommendation for a voltage level, perform the test in accordance with NETA ATS Table 100.6.1.\nf. Perform a Phase Rotation Test on all three-phase circuits using a phase-rotation indicating instrument. Perform phase rotation of electrical connections to connected equipment to verify matching the phasing at connections to new or existing equipment, and to existing systems.\ng. Tests must be witnessed by the Contracting Officer, and the wire and cable installation test reports submitted in accordance with Section 01 33 00, SUBMITTAL PROCEDURES."
+  },
+  {
+   "ref": "3.3.3",
+   "part": 3,
+   "title": "Acceptance",
+   "text": "Final acceptance will depend upon the successful performance of wire and cable under test. Do not energize any conductors until the final test reports are reviewed and approved by the Contracting Officer."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-01",
+   "sd_title": "Preconstruction Submittals",
+   "description": "List of Splices and Terminations to be Installed by Splicer/Terminator",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Pulling Plan",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Multiple-Conductor Shielded Cables",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Multiple-Conductor Nonshielded Cables",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Single-Conductor Shielded Cables",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Single-Conductor Nonshielded Cables",
+   "government_approval": true,
+   "paragraph_ref": "2.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Ground Conductors",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Cleats",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Flexible and Portable Cable",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Supports and Fittings",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Grips",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Tags",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Fireproof Tape",
+   "government_approval": true,
+   "paragraph_ref": "2.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Splices",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Terminations",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Metal-Clad and Armored Cable",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Jumper Cables",
+   "government_approval": true,
+   "paragraph_ref": "2.3"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Cable Identification",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Cable Pulling Calculations",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-05",
+   "sd_title": "Design Data",
+   "description": "Cleat Manufacturer's Calculations",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Factory Inspection and Tests",
+   "government_approval": true,
+   "paragraph_ref": "1.6"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Field Acceptance Testing",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Wire And Cable Test Record Form",
+   "government_approval": true,
+   "paragraph_ref": "3.3"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Phase Rotation Test Record Form",
+   "government_approval": true,
+   "paragraph_ref": "3.1"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Splicer/Terminator Certifications",
+   "government_approval": true,
+   "paragraph_ref": "1.5"
+  },
+  {
+   "sd_type": "SD-08",
+   "sd_title": "Manufacturer's Instructions",
+   "description": "Terminations",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-08",
+   "sd_title": "Manufacturer's Instructions",
+   "description": "Splices",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  }
+ ]
+}

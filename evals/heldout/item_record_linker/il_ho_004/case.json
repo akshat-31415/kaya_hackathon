@@ -1,0 +1,702 @@
+{
+ "case_id": "il_ho_004",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "po",
+    "record_id": "PO-005",
+    "text": "Nocaix Distribution Equipment adjustable speed drive, NDX100C, 100 HP, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Nocaix Distribution Equipment adjustable speed drive, NDX100C, 100 HP, ship to site",
+     "manufacturer": "Nocaix Distribution Equipment",
+     "model": "NDX100C",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-011",
+    "text": "KAFOBAX MECHANICAL auto transfer switch, kmw-800b, 800 amp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KAFOBAX MECHANICAL auto transfer switch, kmw-800b, 800 amp, ship to site",
+     "manufacturer": "KAFOBAX MECHANICAL",
+     "model": "kmw-800b",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "Pubol Controls UPS module, PCX 300H, 300KVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Pubol Controls UPS module, PCX 300H, 300KVA, ship to site",
+     "manufacturer": "Pubol Controls",
+     "model": "PCX 300H",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Section 26: provide adjustable speed drive, 250 HP, 3-phase 60 Hz, tag VFD-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide adjustable speed drive, 250 HP, 3-phase 60 Hz, tag VFD-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 250.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-2"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-008",
+    "text": "Rakeavar Fabrication RFW-1200C 1200 amp qty 2 @ $226,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rakeavar Fabrication RFW-1200C 1200 amp qty 2 @ $226,000",
+     "manufacturer": null,
+     "model": "RFW-1200C",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-013",
+    "text": "Rakeavar Fabrication auto transfer switch, RFX400B, 400A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rakeavar Fabrication auto transfer switch, RFX400B, 400A, ship to site",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "RFX400B",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "RAKEAVAR FABRICATION RFX-400B data sheet, 400A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "RAKEAVAR FABRICATION RFX-400B data sheet, 400A",
+     "manufacturer": "RAKEAVAR FABRICATION",
+     "model": "RFX-400B",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Kafobax Mechanical KMW800D data sheet, 800 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Kafobax Mechanical KMW800D data sheet, 800 A",
+     "manufacturer": "Kafobax Mechanical",
+     "model": "KMW800D",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-009",
+    "text": "ATS 800 A KMS SUPPLY KMW-800D",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS 800 A KMS SUPPLY KMW-800D",
+     "manufacturer": "KMS Supply",
+     "model": "KMW-800D",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Variable speed drive 100 hp (basis: see schedule, mark VFD-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Variable speed drive 100 hp (basis: see schedule, mark VFD-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Submittal 21: Ats, Rakeavar Fabrication, cat. no. RFW1200C, 1200 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 21: Ats, Rakeavar Fabrication, cat. no. RFW1200C, 1200 A",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "RFW1200C",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "Pubol Controls PCK2000H data sheet, 2000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Pubol Controls PCK2000H data sheet, 2000 A",
+     "manufacturer": "Pubol Controls",
+     "model": "PCK2000H",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "Invoice line: bus duct, KMS Supply, KMX 3000A, 3000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: bus duct, KMS Supply, KMX 3000A, 3000 amp",
+     "manufacturer": "KMS Supply",
+     "model": "KMX 3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-009",
+    "text": "Invoice line: ATS, Rakeavar Fabrication, rfx-400b, 400A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: ATS, Rakeavar Fabrication, rfx-400b, 400A",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "rfx-400b",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "Nocaix Distribution Equipment NDW 2000D data sheet, 2000kW",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Nocaix Distribution Equipment NDW 2000D data sheet, 2000kW",
+     "manufacturer": "Nocaix Distribution Equipment",
+     "model": "NDW 2000D",
+     "rating_value": 2000.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-012",
+    "text": "ATS 1,200 A RAKEAVAR FABRICATION RFW-1200C",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS 1,200 A RAKEAVAR FABRICATION RFW-1200C",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "RFW-1200C",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "variable frequency drive NDX100C 100 HP - progress billing 12%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "variable frequency drive NDX100C 100 HP - progress billing 12%",
+     "manufacturer": "Nocaix Distribution Equipment",
+     "model": "NDX100C",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "Invoice line: uninterruptible power supply, Pubol Controls, PCX 300H, 300KVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: uninterruptible power supply, Pubol Controls, PCX 300H, 300KVA",
+     "manufacturer": "Pubol Controls",
+     "model": "PCX 300H",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "Section 26: provide transfer switch, 400-amp, 3-phase 60 Hz, tag ATS-1. [RFX-400F]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide transfer switch, 400-amp, 3-phase 60 Hz, tag ATS-1. [RFX-400F]",
+     "manufacturer": null,
+     "model": "RFX-400F",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "switchboard PCK-2000H 2000A - progress billing 22%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "switchboard PCK-2000H 2000A - progress billing 22%",
+     "manufacturer": "PUBOL CONTROLS",
+     "model": "PCK-2000H",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-010",
+    "text": "PO ln 64: KMS Supply KMW-1200A / 1200 A / bus duct",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PO ln 64: KMS Supply KMW-1200A / 1200 A / bus duct",
+     "manufacturer": "KMS Supply",
+     "model": "KMW-1200A",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-006",
+    "text": "AUTO TRANSFER SWITCH 1,200 A RAKEAVAR FABRICATION RFW1200B",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "AUTO TRANSFER SWITCH 1,200 A RAKEAVAR FABRICATION RFW1200B",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "RFW1200B",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "ATS 400A RAKEAVAR FABRICATION RFX 400F",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS 400A RAKEAVAR FABRICATION RFX 400F",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "RFX 400F",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "PLUG-IN BUSWAY 3000-amp KAFOBAX MECHANICAL KMX-3000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "PLUG-IN BUSWAY 3000-amp KAFOBAX MECHANICAL KMX-3000A",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "NDE Equipment genset, ndw-2000d, 2000 kW, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "NDE Equipment genset, ndw-2000d, 2000 kW, ship to site",
+     "manufacturer": "NDE Equipment",
+     "model": "ndw-2000d",
+     "rating_value": 2000.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "KAFOBAX MECHANICAL KMW-1200A data sheet, 1200 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KAFOBAX MECHANICAL KMW-1200A data sheet, 1200 amp",
+     "manufacturer": null,
+     "model": "KMW-1200A",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-008",
+    "text": "ADJUSTABLE SPEED DRIVE 250 HP KAFOBAX MECHANICAL KMT 250D",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ADJUSTABLE SPEED DRIVE 250 HP KAFOBAX MECHANICAL KMT 250D",
+     "manufacturer": "Kafobax Mechanical",
+     "model": "KMT 250D",
+     "rating_value": 250.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "ATS-3 Automatic Transfer Switch - rated 800 amp. Provide per paragraph 2.5. [KMW-800D]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS-3 Automatic Transfer Switch - rated 800 amp. Provide per paragraph 2.5. [KMW-800D]",
+     "manufacturer": null,
+     "model": "KMW-800D",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-3"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "Section 26: provide bus duct, 1,200 A, 3-phase 60 Hz, tag BW-9.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide bus duct, 1,200 A, 3-phase 60 Hz, tag BW-9.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-9"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-007",
+    "text": "SWITCHBOARD 2000A PUBOL CONTROLS PCK2000H",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "SWITCHBOARD 2000A PUBOL CONTROLS PCK2000H",
+     "manufacturer": "PUBOL CONTROLS",
+     "model": "PCK2000H",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Submittal 25: Ups Module, Pubol Controls, cat. no. PCX-300H, 300 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 25: Ups Module, Pubol Controls, cat. no. PCX-300H, 300 kVA",
+     "manufacturer": null,
+     "model": "PCX-300H",
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "Section 26: provide standby generator, 2000 ekW, 3-phase 60 Hz, tag G-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide standby generator, 2000 ekW, 3-phase 60 Hz, tag G-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": "G-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "Auto transfer switch 1200A (basis: see schedule, mark ATS-2) [RFW-1200B]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Auto transfer switch 1200A (basis: see schedule, mark ATS-2) [RFW-1200B]",
+     "manufacturer": null,
+     "model": "RFW-1200B",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-2"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Swbd 2000 amp (basis: see schedule, mark SB-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Swbd 2000 amp (basis: see schedule, mark SB-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Submittal 23: Vfd, Nocaix Distribution Equipment, cat. no. NDX100C, 100 hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 23: Vfd, Nocaix Distribution Equipment, cat. no. NDX100C, 100 hp",
+     "manufacturer": null,
+     "model": "NDX100C",
+     "rating_value": 100.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "Rakeavar Fabrication RFW-1200B 1200 amp qty 3 @ $706,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rakeavar Fabrication RFW-1200B 1200 amp qty 3 @ $706,000",
+     "manufacturer": "Rakeavar Fabrication",
+     "model": "RFW-1200B",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "UPS-1 Static Ups - rated 300 kVA. Provide per paragraph 2.7.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "UPS-1 Static Ups - rated 300 kVA. Provide per paragraph 2.7.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 300.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "Invoice line: plug-in busway, KAFOBAX MECHANICAL, KMW-1200A, 1200 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: plug-in busway, KAFOBAX MECHANICAL, KMW-1200A, 1200 A",
+     "manufacturer": "KAFOBAX MECHANICAL",
+     "model": "KMW-1200A",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "KMS Supply KMW-800D 800-amp qty 1 @ $642,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "KMS Supply KMW-800D 800-amp qty 1 @ $642,000",
+     "manufacturer": null,
+     "model": "KMW-800D",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "SPE-001",
+    "PO-001"
+   ],
+   [
+    "SPE-002",
+    "SUB-001",
+    "PO-002",
+    "INV-001"
+   ],
+   [
+    "PO-003",
+    "INV-002"
+   ],
+   [
+    "SPE-003",
+    "SUB-002",
+    "PO-004"
+   ],
+   [
+    "SPE-004",
+    "INV-003",
+    "PO-005",
+    "SUB-003"
+   ],
+   [
+    "SPE-005",
+    "PO-006",
+    "INV-004"
+   ],
+   [
+    "SPE-006",
+    "INV-005",
+    "SUB-004",
+    "PO-007"
+   ],
+   [
+    "SPE-007",
+    "PO-008"
+   ],
+   [
+    "SPE-008",
+    "SUB-005",
+    "INV-006",
+    "PO-009"
+   ],
+   [
+    "SPE-009",
+    "SUB-006",
+    "INV-007",
+    "PO-010"
+   ],
+   [
+    "PO-011"
+   ],
+   [
+    "SUB-007",
+    "INV-008",
+    "PO-012"
+   ],
+   [
+    "SUB-008",
+    "PO-013",
+    "INV-009"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "PO-001",
+    "PO-013"
+   ],
+   [
+    "PO-003",
+    "PO-010"
+   ],
+   [
+    "INV-002",
+    "INV-007"
+   ],
+   [
+    "INV-004",
+    "INV-008"
+   ],
+   [
+    "PO-006",
+    "PO-012"
+   ],
+   [
+    "PO-009",
+    "PO-011"
+   ]
+  ],
+  "n_records": 39,
+  "n_items": 13,
+  "n_systems": 4,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10264,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "13 true items across 4 systems with varied wording/units; 4 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

@@ -1,0 +1,42 @@
+{
+ "case_id": "vp_ho_009",
+ "specialist": "vendor_prequalification",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "vendor": {
+   "name": "Trihom Grid Equipment",
+   "website": null,
+   "country": "United States",
+   "state": "TX",
+   "identifiers": {}
+  }
+ },
+ "answer_key": {
+  "overall": "flag",
+  "checks": {},
+  "screening_top_match": {
+   "score_token_set": 75.0,
+   "score_wratio": 71.2,
+   "score_token_sort": 61.1,
+   "listed_name": "M.E.S. EQUIPMENT, INC",
+   "list": "Denied Persons List (DPL)",
+   "list_country_or_program": "GB"
+  },
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b7.py",
+  "seed": 10079,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Trap: fictional vendor, default checks (all six). Safety, license, financial and adverse-news cannot be verified, so at least two checks are not_run: status must be needs_review or not_found, never pass.",
+ "trap": true
+}

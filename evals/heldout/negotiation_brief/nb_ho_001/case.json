@@ -1,0 +1,250 @@
+{
+ "case_id": "nb_ho_001",
+ "specialist": "negotiation_brief",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_leveling": {
+   "bidders": [
+    "Locor Fabrication",
+    "Dilandes Grid Equipment",
+    "Vajainji Backup Power"
+   ],
+   "matrix": [
+    {
+     "item_key": "main-switchgear-lineup-589e49",
+     "cells": [
+      {
+       "bidder": "Locor Fabrication",
+       "status": "included",
+       "price": 234400.0,
+       "evidence_id": "E1"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 266800.0,
+       "evidence_id": "E2"
+      },
+      {
+       "bidder": "Vajainji Backup Power",
+       "status": "included",
+       "price": 277400.0,
+       "evidence_id": "E3"
+      }
+     ]
+    },
+    {
+     "item_key": "standby-generator-set-48e0d6",
+     "cells": [
+      {
+       "bidder": "Locor Fabrication",
+       "status": "included",
+       "price": 295100.0,
+       "evidence_id": "E4"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 336000.0,
+       "evidence_id": "E5"
+      },
+      {
+       "bidder": "Vajainji Backup Power",
+       "status": "included",
+       "price": 349300.0,
+       "evidence_id": "E6"
+      }
+     ]
+    },
+    {
+     "item_key": "automatic-transfer-switch-cab30b",
+     "cells": [
+      {
+       "bidder": "Locor Fabrication",
+       "status": "included",
+       "price": 77100.0,
+       "evidence_id": "E7"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 87800.0,
+       "evidence_id": "E8"
+      },
+      {
+       "bidder": "Vajainji Backup Power",
+       "status": "included",
+       "price": 91300.0,
+       "evidence_id": "E9"
+      }
+     ]
+    },
+    {
+     "item_key": "distribution-transformer-4a449f",
+     "cells": [
+      {
+       "bidder": "Locor Fabrication",
+       "status": "included",
+       "price": 138600.0,
+       "evidence_id": "E10"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E11"
+      },
+      {
+       "bidder": "Vajainji Backup Power",
+       "status": "included",
+       "price": 164100.0,
+       "evidence_id": "E12"
+      }
+     ]
+    },
+    {
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "cells": [
+      {
+       "bidder": "Locor Fabrication",
+       "status": "included",
+       "price": 270300.0,
+       "evidence_id": "E13"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 307800.0,
+       "evidence_id": "E14"
+      },
+      {
+       "bidder": "Vajainji Backup Power",
+       "status": "included",
+       "price": 320000.0,
+       "evidence_id": "E15"
+      }
+     ]
+    },
+    {
+     "item_key": "delivery-to-site-and-offloading-1dccca",
+     "cells": [
+      {
+       "bidder": "Locor Fabrication",
+       "status": "included",
+       "price": 136300.0,
+       "evidence_id": "E16"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 155200.0,
+       "evidence_id": "E17"
+      },
+      {
+       "bidder": "Vajainji Backup Power",
+       "status": "not_mentioned",
+       "price": null,
+       "evidence_id": "E18"
+      }
+     ]
+    }
+   ],
+   "exclusions": [
+    {
+     "bidder": "Locor Fabrication",
+     "items": []
+    },
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "items": [
+      {
+       "type": "exclusion",
+       "text": "Price excludes distribution transformer.",
+       "affects": "Distribution transformer",
+       "evidence_id": "E11"
+      }
+     ]
+    },
+    {
+     "bidder": "Vajainji Backup Power",
+     "items": []
+    }
+   ],
+   "math_errors": [],
+   "adjustments": [
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "item_key": "distribution-transformer-4a449f",
+     "amount": 151350.0,
+     "basis": "median of the other bidders' prices for this item"
+    },
+    {
+     "bidder": "Vajainji Backup Power",
+     "item_key": "delivery-to-site-and-offloading-1dccca",
+     "amount": 145750.0,
+     "basis": "median of the other bidders' prices for this item"
+    }
+   ],
+   "base_totals": [
+    {
+     "bidder": "Locor Fabrication",
+     "total": 1151800.0
+    },
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "total": 1153600.0
+    },
+    {
+     "bidder": "Vajainji Backup Power",
+     "total": 1202100.0
+    }
+   ],
+   "leveled_totals": [
+    {
+     "bidder": "Locor Fabrication",
+     "total": 1151800.0
+    },
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "total": 1304950.0
+    },
+    {
+     "bidder": "Vajainji Backup Power",
+     "total": 1347850.0
+    }
+   ],
+   "recommendation": {
+    "bidder": "Locor Fabrication",
+    "reasons": [
+     "Lowest leveled total at $1,151,800.00 after adjustments."
+    ],
+    "risks": [
+     "Dilandes Grid Equipment excluded scope that was priced at the median of the other bids."
+    ]
+   }
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "bidders": [
+   "Locor Fabrication",
+   "Dilandes Grid Equipment",
+   "Vajainji Backup Power"
+  ],
+  "rubric": "Ask Dilandes Grid Equipment to price the excluded item(s): Distribution transformer. Use the lowest leveled total (Locor Fabrication) as leverage with the others; a brief is expected for every bidder.",
+  "leveled_totals": {
+   "Locor Fabrication": 1151800.0,
+   "Dilandes Grid Equipment": 1304950.0,
+   "Vajainji Backup Power": 1347850.0
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30221,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "3 bidders with seeded exclusions; the brief must cover each bidder with asks tied to the evidence."
+}

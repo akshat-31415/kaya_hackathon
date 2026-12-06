@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_005",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Manufacturers of low-voltage switchgear and switchboards with factories in the southeastern United States",
+  "category": "low-voltage switchgear and switchboards",
+  "region": "Southeastern United States (Georgia, Florida, Alabama, the Carolinas, Tennessee)",
+  "k": 10,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: manufactures low-voltage switchgear or switchboards and the page places a factory in one of the named southeastern states. Partly relevant: manufacturer elsewhere with a sales office in the region. Not relevant: panel shops that only assemble light-commercial panelboards unless the page shows switchboard capability.",
+  "category": "low-voltage switchgear and switchboards",
+  "region": "Southeastern United States (Georgia, Florida, Alabama, the Carolinas, Tennessee)",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10065,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Manufacturers of low-voltage switchgear and switchboards with factories in the southeastern United States",
+ "trap": false
+}

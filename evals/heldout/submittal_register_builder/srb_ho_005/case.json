@@ -1,0 +1,34 @@
+{
+ "case_id": "srb_ho_005",
+ "specialist": "submittal_register_builder",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "spec_docs": [
+   {
+    "path": "docs/product_overview.pdf",
+    "title": "Brochure"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "submittals": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30015,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/product_overview.pdf",
+    "text": "Product Overview"
+   }
+  ]
+ },
+ "notes": "Trap: the document has no SUBMITTALS article; correct output is needs_review or not_found with an empty register."
+}

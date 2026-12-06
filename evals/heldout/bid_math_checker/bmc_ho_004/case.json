@@ -1,0 +1,473 @@
+{
+ "case_id": "bmc_ho_004",
+ "specialist": "bid_math_checker",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "lines": [
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0007",
+    "description": "ROAD & DRAINAGE EXCAVATION (UNCLASSIFIED)",
+    "qty": 1604.0,
+    "unit": "C.Y.",
+    "unit_price": 40.0,
+    "extended": 64160.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0007",
+    "description": "ROAD & DRAINAGE EXCAVATION (UNCLASSIFIED)",
+    "qty": 1604.0,
+    "unit": "C.Y.",
+    "unit_price": 34.2,
+    "extended": 54856.8
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0007",
+    "description": "ROAD & DRAINAGE EXCAVATION (UNCLASSIFIED)",
+    "qty": 1604.0,
+    "unit": "C.Y.",
+    "unit_price": 45.0,
+    "extended": 72180.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0007",
+    "description": "ROAD & DRAINAGE EXCAVATION (UNCLASSIFIED)",
+    "qty": 1604.0,
+    "unit": "C.Y.",
+    "unit_price": 59.98,
+    "extended": 96207.92
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0019",
+    "description": "PROTECTED AREA MARKER (WHITE WITH DECAL)",
+    "qty": 16.0,
+    "unit": "EACH",
+    "unit_price": 180.0,
+    "extended": 7880.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0019",
+    "description": "PROTECTED AREA MARKER (WHITE WITH DECAL)",
+    "qty": 16.0,
+    "unit": "EACH",
+    "unit_price": 285.0,
+    "extended": 4560.0
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0019",
+    "description": "PROTECTED AREA MARKER (WHITE WITH DECAL)",
+    "qty": 16.0,
+    "unit": "EACH",
+    "unit_price": 255.0,
+    "extended": 4080.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0019",
+    "description": "PROTECTED AREA MARKER (WHITE WITH DECAL)",
+    "qty": 16.0,
+    "unit": "EACH",
+    "unit_price": 183.67,
+    "extended": 2938.72
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0053",
+    "description": "RADIUS RAIL",
+    "qty": 45.0,
+    "unit": "L.F.",
+    "unit_price": 27.0,
+    "extended": 1215.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0053",
+    "description": "RADIUS RAIL",
+    "qty": 45.0,
+    "unit": "L.F.",
+    "unit_price": 33.63,
+    "extended": 1513.35
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0053",
+    "description": "RADIUS RAIL",
+    "qty": 45.0,
+    "unit": "L.F.",
+    "unit_price": 29.5,
+    "extended": 1327.5
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0053",
+    "description": "RADIUS RAIL",
+    "qty": 45.0,
+    "unit": "L.F.",
+    "unit_price": 30.1,
+    "extended": 1354.5
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0056",
+    "description": "HIGH-VISIBILITY CONSTRUCTION FENCE",
+    "qty": 2894.0,
+    "unit": "L.F.",
+    "unit_price": 2.5,
+    "extended": 7235.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0056",
+    "description": "HIGH-VISIBILITY CONSTRUCTION FENCE",
+    "qty": 2894.0,
+    "unit": "L.F.",
+    "unit_price": 2.85,
+    "extended": 8247.9
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0056",
+    "description": "HIGH-VISIBILITY CONSTRUCTION FENCE",
+    "qty": 2894.0,
+    "unit": "L.F.",
+    "unit_price": 2.5,
+    "extended": 7235.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0056",
+    "description": "HIGH-VISIBILITY CONSTRUCTION FENCE",
+    "qty": 2894.0,
+    "unit": "L.F.",
+    "unit_price": 2.55,
+    "extended": 7379.7
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0067",
+    "description": "FLEXIBLE DRUMS (CHANNELIZING)",
+    "qty": 60.0,
+    "unit": "EACH",
+    "unit_price": 24.0,
+    "extended": 1440.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0067",
+    "description": "FLEXIBLE DRUMS (CHANNELIZING)",
+    "qty": 60.0,
+    "unit": "L.F.",
+    "unit_price": 27.36,
+    "extended": 1641.6
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0067",
+    "description": "FLEXIBLE DRUMS (CHANNELIZING)",
+    "qty": 60.0,
+    "unit": "EACH",
+    "unit_price": 24.0,
+    "extended": 1440.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0067",
+    "description": "FLEXIBLE DRUMS (CHANNELIZING)",
+    "qty": 60.0,
+    "unit": "EACH",
+    "unit_price": 24.49,
+    "extended": 1469.4
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0096",
+    "description": "SEEDING (WITHOUT MULCH)",
+    "qty": 30.0,
+    "unit": "UNIT",
+    "unit_price": 32.0,
+    "extended": 960.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0096",
+    "description": "SEEDING (WITHOUT MULCH)",
+    "qty": 30.0,
+    "unit": "UNIT",
+    "unit_price": 35.91,
+    "extended": 1077.3
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0096",
+    "description": "SEEDING (WITHOUT MULCH)",
+    "qty": 30.0,
+    "unit": "UNIT",
+    "unit_price": 31.5,
+    "extended": 945.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0096",
+    "description": "SEEDING (WITHOUT MULCH)",
+    "qty": 30.0,
+    "unit": "UNIT",
+    "unit_price": 32.65,
+    "extended": 979.5
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0114",
+    "description": "QUERCUS PHELLOS (WILLOW OAK SEEDLNG B.R.)",
+    "qty": 46.0,
+    "unit": "EACH",
+    "unit_price": 12.0,
+    "extended": 552.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0114",
+    "description": "QUERCUS PHELLOS (WILLOW OAK SEEDLNG B.R.)",
+    "qty": 46.0,
+    "unit": "EACH",
+    "unit_price": 12.35,
+    "extended": 568.1
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0114",
+    "description": "QUERCUS PHELLOS (WILLOW OAK SEEDLNG B.R.)",
+    "qty": 46.0,
+    "unit": "EACH",
+    "unit_price": 10.83,
+    "extended": 498.18
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0114",
+    "description": "QUERCUS PHELLOS (WILLOW OAK SEEDLNG B.R.)",
+    "qty": 46.0,
+    "unit": "EACH",
+    "unit_price": 12.24,
+    "extended": 563.04
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0118",
+    "description": "LINDERA BENZOIN (SPICEBUSH SDLNG BARE ROOT)",
+    "qty": 30.0,
+    "unit": "EACH",
+    "unit_price": 12.0,
+    "extended": 360.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0118",
+    "description": "LINDERA BENZOIN (SPICEBUSH SDLNG BARE ROOT)",
+    "qty": 30.0,
+    "unit": "EACH",
+    "unit_price": 12.35,
+    "extended": 370.5
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0118",
+    "description": "LINDERA BENZOIN (SPICEBUSH SDLNG BARE ROOT)",
+    "qty": 30.0,
+    "unit": "EACH",
+    "unit_price": 10.83,
+    "extended": 324.9
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0118",
+    "description": "LINDERA BENZOIN (SPICEBUSH SDLNG BARE ROOT)",
+    "qty": 30.0,
+    "unit": "EACH",
+    "unit_price": 12.24,
+    "extended": 367.2
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0141",
+    "description": "6\" PERFORATED PIPE WITH VERTICAL DRAIN SYSTEM",
+    "qty": 230.0,
+    "unit": "L.F.",
+    "unit_price": 50.0,
+    "extended": 11500.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0141",
+    "description": "6\" PERFORATED PIPE WITH VERTICAL DRAIN SYSTEM",
+    "qty": 230.0,
+    "unit": "L.F.",
+    "unit_price": 45.39,
+    "extended": 10439.7
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0141",
+    "description": "6\" PERFORATED PIPE WITH VERTICAL DRAIN SYSTEM",
+    "qty": 230.0,
+    "unit": "L.F.",
+    "unit_price": 45.0,
+    "extended": 10350.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0141",
+    "description": "6\" PERFORATED PIPE WITH VERTICAL DRAIN SYSTEM",
+    "qty": 230.0,
+    "unit": "L.F.",
+    "unit_price": 60.0,
+    "extended": 13800.0
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0146",
+    "description": "CONNECT TO 6IN EX. STL MAIN W/ STOPPLE",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": 21200.0,
+    "extended": 127200.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0146",
+    "description": "CONNECT TO 6IN EX. STL MAIN W/ STOPPLE",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": 24168.0,
+    "extended": 145008.0
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0146",
+    "description": "CONNECT TO 6IN EX. STL MAIN W/ STOPPLE",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": 8100.0,
+    "extended": 48600.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0146",
+    "description": "CONNECT TO 6IN EX. STL MAIN W/ STOPPLE",
+    "qty": 6.0,
+    "unit": "EACH",
+    "unit_price": 27551.02,
+    "extended": 165306.12
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0147",
+    "description": "2IN STEEL GAS VALVE ASSEMBLY",
+    "qty": 2.0,
+    "unit": "EACH",
+    "unit_price": 5250.0,
+    "extended": 10500.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0147",
+    "description": "2IN STEEL GAS VALVE ASSEMBLY",
+    "qty": 2.0,
+    "unit": "EACH",
+    "unit_price": 5985.0,
+    "extended": 11970.0
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0147",
+    "description": "2IN STEEL GAS VALVE ASSEMBLY",
+    "qty": 2.0,
+    "unit": "EACH",
+    "unit_price": 4500.0,
+    "extended": 9000.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0147",
+    "description": "2IN STEEL GAS VALVE ASSEMBLY",
+    "qty": 2.0,
+    "unit": "EACH",
+    "unit_price": 4591.84,
+    "extended": 9183.68
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0185",
+    "description": "BORE/JACK 12IN STEEL CASING PIPE-ROCK.",
+    "qty": 120.0,
+    "unit": "L.F.",
+    "unit_price": 600.0,
+    "extended": 72000.0
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0185",
+    "description": "BORE/JACK 12IN STEEL CASING PIPE-ROCK.",
+    "qty": 120.0,
+    "unit": "L.F.",
+    "unit_price": 684.0,
+    "extended": 82080.0
+   },
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0185",
+    "description": "BORE/JACK 12IN STEEL CASING PIPE-ROCK.",
+    "qty": 120.0,
+    "unit": "L.F.",
+    "unit_price": 822.0,
+    "extended": 98640.0
+   },
+   {
+    "bidder": "Capital City Construction Services, LLC",
+    "line_no": "0185",
+    "description": "BORE/JACK 12IN STEEL CASING PIPE-ROCK.",
+    "qty": 120.0,
+    "unit": "L.F.",
+    "unit_price": 1035.71,
+    "extended": 124285.2
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "errors": [
+   {
+    "bidder": "Dement Construction Group, LLC",
+    "line_no": "0146",
+    "kind": "outlier"
+   },
+   {
+    "bidder": "Jones Bros. Contractors, LLC",
+    "line_no": "0019",
+    "kind": "extension"
+   },
+   {
+    "bidder": "Mid-State Construction Company, Inc.",
+    "line_no": "0067",
+    "kind": "unit_mismatch"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30094,
+  "sources": [
+   "data/raw/bidtabs/tdot_20260814_SummaryOfBids.pdf"
+  ],
+  "seeded_facts": [],
+  "seeded_errors": "1 unit mismatch, 1 outlier (unit price x0.3), 1 extension (+5000.00)"
+ },
+ "notes": "Real TDOT lines passed as extracted BidLines with 3 seeded errors."
+}

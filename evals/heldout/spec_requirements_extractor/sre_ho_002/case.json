@@ -1,0 +1,306 @@
+{
+ "case_id": "sre_ho_002",
+ "specialist": "spec_requirements_extractor",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "spec_doc": {
+   "path": "docs/UFGS_26_32_15.pdf",
+   "title": "UFGS 26 32 15 (PDF)"
+  },
+  "focus": null
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "section_number": "26 32 15",
+  "requirements": [
+   {
+    "section_ref": "26 32 15 1.4.3",
+    "parameter": "maximum vibration displacement",
+    "value": "0.15 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 32 15 1.4.3",
+    "parameter": "vibration velocity limit",
+    "value": "24 mm/second",
+    "unit": "mm/s"
+   },
+   {
+    "section_ref": "26 32 15 1.4.4",
+    "parameter": "torsional analysis speed margin",
+    "value": "10 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 1.4.7",
+    "parameter": "manufacturer minimum experience",
+    "value": "3 years",
+    "unit": "years"
+   },
+   {
+    "section_ref": "26 32 15 2.1.2.1",
+    "parameter": "emission standard",
+    "value": "40 CFR 60 Subpart IIII",
+    "unit": null
+   },
+   {
+    "section_ref": "26 32 15 2.1.3",
+    "parameter": "power rating standard",
+    "value": "EGSA 101P",
+    "unit": null
+   },
+   {
+    "section_ref": "26 32 15 2.2.1",
+    "parameter": "nameplate material thickness",
+    "value": "16 gage",
+    "unit": "gage"
+   },
+   {
+    "section_ref": "26 32 15 2.4.5",
+    "parameter": "pipe schedule for pipe smaller than 50 mm",
+    "value": "Schedule 80",
+    "unit": null
+   },
+   {
+    "section_ref": "26 32 15 2.4.8",
+    "parameter": "motor maximum speed",
+    "value": "1800 rpm",
+    "unit": "rpm"
+   },
+   {
+    "section_ref": "26 32 15 2.6.4.4",
+    "parameter": "low fuel level alarm point",
+    "value": "70 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.6.4.4",
+    "parameter": "overfill alarm point",
+    "value": "95 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.6.5.3",
+    "parameter": "day tank drain bucket clearance height",
+    "value": "305 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 32 15 2.14.4",
+    "parameter": "alarm annunciator battery duration",
+    "value": "90 minutes",
+    "unit": "minutes"
+   },
+   {
+    "section_ref": "26 32 15 2.14.4",
+    "parameter": "alarm annunciator minimum battery voltage",
+    "value": "87.5 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.14.6.1",
+    "parameter": "glow plug starting ambient temperature",
+    "value": "-32 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 32 15 2.14.6.2",
+    "parameter": "jacket coolant temperature control band",
+    "value": "1.7 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 32 15 2.14.3.2",
+    "parameter": "battery charger standard",
+    "value": "UL 1236",
+    "unit": null
+   },
+   {
+    "section_ref": "26 32 15 2.16.1",
+    "parameter": "maximum current difference between phases",
+    "value": "2 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.16.2",
+    "parameter": "maximum voltage difference between phases",
+    "value": "1 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "maximum voltage deviation factor",
+    "value": "10 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "maximum total harmonic content",
+    "value": "5.0 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "maximum single harmonic content",
+    "value": "3.0 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.17",
+    "parameter": "rectifier minimum safety factor",
+    "value": "300 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.17.1",
+    "parameter": "EMI suppression standard",
+    "value": "MIL-STD-461",
+    "unit": null
+   },
+   {
+    "section_ref": "26 32 15 2.22.2",
+    "parameter": "analog instrument scale",
+    "value": "250 degree scales",
+    "unit": "degrees"
+   },
+   {
+    "section_ref": "26 32 15 2.22.2",
+    "parameter": "analog instrument minimum accuracy",
+    "value": "99 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 32 15 2.30.2",
+    "parameter": "notice before factory tests",
+    "value": "14 days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 32 15 2.26.1",
+    "parameter": "valve-regulated lead-acid batteries",
+    "value": "not acceptable",
+    "unit": null
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30002,
+  "sources": [
+   "data/raw/specs/UFGS_26_32_15.pdf"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "0.15 mm"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "24 mm/second"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "10 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "3 years"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "40 CFR 60 Subpart IIII"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "EGSA 101P"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "16 gage"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "Schedule 80"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "1800 rpm"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "70 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "95 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "305 mm"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "90 minutes"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "87.5 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "-32 degrees C"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "1.7 degrees C"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "UL 1236"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "2 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "1 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "10 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "5.0 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "3.0 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "300 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "MIL-STD-461"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "250 degree scales"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "99 percent"
+   },
+   {
+    "doc": "docs/UFGS_26_32_15.pdf",
+    "text": "14 days"
+   }
+  ]
+ },
+ "notes": "Real held-out UFGS PDF (engine-generator sets). 28 hand-checked requirements; paragraph refs from deterministic SEC parse of the same section."
+}

@@ -1,0 +1,99 @@
+{
+ "case_id": "qpr_ho_003",
+ "specialist": "quote_po_reconciler",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "quote_doc": {
+   "path": "docs/quote_email.json",
+   "title": "Quote"
+  },
+  "po_doc": {
+   "path": "docs/purchase_order.xlsx",
+   "title": "Purchase order"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mismatches": [
+   {
+    "field": "qty",
+    "line_refs": [
+     "1"
+    ]
+   },
+   {
+    "field": "extended",
+    "line_refs": [
+     "1"
+    ]
+   },
+   {
+    "field": "delivery_date",
+    "line_refs": [
+     "2"
+    ]
+   },
+   {
+    "field": "unit_price",
+    "line_refs": [
+     "4"
+    ]
+   },
+   {
+    "field": "extended",
+    "line_refs": [
+     "4"
+    ]
+   },
+   {
+    "field": "payment_terms"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30113,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/quote_email.json",
+    "text": "10"
+   },
+   {
+    "doc": "docs/purchase_order.xlsx",
+    "text": "12"
+   },
+   {
+    "doc": "docs/quote_email.json",
+    "text": "13 Mar 2027"
+   },
+   {
+    "doc": "docs/purchase_order.xlsx",
+    "text": "2027-05-01"
+   },
+   {
+    "doc": "docs/quote_email.json",
+    "text": "34,247.72"
+   },
+   {
+    "doc": "docs/purchase_order.xlsx",
+    "text": "31,850.38"
+   },
+   {
+    "doc": "docs/quote_email.json",
+    "text": "Net 45 days"
+   },
+   {
+    "doc": "docs/purchase_order.xlsx",
+    "text": "Net 90 days"
+   }
+  ],
+  "doc_formats": [
+   "json",
+   "xlsx"
+  ]
+ },
+ "notes": "PO derived from the quote with seeded differences. Where qty or unit price differs, the PO extended amount is recomputed, so the key also lists extended. Quote and PO use different layouts, column names and date formats."
+}

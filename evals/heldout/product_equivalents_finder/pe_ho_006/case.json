@@ -1,0 +1,180 @@
+{
+ "case_id": "pe_ho_006",
+ "specialist": "product_equivalents_finder",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "specified": {
+   "manufacturer": null,
+   "model": null,
+   "category": "diesel engine-generator set"
+  },
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 2000 kW.",
+    "category": "performance",
+    "parameter": "standby kw",
+    "value": "2000",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency hz",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.1",
+    "text": "Engine rated speed must not exceed 1800 rpm.",
+    "category": "performance",
+    "parameter": "speed rpm",
+    "value": "1800",
+    "unit": "rpm",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.1.2.1",
+    "text": "Engine must be EPA certified to Tier 2 or better under 40 CFR 60 Subpart IIII.",
+    "category": "compliance",
+    "parameter": "epa tier2",
+    "value": null,
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 2.3",
+    "text": "Sound pressure level of the open set must not exceed 85 dB(A) at 7 m.",
+    "category": "performance",
+    "parameter": "noise dba",
+    "value": "85",
+    "unit": "dB(A)",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": false,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.16.1",
+    "text": "Steady-state voltage regulation must not exceed 0.5 percent.",
+    "category": "performance",
+    "parameter": "volt reg pct",
+    "value": "0.5",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "candidates": [
+   {
+    "path": "docs/generac_MD2000.pdf",
+    "title": "Generac Power Systems MD 2000"
+   },
+   {
+    "path": "docs/alt_a_datasheet.pdf",
+    "title": "Hionen Grid Equipment HGK-2100E"
+   },
+   {
+    "path": "docs/alt_b_datasheet.pdf",
+    "title": "Ledreasam Distribution Equipment LDK-1900D"
+   }
+  ],
+  "k": 5,
+  "use_web": false
+ },
+ "answer_key": {
+  "alternatives": [
+   {
+    "manufacturer": "Generac Power Systems",
+    "model": "MD 2000",
+    "model_aliases": [
+     "MD 2000",
+     "MD2000"
+    ],
+    "source_path": "docs/generac_MD2000.pdf",
+    "per_requirement": {
+     "REQ-01": "meets",
+     "REQ-02": "meets",
+     "REQ-03": "meets",
+     "REQ-04": "meets",
+     "REQ-05": "unknown",
+     "REQ-06": "meets"
+    },
+    "overall": "partial"
+   },
+   {
+    "manufacturer": "Hionen Grid Equipment",
+    "model": "HGK-2100E",
+    "model_aliases": [
+     "HGK-2100E"
+    ],
+    "source_path": "docs/alt_a_datasheet.pdf",
+    "per_requirement": {
+     "REQ-01": "meets",
+     "REQ-02": "meets",
+     "REQ-03": "meets",
+     "REQ-04": "meets",
+     "REQ-05": "meets",
+     "REQ-06": "meets"
+    },
+    "overall": "equivalent"
+   },
+   {
+    "manufacturer": "Ledreasam Distribution Equipment",
+    "model": "LDK-1900D",
+    "model_aliases": [
+     "LDK-1900D"
+    ],
+    "source_path": "docs/alt_b_datasheet.pdf",
+    "per_requirement": {
+     "REQ-01": "falls_short",
+     "REQ-02": "meets",
+     "REQ-03": "meets",
+     "REQ-04": "meets",
+     "REQ-05": "falls_short",
+     "REQ-06": "unknown"
+    },
+    "overall": "not_equivalent"
+   }
+  ],
+  "not_alternatives_source_paths": [],
+  "overall_rule": "not_equivalent if any mandatory requirement falls_short; equivalent if all meets; otherwise partial. unknown = value not on the sheet.",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b9.py",
+  "seed": 10096,
+  "sources": [
+   "data/raw/datasheets/generac_MD2000.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": []
+ },
+ "notes": "One real sheet plus two synthetic data sheets with fictional makers and model numbers; includes a non-mandatory noise requirement (partial outcomes).",
+ "trap": false
+}

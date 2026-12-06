@@ -1,0 +1,53 @@
+{
+ "case_id": "lt_ho_002",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "item": {
+   "item_key": "lv-swgr-4000a-27bc",
+   "description": "480 V low-voltage switchgear, two main-tie-main lineups",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 4000,
+   "rating_unit": "A",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": null,
+  "region": "US",
+  "order_date": "2027-01-20"
+ },
+ "answer_key": {
+  "category": "switchgear",
+  "published_value_weeks": 44.0,
+  "excluded_source_url": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/",
+  "published_range_weeks": [
+   null,
+   null
+  ],
+  "published_row_categories": [
+   "switchgear"
+  ],
+  "reference_rows_remaining_family": 2,
+  "reference_rows_remaining_exact_category": 1,
+  "coverage_rule": "published_value_weeks must lie inside [p10_weeks, p90_weeks] of the specialist output; P50 error is reported as |p50 - published|",
+  "expected_status": [
+   "ok",
+   "needs_review"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10052,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Leave one source out.",
+ "eval_env": {
+  "KAYA_LEADTIME_EXCLUDE_URLS": "https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/"
+ },
+ "trap": false
+}

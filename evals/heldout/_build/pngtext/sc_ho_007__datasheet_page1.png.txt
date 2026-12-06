@@ -1,0 +1,50 @@
+Synthetic test document, Kaya hackathon
+Page 1
+Bronbral Fabrication
+Automatic transfer switch - model BFK-2250D
+Product data sheet
+Controls
+Parameter
+Value
+Transfer delay to alternate source
+Adjustable 0 to 5 minutes
+Retransfer delay to normal source
+Adjustable 0 to 10 minutes
+Exerciser
+Programmable exerciser, 7-day
+Sensing
+Parameter
+Value
+Undervoltage dropout
+Adjustable 75 to 98 percent of nominal
+Testing
+Parameter
+Value
+Prototype testing
+Prototype tested to UL 1008
+Accessories
+Parameter
+Value
+Remote annunciator display
+4.3 inch color touchscreen
+Enclosure
+Parameter
+Value
+Type
+NEMA 3R, free-standing
+Contacts
+Parameter
+Value
+Engine start contact
+10 A at 250 VAC
+Ratings
+Parameter
+Value
+Continuous current
+1200 A, 480 V, 3-pole
+General
+Parameter
+Value
+Weight
+820 kg
+Specifications subject to change.

@@ -1,0 +1,85 @@
+{
+ "case_id": "qpr_ho_001",
+ "specialist": "quote_po_reconciler",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "quote_doc": {
+   "path": "docs/quote.pdf",
+   "title": "Quote"
+  },
+  "po_doc": {
+   "path": "docs/purchase_order.pdf",
+   "title": "Purchase order"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mismatches": [
+   {
+    "field": "qty",
+    "line_refs": [
+     "2"
+    ]
+   },
+   {
+    "field": "extended",
+    "line_refs": [
+     "2"
+    ]
+   },
+   {
+    "field": "unit_price",
+    "line_refs": [
+     "3"
+    ]
+   },
+   {
+    "field": "extended",
+    "line_refs": [
+     "3"
+    ]
+   },
+   {
+    "field": "payment_terms"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30111,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/quote.pdf",
+    "text": "3"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "4"
+   },
+   {
+    "doc": "docs/quote.pdf",
+    "text": "30,001.48"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "33,601.66"
+   },
+   {
+    "doc": "docs/quote.pdf",
+    "text": "50 percent with order, balance net 30"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "Net 90 days"
+   }
+  ],
+  "doc_formats": [
+   "pdf",
+   "pdf"
+  ]
+ },
+ "notes": "PO derived from the quote with seeded differences. Where qty or unit price differs, the PO extended amount is recomputed, so the key also lists extended. Quote and PO use different layouts, column names and date formats."
+}

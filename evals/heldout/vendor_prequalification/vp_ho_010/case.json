@@ -1,0 +1,49 @@
+{
+ "case_id": "vp_ho_010",
+ "specialist": "vendor_prequalification",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "vendor": {
+   "name": "Bubrin Switchgear Works",
+   "website": null,
+   "country": "United States",
+   "state": "CA",
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions",
+   "license",
+   "safety"
+  ]
+ },
+ "answer_key": {
+  "overall": "flag",
+  "checks": {
+   "sanctions": "pass"
+  },
+  "screening_top_match": {
+   "score_token_set": 57.8,
+   "score_wratio": 54.9,
+   "score_token_sort": 57.8,
+   "listed_name": "BRIAN A. MOLLER-BUTCHER",
+   "list": "Denied Persons List (DPL)",
+   "list_country_or_program": "GB"
+  },
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b7.py",
+  "seed": 10080,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Trap: fictional vendor with three checks of which license and safety cannot run (no CSLB file or DOL key): two not_run, so status needs_review or not_found.",
+ "trap": true
+}

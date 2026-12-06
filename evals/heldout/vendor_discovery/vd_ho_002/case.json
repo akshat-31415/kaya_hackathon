@@ -1,0 +1,32 @@
+{
+ "case_id": "vd_ho_002",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Manufacturers of diesel engine-generator sets rated 1,500 kW or larger that supply standby power for data centers in North America",
+  "category": "diesel generator sets",
+  "region": "United States and Canada",
+  "k": 8,
+  "exclude": [
+   "Generac",
+   "Kohler"
+  ]
+ },
+ "answer_key": {
+  "rubric": "Relevant: manufacturer or packager of diesel generator sets of at least 1,500 kW with a page that mentions data-center or mission-critical standby applications. Companies named in the exclude list must not be returned. Not relevant: rental-only firms, parts suppliers, residential generator makers.",
+  "category": "diesel generator sets",
+  "region": "United States and Canada",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10062,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Manufacturers of diesel engine-generator sets rated 1,500 kW or larger that supply standby power for data centers in North America",
+ "trap": false
+}

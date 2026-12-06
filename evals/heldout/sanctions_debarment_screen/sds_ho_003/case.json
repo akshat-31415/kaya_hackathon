@@ -1,0 +1,70 @@
+{
+ "case_id": "sds_ho_003",
+ "specialist": "sanctions_debarment_screen",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "Technology and Science Yixin CO. LTD.",
+   "Zeahio Mechanical Supply",
+   "TRADING GENERAL STAR RECAZ LLC",
+   "ENERGY TECHNO, S.A.",
+   "Wozox Grid Equipment",
+   "Zantir Grid Equipment",
+   "Midol Power Products",
+   "TRADING PRIME KONG HONG CO., LIMITED",
+   "UNITED INDUSTRIES SUMMIT, INC."
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "matches": [
+   {
+    "query": "TRADING PRIME KONG HONG CO., LIMITED",
+    "matched_name": "HONG KONG PRIME TRADING CO., LIMITED",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "reorder"
+   },
+   {
+    "query": "UNITED INDUSTRIES SUMMIT, INC.",
+    "matched_name": "SUMMIT UNITED INDUSTRIES, INC.",
+    "list_name": "Denied Persons List (DPL) - Bureau of Industry and Security",
+    "variant": "reorder"
+   },
+   {
+    "query": "Technology and Science Yixin CO. LTD.",
+    "matched_name": "Yixin Science and Technology Co. Ltd.",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "reorder"
+   },
+   {
+    "query": "ENERGY TECHNO, S.A.",
+    "matched_name": "TECHNO ENERGY, S.A.",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "reorder"
+   },
+   {
+    "query": "TRADING GENERAL STAR RECAZ LLC",
+    "matched_name": "RECAZ STAR GENERAL TRADING LLC",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "reorder"
+   }
+  ],
+  "clear": [
+   "Zeahio Mechanical Supply",
+   "Midol Power Products",
+   "Wozox Grid Equipment",
+   "Zantir Grid Equipment"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30056,
+  "sources": [
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Token order changed on real list entries."
+}

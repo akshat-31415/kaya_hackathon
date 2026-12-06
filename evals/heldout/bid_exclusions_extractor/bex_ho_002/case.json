@@ -1,0 +1,104 @@
+{
+ "case_id": "bex_ho_002",
+ "specialist": "bid_exclusions_extractor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_doc": {
+   "path": "docs/bid_email.json",
+   "title": "Bid from Gaidrondrim Backup Power"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "bidder": "Gaidrondrim Backup Power",
+  "items": [
+   {
+    "type": "condition",
+    "text_contains": "payment of 20 percent of the order value"
+   },
+   {
+    "type": "clarification",
+    "text_contains": "bypass switching is required for the main units only"
+   },
+   {
+    "type": "alternate",
+    "text_contains": "extended 3-year parts warranty"
+   },
+   {
+    "type": "condition",
+    "text_contains": "conditional on award of the complete package"
+   },
+   {
+    "type": "clarification",
+    "text_contains": "one set of operation and maintenance manuals"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "travel for factory witness testing"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "field wiring and conduit"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "concrete housekeeping pads"
+   },
+   {
+    "type": "validity",
+    "text_contains": "expires 30 days after the closing date"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30072,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/bid_email.json",
+    "text": "payment of 20 percent of the order value"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "bypass switching is required for the main units only"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "extended 3-year parts warranty"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "conditional on award of the complete package"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "one set of operation and maintenance manuals"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "travel for factory witness testing"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "field wiring and conduit"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "concrete housekeeping pads"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "expires 30 days after the closing date"
+   },
+   {
+    "doc": "docs/bid_email.json",
+    "text": "Gaidrondrim Backup Power"
+   }
+  ],
+  "doc_format": "json"
+ },
+ "notes": "Seeded qualifications of 6-9 statements across types, some hidden in running prose among clean sentences."
+}

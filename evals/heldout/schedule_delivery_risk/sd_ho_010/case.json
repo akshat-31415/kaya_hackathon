@@ -1,0 +1,231 @@
+{
+ "case_id": "sd_ho_010",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-02-07",
+  "milestones": [
+   "A0950",
+   "A0960",
+   "A0980",
+   "A1000"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4508840",
+    "vendor": {
+     "name": "Piogatas Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "busway-run-3000-a-2e8e",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 715000.0,
+      "promised_date": "2027-03-27",
+      "need_date": "2027-03-23"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a-1551",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 274000.0,
+      "promised_date": "2027-04-07",
+      "need_date": "2027-03-29"
+     },
+     {
+      "line": "30",
+      "item_key": "ups-module-800-kva-a041",
+      "description": "UPS module, 800 kVA",
+      "qty": 4.0,
+      "unit_price": 221000.0,
+      "promised_date": "2027-05-06",
+      "need_date": "2027-05-09"
+     },
+     {
+      "line": "40",
+      "item_key": "battery-cabinet-string-600-v-dc-624d",
+      "description": "Battery cabinet string, 600 V DC",
+      "qty": 4.0,
+      "unit_price": 564000.0,
+      "promised_date": "2027-05-31",
+      "need_date": "2027-05-14"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508870",
+    "vendor": {
+     "name": "Saibrehar Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "generator-fuel-storage-tank-30000-gal-825a",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 775000.0,
+      "promised_date": "2027-02-27",
+      "need_date": "2027-03-23"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508903",
+    "vendor": {
+     "name": "Liodrion Power Products",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a-44dc",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 352000.0,
+      "promised_date": "2027-03-10",
+      "need_date": "2027-04-01"
+     },
+     {
+      "line": "20",
+      "item_key": "remote-power-panel-225-a-c29c",
+      "description": "Remote power panel, 225 A",
+      "qty": 6.0,
+      "unit_price": 217000.0,
+      "promised_date": "2027-04-23",
+      "need_date": "2027-03-25"
+     },
+     {
+      "line": "30",
+      "item_key": "diesel-generator-set-2000-kw-6d8a",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 203000.0,
+      "promised_date": "2027-04-24",
+      "need_date": "2027-04-28"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508918",
+    "vendor": {
+     "name": "Neaza Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a-4f29",
+      "description": "Automatic transfer switch, 3000 A",
+      "qty": 2.0,
+      "unit_price": 286000.0,
+      "promised_date": "2027-03-04",
+      "need_date": "2027-03-20"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4508942",
+    "vendor": {
+     "name": "Joralaim Mechanical Supply",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v-c6e4",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 619000.0,
+      "promised_date": "2027-03-24",
+      "need_date": "2027-03-29"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva-e834",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 149000.0,
+      "promised_date": "2027-04-22",
+      "need_date": "2027-05-14"
+     },
+     {
+      "line": "30",
+      "item_key": "mv-switchgear-lineup-15-kv-8258",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 575000.0,
+      "promised_date": "2027-04-22",
+      "need_date": "2027-04-28"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [],
+  "milestone_impacts": {},
+  "item_milestone_impact_days": {
+   "remote-power-panel-225-a-c29c": 29,
+   "battery-cabinet-string-600-v-dc-624d": 17,
+   "low-voltage-switchboard-4000-a-1551": 9,
+   "busway-run-3000-a-2e8e": 0
+  },
+  "late_items_ranked": [
+   "remote-power-panel-225-a-c29c",
+   "battery-cabinet-string-600-v-dc-624d",
+   "low-voltage-switchboard-4000-a-1551",
+   "busway-run-3000-a-2e8e"
+  ],
+  "delay_days": {
+   "remote-power-panel-225-a-c29c": 29,
+   "battery-cabinet-string-600-v-dc-624d": 17,
+   "low-voltage-switchboard-4000-a-1551": 9,
+   "busway-run-3000-a-2e8e": 4
+  },
+  "total_float_days": {
+   "remote-power-panel-225-a-c29c": 0,
+   "battery-cabinet-string-600-v-dc-624d": 0,
+   "low-voltage-switchboard-4000-a-1551": 0,
+   "busway-run-3000-a-2e8e": 20
+  },
+  "activity_of_item": {
+   "remote-power-panel-225-a-c29c": "A0260",
+   "battery-cabinet-string-600-v-dc-624d": "A0520",
+   "low-voltage-switchboard-4000-a-1551": "A0310",
+   "busway-run-3000-a-2e8e": "A0050"
+  },
+  "milestone_baseline_finish_day": {
+   "A0950": 91,
+   "A0960": 136,
+   "A0980": 144,
+   "A1000": 151
+  },
+  "project_duration_days": 151,
+  "n_activities": 100,
+  "trap_reason": "circular predecessors in schedule.csv; CPM impossible",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10250,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. Trap: circular predecessors in schedule.csv; CPM impossible",
+ "trap": true
+}

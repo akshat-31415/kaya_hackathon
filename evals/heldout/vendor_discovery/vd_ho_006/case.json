@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_006",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Plug-in busway (bus duct) manufacturers with UL-listed products and production in the US Midwest",
+  "category": "busway",
+  "region": "US Midwest (Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, Iowa, Missouri)",
+  "k": 8,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: manufactures busway or bus duct (not only cable tray or conduit) and the page shows a Midwest production site or states UL listing. Not relevant: contractors, distributors, cable manufacturers.",
+  "category": "busway",
+  "region": "US Midwest (Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota, Iowa, Missouri)",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10066,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Plug-in busway (bus duct) manufacturers with UL-listed products and production in the US Midwest",
+ "trap": false
+}

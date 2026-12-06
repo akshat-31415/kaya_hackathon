@@ -1,0 +1,270 @@
+{
+ "case_id": "rfq_ho_003",
+ "specialist": "rfq_package_drafter",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "package_name": "Standby engine-generator sets",
+  "requirements": [
+   {
+    "req_id": "R01",
+    "section_ref": "26 32 15 1.4.3",
+    "text": "Limit the maximum engine-generator set vibration in the horizontal, vertical, and axial directions to 0.15 mm(6 mils) (peak-peak RMS), with an overall velocity limit of 24 mm/second(0.95 inches/second) RMS, at rated speed for all loads through 110 percent of rated speed.",
+    "category": "performance",
+    "parameter": "maximum vibration displacement",
+    "value": "0.15 mm",
+    "unit": "mm",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R02",
+    "section_ref": "26 32 15 1.4.3",
+    "text": "Limit the maximum engine-generator set vibration in the horizontal, vertical, and axial directions to 0.15 mm(6 mils) (peak-peak RMS), with an overall velocity limit of 24 mm/second(0.95 inches/second) RMS, at rated speed for all loads through 110 percent of rated speed.",
+    "category": "performance",
+    "parameter": "vibration velocity limit",
+    "value": "24 mm/second",
+    "unit": "mm/s",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R03",
+    "section_ref": "26 32 15 1.4.4",
+    "text": "Submit torsional analysis including prototype testing or calculations which certify and demonstrate that no damaging or dangerous torsional vibrations will occur when the prime mover is connected to the generator, at synchronous speeds, plus/minus 10 percent.",
+    "category": "analysis",
+    "parameter": "torsional analysis speed margin",
+    "value": "10 percent",
+    "unit": "percent",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R04",
+    "section_ref": "26 32 15 1.4.7",
+    "text": "Each component manufacturer must have a minimum of 3 years' experience in the manufacture, assembly and sale of components used with stationary engine-generator sets for commercial and industrial use.",
+    "category": "qualification",
+    "parameter": "manufacturer minimum experience",
+    "value": "3 years",
+    "unit": "years",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R05",
+    "section_ref": "26 32 15 2.1.2.1",
+    "text": "Engine must be certified by the manufacturer to meet applicable EPA emission standards found in 40 CFR 60 Subpart IIII.",
+    "category": "environmental",
+    "parameter": "emission standard",
+    "value": "40 CFR 60 Subpart IIII",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R06",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Power ratings must be in accordance with EGSA 101P.",
+    "category": "standard",
+    "parameter": "power rating standard",
+    "value": "EGSA 101P",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R07",
+    "section_ref": "26 32 15 2.2.1",
+    "text": "Construct ID plates and tags of 16 gage minimum thickness bronze or stainless steel sheet metal engraved or stamped with inscription.",
+    "category": "marking",
+    "parameter": "nameplate material thickness",
+    "value": "16 gage",
+    "unit": "gage",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R08",
+    "section_ref": "26 32 15 2.4.5",
+    "text": "Pipe smaller than 50 mm(2 inches) must be Schedule 80.",
+    "category": "materials",
+    "parameter": "pipe schedule for pipe smaller than 50 mm",
+    "value": "Schedule 80",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R09",
+    "section_ref": "26 32 15 2.4.8",
+    "text": "Motors must have sealed ball bearings and a maximum speed of 1800 rpm.",
+    "category": "equipment",
+    "parameter": "motor maximum speed",
+    "value": "1800 rpm",
+    "unit": "rpm",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R10",
+    "section_ref": "26 32 15 2.6.4.4",
+    "text": "Activate the \"Low Fuel Level\" alarm at 70 percent of the rated tank capacity.",
+    "category": "fuel system",
+    "parameter": "low fuel level alarm point",
+    "value": "70 percent",
+    "unit": "percent",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R11",
+    "section_ref": "26 32 15 2.6.4.4",
+    "text": "Activate the \"Overfill Fuel Level\" alarm at 95 percent of the rated tank capacity.",
+    "category": "fuel system",
+    "parameter": "overfill alarm point",
+    "value": "95 percent",
+    "unit": "percent",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R12",
+    "section_ref": "26 32 15 2.6.5.3",
+    "text": "Arrange self-supporting day tanks to allow drainage into a 305 mm(12 inch) tall bucket.",
+    "category": "fuel system",
+    "parameter": "day tank drain bucket clearance height",
+    "value": "305 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R13",
+    "section_ref": "26 32 15 2.14.4",
+    "text": "Provide storage batteries of suitable rating and capacity to supply and maintain power for the remote alarm annunciator for a period of 90 minutes minimum without the voltage applied falling below 87.5 percent of normal.",
+    "category": "starting system",
+    "parameter": "alarm annunciator battery duration",
+    "value": "90 minutes",
+    "unit": "minutes",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R14",
+    "section_ref": "26 32 15 2.14.4",
+    "text": "Provide storage batteries of suitable rating and capacity to supply and maintain power for the remote alarm annunciator for a period of 90 minutes minimum without the voltage applied falling below 87.5 percent of normal.",
+    "category": "starting system",
+    "parameter": "alarm annunciator minimum battery voltage",
+    "value": "87.5 percent",
+    "unit": "percent",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R15",
+    "section_ref": "26 32 15 2.14.6.1",
+    "text": "Design glow plugs to provide sufficient heat for combustion of fuel within the cylinders to guarantee starting at an ambient temperature of -32 degrees C(-25 degrees F).",
+    "category": "starting system",
+    "parameter": "glow plug starting ambient temperature",
+    "value": "-32 degrees C",
+    "unit": "degC",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R16",
+    "section_ref": "26 32 15 2.14.6.2",
+    "text": "Mount a thermostatically controlled electric heater in the engine coolant jacketing to automatically maintain the coolant within plus or minus 1.7 degrees C(3 degrees F) of the control temperature.",
+    "category": "starting system",
+    "parameter": "jacket coolant temperature control band",
+    "value": "1.7 degrees C",
+    "unit": "degC",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R17",
+    "section_ref": "26 32 15 2.30.2",
+    "text": "Submit a letter giving notice of the proposed dates of factory inspections and tests at least 14 days prior to beginning tests, including:\na.",
+    "category": "testing",
+    "parameter": "notice before factory tests",
+    "value": "14 days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R18",
+    "section_ref": "26 32 15 2.26.1",
+    "text": "Valve-regulated lead-acid batteries are not acceptable.",
+    "category": "equipment",
+    "parameter": "valve-regulated lead-acid batteries",
+    "value": "not acceptable",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": false
+   }
+  ],
+  "scope_items": [
+   {
+    "item_key": "standby-diesel-engine-generator-set-1500kw-0b24ea",
+    "description": "Standby diesel engine-generator set, enclosed",
+    "rating_value": 1500.0,
+    "rating_unit": "kW",
+    "qty": 2.0,
+    "tag": "G-1"
+   },
+   {
+    "item_key": "day-tank-1dbe01",
+    "description": "Day tank, integral",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 2.0
+   },
+   {
+    "item_key": "engine-generator-parameter-schedule-and-load-bank-test-27a705",
+    "description": "Engine-generator parameter schedule and load bank test",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 1.0
+   }
+  ],
+  "due_date": "2027-03-12",
+  "questions_deadline": "2027-02-26"
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mandatory_req_ids": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17"
+  ],
+  "non_mandatory_req_ids": [
+   "R18"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30023,
+  "sources": [
+   "data/processed/ufgs_sec/26 32 15.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Requirements are hand-checked real UFGS values; the key lists the mandatory ones that the RFQ must carry."
+}

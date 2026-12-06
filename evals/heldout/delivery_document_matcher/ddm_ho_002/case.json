@@ -1,0 +1,139 @@
+{
+ "case_id": "ddm_ho_002",
+ "specialist": "delivery_document_matcher",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "delivery_doc": {
+   "path": "docs/delivery_ticket_scan.png",
+   "title": "Delivery ticket"
+  },
+  "pos": [
+   {
+    "po_number": "PO-41004",
+    "vendor": {
+     "name": "Liokionon Power Equipment"
+    },
+    "lines": [
+     {
+      "line": "1",
+      "item_key": "distribution-transformer-dry-type-500kva-d85265",
+      "description": "Distribution transformer, dry type, 500 kVA, model LIO-445G",
+      "qty": 12.0,
+      "unit_price": 26650.76,
+      "promised_date": "2027-09-06",
+      "need_date": "2027-09-20"
+     },
+     {
+      "line": "2",
+      "item_key": "automatic-transfer-switch-800a-e1492c",
+      "description": "Automatic transfer switch, 800 A, model LIO-553F",
+      "qty": 10.0,
+      "unit_price": 19030.84,
+      "promised_date": "2027-05-10",
+      "need_date": "2027-05-24"
+     },
+     {
+      "line": "3",
+      "item_key": "cable-tray-ladder-type-24-in-3d1b5c",
+      "description": "Cable tray, ladder type, 24 in., model LIO-773F",
+      "qty": 2.0,
+      "unit_price": 39929.99,
+      "promised_date": "2027-08-16",
+      "need_date": "2027-08-30"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-45275",
+    "vendor": {
+     "name": "Liokionon Power Equipment"
+    },
+    "lines": [
+     {
+      "line": "1",
+      "item_key": "metering-cubicle-600a-c3c7bc",
+      "description": "Metering cubicle, 600 A, model LIO-465D",
+      "qty": 3.0,
+      "unit_price": 35725.37,
+      "promised_date": "2027-09-20",
+      "need_date": "2027-10-04"
+     },
+     {
+      "line": "2",
+      "item_key": "power-factor-correction-bank-300kvar-aa2228",
+      "description": "Power factor correction bank, 300 kVAR, model LIO-732D",
+      "qty": 10.0,
+      "unit_price": 6098.38,
+      "promised_date": "2027-08-23",
+      "need_date": "2027-09-06"
+     },
+     {
+      "line": "3",
+      "item_key": "panelboard-42-circuit-225a-58f34c",
+      "description": "Panelboard, 42 circuit, 225 A, model LIO-832D",
+      "qty": 4.0,
+      "unit_price": 27665.4,
+      "promised_date": "2027-09-13",
+      "need_date": "2027-09-27"
+     }
+    ]
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "lines": [
+   {
+    "doc_line": "1",
+    "po_number": "PO-45275",
+    "po_line": "3",
+    "status": "model_mismatch"
+   },
+   {
+    "doc_line": "2",
+    "po_number": "PO-41004",
+    "po_line": "3",
+    "status": "match"
+   },
+   {
+    "doc_line": "3",
+    "po_number": "PO-41004",
+    "po_line": "1",
+    "status": "qty_mismatch"
+   },
+   {
+    "doc_line": "4",
+    "po_number": "PO-45275",
+    "po_line": "2",
+    "status": "match"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30122,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/delivery_ticket_scan.png",
+    "text": "Panelboard, 42 circuit, 225 A, model LIO-832A"
+   },
+   {
+    "doc": "docs/delivery_ticket_scan.png",
+    "text": "Cable tray, ladder type, 24 in., model LIO-773F"
+   },
+   {
+    "doc": "docs/delivery_ticket_scan.png",
+    "text": "Distribution transformer, dry type, 500 kVA, model LIO-445G"
+   },
+   {
+    "doc": "docs/delivery_ticket_scan.png",
+    "text": "Power factor correction bank, 300 kVAR, model LIO-732D"
+   }
+  ],
+  "doc_format": "png"
+ },
+ "notes": "Delivery ticket rendered from two of our own POs, with a qty difference, a model or rating difference and (case 1) an item on no PO."
+}

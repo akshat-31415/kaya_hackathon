@@ -1,0 +1,7 @@
+{
+ "from": "sales@gaidrondrim.example",
+ "to": "procurement@buyer.example",
+ "date": "2027-02-10",
+ "subject": "Offer RFQ-218-35: standby generator package",
+ "body": "Dear buyer,\n\nPlease find our offer for the standby generator package (ref RFQ-218-35), price $704,265.54.\n\n- Payment of 20 percent of the order value on acceptance is a condition of this offer.\n- Our interpretation of the specification is that bypass switching is required for the main units only.\n- Alternate A: an extended 3-year parts warranty is available for an additional $6,750.\n- This offer is conditional on award of the complete package.\n- We have read the specification as requiring one set of operation and maintenance manuals.\n- Pricing is exclusive of travel for factory witness testing.\n- We have not priced field wiring and conduit.\n- Pricing is exclusive of concrete housekeeping pads.\n- The quotation expires 30 days after the closing date.\n\nRegards,\nSales desk, Gaidrondrim Backup Power\n\n-- \nSynthetic test document, Kaya hackathon"
+}

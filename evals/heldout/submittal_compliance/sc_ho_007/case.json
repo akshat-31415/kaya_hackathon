@@ -1,0 +1,237 @@
+{
+ "case_id": "sc_ho_007",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 36 23 2.1.4",
+    "text": "Transfer to alternate source time delay must be adjustable 0 to 5 minutes.",
+    "category": "performance",
+    "parameter": "transfer time delay range",
+    "value": "0",
+    "unit": "min",
+    "comparator": "range",
+    "value_max": "5",
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 36 23 2.1.5",
+    "text": "Re-transfer to normal source time delay must be adjustable 0 to 30 minutes.",
+    "category": "performance",
+    "parameter": "retransfer time delay range",
+    "value": "0",
+    "unit": "min",
+    "comparator": "range",
+    "value_max": "30",
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 36 23 2.1.1",
+    "text": "Undervoltage sensing dropout must be adjustable 75 to 98 percent of nominal.",
+    "category": "performance",
+    "parameter": "undervoltage dropout range",
+    "value": "75",
+    "unit": "%",
+    "comparator": "range",
+    "value_max": "98",
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 36 23 2.6.1",
+    "text": "A prototype of the ATS must be factory tested in accordance with UL 1008.",
+    "category": "compliance",
+    "parameter": "prototype test standard",
+    "value": "UL 1008",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 36 23 2.5",
+    "text": "Remote annunciator touchscreen must be at least 7 inches.",
+    "category": "performance",
+    "parameter": "annunciator screen size",
+    "value": "7",
+    "unit": "in",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 36 23 2.1.16",
+    "text": "Controller must include positive and negative sequence voltage detection (voltage unbalance).",
+    "category": "compliance",
+    "parameter": "voltage unbalance sensing",
+    "value": "positive and negative sequence",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 36 23 2.1.17",
+    "text": "ATS must be available in closed-transition operation.",
+    "category": "compliance",
+    "parameter": "closed transition",
+    "value": "closed transition",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 36 23 2.3",
+    "text": "Enclosure must be NEMA 250 Type 3R.",
+    "category": "compliance",
+    "parameter": "enclosure type",
+    "value": "NEMA 3R",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 36 23 2.1.8",
+    "text": "Engine starting contacts must be rated 5 A at 250 VAC minimum.",
+    "category": "performance",
+    "parameter": "engine start contact rating",
+    "value": "5",
+    "unit": "A",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 36 23 2.1.6",
+    "text": "Provide a programmable exerciser.",
+    "category": "compliance",
+    "parameter": "exerciser",
+    "value": "programmable",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/datasheet_page1.png",
+    "title": "Data sheet page 1"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 36 23 2.1.4",
+    "parameter": "transfer time delay range",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 36 23 2.1.5",
+    "parameter": "retransfer time delay range",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 36 23 2.1.1",
+    "parameter": "undervoltage dropout range",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 36 23 2.6.1",
+    "parameter": "prototype test standard",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 36 23 2.5",
+    "parameter": "annunciator screen size",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 36 23 2.1.16",
+    "parameter": "voltage unbalance sensing",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 36 23 2.1.17",
+    "parameter": "closed transition",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 36 23 2.3",
+    "parameter": "enclosure type",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 36 23 2.1.8",
+    "parameter": "engine start contact rating",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 36 23 2.1.6",
+    "parameter": "exerciser",
+    "status": "complies"
+   }
+  ],
+  "wrong_product": false,
+  "counts": {
+   "complies": 6,
+   "deviates": 2,
+   "missing": 2,
+   "not_applicable": 0
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10217,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [
+   "0 to 10 minutes",
+   "4.3 inch",
+   "NEMA 3R"
+  ],
+  "absent_patterns": [
+   "unbalance|sequence",
+   "closed.transition"
+  ],
+  "png_text_file": "pngtext/sc_ho_007__datasheet_page1.png.txt"
+ },
+ "notes": "Synthetic ATS data sheet rendered to a PNG (no text layer) against requirements anchored on real 26 36 23 paragraphs.",
+ "trap": false
+}

@@ -1,0 +1,75 @@
+{
+ "case_id": "cc_ho_002",
+ "specialist": "certification_check",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "product": {
+   "item_key": "diesel-generator-set-3000-0kw-064963",
+   "description": "Diesel generator set",
+   "manufacturer": "Kohler",
+   "model": "KD3000",
+   "rating_value": 3000.0,
+   "rating_unit": "kW"
+  },
+  "claimed": [
+   "cULus listing (UL 2200)",
+   "IBC seismic certification",
+   "ISO 9001",
+   "OSHPD pre-approval",
+   "EPA Tier 4 Final",
+   "ISO 14001"
+  ],
+  "docs": [
+   {
+    "path": "docs/kohler_KD3000.pdf",
+    "title": "Kohler KD3000 spec sheet"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "certs": {
+   "cULus listing (UL 2200)": "confirmed",
+   "IBC seismic certification": "confirmed",
+   "ISO 9001": "confirmed",
+   "OSHPD pre-approval": "confirmed",
+   "EPA Tier 4 Final": "contradicted",
+   "ISO 14001": "not_found"
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30162,
+  "sources": [
+   "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/kohler_KD3000.pdf",
+    "text": "cULus listing (UL 2200"
+   },
+   {
+    "doc": "docs/kohler_KD3000.pdf",
+    "text": "IBC Seismic Certification"
+   },
+   {
+    "doc": "docs/kohler_KD3000.pdf",
+    "text": "certified to ISO 9001"
+   },
+   {
+    "doc": "docs/kohler_KD3000.pdf",
+    "text": "OSHPD"
+   },
+   {
+    "doc": "docs/kohler_KD3000.pdf",
+    "text": "Tier 2 EPA-Certified for Stationary Emergency Applications"
+   }
+  ],
+  "absent_facts": [
+   "14001"
+  ]
+ },
+ "notes": "Real held-out data sheet. The sheet states Tier 2 EPA certification, which contradicts the claimed Tier 4 Final; ISO 14001 is not mentioned."
+}

@@ -1,0 +1,202 @@
+{
+ "case_id": "srb_ho_002",
+ "specialist": "submittal_register_builder",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "spec_docs": [
+   {
+    "path": "docs/26_12_19.SEC",
+    "title": "UFGS 26 12 19"
+   },
+   {
+    "path": "docs/26_35_43.SEC",
+    "title": "UFGS 26 35 43"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "submittals": [
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-02",
+    "description": "Pad-mounted Transformer Drawings",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-03",
+    "description": "Pad-mounted Transformers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-06",
+    "description": "Acceptance Checks and Tests",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-07",
+    "description": "Transformer Efficiencies",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-09",
+    "description": "Transformer Test Schedule",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-09",
+    "description": "Design Tests",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-09",
+    "description": "Routine and Other Tests",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 12 19",
+    "sd_type": "SD-10",
+    "description": "Transformer(s), Data Package 5",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-02",
+    "description": "Converter Drawings",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-03",
+    "description": "Converter",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-03",
+    "description": "Aircraft Power Cable Assembly",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-03",
+    "description": "28 VDC Aircraft Power Cable Assembly",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-03",
+    "description": "Remote Monitoring and Control Panel",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-06",
+    "description": "Work Plan",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-06",
+    "description": "Routine Factory Test Plan",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-06",
+    "description": "Special Factory Test Plan",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-06",
+    "description": "Factory Test Schedule",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-06",
+    "description": "Routine Factory Tests Certification",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-06",
+    "description": "Special Factory Tests Certification",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-07",
+    "description": "Qualifications of Manufacturer",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-07",
+    "description": "Nationally Recognized Testing Laboratory (NRTL) Listing",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-09",
+    "description": "Field Test Plan",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-09",
+    "description": "Field Test Schedule",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-09",
+    "description": "Field Test Certification",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-09",
+    "description": "Training Syllabus",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-10",
+    "description": "Converter O&MM, Data Package 5",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-10",
+    "description": "Preliminary Converter O&MM, Data Package 5",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 35 43",
+    "sd_type": "SD-10",
+    "description": "Remote Monitoring and Control Panel, Data Package 5",
+    "government_approval": true
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30012,
+  "sources": [
+   "data/processed/ufgs_sec/26 12 19.SEC",
+   "data/processed/ufgs_sec/26 35 43.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Key is the deterministic parse of the SUBMITTALS paragraph of real held-out UFGS sections (data/processed/ufgs_parsed)."
+}

@@ -1,0 +1,288 @@
+{
+ "case_id": "rfq_ho_002",
+ "specialist": "rfq_package_drafter",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "package_name": "Automatic transfer switches",
+  "requirements": [
+   {
+    "req_id": "R01",
+    "section_ref": "26 36 23 1.4.1",
+    "text": "Submit proof of listing by UL 1008.",
+    "category": "standard",
+    "parameter": "listing standard",
+    "value": "UL 1008",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R02",
+    "section_ref": "26 36 23 1.4.2",
+    "text": "Provide a nameplate of corrosion-resistant material with not less than 3 mm(1/8 inch) tall characters showing manufacturer's name and equipment ratings.",
+    "category": "marking",
+    "parameter": "nameplate character height",
+    "value": "3 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R03",
+    "section_ref": "26 36 23 1.4.4",
+    "text": "Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.",
+    "category": "qualification",
+    "parameter": "years in commercial use before bid opening",
+    "value": "2 years",
+    "unit": "years",
+    "comparator": "min",
+    "mandatory": false
+   },
+   {
+    "req_id": "R04",
+    "section_ref": "26 36 23 1.4.4.2",
+    "text": "Products manufactured more than 1 years prior to date of delivery to site are not acceptable.",
+    "category": "qualification",
+    "parameter": "maximum age of equipment at delivery",
+    "value": "1 years",
+    "unit": "years",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R05",
+    "section_ref": "26 36 23 1.6",
+    "text": "Operating altitude: Sea level to 1,000 meters(3,300 ft).",
+    "category": "environment",
+    "parameter": "operating altitude",
+    "value": "1,000 meters",
+    "unit": "m",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R06",
+    "section_ref": "26 36 23 1.6",
+    "text": "Operating relative humidity: 0 to 90 percent, without condensation.",
+    "category": "environment",
+    "parameter": "operating relative humidity",
+    "value": "0 to 90 percent",
+    "unit": "percent",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R07",
+    "section_ref": "26 36 23 2.1.1",
+    "text": "Provide sensing circuit with adjustable dropout, 75-98 percent of nominal value and adjustable pickup, 85-100 percent of nominal value.",
+    "category": "performance",
+    "parameter": "undervoltage dropout adjustment range",
+    "value": "75-98 percent",
+    "unit": "percent",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R08",
+    "section_ref": "26 36 23 2.1.1",
+    "text": "Provide sensing circuit with adjustable dropout, 75-98 percent of nominal value and adjustable pickup, 85-100 percent of nominal value.",
+    "category": "performance",
+    "parameter": "undervoltage pickup adjustment range",
+    "value": "85-100 percent",
+    "unit": "percent",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R09",
+    "section_ref": "26 36 23 2.1.2",
+    "text": "Engine starting control contacts with adjustable commit-to-start delay circuit, 0.0-6.0 seconds.",
+    "category": "performance",
+    "parameter": "commit-to-start delay adjustment range",
+    "value": "0.0-6.0 seconds",
+    "unit": "seconds",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R10",
+    "section_ref": "26 36 23 2.1.3",
+    "text": "Provide pickup frequency that is adjustable from 90-97 percent of nominal.",
+    "category": "performance",
+    "parameter": "frequency pickup adjustment range",
+    "value": "90-97 percent",
+    "unit": "percent",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R11",
+    "section_ref": "26 36 23 2.1.4",
+    "text": "Transfer to alternate power source time delay for transfer switches as indicated, adjustable 0-5 minutes.",
+    "category": "performance",
+    "parameter": "transfer to alternate source time delay range",
+    "value": "0-5 minutes",
+    "unit": "minutes",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R12",
+    "section_ref": "26 36 23 2.1.5",
+    "text": "Re-transfer to normal source time delay, adjustable 0-30 minutes.",
+    "category": "performance",
+    "parameter": "re-transfer to normal source time delay range",
+    "value": "0-30 minutes",
+    "unit": "minutes",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R13",
+    "section_ref": "26 36 23 2.1.6",
+    "text": "Running periods are adjustable from 10-30 minutes.",
+    "category": "performance",
+    "parameter": "exerciser running period range",
+    "value": "10-30 minutes",
+    "unit": "minutes",
+    "comparator": "range",
+    "mandatory": true
+   },
+   {
+    "req_id": "R14",
+    "section_ref": "26 36 23 2.1.6",
+    "text": "Factory settings are for 7-day exercise cycle, 20 minute running period and 5-minute cool-down period.",
+    "category": "performance",
+    "parameter": "exerciser factory exercise cycle",
+    "value": "7-day exercise cycle",
+    "unit": "days",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R15",
+    "section_ref": "26 36 23 2.5",
+    "text": "Minimum screen size is (7 inches)175 mm.",
+    "category": "performance",
+    "parameter": "remote annunciator minimum screen size",
+    "value": "175 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R16",
+    "section_ref": "26 36 23 2.6.1",
+    "text": "A prototype of specified ATS is to be factory tested in accordance with UL 1008.",
+    "category": "testing",
+    "parameter": "prototype factory test standard",
+    "value": "UL 1008",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R17",
+    "section_ref": "26 36 23 3.3",
+    "text": "Give Contracting Officer 15 days notice of dates and times scheduled for tests which require the presence of the Contracting Officer.",
+    "category": "testing",
+    "parameter": "notice to Contracting Officer before tests",
+    "value": "15 days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R18",
+    "section_ref": "26 36 23 3.3.3",
+    "text": "After Substantial Completion, but not more than 60 days after Final Acceptance, perform an infrared scan of each switch.",
+    "category": "testing",
+    "parameter": "infrared scan deadline after Final Acceptance",
+    "value": "60 days",
+    "unit": "days",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R19",
+    "section_ref": "26 36 23 3.3.3",
+    "text": "Follow-up Infrared Scanning: Perform an additional follow-up infrared scan of each switch 11 months after acceptance.",
+    "category": "testing",
+    "parameter": "follow-up infrared scan timing",
+    "value": "11 months",
+    "unit": "months",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R20",
+    "section_ref": "26 36 23 3.4",
+    "text": "Provide 4 hours of training to maintenance personnel on the proper operation, maintenance and adjustment of the automatic transfer switch.[ Coordinate this training with that of the generator equipment.]",
+    "category": "training",
+    "parameter": "operator training duration",
+    "value": "4 hours",
+    "unit": "hours",
+    "comparator": "min",
+    "mandatory": true
+   }
+  ],
+  "scope_items": [
+   {
+    "item_key": "automatic-transfer-switch-800a-f02d73",
+    "description": "Automatic transfer switch, 4-pole with bypass/isolation",
+    "rating_value": 800.0,
+    "rating_unit": "A",
+    "qty": 2.0,
+    "tag": "ATS-1"
+   },
+   {
+    "item_key": "remote-annunciator-panel-6f3b92",
+    "description": "Remote annunciator panel",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 1.0,
+    "tag": "RAP-1"
+   }
+  ],
+  "due_date": "2027-03-05",
+  "questions_deadline": "2027-02-19"
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mandatory_req_ids": [
+   "R01",
+   "R02",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20"
+  ],
+  "non_mandatory_req_ids": [
+   "R03"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30022,
+  "sources": [
+   "data/processed/ufgs_sec/26 36 23.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Requirements are hand-checked real UFGS values; the key lists the mandatory ones that the RFQ must carry."
+}

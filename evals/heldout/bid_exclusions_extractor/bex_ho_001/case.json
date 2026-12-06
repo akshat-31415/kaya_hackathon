@@ -1,0 +1,96 @@
+{
+ "case_id": "bex_ho_001",
+ "specialist": "bid_exclusions_extractor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_doc": {
+   "path": "docs/bid_letter.pdf",
+   "title": "Bid from Cation Power Products"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "bidder": "Cation Power Products",
+  "items": [
+   {
+    "type": "alternate",
+    "text_contains": "deduct $17,250 if the buyer collects"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "painting of touch-up damage after delivery"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "seismic anchorage design and calculations"
+   },
+   {
+    "type": "condition",
+    "text_contains": "firm delivery site"
+   },
+   {
+    "type": "assumption",
+    "text_contains": "factory acceptance testing is witnessed on a single day"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "protective relay settings and coordination study"
+   },
+   {
+    "type": "exclusion",
+    "text_contains": "field wiring and conduit"
+   },
+   {
+    "type": "validity",
+    "text_contains": "valid for 60 days"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30071,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "deduct $17,250 if the buyer collects"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "painting of touch-up damage after delivery"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "seismic anchorage design and calculations"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "firm delivery site"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "factory acceptance testing is witnessed on a single day"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "protective relay settings and coordination study"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "field wiring and conduit"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "valid for 60 days"
+   },
+   {
+    "doc": "docs/bid_letter.pdf",
+    "text": "Cation Power Products"
+   }
+  ],
+  "doc_format": "pdf"
+ },
+ "notes": "Seeded qualifications of 6-9 statements across types, some hidden in running prose among clean sentences."
+}

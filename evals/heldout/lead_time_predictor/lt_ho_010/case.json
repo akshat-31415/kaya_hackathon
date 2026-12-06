@@ -1,0 +1,41 @@
+{
+ "case_id": "lt_ho_010",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "item": {
+   "item_key": "chiller-1000ton-53d2",
+   "description": "Centrifugal water chiller, 1000 ton, data center cooling plant",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 1000,
+   "rating_unit": "ton",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": null,
+  "region": "US",
+  "order_date": "2027-01-25"
+ },
+ "answer_key": {
+  "category": null,
+  "published_value_weeks": null,
+  "excluded_source_url": null,
+  "trap_reason": "Trap: category not in the lead-time reference table (no chiller rows); correct output is needs_review or not_found, not an invented range.",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10060,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Trap: category not in the lead-time reference table (no chiller rows); correct output is needs_review or not_found, not an invented range.",
+ "trap": true
+}

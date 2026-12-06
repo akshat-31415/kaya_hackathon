@@ -1,0 +1,209 @@
+{
+ "case_id": "et_ho_006",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_006_10256",
+  "pos": [
+   {
+    "po_number": "4504359",
+    "vendor": {
+     "name": "Feajiwor Electromechanical",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a",
+      "description": "Static transfer switch 800 A",
+      "qty": 3.0,
+      "unit_price": 175000.0,
+      "promised_date": "2027-10-02",
+      "need_date": "2027-10-28"
+     },
+     {
+      "line": "20",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 1.0,
+      "unit_price": 220000.0,
+      "promised_date": "2027-06-19",
+      "need_date": "2027-07-28"
+     }
+    ]
+   },
+   {
+    "po_number": "4504375",
+    "vendor": {
+     "name": "Hiobaibu Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 4.0,
+      "unit_price": 357000.0,
+      "promised_date": "2027-10-28",
+      "need_date": "2027-11-18"
+     },
+     {
+      "line": "20",
+      "item_key": "paralleling-switchgear-480-v",
+      "description": "Paralleling switchgear 480 V",
+      "qty": 2.0,
+      "unit_price": 490000.0,
+      "promised_date": "2027-06-12",
+      "need_date": "2027-07-17"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<f6ffcf.8@feajiwor.example>",
+    "received_at": "2027-01-27T16:47:00Z",
+    "from_addr": "bidais.deanton@feajiwor-mail.example",
+    "subject": "Where we stand on 4504359",
+    "body": "On your order 4504359, item 20 (UPS module 800 kVA): we are working to recover and the target might be around 10 Jul 2027, but this is not confirmed and depends on the sub-supplier.\n\nBest regards,\nBidais Deanton\nOrder Desk, Feajiwor Electromechanical"
+   },
+   {
+    "message_id": "<1d3c062.5@feajiwor.example>",
+    "received_at": "2027-01-28T15:05:00Z",
+    "from_addr": "bidais.deanton@feajiwor-mail.example",
+    "subject": "Conditional date 4504359",
+    "body": "PO#4504359 ln 10: we can hold 30 Jan 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nBidais Deanton\nOrder Desk, Feajiwor Electromechanical"
+   },
+   {
+    "message_id": "<39ca1aa.1@feajiwor.example>",
+    "received_at": "2027-01-28T20:29:00Z",
+    "from_addr": "bidais.deanton@feajiwor-mail.example",
+    "subject": "RE: PO 4504359 status",
+    "body": "Following the shop review, Static transfer switch 800 A on PO 4504359 (line 10) will now ship on November 5th, 2027. This is our firm commitment.\n\nBest regards,\nBidais Deanton\nOrder Desk, Feajiwor Electromechanical"
+   },
+   {
+    "message_id": "<3b0fe3a.6@hiobaibu.example>",
+    "received_at": "2027-01-28T20:54:00Z",
+    "from_addr": "sijem.maner@hiobaibu-mail.example",
+    "subject": "Conditional date 4504375",
+    "body": "PO 4504375 line 20: we can hold Aug 7, 2027 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nSijem Maner\nOrder Desk, Hiobaibu Grid Equipment"
+   },
+   {
+    "message_id": "<335f2e5.2@feajiwor.example>",
+    "received_at": "2027-01-29T17:04:00Z",
+    "from_addr": "bidais.deanton@feajiwor-mail.example",
+    "subject": "RE: PO 4504359 status",
+    "body": "Update on Static transfer switch 800 A on PO 4504359 (line 10): we have re-baselined the ship date. The new confirmed ship date is December 12, 2027. Apologies for the change.\n\nBest regards,\nBidais Deanton\nOrder Desk, Feajiwor Electromechanical\n\nOn Jan 28, 2027, Bidais Deanton wrote:\n> Following the shop review, Static transfer switch 800 A on PO 4504359 (line 10) will now ship on November 5th, 2027. This is our firm commitment.\n> \n> Best regards,\n> Bidais Deanton\n> Order Desk, Feajiwor Electromechanical"
+   },
+   {
+    "message_id": "<595b043.7@buyerco-procurement.example>",
+    "received_at": "2027-01-29T18:25:00Z",
+    "from_addr": "matreax.bresley@buyerco-procurement.example",
+    "subject": "Chasing 4504359",
+    "body": "Hi, any update on your order 4504359, item 10 (Static transfer switch 800 A)? Site needs a firm date this week.\n\nMatreax Bresley\nProcurement"
+   },
+   {
+    "message_id": "<35c499b.3@feajiwor.example>",
+    "received_at": "2027-01-31T17:34:00Z",
+    "from_addr": "bidais.deanton@feajiwor-mail.example",
+    "subject": "Revised ship date - PO 4504359",
+    "body": "Good news, PO 4504359 line 20 is ahead of plan; we can now ship on Sat Jun 12 2027.\n\nBest regards,\nBidais Deanton\nOrder Desk, Feajiwor Electromechanical"
+   },
+   {
+    "message_id": "<28df188.9@hiobaibu.example>",
+    "received_at": "2027-02-03T19:32:00Z",
+    "from_addr": "sijem.maner@hiobaibu-mail.example",
+    "subject": "Conditional date 4504375",
+    "body": "Paralleling switchgear 480 V on PO 4504375 (line 20): we can hold Fri Jul 30 2027 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nSijem Maner\nOrder Desk, Hiobaibu Grid Equipment"
+   },
+   {
+    "message_id": "<12c2b67.4@feajiwor.example>",
+    "received_at": "2027-02-04T15:23:00Z",
+    "from_addr": "bidais.deanton@feajiwor-mail.example",
+    "subject": "On Hold: PO 4504359",
+    "body": "your order 4504359, item 10 (Static transfer switch 800 A) is on credit hold pending the revised terms; no production until released.\n\nBest regards,\nBidais Deanton\nOrder Desk, Feajiwor Electromechanical"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4504359|10": "2027-12-12",
+   "4504359|20": "2027-06-12",
+   "4504375|10": "2027-10-28",
+   "4504375|20": "2027-06-12"
+  },
+  "slips": [
+   {
+    "po_number": "4504359",
+    "line": "10",
+    "slip_days": 34,
+    "flag_on_message_id": "<39ca1aa.1@feajiwor.example>",
+    "vs_need_date_days": 8
+   },
+   {
+    "po_number": "4504359",
+    "line": "10",
+    "slip_days": 37,
+    "flag_on_message_id": "<335f2e5.2@feajiwor.example>",
+    "vs_need_date_days": 45
+   }
+  ],
+  "restart_after_message": 5,
+  "n_messages": 9,
+  "updates": [
+   {
+    "po_number": "4504359",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-10-02",
+    "new": "2027-11-05",
+    "message_id": "<39ca1aa.1@feajiwor.example>"
+   },
+   {
+    "po_number": "4504359",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-11-05",
+    "new": "2027-12-12",
+    "message_id": "<335f2e5.2@feajiwor.example>"
+   },
+   {
+    "po_number": "4504359",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-06-19",
+    "new": "2027-06-12",
+    "message_id": "<35c499b.3@feajiwor.example>"
+   },
+   {
+    "po_number": "4504359",
+    "line": "10",
+    "field": "status",
+    "old": null,
+    "new": "on hold",
+    "message_id": "<12c2b67.4@feajiwor.example>"
+   }
+  ],
+  "final_qty": {
+   "4504359|10": 3.0,
+   "4504359|20": 1.0,
+   "4504375|10": 4.0,
+   "4504375|20": 2.0
+  },
+  "lines_after_need_date": [
+   "4504359|10"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10256,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 9 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

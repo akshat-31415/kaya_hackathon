@@ -1,0 +1,866 @@
+{
+ "section_number": "26 28 00.00 10",
+ "title": "MOTOR CONTROL CENTERS, SWITCHBOARDS AND PANELBOARDS",
+ "paragraphs": [
+  {
+   "ref": "1.1",
+   "part": 1,
+   "title": "SUMMARY",
+   "text": "These specifications include the design, fabrication, assembly, wiring, testing, and delivery of the items of equipment and accessories and spare parts listed in the Schedule and shown on the drawings."
+  },
+  {
+   "ref": "1.2",
+   "part": 1,
+   "title": "REFERENCES",
+   "text": "The publications listed below form a part of this specification to the extent referenced. The publications are referred to within the text by the basic designation only.\nAMERICAN NATIONAL STANDARDS INSTITUTE (ANSI)\nANSI C12.1 (2026) Electric Meters - Code for Electricity Metering\nAMERICAN SOCIETY OF MECHANICAL ENGINEERS (ASME)\nASME B1.1 (2024) Unified Inch Screw Threads (UN, UNR, and UNJ Thread Form)\nASME B1.20.1 (2013; R 2018) Pipe Threads, General Purpose (Inch)\nASME B1.20.2M (2006; R 2011) Pipe Threads, 60 Deg. General Purpose (Metric)\nASTM INTERNATIONAL (ASTM)\nASTM A780/A780M (2020) Standard Practice for Repair of Damaged and Uncoated Areas of Hot-Dip Galvanized Coatings\nASTM B187/B187M (2020) Standard Specification for Copper, Bus Bar, Rod and Shapes and General Purpose Rod, Bar and Shapes\nASTM B317/B317M (2023) Standard Specification for Aluminum-Alloy Extruded Bar, Rod, Tube, Pipe, Structural Profiles, and Profiles for Electrical Purposes (Bus Conductor)\nASTM D877 (2002; R 2007) Standard Test Method for Dielectric Breakdown Voltage of Insulating Liquids Using Disk Electrodes\nASTM D923 (2007) Standard Practice for Sampling Electrical Insulating Liquids\nASTM D924 (2008) Standard Test Method for Dissipation Factor (or Power Factor) and Relative Permittivity (Dielectric Constant) of Electrical Insulating Liquids\nASTM D971 (2020) Standard Test Method for Interfacial Tension of Insulating Liquids Against Water by the Ring Method\nASTM D974 (2014; E 2016) Standard Test Method for Acid and Base Number by Color-Indicator Titration\nASTM D1500 (2012; R 2017) Standard Test Method for ASTM Color of Petroleum Products (ASTM Color Scale)\nASTM D1524 (2015; R 2022) Standard Test Method for Visual Examination of Used Electrical Insulating Liquids in the Field\nASTM D1533 (2012) Standard Test Method for Water in Insulating Liquids by Coulometric Karl Fischer Titration\nINSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS (IEEE)\nIEEE 81 (2025) IEEE Guide for Measuring Earth Resistivity, Ground Impedance, and Earth\nIEEE C2 (2023; ERTA 1 2023; ERTA 2-3 2025) National Electrical Safety Code\nIEEE C37.04 (2018; Erta 2019; Corr 2021) Ratings and Requirements for AC High-Voltage Circuit Breakers with Rated Maximum Voltage Above 1000 V Corrigendum 1\nIEEE C57.13 (2016) Standard Requirements for Instrument Transformers\nINTERNATIONAL ELECTRICAL TESTING ASSOCIATION (NETA)\nNETA ATS (2025) Standard for Acceptance Testing Specifications for Electrical Power Equipment and Systems\nNATIONAL ELECTRICAL MANUFACTURERS ASSOCIATION (NEMA)\nNEMA C12.4 (1984; R 2011) Registers - Mechanical Demand\nNEMA ICS 1 (2022) Standard for Industrial Control and Systems: General Requirements\nNEMA ICS 2 (2000; R 2020) Industrial Control and Systems Controllers, Contactors, and Overload Relays Rated 600 V\nNEMA ICS 4 (2015) Application Guideline for Terminal Blocks\nNEMA ICS 6 (1993; R 2016) Industrial Control and Systems: Enclosures\nNEMA PB 1 (2011) Panelboards\nNEMA PB 2 (2011) Deadfront Distribution Switchboards\nNEMA ST 20 (2014) Dry-Type Transformers for General Applications\nNEMA/ANSI C12.10 (2011; R 2021) Physical Aspects of Watthour Meters - Safety Standard\nNEMA/ANSI C12.11 (2024) Instrument Transformers for Revenue Metering, 10 kV BIL through 350 kV BIL (0.6 kV NSV through 69 kV NSV)\nNATIONAL FIRE PROTECTION ASSOCIATION (NFPA)\nNFPA 70 (2026; TIA 26-1; ERTA 26-1; TIA 26-2; TIA 26-3; TIA 26-4; TIA 26-5; TIA 26-6; TIA 26-7; ERTA 26-2; ERTA 26-3) National Electrical Code\nU.S. DEPARTMENT OF DEFENSE (DOD)\nDOD 8510.01 (2022) Risk Management Framework (RMF) for DoD Systems\nDODI 8500.01 (2014) Cybersecurity\nUL SOLUTIONS (UL)\nUL 44 (2018; Reprint Oct 2025 ) UL Standard for Safety Thermoset-Insulated Wires and Cables\nUL 50 (2024) UL Standard for Safety Enclosures for Electrical Equipment, Non-Environmental Considerations\nUL 67 (2018; Reprint Aug 2025) UL Standard for Safety Panelboards\nUL 467 (2022) UL Standard for Safety Grounding and Bonding Equipment\nUL 489 (2025) UL Standard for Safety Molded-Case Circuit Breakers, Molded-Case Switches and Circuit-Breaker Enclosures\nUL 508 (2018; Reprint Jul 2021) UL Standard for Safety Industrial Control Equipment\nUL 845 (2021; Reprint Feb 2025) UL Standard for Safety Motor Control Centers\nUL 891 (2019; Reprint Mar 2025) UL Standard for Safety Switchboards\nUL 1063 (2017; Reprint Jun 2022) UL Standard for Safety Machine-Tool Wires and Cables"
+  },
+  {
+   "ref": "1.3",
+   "part": 1,
+   "title": "SUBMITTALS",
+   "text": "Government approval is required for submittals with a \"G\" or \"S\" classification. Submittals not having a \"G\" or \"S\" classification are for Contractor Quality Control approval. Submittals not having a \"G\" or \"S\" classification are for information only. When used, a code following the \"G\" classification identifies the office that will review the submittal for the Government. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:\nSD-02 Shop Drawings\nDrawings; G, [_____]\nShop Drawings; G, [_____]\nMotor Control Centers; G, [_____]\nSwitchboards; G, [_____]\nPanelboards; G, [_____]\nSD-03 Product Data\nEquipment; G, [_____]\nFactory Tests\nRequired Settings\nRequest For Settings\nSD-06 Test Reports\nFactory Tests\nAcceptance Checks And Tests; G, [_____]\nSD-07 Certificates\nMotor Control Centers"
+  },
+  {
+   "ref": "1.4",
+   "part": 1,
+   "title": "DELIVERY, STORAGE, AND HANDLING",
+   "text": "Submit copies of such descriptive cuts and information as are required to demonstrate fully that all parts of the equipment will conform to the requirements and intent of the specifications, within [30] [_____] calendar days after [date of award] [date of receipt of notice to proceed] for approval. Include descriptive data showing typical construction of the types of equipment proposed, including the manufacturer's name, type of molded case circuit breakers or motor circuit protectors, performance capacities and other information pertaining to the equipment. [Also sets of characteristic curves of the individual breaker trip element.] Ship the equipment as completely assembled and wired as feasible so as to require a minimum of installation work. Properly match mark each shipping section to facilitate reassembly, and provide with removable lifting channels with eye bolts for attachment of crane slings to facilitate lifting and handling. Carefully pack and ship separately any relay or other device which cannot withstand the hazards of shipment when mounted in place on the equipment. Mark these devices with the number of the panel which they are to be mounted on and fully identified. Wrap all finished painted surfaces and metal work or otherwise protect from damage during shipment. Prepare all parts for shipment so that slings for handling may be attached readily while the parts are in a railway car or transport truck. [Sections of equipment crated for shipment must be of such size, including crates, that they will pass through a [_____] by [_____] -meter(-foot) hatch opening and a [_____] by [_____] -meter(-foot) wall opening.] Carefully package and clearly mark all spare parts and accessories."
+  },
+  {
+   "ref": "1.5",
+   "part": 1,
+   "title": "MAINTENANCE",
+   "text": ""
+  },
+  {
+   "ref": "1.5.1",
+   "part": 1,
+   "title": "Accessories and Tools",
+   "text": "Furnish a complete set of accessories and special tools unique to equipment provided and required for erecting, handling, dismantling, testing and maintaining the apparatus."
+  },
+  {
+   "ref": "1.5.2",
+   "part": 1,
+   "title": "Extra Materials",
+   "text": "Furnish spare parts as specified below. All spare parts must be of the same material and workmanship, must meet the same requirements, and must be interchangeable with the corresponding original parts furnished.\nSPARE PARTS\nAmount | Description\n2 of each type and size | Fuses\n1 | Circuit breaker auxiliary switch\n2 for each size ac contactor | Operating coils\n1 for each size dc contactor | Operating coil\n2 Complete sets for each size ac contactor | 3-pole stationary and moving contact assemblies\n1 Complete set for each size dc contactor | 2-pole stationary and moving contact assemblies\n3 of each type and rating | Contactor overload relays, each relay with a complete set of contact blocks\n1 Spare set for each heater rating provided | Heater elements\n2 for each type | Indicating lamp assemblies\n1 of each type and rating | Control transformer\n1 of each type and rating | Control relay\n1 of each type | Contactor auxiliary contact\n4 One quart containers | Finish paint for indoor equipment\n2 One quart containers | Paint used for the exterior surfaces of outdoor equipment\n4 | Keys for motor control center door loc\n1 for each type and rating | Circuit Breaker\n1 for each type and rating | Motor Circuit Protector"
+  },
+  {
+   "ref": "2.1",
+   "part": 2,
+   "title": "MATERIALS AND EQUIPMENT",
+   "text": "Provide materials and equipment which are standard products of a manufacturer regularly engaged in their manufacture and that essentially duplicate items that have been in satisfactory use for at least 2 years prior to bid opening and that conform to the requirements of these specifications. Provide high quality materials, free from defects and imperfections, of recent manufacture, and of the classification and grades designated. All materials, supplies, and articles not manufactured by the Contractor must be the products of other recognized reputable manufacturers."
+  },
+  {
+   "ref": "2.1.1",
+   "part": 2,
+   "title": "Rules",
+   "text": "Provide equipment conforming to the requirements of NFPA 70 unless more stringent requirements are indicated herein or shown. NEMA rated and UL listed equipment has been specified when available. Provide equipment meeting NEMA and UL construction and rating requirements as specified. No equivalent will be acceptable. Immediately notify the Contracting Officer of any requirements of the specifications or Contractor proposed materials or assemblies that do not comply with UL or NEMA. International Electrotechnical Commission (IEC) rated equipment will not be considered an acceptable alternative to specified NEMA ratings."
+  },
+  {
+   "ref": "2.1.2",
+   "part": 2,
+   "title": "Coordination",
+   "text": "The general arrangement of the motor control centers, switchboards and panelboards is shown on the contract drawings. Any modifications of the equipment arrangement or device requirements as indicated will be subject to the approval of the Contracting Officer. If any conflicts occur necessitating departures from the drawings, submit details of and reasons for departures for approval prior to implementing any change. Completely assemble all equipment at the factory. The motor control centers and switchboards may be disassembled into sections, if necessary, for convenience of handling, shipping, and installation."
+  },
+  {
+   "ref": "2.2",
+   "part": 2,
+   "title": "NAMEPLATES",
+   "text": "Provide nameplates made of laminated sheet plastic or of anodized aluminum approximately 4 mm(1/8 inch) thick, engraved to provide white letters on a black background. Fasten the nameplates to the panels in proper positions with anodized round-head screws. Lettering must be minimum 13 mm(1/2 inch) high. Provide nameplate designations in accordance with lists on the drawings, and as a minimum provide nameplates for the following equipment:\na. Motor Control Centers\nb. Individual items of equipment mounted in the Motor Control Centers\nc. Switchboards\nd. Individually-mounted circuit breakers in Switchboard\ne. Group-mounted circuit breakers in Switchboard\nf. Panelboards\ng. Individually-mounted circuit breakers in Panelboard\nProvide equipment of the withdrawal type with nameplates mounted on the removable equipment in locations visible when the equipment is in place."
+  },
+  {
+   "ref": "2.3",
+   "part": 2,
+   "title": "CONNECTIONS",
+   "text": "Furnish all bolts, studs, machine screws, nuts, and tapped holes in accordance with ASME B1.1. Provide sizes and threads of all conduit and fittings, tubing and fittings, and connecting equipment in accordance with ASME B1.20.2M(ASME B1.20.1). Provide ferrous fasteners that have rust-resistant finish and equip all bolts and screws with approved locking devices. Manufacturer's standard threads and construction may be used on small items which, in the opinion of the Contracting Officer, are integrally replaceable, except that threads for external connections to these items must meet the above requirements."
+  },
+  {
+   "ref": "2.4",
+   "part": 2,
+   "title": "MOLDED CASE CIRCUIT BREAKERS",
+   "text": "Provide molded case circuit breakers conforming to the applicable requirements of UL 489 and UL 489. Provide circuit breakers that are manually-operated, that are the quick-make, quick-break, common trip type, and that are of the automatic-trip type unless otherwise specified or indicated on the drawings. Operate all poles of each breaker simultaneously by means of a common handle. Provide operating handles that clearly indicate whether the breakers are in \"On,\" \"Off,\" or \"Tripped\" position and have provisions for padlocking in the \"Off\" position. Provide personnel safety line terminal shields for each breaker. Furnish circuit breakers that are products of only one manufacturer, and are interchangeable when of the same frame size. [Where indicated on the drawings, provide circuit breakers with shunt trip devices.] [Where indicated on the drawings, provide circuit breakers with bell alarm contacts that close on automatic operation only. Provide contacts that are suitable for [125] [_____] volts dc and reset when the breaker is reset.]"
+  },
+  {
+   "ref": "2.4.1",
+   "part": 2,
+   "title": "Trip Units",
+   "text": "Except as otherwise noted, provide combination thermal and instantaneous magnetic or solid state trip units for the circuit breakers, of frame sizes and the trip unit ratings as shown on the drawings. The Government reserves the right to change the indicated trip ratings, within frame limits, of the trip devices at the time the shop drawings are submitted for approval. Submit copies of outline drawings of all equipment to be furnished under this contract, together with weights and overall dimensions, within [30] [_____] calendar days after [date of award] [date of receipt of notice to proceed], for the approval of the Contracting Officer. Provide interchangeable breaker trip units and instantaneous magnetic trip units that are adjustable on frame sizes larger than 150 amperes. Set nonadjustable instantaneous magnetic trip units at approximately 10 times the continuous current ratings of the circuit breakers. [Solid state trip units, where indicated, must also have adjustable [long time pick-up and delay],[short time pick-up and delay], [and ground fault pick-up and delay].]"
+  },
+  {
+   "ref": "2.4.2",
+   "part": 2,
+   "title": "480-Volt AC Circuits",
+   "text": "Furnish circuit breakers for 480-volt or 277/480-volt ac circuits that are rated 600 volts ac, andthat have an UL listed minimum interrupting capacity of [14,000] [_____] symmetrical amperes at [600] [_____] volts ac."
+  },
+  {
+   "ref": "2.4.3",
+   "part": 2,
+   "title": "120/240-Volt AC Circuits",
+   "text": "Circuit breakers for 120-volt ac circuits rated less than 120/240 or 240 volts ac are not permitted, and must have a UL listed minimum interrupting capacity of [10,000] [_____] symmetrical amperes."
+  },
+  {
+   "ref": "2.4.4",
+   "part": 2,
+   "title": "125-Volt DC Circuits",
+   "text": "Circuit breakers for 125-volt dc circuits must be two-pole rated 125/250 or 250 volts dc, and must have an UL listed minimum interrupting capacity of [5,000] [10,000] [_____] amperes dc."
+  },
+  {
+   "ref": "2.5",
+   "part": 2,
+   "title": "WIRING",
+   "text": "Provide control wire consisting of stranded tinned copper switchboard wire with 600-volt flame-retardant insulation Type SIS meeting UL 44 or Type MTW meeting UL 1063, and passing the VW-1 flame tests included in those standards. Provide hinge wire consisting of Class K stranding. Current transformer secondary leads smaller than No. 10 AWG is not permitted. The minimum size of control wire is be No. 14 AWG. Furnish power wiring for 480-volt circuits and below that is the same type as control wiring and a minimum size of No. 12 AWG. Give special attention to wiring and terminal arrangement on the terminal blocks to permit the individual conductors of each external cable to be terminated on adjacent terminal points."
+  },
+  {
+   "ref": "2.6",
+   "part": 2,
+   "title": "CONTROL SWITCHES",
+   "text": ""
+  },
+  {
+   "ref": "2.6.1",
+   "part": 2,
+   "title": "General",
+   "text": "All control switches must be of the rotary switchboard type with handles on the front and the operating contact mechanisms on the rear of the panels. Provide each switch with ample contact stages to perform the functions of the control system and provide with at least two spare contacts. Provide self-aligning contacts that operate with a wiping action. Provide a positive means of maintaining high pressure on closed contacts. Compression springs or pivotal joints must not carry current. All control switches must be suitable for operation on 600-volt AC or 250-volt DC circuits. All such switches must be capable of satisfactorily withstanding a life test of at least 10,000 operations with rated current flowing in the switch contacts. Provide switches capable of continuously carrying 20 amperes without exceeding a temperature rise of 30 degrees C. The single-break inductive load interrupting rating of switches must not be less than 1.5 amperes for 125 volts DC or 10 amperes for 115 volts AC."
+  },
+  {
+   "ref": "2.6.2",
+   "part": 2,
+   "title": "Switch Features",
+   "text": "a. Provide control and instrument switches that are suitable for the intended use and that have the features shown on the schematic diagrams and switch development drawings. Provide switches that have handles as shown or approved and are black in color unless otherwise specified.\nb. Control switches for electrically-operated circuit breakers must be 3-position momentary-contact type with spring return to neutral position, and must have modern-black, heavy duty pistol grip handles. Provide circuit breaker control switches that have mechanical operation indicators to show the last manual operation of the switches and slip contacts.\nc. Provide control switches for instrument and meter transfer switches and for selector switches that are the maintained contact type with the required number of positions and that have round notched or knurled handles. Connect ammeter and voltmeter switches to read all three phase ammeter switches. Do not open the secondary circuits of the current transformer at any time.\nd. Provide each control switch with an escutcheon clearly marked to show each operating position. Engrave the switch identifications on the escutcheon plates or on separate nameplates. The escutcheon and nameplate markings are subject to approval."
+  },
+  {
+   "ref": "2.7",
+   "part": 2,
+   "title": "TERMINAL BLOCKS",
+   "text": "Furnish control circuit terminal blocks for control wiring that are molded or fabricated type with barriers, rated not less than 600 volts. Provide terminals that are removable binding, fillister or washer head screw type, or of the stud type with contact and locking nuts. The terminals must be no less than No. 10 in size and have sufficient length and space for connecting at least two indented terminals for 10 AWG conductors to each terminal. The terminal arrangement is subject to the approval of the Contracting Officer and provide no less than four (4) spare terminals or 10 percent, whichever is greater, on each block or group of blocks. Modular, pull apart, terminal blocks will be acceptable provided they are of the channel or rail-mounted type. Submit data showing that the proposed alternate will accommodate the specified number of wires, are of adequate current-carrying capacity, and are constructed to assure positive contact between current-carrying parts."
+  },
+  {
+   "ref": "2.7.1",
+   "part": 2,
+   "title": "Types of Terminal Blocks",
+   "text": ""
+  },
+  {
+   "ref": "2.7.1.1",
+   "part": 2,
+   "title": "Short-Circuiting Type",
+   "text": "Furnish short-circuiting type terminal blocks for all current transformer secondary leads and have provision for shorting together all leads from each current transformer without first opening any circuit. Provide terminal blocks meeting the requirements of paragraph TERMINAL BLOCKS above."
+  },
+  {
+   "ref": "2.7.1.2",
+   "part": 2,
+   "title": "Load Type",
+   "text": "Provide load terminal blocks rated no less than 600 volts and of adequate capacity for the conductors for NEMA Size 3 and smaller motor controllers and for other power circuits except those for feeder tap units. Provide terminals that are either the stud type with contact nuts and locking nuts or the removable screw type, having length and space for at least two indented terminals of the size required on the conductors to be terminated. For conductors rated more than 50 amperes, provide screws with hexagonal heads. Conducting parts between connected terminals must have adequate contact surface and cross-section to operate without overheating. Place the circuit designation or wire number on or near the terminal in permanent contrasting color for each connected terminal."
+  },
+  {
+   "ref": "2.7.2",
+   "part": 2,
+   "title": "Marking Strips",
+   "text": "Provide white or other light-colored plastic marking strips, fastened by screws to each terminal block, for wire designations. Make wire numbers with permanent ink. Use reversible marking strips to permit marking both sides, or furnish two marking strips with each block. Marking strips must accommodate the two sets of wire numbers. For each device to which a connection is made, assign a device designation in accordance with NEMA ICS 1 and mark each device terminal to which a connection is made with a distinct terminal marking corresponding to the wire designation used on the Contractor's schematic and connection diagrams. The wire (terminal point) designations used on the Contractor's wiring diagrams and printed on terminal block marking strips may be according to the Contractor's standard practice; however, provide additional wire and cable designations for identification of remote (external) circuits for the Government's wire designations. Show the general arrangement and overall dimensions of the motor control centers, switchboards, and panelboards. Show space requirements, details of any floor supports to be embedded in concrete and provisions for conduits for external cables. Prints of drawings submitted for approval will be so marked and returned to the Contractor for addition of the designations to the terminal strips and tracings, along with any rearrangement of points required."
+  },
+  {
+   "ref": "2.8",
+   "part": 2,
+   "title": "SPACE HEATERS",
+   "text": "Provide space heaters where indicated on the drawings and control using an adjustable 10 to 35 degrees C(50 to 90 degrees F) thermostat, magnetic contactor, and a molded-case circuit breaker [and a 480-120 volt single-phase transformer]. Provide space heaters that are 250-watt, 240 volt strip elements operated at 120 volts and are [supplied from the motor control center bus] [wired to terminal blocks for connection to 120-volt single-phase power sources located external to the control centers]. Furnish contactors that are open type, electrically-held, rated 30 amperes, 2-pole, with 120-volt ac coils."
+  },
+  {
+   "ref": "2.9",
+   "part": 2,
+   "title": "MOTOR CONTROL CENTERS",
+   "text": "Design each motor control center for operation on 480-volts ac, 3-phase, 60-Hz system, and equipment conforming to all the applicable requirements of NEMA ICS 1, NEMA ICS 2, NEMA ICS 4and NEMA ICS 6. List and label vertical sections and individual units under UL 845 where ever possible. In lieu of the UL listing, certification from any nationally recognized, adequately equipped, testing agency that the individual units and vertical sections have been tested and conform to the UL requirements of that agency will be acceptable when approved by the Contracting Officer.\na. Certification of factory test reports. Certification must be signed by official authorized to certify on behalf of the manufacturer, attesting that the motor control center meets the specified requirements. The statement must be dated after the award of this contract, must state the Contractor's name and address, must name the project and location, and must list the specific requirements which are being certified.\nb. Furnish motor control center that is NEMA Class II, [Type B] [Type C] [Type B or C as indicated in the bid item list], motor control centers in accordance with NEMA ICS 2. Submit copies of electrical equipment drawings, within [30] [_____] calendar days after [date of award] [date of receipt of notice to proceed], for the approval of the Contracting Officer. [The NEMA Class II[S] motor control center drawings must include a connection diagram with wire designations and schematic diagrams to illustrate operation of associated motor unit controls.]\nc. Submit an individual wiring diagram for each motor control center. [Wiring diagrams must be in a form showing physical arrangement of the control center with interconnecting wiring shown by lines or by terminal designations (wireless).] Provide a single-line diagram, equipment list and nameplate schedule for each switchboard and panelboard."
+  },
+  {
+   "ref": "2.9.1",
+   "part": 2,
+   "title": "Enclosures",
+   "text": "Provide motor control center consisting of the required number of vertical sections of 2250 mm(90 inches) nominal height, bolted together, with steel channel sills and suitable for mounting against a wall. Provide vertical section that is 510 mm(20 inches) deep and buses, control wiring, control transformers, small power transformers, terminal blocks, line terminals, cable supports, and clamps that are accessible from the front. Provide NEMA Type [1 gasketed] [12] [3R] enclosure. Fabricate the control centers from smooth select steel sheets shaped and reinforced to form rigid free-standing structures. Metal thickness for enclosures less than specified in NEMA ICS 6 are not acceptable. Fabricate and bolt vertical edges of sections exposed to view so that the joints will not pass a 1.6 mm(1/16 inch) gage. Design each structure for the addition of future sections required. Isolate individual compartments from adjacent compartments."
+  },
+  {
+   "ref": "2.9.1.1",
+   "part": 2,
+   "title": "Unit Compartments",
+   "text": "Each operating unit must contain equipment as shown on the drawings, mounted in an individual cell. The unit assembly, except main circuit breakers, panelboards and auxiliary control devices, must be drawout type removed from the front, without rear access or disturbing other units in the control center assembly. Provide drawout type unit assemblies that have positive guide rail system to ensure alignment of connection to vertical bus. Provide units that are mechanically interlocked with the door to prevent removal while in the energized position. Each removable unit must have provision for padlocking in a position in which it is disconnected from the vertical bus although not removed from the stationary structure. Provide all ventilating openings with corrosion-resistant insect-proof screens on the inside. Provide bus closing plugs for all unused openings in vertical bus barriers."
+  },
+  {
+   "ref": "2.9.1.2",
+   "part": 2,
+   "title": "Motor Control Center Doors and Covers",
+   "text": "Provide each unit compartment, including blank compartments for future use, with either a flange-formed or a rolled-edge door. Mount each door on fully-concealed or continuous full-length piano-type hinges and provide with positive fasteners. Prevent door sag by proper alignment of hinges made of sufficiently strong material. Provide interlocked door fastenings to prevent opening when the equipment is energized. Provide external operating handle that clearly indicates whether the equipment is in an \"ON\", \"OFF\" or \"TRIPPED\" position."
+  },
+  {
+   "ref": "2.9.1.3",
+   "part": 2,
+   "title": "Horizontal Wireways",
+   "text": "[Structure must have a minimum 300 mm(12 inches) high wireway at the top and a 150 mm(6 inches) minimum wireway at the bottom.] [Structure must have a minimum 150 mm(6 inches) high wireway at the top and a 300 mm(12 inches) minimum wireway at the bottom.] Run both horizontal wireways the length of the structure [Provide a master terminal block compartment with full length wireway space at the [top] [bottom] [where indicated] in all Type C assemblies.] Provide cover plates on the side of the assembly to permit extension of the horizontal bus and wireway when vertical sections are added."
+  },
+  {
+   "ref": "2.9.1.4",
+   "part": 2,
+   "title": "Vertical Wireways",
+   "text": "Provide vertical wireways in all vertical sections accepting multiple plug-in components. Connect vertical wireways with horizontal wireways at the top and bottom and are a minimum 100 mm(4 inches) wide. Provide barriers in sections containing both ac and dc vertical buses. Provide doors on each vertical wireway. The exposed surface of any door must not deviate more than 1.5 mm(1/16 inch) from a true plane."
+  },
+  {
+   "ref": "2.9.1.5",
+   "part": 2,
+   "title": "Sills",
+   "text": "Furnish channel iron foundations, complete with bolts and drilled holes for grouting and anchoring to the floor, for the complete length (front and rear) of each motor control center assembly. Design the channels for flat mounting and a maximum channel depth of 38 mm(1-1/2 inches). Provide additional channel or substantial metal trim flush with the end panels to completely enclose the bases across the ends of the equipment assemblies."
+  },
+  {
+   "ref": "2.9.1.6",
+   "part": 2,
+   "title": "NEMA 3R Enclosures",
+   "text": "The motor control center must be non-walk in NEMA Type 3R rainproof enclosure as shown on the drawings. Provide outside enclosure consisting of smooth select steel sheets on a structural steel frame. Provide full-length single or double doors with top and bottom bolts and a center latch operated by means of a keyed handle. Provide steel sheets and doors that are no less than 3.5 mm(No. 10 gage) thick and doors that have bent angle or channel edges with all corner seams welded and ground smooth. Assemble the motor control center within the enclosure with adequate gaskets and structure to assure a measure of vandal resistance. Provide ventilating openings and an effective insulating air space of approximately 50 mm(2 inches) below the roof of the structure which slopes from front to back for adequate drainage. The outside edges of the control center base must permit easy sealing at the concrete surface with mastic compound. Furnish a 200-watt outdoor lighting fixture with globe and guard to light the front of the assembly. Provide watertight lighting connections. Furnish a weatherproof switch installation on the front or side of the enclosure so that the light can be switched prior to opening the assembly doors. Provide \"ac\" rated, 15 amperes, 120/277 volts exterior manual switch. Provide two duplex receptacle units within the outer weatherproof enclosure. Wire the lighting fixture and receptacles to the 120-volt ac panelboard located in the control center, and run external wiring in rigid galvanized steel conduit."
+  },
+  {
+   "ref": "2.9.1.7",
+   "part": 2,
+   "title": "Shutters",
+   "text": "Provide drawout units that have shutters which close when the unit is withdrawn to isolate the vertical bus."
+  },
+  {
+   "ref": "2.9.1.8",
+   "part": 2,
+   "title": "Thermostatically Controlled Strip Heaters",
+   "text": "Provide thermostatically controlled strip heaters as specified in paragraph SPACE HEATERS [in all motor control centers] [where indicated]."
+  },
+  {
+   "ref": "2.9.2",
+   "part": 2,
+   "title": "Buses",
+   "text": "Furnish buses that are copper [or aluminum] and furnish [all bolted splices and connections between buses and for extensions or taps for equipment that are tin or silver-plated] [that are tin or silver-plated throughout]. Provide copper [or aluminum] bars and shapes for bus conductors comforming to the applicable requirements of ASTM B187/B187M [, and ASTM B317/B317M]. Bolt all splices for field assembly with at least two bolts and employ the use of \"Belleville\" washers in the connection. Base the bus ratings on a 65 degree Celsius maximum temperature rise in accordance with UL 845 requirements. Bus must have a short-circuit current rating of not less than [42,000] [65,000] [100,000] RMS symmetrical amperes. Support all bus work on wet process porcelain insulators, glass polyester, or suitable molded material."
+  },
+  {
+   "ref": "2.9.2.1",
+   "part": 2,
+   "title": "Horizontal Bus",
+   "text": "Provide each control center assembly with a three-phase main horizontal bus, with a continuous current rating not less than [600] [800] [1,000] [1,200] amperes, located across the top of each vertical section. Drill the ends of horizontal buses for future extensions.[ Fully insulate the main horizontal bus.]"
+  },
+  {
+   "ref": "2.9.2.2",
+   "part": 2,
+   "title": "Vertical Bus",
+   "text": "Provide each vertical section with a three-phase vertical bus with a continuous current rating of [300] [600] amperes connected to the horizontal bus by brazing, welding, or bolting. Where the incoming feeder breakers are located at the bottom of a control center, rate the vertical bus in that section the same as the main horizontal bus. Extend vertical buses from the horizontal bus to the bottom of the lowest available unit mounting space. Isolate the vertical bus from wireways and equipment in compartments."
+  },
+  {
+   "ref": "2.9.2.3",
+   "part": 2,
+   "title": "Ground Bus",
+   "text": "Provide a full width copper [or aluminum] ground bus at the bottom of the motor control center line-up. Provide a full clamp-type solderless copper or copper alloy lug for No. 2/0 AWG stranded copper cable at each end of the bus for connection to the station grounding system."
+  },
+  {
+   "ref": "2.9.2.4",
+   "part": 2,
+   "title": "Neutral Bus",
+   "text": "Furnish a continuous [half] [fully] rated neutral bus through the control center. Lugs of appropriate capacity will be furnished."
+  },
+  {
+   "ref": "2.9.3",
+   "part": 2,
+   "title": "Combination Starters",
+   "text": "Furnish combination motor controller units containing [motor circuit protectors] [molded-case circuit breakers], auxiliary and pilot devices and [a magnetic contactor with thermal overload relays] [[or] [and] reduced voltage starter where indicated on the drawings]. Provide ratings of [motor circuit protectors,] air circuit breakers, contactors, motor controllers and other devices as shown on the drawings. All combination motor controller units must have short circuit ratings equal to [_____] or greater. Where control push-buttons, indicating lamps, \"Hand-Off-Automatic\" switches, and similar control devices are associated with a unit, mount them on the unit compartment door. Door-mounted components must not interfere with access within the compartments. [Provide molded case circuit breakers for use in combination starters meeting the requirements of paragraph MOLDED CASE CIRCUIT BREAKERS.] [Motor circuit protectors are only part of the combination starters as required by NFPA 70 and conform to all requirements of paragraph MOLDED CASE CIRCUIT BREAKERS, except provide trip units that have provision for locking the selected trip setting.]"
+  },
+  {
+   "ref": "2.9.3.1",
+   "part": 2,
+   "title": "Magnetic Contactors",
+   "text": "Provide magnetic contactors of the NEMA sizes indicated on the drawings. Conform to the requirements of NEMA ICS 2 for contactors with continuous current ratings for the duty indicated. Provide contactors for motor control that are rated for full-voltage starting (Class A controllers). Provide contactors that are suitable for at least 200,000 complete operations under rated load without more than routine maintenance. Minimize the interruption arc and flame by suitable arc chutes or other means so that no damage will be done to other portions of the device. The arc chutes, if provided, must be easily removable without removing or dismantling other parts. The contacts must be easily removable. All current-carrying contact surfaces must be silver-surfaced or of other approved material to prevent the formation of high resistance oxides. Operate the contactor without chatter or perceptible hum while energized. Provide coils that are suitable for continuous operation [120-volt ac] [480-volt ac] [125-volt dc] circuits. Provide alternating-current contactors that are three-pole, except where otherwise noted, and insulated for 600 volts ac and of the electrically- operated, magnetically-held type. Provide direct-current contactors that are two-pole, suitable for controlling circuits operating at 125 volts dc, insulated for 250 volts dc, electrically-operated, magnetically-held type and adequate for full-voltage motor starting service."
+  },
+  {
+   "ref": "2.9.3.2",
+   "part": 2,
+   "title": "Reduced Voltage Starters",
+   "text": "[Provide autotransformers rated for medium duty and have taps according to NEMA ICS 2. For thermal over load protection, the autotransformer must have normally closed thermostat wired in series with the normally closed thermal overload contact of the starter. Make initial connection to the [65] [_____] percent tap.] [Provide solid state soft-start starters consisting of three phase SCR controlled for stepless reduced voltage starting of induction motors.] Current transformers must provide feedback signal to regulate torque during start up and to prevent overload conditions while motor is running. Furnish starter with starting current of 300 percent of full load amps for thirty seconds, bypass/isolation contactor, and three phase thermal overload relay."
+  },
+  {
+   "ref": "2.9.3.3",
+   "part": 2,
+   "title": "Auxiliary Contacts",
+   "text": "Provide each controller with a minimum of three auxiliary contacts which can be easily changed from normally open to normally closed. Where indicated on the drawings, provide a fourth auxiliary contact and red and green indicating lights."
+  },
+  {
+   "ref": "2.9.3.4",
+   "part": 2,
+   "title": "Overload Relays",
+   "text": "Except as otherwise indicated, provide three NEMA Class 20 thermal or solid state overload relays with external manual reset for each controller. Prior to shipment of the control centers, the Contracting Officer will furnish the ratings of the heater elements to be installed in the relays by the Contractor."
+  },
+  {
+   "ref": "2.9.3.5",
+   "part": 2,
+   "title": "Individual Control Transformers",
+   "text": "Where 120 volt ac control of contactors is indicated or required, provide individual control transformer on the line side of the unit disconnect. Provide control transformers rated 480-120 volts and conforming to the requirements for control transformers in UL 508. Provide control transformers that have adequate volt-ampere capacity for the control functions indicated. Install transformers [without] [with] primary fuses. [Provide Class J primary fuses.] Except as otherwise indicated on the drawings, provide each control transformer with a fuse in one secondary lead and ground the other secondary lead."
+  },
+  {
+   "ref": "2.9.3.6",
+   "part": 2,
+   "title": "Voltage Fault Protection",
+   "text": "Where shown, provide starters with protection against [voltage faults,] [phase unbalance,] [phase loss,] [phase reversal,] [undervoltage] [and overvoltage]. Upon sensing one of these faults, the protector must de-energize the starter. Use a combination of voltage and phase-angle sensing to detect phase loss even when regenerated voltages are present. Connect the protector to the load side of the motor circuit disconnect. Provide an adjustable line voltage trip level, adjustable trip delay, automatic reset [and manual reset by an external normally closed push-button,] and Double Pull Double Throw (DPDT) output contacts. Protector operation must have repeatability of +1 percent of set point, maximum, and a dead band of 2 percent maximum. Provide green indicator to show normal status and red indicator to show tripped status. Indicators will be visible through the compartment door. Cover protector with a clear unbreakable cover when LED's are used. Provide nameplates when lamps are used and group with other indicating lights."
+  },
+  {
+   "ref": "2.9.4",
+   "part": 2,
+   "title": "Molded Case Circuit Breakers in Unit Compartments",
+   "text": "Provide molded case circuit breakers for installation in unit compartments meeting the requirements of paragraph MOLDED CASE CIRCUIT BREAKERS above."
+  },
+  {
+   "ref": "2.9.5",
+   "part": 2,
+   "title": "Panelboards for Motor Control Centers",
+   "text": "Provide panelboards meeting the requirements of paragraph PANELBOARDS."
+  },
+  {
+   "ref": "2.9.6",
+   "part": 2,
+   "title": "Distribution Transformers",
+   "text": "Furnish dry type transformers for power and lighting loads with voltage and kVA ratings as indicated on the drawings. Provide transformers conforming to the requirements for general-purpose transformers in NEMA ST 20. Protect each transformer on the primary side with a molded case circuit breaker as indicated on the drawings. [Provide drawout type transformers.]"
+  },
+  {
+   "ref": "2.9.7",
+   "part": 2,
+   "title": "Ground Detector Indicator",
+   "text": "Provide ground-detector indicator (GDI) rated 120-volts; has three lamps, one per phase, three 480-120 volt transformers connected delta-wye, adjustable loading resistor for balancing capacitive charging current, and push-to test-switch. Provide visual indication of a single ground-fault on any phase (A, B, or C) of a three-phase, three-wire ungrounded power system. When no phase is grounded, all lamps must glow at partial brightness, giving long lamp life, the push-to test switch must not affect the brightness of any lamp. When a single ground-fault occurs on any phase, the lamp that corresponds to the faulted phase must be dark and the other two lamps must glow at full brightness. The push-to-test switch must cause all lamps to return to partial brightness, showing the GDI is functioning properly."
+  },
+  {
+   "ref": "2.9.8",
+   "part": 2,
+   "title": "Wiring for Motor Control Centers",
+   "text": "All wiring must meet the requirements of paragraph WIRING above. Provide heavy-duty clamp type terminals for terminating all power cables entering the control centers."
+  },
+  {
+   "ref": "2.9.8.1",
+   "part": 2,
+   "title": "Contractor's Wiring",
+   "text": "Form Contractor's wiring into groups, suitably bound together, properly support and run straight horizontally or vertically. There must be no splices in the wiring. The manufacturer's standard pressure-type wire terminations for connections to internal devices will be acceptable. Add terminal blocks for wiring to devices having leads instead of terminals. Use ring tongue indented terminals on all wires terminated on control terminal blocks for external or interpanel connections and at shipping splits. Provide contact nuts and either locking nuts or lockwashers for all stud terminals."
+  },
+  {
+   "ref": "2.9.8.2",
+   "part": 2,
+   "title": "External Connections",
+   "text": "Power and control cables will enter the control centers at the [bottom] [top] [where shown on the drawings]. [Where power and control entry points are not shown, and terminal blocks are not given on the drawings, the Government will furnish this information to the Contractor after award of contract.]"
+  },
+  {
+   "ref": "2.9.8.3",
+   "part": 2,
+   "title": "Terminal Blocks",
+   "text": "Furnish terminal blocks meeting the requirements of paragraph TERMINAL BLOCKS above. In no case must the terminals provided for circuit breakers or contactors accommodate less than the number or size of conductors shown on the drawings. Give special attention to wiring and terminal arrangement on the terminal blocks to permit the individual conductors of each external cable to be terminated on adjacent terminal points."
+  },
+  {
+   "ref": "2.9.9",
+   "part": 2,
+   "title": "Control Transformers",
+   "text": "Mount control transformers for several starter units in a separate compartment and connect its primary windings to the main bus through a molded case circuit breaker of suitable rating. Provide control transformers that are rated 480-120 volts and conforming to the requirements for control transformers in UL 508. Provide control transformers with adequate volt-ampere capacity for the control functions indicated and an additional 10 percent capacity. Install transformers without primary fuses. Except as otherwise indicated on the drawings, each unit compartment must provide a fuse for control power in one secondary lead and must have the other secondary lead grounded. Equip the unit disconnect with a normally open contact to isolate the control circuit from the source when the controller disconnect is open."
+  },
+  {
+   "ref": "2.9.10",
+   "part": 2,
+   "title": "Accessories and Control Devices",
+   "text": "Provide control accessories that are suitable for mounting on the front of, or inside, the control centers as indicated on the drawings. Provide control accessories meeting the applicable requirements of NEMA ICS 2. Mount relays and other equipment so that mechanical vibration will not cause false operation."
+  },
+  {
+   "ref": "2.9.10.1",
+   "part": 2,
+   "title": "Control Stations",
+   "text": "Provide push-button stations and selector switches in conformance to NEMA ICS 2, of the heavy-duty, oil-tight type, rated 600 volts ac, and with a contact rating designation of A600. Provide switches with escutcheon plates clearly marked to show operating positions. [Provide sufficient contact blocks to make up the electrically separate contacts required for lead-lag selector switches.]"
+  },
+  {
+   "ref": "2.9.10.2",
+   "part": 2,
+   "title": "LED Indicating Lights",
+   "text": "Furnish red and green LED's where shown on the drawings, indicating contact \"open\" and \"closed\" position. Make LED's accessible and replaceable from the front of the control center through a finished opening in the compartment door. Provide LED assemblies that are the heavy duty oiltight, watertight, and dusttight type."
+  },
+  {
+   "ref": "2.9.10.3",
+   "part": 2,
+   "title": "Control Relays",
+   "text": "Provide control relays that are electrically operated, magnetically held, self-reset, open type, suitable for mounting inside the starter compartments, and are [125-volt dc] [120-volt ac]. Provide contacts as indicated on the drawings and have a contact rating designation of A600 or N600, as required, in accordance with NEMA ICS 2 ."
+  },
+  {
+   "ref": "2.9.10.4",
+   "part": 2,
+   "title": "Timing Relays",
+   "text": "Provide pneumatic type timers that are suitable for mounting inside the control center and rated 120 volts ac, 60 Hz. Provide instantaneous and time delay contacts as indicated on the drawings, and have a contact rating designation of A600 or N600, as required, in accordance with NEMA ICS 2. Provide means for manual adjustment over a range as indicated on the drawings."
+  },
+  {
+   "ref": "2.9.10.5",
+   "part": 2,
+   "title": "Alternators",
+   "text": "Alternators 120-volt, 60 Hz, single-phase, open type, suitable for mounting inside of control center as indicated. Alternators must automatically cycle two motor starters in such a manner that No. 1 will lead and No. 2 will lag during the first cycle, and during the second cycle No. 2 will lead and No. 1 will lag, and the third cycle will repeat the first cycle. The duration of a cycle will be determined by an [external device] [adjustable time delay]. Provide contacts with a minimum contact rating designation of A600 or N600, as required, in accordance with NEMA ICS 2."
+  },
+  {
+   "ref": "2.9.10.6",
+   "part": 2,
+   "title": "Elapsed-Time Meters",
+   "text": "Furnish hour-indicating time meters that have 6- digit registers with counter numbers at least 6 mm(1/4 inch) high. Use white numbers on black backgrounds to provide hour indication with the last digit in contrasting colors to indicate tenths of an hour. Provide enclosure that is 90 mm(3-1/2 inches) square and dust resistant. Provide operating voltage of 120 volts ac. Provide nonreset type."
+  },
+  {
+   "ref": "2.9.11",
+   "part": 2,
+   "title": "Feeder Tap Units",
+   "text": "Provide feeder tap units as indicated on the drawings."
+  },
+  {
+   "ref": "2.9.12",
+   "part": 2,
+   "title": "Metering Section",
+   "text": "Provide metering section with instruments as indicated on the drawings."
+  },
+  {
+   "ref": "2.9.12.1",
+   "part": 2,
+   "title": "Instrument Transformers",
+   "text": "Use transformers for metering meeting the requirements of NEMA/ANSI C12.11 and IEEE C57.13. Protect voltage transformers with removable primary and secondary fuses. Install fuses in each ungrounded lead and locate adjacent to the transformers in an easily accessible place. If cable connections to current transformer primary are required, furnish terminals of an approved solderless type and proper size. If current transformers are connected to buses, furnish proper connections, complete with bolts, nuts, washers and other accessories."
+  },
+  {
+   "ref": "2.9.12.2",
+   "part": 2,
+   "title": "Ammeters",
+   "text": "Provide switchboard type ammeter where indicated on the drawings. Ammeter, range 0 to [_____] amperes, complete with selector switch having off position and positions to read each phase current. Provide meters that are long scale 175 mm(6.8 inches)), semiflush rectangular, indicating type mounted at eye level."
+  },
+  {
+   "ref": "2.9.12.3",
+   "part": 2,
+   "title": "Voltmeters",
+   "text": "Provide switchboard type voltmeter where indicated on the drawings. Voltmeter, range 0 to 600 volts, complete with selector switch having off position and positions to read each phase to phase voltage. Provide meters that are long scale 175 mm(6.8 inches), semiflush rectangular, indicating type mounted at eye level."
+  },
+  {
+   "ref": "2.9.12.4",
+   "part": 2,
+   "title": "Watthour Meters",
+   "text": "Furnish watthour meters conforming to ANSI C12.1 and NEMA/ANSI C12.10, except numbered terminal wiring sequence and case size may be the manufacturer's standard. Provide watthour meters of the drawout switchboard type having a 15-minute, cumulative form, demand register meeting NEMA C12.4 and provide with no less than two and one-half stators. [Provide watthour demand meters that have factory installed electronic pulse initiators meeting the requirements of ANSI C12.1.]"
+  },
+  {
+   "ref": "2.9.12.5",
+   "part": 2,
+   "title": "Switches",
+   "text": "Furnish rotary switchboard type metering switches with handles on the front and operating contact mechanisms on the rear of the panels. Provide control switches suitable for operation on 600-volt AC or 250-volt DC circuits. Provide switches that are capable of satisfactorily withstanding a life test of at least 10,000 operations with rated current flowing in the switch contacts. Provide maintained-contact type selector switches with the required number of positions, and that have round notched, or knurled handles. Ammeter switches must not open the secondary circuits of current transformers at any time. Provide instrument switches for potential selection with oval handles."
+  },
+  {
+   "ref": "2.9.13",
+   "part": 2,
+   "title": "Power-Factor-Correction Capacitors",
+   "text": "Three-phase, delta-connected capacitors for power factor improvement must be rated [_____] volts, 60 Hz. [Capacitors must have KVAR capacity as shown on the drawings] [Select the capacitor KVAR capacity to achieve no less than [_____] percent leading nor more than [_____] percent lagging power factor at nameplate value of motor full load current. The KVAR capacity of the capacitors must not be greater than that recommended by the motor manufacturer or if no such recommendation exists, that value which gives with a lagging power factor at no-load.] If size permits, mount the capacitors in an adjacent compartment, or otherwise mount separately and connect to the motor at the motor terminal box. [For reduced voltage starters, separately switch the capacitors with a time-delayed contactor rated according to NEMA ICS 2 for capacitor switching.]"
+  },
+  {
+   "ref": "2.9.14",
+   "part": 2,
+   "title": "Space for Mounting PLC's",
+   "text": "Provide space for mounting of Programmable Logic Controllers (PLC's) as indicated on the drawings."
+  },
+  {
+   "ref": "2.10",
+   "part": 2,
+   "title": "SWITCHBOARDS",
+   "text": "Provide dead-front switchboards conforming to NEMA PB 2 and label under UL 891. Provide completely enclosed self-supporting metal structures with the required number of vertical panel sections, buses, molded-case circuit breakers, [and other devices] as shown on the drawings. Provide switchboards that are fully rated for a short-circuit current of [14,000] [22,000] [65,000] [_____] symmetrical amperes RMS AC."
+  },
+  {
+   "ref": "2.10.1",
+   "part": 2,
+   "title": "Enclosure",
+   "text": "Provide NEMA type [2] [3R] switchboard enclosure, built with selected smooth sheet steel panels of no less than 1.9 mm(No. 14 gage). Exposed panels on the front and ends must have bent angle or channel edges with all corner seams welded and ground smooth. Do not drill or weld the front outside surfaces for the purpose of attaching wires or mounting devices if such holes or fastenings will be visible from the front. Make the front panels in sections flanged on four sides and attach to the framework by screws and arrange for ready removal for inspection or maintenance. [Provide rear access to the bus and device connections.] Provide ventilating openings as required and preferably of the grille type. Provide all ventilating openings with corrosion-resistant insect-proof screens on the inside. [Provide each switchboard with a channel iron base at front, rear, and sides, with exposed ends covered by welded steel plates. Provide grout holes. Bolt the switchboard sections to the base.] [Mount switchboards as shown on the drawings and furnish mounting materials as indicated.] Treat all interior and exterior steel parts to inhibit corrosion and paint as specified in paragraph PAINTING."
+  },
+  {
+   "ref": "2.10.2",
+   "part": 2,
+   "title": "Bus",
+   "text": "Provide buses that are copper [or aluminum] and [all bolted splices and connections between buses and for extensions or taps for equipment] that are tin or silver-plated [throughout]. Provide copper [or aluminum] bars and shapes for bus conductors conforming to the applicable requirements of ASTM B187/B187M [, and ASTM B317/B317M]. Bolt all splices for field assembly with at least two bolts and employ the use of \"Belleville\" washers in the connection. Horizontal and vertical power buses have minimum current ratings as shown on the drawings. Insulate the buses for no less than 600 volts. Braze, pressure-weld or bolt shop splices and tap connections. Bolt all splices for field assembly. Mount the buses on insulating supports of wet process porcelain, glass polyester, or suitable molded material, and brace to withstand no less than [14,000] [22,000] [65,000] [_____] symmetrical amperes ac."
+  },
+  {
+   "ref": "2.10.3",
+   "part": 2,
+   "title": "Grounding Bus",
+   "text": "Mount a copper [or aluminum] ground bus, rated no less than 300 amps, extending the entire length of the assembled structure, near the bottom of enclosure. Provide a full clamp-type solderless copper or copper alloy lug for No. 2/0 AWG stranded copper cable at each end of the bus for connection to the station grounding system."
+  },
+  {
+   "ref": "2.10.4",
+   "part": 2,
+   "title": "Components",
+   "text": "Equip each switchboard with molded-case circuit breakers conforming to paragraph MOLDED CASE CIRCUIT BREAKERS and with frame sizes, trip ratings, and terminal connectors for attachment of outgoing power cables as shown on the drawings. Stationary mount the circuit breakers individually, as shown on the drawings, that are operable and removable from the front. Where shown on the drawings, enclose circuit breakers in individual compartments. [Provide the group-mounted circuit breakers complete with bus work in an integrated assembly on the switchboard and conform to the applicable requirements of paragraph PANELBOARDS.]"
+  },
+  {
+   "ref": "2.11",
+   "part": 2,
+   "title": "PANELBOARDS",
+   "text": "Provide panelboards consisting of assemblies of molded-case circuit breakers with buses and terminal lugs for the control and protection of branch circuits to motors, heating devices and other equipment operating at 480 volts ac or less. Provide UL 67 labeled panelboards. \"Loadcenter\" type panels are not acceptable. Design panelboards for installation in surface-mounted or flush-mounted cabinets accessible from the front only, as shown on the drawings. Provide panelboards that are fully rated for a short-circuit current of [14,000] [22,000] [_____] symmetrical amperes RMS ac."
+  },
+  {
+   "ref": "2.11.1",
+   "part": 2,
+   "title": "Enclosure",
+   "text": "Furnish enclosures meeting the requirements of UL 50. Fabricate all cabinets from sheet steel of no less than 3.5 mm(No 10 gage) if flush-mounted or mounted outdoors, and no less than 2.7 mm(No 12 gage) if surface-mounted indoors, with full seam-welded box ends. Hot-dip galvanize cabinets mounted outdoors or flush-mounted after fabrication. Paint cabinets in accordance with paragraph PAINTING. Provide outdoor cabinets of NEMA 3R raintight and [conduit hubs welded to the cabinet] [a removable steel plate 6 mm(1/4 inch) thick in the bottom for field drilling for conduit connections.] Form-flange edges of cabinets or fit with structural shapes welded or riveted to the sheet steel, for supporting the panelboard front. Fabricate all cabinets so that no part of any surface on the finished cabinet deviates from a true plane by more than 3 mm(1/8 inch). Provide holes in the back of indoor surface-mounted cabinets, with outside spacers and inside stiffeners, for mounting the cabinets with a 13 mm(1/2 inch) clear space between the back of the cabinet and the wall surface. Mount flush doors on hinges that expose only the hinge roll to view when the door is closed. Fit each door with a combined catch and lock, except provide doors over 600 mm(24 inches) long with a three-point latch having a knob with a T-handle, and a cylinder lock. Provide two keys with each lock, and key all locks alike. Provide finished-head cap screws for mounting the panelboard fronts on the cabinets. Provide enclosure nameplates in accordance with paragraph NAMEPLATES. Provide directory holders, containing a neatly typed or printed directory under a transparent cover, on the inside of panelboard doors."
+  },
+  {
+   "ref": "2.11.2",
+   "part": 2,
+   "title": "Buses",
+   "text": "Provide dead-front type panelboards with buses and circuit breakers mounted on a plate or base for installation as a unit in a cabinet. Provide buses that are copper [or aluminum] [and are tin or silver-plated throughout]. Provide copper [or aluminum] bars and shapes for bus conductors conforming to the applicable requirements of ASTM B187/B187M[, and ASTM B317/B317M]. Provide sizes of buses and the details of panelboard construction meeting or exceeding the requirements of NEMA PB 1. Make suitable provisions for mounting the bus within panelboards and adjusting their positions in the cabinets. Provide terminal lugs required to accommodate the conductor sizes shown on the drawing for all branch circuits larger than No. 10 AWG. Provide a grounding bus with a lug suitable for 1/0 AWG wire for each panelboard."
+  },
+  {
+   "ref": "2.11.3",
+   "part": 2,
+   "title": "Components",
+   "text": "Equip each branch circuit, and the main buses where so specified or shown on the drawings, with molded-case circuit breakers having overcurrent trip ratings as shown on the drawings. Provide circuit breakers designed for bolted connection to buses in a panelboard assembly, and meeting the requirements of paragraph MOLDED CASE CIRCUIT BREAKERS. Circuit breakers of the same frame size and rating must be interchangeable. [Furnish bell alarm contacts as indicated on the drawings and wire to terminal blocks mounted in the cabinet. Furnish terminal blocks conforming to requirements of paragraph TERMINAL BLOCKS.]"
+  },
+  {
+   "ref": "2.12",
+   "part": 2,
+   "title": "FACTORY TESTS",
+   "text": "Each item of equipment supplied under this contract must be given the manufacturer's routine factory tests and tests as specified below, to insure successful operation of all parts of the assemblies. The Contracting Officer will witness all tests required herein unless waived in writing, and no equipment will be shipped until it has been approved for shipment by the Contracting Officer.\na. Submit copies of manufacturer's routine factory test procedures and production line tests for all motor control centers and switchboards, within a minimum of [14] [_____] days prior to the proposed date of tests. Notify the Contracting Officer a minimum of [14] [_____] days prior to the proposed date of the tests so that arrangements can be made for the Contracting Officer to be present at the tests.\nb. Use factory test equipment and the test methods conforming to the applicable NEMA Standards, and are subject to the approval of the Contracting Officer. Submit complete reproducible copies of the factory inspection results and complete reproducible copies of the factory test results in booklet form, including all plotted data curves, all test conditions, a listing of test equipment complete with calibration certifications, and all measurements taken.\nc. Report must be signed and dated by the Contractor's and Contracting Officer's Representatives. Reports of all witnessed tests must be signed by witnessing representatives of the Contractor and Contracting Officer. The Contractor is responsible for the cost of performing all tests and include in the prices bid in the schedule for equipment."
+  },
+  {
+   "ref": "2.12.1",
+   "part": 2,
+   "title": "Motor Control Centers Tests",
+   "text": ""
+  },
+  {
+   "ref": "2.12.1.1",
+   "part": 2,
+   "title": "Dielectric Tests",
+   "text": "Completely assemble each motor control center and perform dielectric tests in accordance with NEMA ICS 1."
+  },
+  {
+   "ref": "2.12.1.2",
+   "part": 2,
+   "title": "Operational Tests",
+   "text": "Check the correctness of operation of each air circuit breaker [or motor circuit protector] and magnetic contactor and of all control devices, accessories and indicating lamps. Make these checks rated voltage with power supplies to the main buses. Also check all magnetic contactors for proper operation with power at 90 percent of rated voltage."
+  },
+  {
+   "ref": "2.12.1.3",
+   "part": 2,
+   "title": "Short Circuit Tests",
+   "text": "If the unit is not UL labeled for the specified short circuit, the Contractor may submit design tests demonstrating that satisfactory short-circuit tests, as specified in NEMA ICS 2, have been made on a motor control center of similar type of construction and having the same available short circuit current at the motor terminals, including any motor contributions, as the motor control centers specified to be furnished under these specifications."
+  },
+  {
+   "ref": "2.12.2",
+   "part": 2,
+   "title": "Switchboards Tests",
+   "text": ""
+  },
+  {
+   "ref": "2.12.2.1",
+   "part": 2,
+   "title": "Production Tests",
+   "text": "Completely assemble each switchboard and give applicable production tests for assembled switchboard as specified in NEMA PB 2."
+  },
+  {
+   "ref": "2.12.2.2",
+   "part": 2,
+   "title": "Short Circuit Tests",
+   "text": "If the unit is not UL labeled for the specified short circuit, the Contractor may submit design tests demonstrating that satisfactory short-circuit tests have been made on a switchboard of similar type of construction and of the same short-circuit rating as the switchboards specified to be furnished under these specifications."
+  },
+  {
+   "ref": "2.12.3",
+   "part": 2,
+   "title": "Panelboards Tests",
+   "text": "Assemble each panelboard with cabinet and front to the extent necessary to check the fit and provisions for installing all parts in the field. Give each panelboard a dielectric test in accordance with NEMA PB 1. Operate all circuit breakers to check mechanical adjustments. Check all doors and locks for door clearances and fits and the performance of lock and latches."
+  },
+  {
+   "ref": "2.13",
+   "part": 2,
+   "title": "PAINTING",
+   "text": "Clean interior and exterior steel surfaces of equipment enclosures thoroughly and then apply a rust-inhibitive phosphatizing or equivalent treatment prior to painting. Exterior surfaces must be free from holes, seams, dents, weld marks, loose scale or other imperfections. Apply no less than one coat of corrosion-resisting paint in accordance with the manufacturer's standard practice to exterior surfaces. Prime exterior, filld where necessary, and give no less than two coats baked enamel with semigloss finish. Equipment located indoors must be ANSI Light Gray[, and equipment located outdoors must be ANSI [Light Grey] [Dark Gray]]."
+  },
+  {
+   "ref": "3.1",
+   "part": 3,
+   "title": "INSTALLATION",
+   "text": "Conform to IEEE C2, NFPA 70, and to the requirements specified herein. Provide new equipment and materials unless indicated or specified otherwise."
+  },
+  {
+   "ref": "3.2",
+   "part": 3,
+   "title": "GROUNDING",
+   "text": "NFPA 70 and IEEE C2, except that grounds and grounding systems with a resistance to solid earth ground not exceeding [25][_____] ohms."
+  },
+  {
+   "ref": "3.2.1",
+   "part": 3,
+   "title": "Grounding Electrodes",
+   "text": "Provide driven ground rods as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION. Connect ground conductors to the upper end of the ground rods by exothermic weld or compression connector. Provide compression connectors at equipment end of ground conductors."
+  },
+  {
+   "ref": "3.2.2",
+   "part": 3,
+   "title": "Equipment Grounding",
+   "text": "Provide bare copper cable not smaller than No. 4/0 AWG not less than 610 mm(24 inches) below grade connecting to the indicated ground rods. When work in addition to that indicated or specified is directed to obtain the specified ground resistance, the provision of the contract covering \"Changes\" applies."
+  },
+  {
+   "ref": "3.2.3",
+   "part": 3,
+   "title": "Connections",
+   "text": "Make joints in grounding conductors and loops by exothermic weld or compression connector. Install exothermic welds and compression connectors as specified in Section 33 71 02 UNDERGROUND ELECTRICAL DISTRIBUTION."
+  },
+  {
+   "ref": "3.2.4",
+   "part": 3,
+   "title": "Grounding and Bonding Equipment",
+   "text": "UL 467, except as indicated or specified otherwise."
+  },
+  {
+   "ref": "3.3",
+   "part": 3,
+   "title": "INSTALLATION OF EQUIPMENT AND ASSEMBLIES",
+   "text": "Install and connect equipment furnished under this section as indicated on project drawings, the approved shop drawings, and as specified herein."
+  },
+  {
+   "ref": "3.3.1",
+   "part": 3,
+   "title": "Motor Control Centers",
+   "text": "NEMA ICS 1.\nNEMA ICS 2."
+  },
+  {
+   "ref": "3.3.2",
+   "part": 3,
+   "title": "Switchboards",
+   "text": "NEMA PB 2."
+  },
+  {
+   "ref": "3.3.3",
+   "part": 3,
+   "title": "Panelboards",
+   "text": "NEMA PB 1."
+  },
+  {
+   "ref": "3.3.4",
+   "part": 3,
+   "title": "Field Applied Painting",
+   "text": "Where field painting of enclosures is required to correct damage to the manufacturer's factory applied coatings, provide manufacturer's recommended coatings and apply in accordance with manufacturer's instructions."
+  },
+  {
+   "ref": "3.3.5",
+   "part": 3,
+   "title": "Galvanizing Repair",
+   "text": "Repair damage to galvanized coatings using ASTM A780/A780M, zinc rich paint, for galvanizing damaged by handling, transporting, cutting, welding, or bolting. Do not heat surfaces that repair paint has been applied to."
+  },
+  {
+   "ref": "3.3.6",
+   "part": 3,
+   "title": "Field Fabricated Nameplate Mounting",
+   "text": "Provide number, location, and letter designation of nameplates as indicated. Fasten nameplates to the device with a minimum of two sheet-metal screws or two rivets."
+  },
+  {
+   "ref": "3.4",
+   "part": 3,
+   "title": "FOUNDATION FOR EQUIPMENT AND ASSEMBLIES",
+   "text": ""
+  },
+  {
+   "ref": "3.4.1",
+   "part": 3,
+   "title": "Exterior Location",
+   "text": "Mount Motor Control Centers on concrete slab as follows:\na. Unless otherwise indicated, provide the slab with dimensions at least 200 mm(8 inches) thick, reinforced with a 150 by 150 mm(6 by 6 inch) No. 6 mesh placed uniformly 100 mm(4 inches) from the top of the slab.\nb. Place slab on a 150 mm(6 inch) thick, well-compacted gravel base.\nc. Install slab such that the top of the concrete slab is approximately 100 mm(4 inches) above the finished grade.\nd. Provide edges above grade with 15 mm(1/2 inch) chamfer.\ne. Provide slab of adequate size to project at least 200 mm([8] [_____] inches) beyond the equipment.\nf. Provide conduit turnups and cable entrance space required by the equipment to be mounted.\ng. Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant.\nh. Cut off and bush conduits 75 mm(3 inches) above slab surface.\ni. Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.4.2",
+   "part": 3,
+   "title": "Interior Location",
+   "text": "Mount Motor Control Centers on concrete slab as follows:\na. Unless otherwise indicated, provide the slab with dimensions at least 100 mm(4 inches) thick.\nb. Install slab such that the top of the concrete slab is approximately 100 mm(4 inches) above the finished grade.\nc. Provide edges above grade with 15 mm(1/2 inch) chamfer.\nd. Provide slab of adequate size to project at least 200 mm([8] [_____] inches) beyond the equipment.\ne. Provide conduit turnups and cable entrance space required by the equipment to be mounted.\nf. Seal voids around conduit openings in slab with water- and oil-resistant caulking or sealant.\ng. Cut off and bush conduits 75 mm(3 inches) above slab surface.\nh. Provide concrete work as specified in Section 03 30 00 CAST-IN-PLACE CONCRETE."
+  },
+  {
+   "ref": "3.5",
+   "part": 3,
+   "title": "FIELD QUALITY CONTROL",
+   "text": "Submit request for settings of breakers to the Contracting Officer after approval of Motor Control Center and at least 30 days in advance of their requirement.\nSubmit Required Settings of breakers to the Contracting Officer after approval of the Motor Control Center and at least 30 days in advance of their requirement."
+  },
+  {
+   "ref": "3.5.1",
+   "part": 3,
+   "title": "Performance of Acceptance Checks and Tests",
+   "text": "Perform in accordance with the manufacturer's recommendations and Section 26 08 00 APPARATUS INSPECTION AND TESTING."
+  },
+  {
+   "ref": "3.5.1.1",
+   "part": 3,
+   "title": "Motor Control Center",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.2",
+   "part": 3,
+   "title": "Circuit Breakers - Low Voltage - Power",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.3",
+   "part": 3,
+   "title": "Current Transformers",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.4",
+   "part": 3,
+   "title": "Metering and Instrumentation",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.5",
+   "part": 3,
+   "title": "Grounding System",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.6",
+   "part": 3,
+   "title": "Switches, Air, Low-Voltage",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.7",
+   "part": 3,
+   "title": "Switches, Air, Medium-Voltage, Metal-Enclosed",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.8",
+   "part": 3,
+   "title": "Circuit Breakers",
+   "text": ""
+  },
+  {
+   "ref": "3.5.1.8.1",
+   "part": 3,
+   "title": "Circuit Breakers, Air, Insulated-Case/Molded-Case",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.8.2",
+   "part": 3,
+   "title": "Circuit Breakers, Low-Voltage Power",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.8.3",
+   "part": 3,
+   "title": "Circuit Breakers, Air, Medium-Voltage",
+   "text": "a. Visual and Mechanical Inspection\nb. Electrical Tests\nc. Trip and close breaker with the control switch.\nd. Trip breaker by operating each of its protective relays.\ne. Verify mechanism charge, trip-free, and antipump functions."
+  },
+  {
+   "ref": "3.5.1.8.4",
+   "part": 3,
+   "title": "Circuit Breakers, Oil, Medium- and High-Voltage",
+   "text": "a. Visual and Mechanical Inspection\nb. Remove oil. Lower tanks or remove manhole covers as necessary. Inspect bottom of tank for broken parts and debris.\nc. Inspect lift rod and toggle assemblies, contacts, interrupters, bumpers, dashpots, bushing current transformers, tank liners, and gaskets.\nd. Verify that contact sequence is in accordance with manufacturer’s published data. In the absence of manufacturer’s data, use IEEE C37.04.\ne. Fill tank(s) with filtered oil.\nf. Use of low-resistance ohmmeter in accordance with Section 7.6.2.B.1 of NETA ATS.\ng. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method in accordance with manufacturer’s published data. In the absence of manufacturer’s data, use Table 100.12 of NETA ATS.\nh. Perform thermographic survey in accordance with Section 9 of NETA ATS.\ni. Electrical Tests\nj. Dielectric breakdown voltage: ASTM D877\nk. Color: ASTM D1500\nl. Power factor: ASTM D924\nm. Interfacial tension: ASTM D971\nn. Visual condition: ASTM D1524\no. Neutralization number (acidity): ASTM D974\np. Water content: ASTM D1533"
+  },
+  {
+   "ref": "3.5.1.8.5",
+   "part": 3,
+   "title": "Circuit Breakers, Vacuum, Medium-Voltage",
+   "text": "a. Visual and Mechanical Inspection\nb. Use of low-resistance ohmmeter in accordance with Section 7.6.3.B.1 of NETA ATS.\nc. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method in accordance with manufacturer’s published data. In the absence of manufacturer’s data, use Table 100.12 of NETA ATS.\nd. Perform thermographic survey in accordance with Section 9 of NETA ATS.\ne. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.8.6",
+   "part": 3,
+   "title": "Circuit Breakers, SF6",
+   "text": "a. Visual and Mechanical Inspection\nb. Use of a low-resistance ohmmeter in accordance with Section 7.6.4.B.1 of NETA ATS .\nc. Verify tightness of accessible bolted electrical connections by calibrated torque-wrench method in accordance with manufacturer’s published data. In the absence of manufacturer’s data, use Table 100.12 of NETA ATS.\nd. Perform a thermographic survey in accordance with Section 9 of NETA ATS.\ne. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.9",
+   "part": 3,
+   "title": "Motor Control, Motor Starters, Low-Voltage",
+   "text": "a. Visual and Mechanical Inspection\nb. Verify mechanical operation.\nc. Verify contact gap, wipe, alignment, and pressure are in accordance with manufacturer’s published data.\nd. Verify overload element rating/motor protection settings are correct for application.\ne. If motor-running protection is provided by fuses, verify correct fuse rating.\nf. Electrical Tests"
+  },
+  {
+   "ref": "3.5.1.10",
+   "part": 3,
+   "title": "Motor Control, Motor Starters, Medium-Voltage",
+   "text": "a. Visual and Mechanical Inspection\nb. Compare equipment nameplate data with drawings and specifications.\nc. Inspect physical and mechanical condition.\nd. Inspect anchorage, alignment, and grounding.\ne. Verify the unit is clean.\nf. Inspect all bolted electrical connections for high resistance using low-resistance ohmmeter, verifying tightness of accessible bolted electrical connections by calibrated torque-wrench method, or performing thermographic survey.\ng. Test electrical and mechanical interlock systems for correct operation and sequencing.\nh. Verify correct barrier and shutter installation and operation.\ni. Exercise active components and confirm correct operation of indicating devices.\nj. Inspect contactors.\nk. Verify mechanical operation.\nl. Verify contact gap, wipe, alignment, and pressure are in accordance with manufacturer’s published data.\nm. Verify overload protection rating is correct for its application. Set adjustable or programmable devices according to the protective device coordination study\nn. Verify appropriate lubrication on moving current-carrying parts and on moving and sliding surfaces.\no. Electrical Tests\np. Perform resistance measurements through bolted connections with a low-resistance ohmmeter in accordance with Section 7.16.1.2.A.5.1 from NETA ATS.\nq. Perform insulation-resistance tests on contactor(s) for one minute, phase-to-ground and phase-to-phase with the contactor closed, and across each open contact. Test voltage will be in accordance with manufacturer’s published data, or Table 100.1 from NETA ATS.\nr. Perform insulation-resistance tests on all control wiring with respect to ground. Applied potential will be 500 volts dc for 300-volt rated cable and 1000 volts dc for 600-volt rated cable. Test duration will be one minute. For units with solid-state components, follow manufacturer’s recommendation.\ns. Perform magnetron atmospheric condition (MAC) test on each vacuum interrupter.\nt. Perform a dielectric withstand voltage test in accordance with manufacturer’s published data. In the absence of manufacturer’s data, use Table 100.9 from NETA ATS.\nu. Perform vacuum bottle integrity test (dielectric withstand voltage) across each vacuum bottle with the contacts in the open position in strict accordance with manufacturer’s published data.\nv. Perform contact resistance tests.\nw. Measure blowout coil circuit resistance.\nx. Measure resistance of power fuses.\ny. Energize contactor using an auxiliary source. Adjust armature to minimize operating vibration.\nz. Test control power transformers in accordance with Section 7.1.B.8 from NETA ATS.\n{. Test starting transformers, in accordance with Section 7.2.1 from NETA ATS.\n|. Test starting reactors, in accordance with 7.20.3 from NETA ATS.\n}. Test motor protection devices in accordance with manufacturer’s published data. In the absence of manufacturer’s data, test in accordance with Section 7.9 from NETA ATS.\n~. Standard Commissioning Specifications for Electrical Power Equipment and Systems.\n. Verify operation of cubicle space heater.\n. Test instrument transformers in accordance with Section 7.10 from NETA ATS.\n. Test metering devices in accordance with Section 7.11 from NETA ATS."
+  },
+  {
+   "ref": "3.5.1.11",
+   "part": 3,
+   "title": "Cybersecurity Installation Certification",
+   "text": "Furnish a certification that control systems are installed in accordance with DODI 8500.01, DOD 8510.01, and as required by individual Service Implementation Policy."
+  },
+  {
+   "ref": "3.5.2",
+   "part": 3,
+   "title": "Follow-Up Verification",
+   "text": "Upon completion of acceptance checks, settings, and tests, show by demonstration in service that circuits and devices are in good operating condition and properly performing the intended function. Trip circuit breakers by operation of each protective device. Test each item to perform its function not less than three times. As an exception to requirements stated elsewhere in the contract, provide the Contracting Officer 5 working days advance notice of the dates and times for checks, settings, and tests."
+  }
+ ],
+ "submittals": [
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Drawings",
+   "government_approval": true,
+   "paragraph_ref": "2.7"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Shop Drawings",
+   "government_approval": true,
+   "paragraph_ref": "2.4"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Motor Control Centers",
+   "government_approval": true,
+   "paragraph_ref": "2.9"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Switchboards",
+   "government_approval": true,
+   "paragraph_ref": "2.10"
+  },
+  {
+   "sd_type": "SD-02",
+   "sd_title": "Shop Drawings",
+   "description": "Panelboards",
+   "government_approval": true,
+   "paragraph_ref": "2.11"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Equipment",
+   "government_approval": true,
+   "paragraph_ref": "1.4"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Factory Tests",
+   "government_approval": false,
+   "paragraph_ref": "2.12"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Required Settings",
+   "government_approval": false,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-03",
+   "sd_title": "Product Data",
+   "description": "Request For Settings",
+   "government_approval": false,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Factory Tests",
+   "government_approval": false,
+   "paragraph_ref": "2.12"
+  },
+  {
+   "sd_type": "SD-06",
+   "sd_title": "Test Reports",
+   "description": "Acceptance Checks And Tests",
+   "government_approval": true,
+   "paragraph_ref": "3.5"
+  },
+  {
+   "sd_type": "SD-07",
+   "sd_title": "Certificates",
+   "description": "Motor Control Centers",
+   "government_approval": false,
+   "paragraph_ref": "2.9"
+  }
+ ]
+}

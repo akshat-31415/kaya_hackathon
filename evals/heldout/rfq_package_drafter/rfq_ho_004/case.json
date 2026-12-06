@@ -1,0 +1,311 @@
+{
+ "case_id": "rfq_ho_004",
+ "specialist": "rfq_package_drafter",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "package_name": "Pad-mounted transformers",
+  "requirements": [
+   {
+    "req_id": "R01",
+    "section_ref": "26 12 19 1.5.3",
+    "text": "Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.",
+    "category": "qualification",
+    "parameter": "years in commercial use before bid opening",
+    "value": "2 years",
+    "unit": "years",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R02",
+    "section_ref": "26 12 19 1.5.3.1",
+    "text": "Products having less than a 2-year field service record will be acceptable if a certified record of satisfactory field operation for not less than 6000 hours, exclusive of the manufacturers' factory or laboratory tests, is furnished.",
+    "category": "qualification",
+    "parameter": "field operation record for alternative qualification",
+    "value": "6000 hours",
+    "unit": "hours",
+    "comparator": "min",
+    "mandatory": false
+   },
+   {
+    "req_id": "R03",
+    "section_ref": "26 12 19 1.5.3.2",
+    "text": "Products manufactured more than 3 years prior to date of delivery to site are not acceptable.",
+    "category": "qualification",
+    "parameter": "maximum equipment age at delivery",
+    "value": "3 years",
+    "unit": "years",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R04",
+    "section_ref": "26 12 19 2.2",
+    "text": "IEEE C57.12.34, IEEE C57.12.28 and as specified herein.",
+    "category": "standard",
+    "parameter": "pad-mounted transformer standards",
+    "value": "IEEE C57.12.34",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R05",
+    "section_ref": "26 12 19 2.2.2",
+    "text": "Less-flammable [bio-based] liquid-insulated[ or oil-insulated], two winding, 60 hertz, 65 degrees C rise above a 30 degrees C average ambient, self-cooled type.",
+    "category": "performance",
+    "parameter": "temperature rise",
+    "value": "65 degrees C",
+    "unit": "degC",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R06",
+    "section_ref": "26 12 19 2.2.2",
+    "text": "Less-flammable [bio-based] liquid-insulated[ or oil-insulated], two winding, 60 hertz, 65 degrees C rise above a 30 degrees C average ambient, self-cooled type.",
+    "category": "performance",
+    "parameter": "reference ambient temperature",
+    "value": "30 degrees C",
+    "unit": "degC",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R07",
+    "section_ref": "26 12 19 2.2.2",
+    "text": "Less-flammable [bio-based] liquid-insulated[ or oil-insulated], two winding, 60 hertz, 65 degrees C rise above a 30 degrees C average ambient, self-cooled type.",
+    "category": "performance",
+    "parameter": "frequency",
+    "value": "60 hertz",
+    "unit": "Hz",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R08",
+    "section_ref": "26 12 19 2.2.2.1",
+    "text": "Reference no-load losses (NLL) at 20 degrees C.",
+    "category": "performance",
+    "parameter": "no-load loss reference temperature",
+    "value": "20 degrees C",
+    "unit": "degC",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R09",
+    "section_ref": "26 12 19 2.2.2.1",
+    "text": "Reference load losses (LL) at 55 degrees C and at 50 percent of the nameplate load.",
+    "category": "performance",
+    "parameter": "load loss reference temperature",
+    "value": "55 degrees C",
+    "unit": "degC",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R10",
+    "section_ref": "26 12 19 2.2.2.1",
+    "text": "Reference load losses (LL) at 55 degrees C and at 50 percent of the nameplate load.",
+    "category": "performance",
+    "parameter": "efficiency reference load",
+    "value": "50 percent",
+    "unit": "percent",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R11",
+    "section_ref": "26 12 19 2.2.3",
+    "text": "Less-flammable transformer liquids: NFPA 70 and FM APP GUIDE for less-flammable liquids having a fire point not less than 300 degrees C tested per ASTM D92 and a dielectric strength not less than 33 kV tested per ASTM D877/D877M.",
+    "category": "equipment",
+    "parameter": "fluid fire point",
+    "value": "300 degrees C",
+    "unit": "degC",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R12",
+    "section_ref": "26 12 19 2.2.3",
+    "text": "Less-flammable transformer liquids: NFPA 70 and FM APP GUIDE for less-flammable liquids having a fire point not less than 300 degrees C tested per ASTM D92 and a dielectric strength not less than 33 kV tested per ASTM D877/D877M.",
+    "category": "equipment",
+    "parameter": "fluid dielectric strength",
+    "value": "33 kV",
+    "unit": "kV",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R13",
+    "section_ref": "26 12 19 2.2.4",
+    "text": "Base includes any part of pad-mounted transformer that is within 75 mm(3 inches) of concrete pad.",
+    "category": "equipment",
+    "parameter": "stainless base zone above pad",
+    "value": "75 mm",
+    "unit": "mm",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R14",
+    "section_ref": "26 12 19 2.5",
+    "text": "UL 467.",
+    "category": "standard",
+    "parameter": "grounding standard",
+    "value": "UL 467",
+    "unit": null,
+    "comparator": "text",
+    "mandatory": true
+   },
+   {
+    "req_id": "R15",
+    "section_ref": "26 12 19 2.7",
+    "text": "Provide concrete associated with electrical work for other than encasement of underground ducts rated for 30 MPa(4000 psi) minimum 28-day compressive strength unless specified otherwise.",
+    "category": "installation",
+    "parameter": "concrete compressive strength",
+    "value": "30 MPa",
+    "unit": "MPa",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R16",
+    "section_ref": "26 12 19 2.8.1",
+    "text": "Submit required test schedule and location, and notify the Contracting Officer 30 calendar days before scheduled test date.",
+    "category": "testing",
+    "parameter": "notice before manufacturer test",
+    "value": "30 calendar days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R17",
+    "section_ref": "26 12 19 2.8.1",
+    "text": "Notify Contracting Officer 15 calendar days in advance of changes to scheduled date.",
+    "category": "testing",
+    "parameter": "notice of changes to test date",
+    "value": "15 calendar days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R18",
+    "section_ref": "26 12 19 3.2.2",
+    "text": "Provide a ground ring around the transformer with [1/0][4/0] AWG bare copper.[ Provide four ground rods in the ground ring, one per corner.][ Provide two ground rods in the ground ring at opposite corners.][ Provide one ground rod in the ground ring with the ground rod located in the transformer cabinet.] Install the ground rods at least 3000 mm(10 feet) apart from each other.",
+    "category": "installation",
+    "parameter": "ground rod spacing",
+    "value": "3000 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R19",
+    "section_ref": "26 12 19 3.5",
+    "text": "Provide the number of signs required to be readable from each accessible side, but space the signs a maximum of 9 meters(30 feet) apart.",
+    "category": "installation",
+    "parameter": "maximum warning sign spacing",
+    "value": "9 meters",
+    "unit": "m",
+    "comparator": "max",
+    "mandatory": true
+   },
+   {
+    "req_id": "R20",
+    "section_ref": "26 12 19 3.6",
+    "text": "Unless otherwise indicated, provide the slab with dimensions at least 200 mm(8 inches) thick, reinforced with a 152 by 152 mm MW19 by MW19(6 by 6 inches - W2.9 by W2.9) mesh placed uniformly 100 mm(4 inches) from the top of the slab.",
+    "category": "installation",
+    "parameter": "slab minimum thickness",
+    "value": "200 mm",
+    "unit": "mm",
+    "comparator": "min",
+    "mandatory": true
+   },
+   {
+    "req_id": "R21",
+    "section_ref": "26 12 19 3.6",
+    "text": "Place slab on a 150 mm(6 inch) thick, well-compacted gravel base.",
+    "category": "installation",
+    "parameter": "gravel base thickness",
+    "value": "150 mm",
+    "unit": "mm",
+    "comparator": "eq",
+    "mandatory": true
+   },
+   {
+    "req_id": "R22",
+    "section_ref": "26 12 19 3.7.2",
+    "text": "As an exception to requirements stated elsewhere in the contract, notify the Contracting Officer 5 working days in advance of the dates and times of checking and testing.",
+    "category": "testing",
+    "parameter": "notice before checking and testing",
+    "value": "5 working days",
+    "unit": "days",
+    "comparator": "min",
+    "mandatory": true
+   }
+  ],
+  "scope_items": [
+   {
+    "item_key": "three-phase-pad-mounted-transformer-1500kva-cca1e5",
+    "description": "Three-phase pad-mounted transformer, liquid-filled",
+    "rating_value": 1500.0,
+    "rating_unit": "kVA",
+    "qty": 3.0,
+    "tag": "T-1"
+   },
+   {
+    "item_key": "transformer-pad-and-grounding-kit-c94d92",
+    "description": "Transformer pad and grounding kit",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 3.0
+   }
+  ],
+  "due_date": "2027-02-26",
+  "questions_deadline": "2027-02-12"
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mandatory_req_ids": [
+   "R01",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R21",
+   "R22"
+  ],
+  "non_mandatory_req_ids": [
+   "R02"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30024,
+  "sources": [
+   "data/processed/ufgs_sec/26 12 19.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Requirements are hand-checked real UFGS values; the key lists the mandatory ones that the RFQ must carry."
+}

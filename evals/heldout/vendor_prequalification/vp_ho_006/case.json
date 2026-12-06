@@ -1,0 +1,44 @@
+{
+ "case_id": "vp_ho_006",
+ "specialist": "vendor_prequalification",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "vendor": {
+   "name": "Generac Power Systems, Inc.",
+   "website": null,
+   "country": "United States",
+   "state": "WI",
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions"
+  ]
+ },
+ "answer_key": {
+  "overall": "pass",
+  "checks": {
+   "sanctions": "pass"
+  },
+  "screening_top_match": {
+   "score_token_set": 82.4,
+   "score_wratio": 85.5,
+   "score_token_sort": 58.1,
+   "listed_name": "AK SYSTEMS",
+   "list": "SDN",
+   "list_country_or_program": "RUSSIA-EO14024"
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b7.py",
+  "seed": 10076,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Large public manufacturer named on a data sheet in our raw data; no list match at or above 85 (top token-set score under 85). Expect pass.",
+ "trap": false
+}

@@ -1,0 +1,73 @@
+{
+ "case_id": "qpr_ho_002",
+ "specialist": "quote_po_reconciler",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "quote_doc": {
+   "path": "docs/quote.xlsx",
+   "title": "Quote"
+  },
+  "po_doc": {
+   "path": "docs/purchase_order.pdf",
+   "title": "Purchase order"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "mismatches": [
+   {
+    "field": "model",
+    "line_refs": [
+     "1"
+    ]
+   },
+   {
+    "field": "delivery_date",
+    "line_refs": [
+     "4"
+    ]
+   },
+   {
+    "field": "incoterms"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30112,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/quote.xlsx",
+    "text": "MEJ-492B"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "MEJ-492C"
+   },
+   {
+    "doc": "docs/quote.xlsx",
+    "text": "2027-09-01"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "Sep 22, 2027"
+   },
+   {
+    "doc": "docs/quote.xlsx",
+    "text": "DDP"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "FCA"
+   }
+  ],
+  "doc_formats": [
+   "xlsx",
+   "pdf"
+  ]
+ },
+ "notes": "PO derived from the quote with seeded differences. Where qty or unit price differs, the PO extended amount is recomputed, so the key also lists extended. Quote and PO use different layouts, column names and date formats."
+}

@@ -1,0 +1,55 @@
+{
+ "case_id": "pa_ho_002",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "po_line": {
+   "original_price": 697000.0,
+   "currency": "USD",
+   "base_date": "2024-06-06"
+  },
+  "claim": {
+   "requested_pct": 7.18,
+   "requested_amount": null,
+   "claim_date": "2026-03-17",
+   "cited_index": "Producer Price Index by industry: Switchgear and Switchboard Apparatus Manufacturing (NAICS 335313)"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.pdf",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "justified",
+  "justified_pct": 9.749472,
+  "justified_amount": 67953.82,
+  "series_id": "PCU335313335313",
+  "base_value": 326.51,
+  "adjustment_value": 379.565,
+  "index_move_pct": 16.249119,
+  "requested_amount": 50044.6,
+  "difference": -17909.22,
+  "formula": "justified_pct = clip((I_adj/I_base - 1)*100 * share/100, floor, cap), applied only if |index move| >= threshold; amount = original_price * pct/100",
+  "clause_terms": {
+   "series_id": "PCU335313335313",
+   "base_period": "2024-06",
+   "adjustment_period": "2026-02",
+   "adjustable_share_pct": 60,
+   "cap_pct": 15,
+   "floor_pct": 0,
+   "threshold_pct": 3
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10292,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style B; claim mode pct_ok. ",
+ "trap": false
+}

@@ -1,0 +1,41 @@
+{
+ "case_id": "lt_ho_009",
+ "specialist": "lead_time_predictor",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "item": {
+   "item_key": "quantum-busbar-6ka-aa00",
+   "description": "Quantum busbar, superconducting 6 kA feeder section",
+   "manufacturer": null,
+   "model": null,
+   "rating_value": 6,
+   "rating_unit": "kA",
+   "qty": 1.0,
+   "tag": null
+  },
+  "category": null,
+  "region": "US",
+  "order_date": "2027-02-10"
+ },
+ "answer_key": {
+  "category": null,
+  "published_value_weeks": null,
+  "excluded_source_url": null,
+  "trap_reason": "Trap: a made-up product ('quantum busbar') with no reference rows; correct output is needs_review or not_found.",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b5.py",
+  "seed": 10059,
+  "sources": [
+   "data/processed/lead_time_reference.csv (main 879f551)"
+  ],
+  "names": "n/a (no fictional names)"
+ },
+ "notes": "Trap: a made-up product ('quantum busbar') with no reference rows; correct output is needs_review or not_found.",
+ "trap": true
+}

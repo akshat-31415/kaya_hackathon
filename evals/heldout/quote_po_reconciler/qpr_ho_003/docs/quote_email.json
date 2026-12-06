@@ -1,0 +1,7 @@
+{
+ "from": "quotes@geamul.example",
+ "to": "buyer@example.invalid",
+ "date": "2027-01-09",
+ "subject": "Quotation Q-1515",
+ "body": "Quote Q-1515 dated 9 Jan 2027 for Dralas Controls.\nPayment terms: Net 45 days. Delivery terms: DDP named place.\n\nItem 1: Cable tray, ladder type, 24 in. (model GEA-472E), quantity 10 at USD 9,113.51 each = USD 91,135.10, ship date 17 Apr 2027\nItem 2: Surge protective device, 120 kA (model GEA-239B), quantity 6 at USD 21,771.56 each = USD 130,629.36, ship date 13 Mar 2027\nItem 3: Motor control center bucket, 30 hp (model GEA-247E), quantity 6 at USD 20,921.62 each = USD 125,529.72, ship date 17 Apr 2027\nItem 4: Metering cubicle, 600 A (model GEA-861C), quantity 12 at USD 34,247.72 each = USD 410,972.64, ship date 5 Jun 2027\n\nTotal USD 758,266.82\n\n-- \nSynthetic test document, Kaya hackathon"
+}

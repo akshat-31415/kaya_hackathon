@@ -1,0 +1,95 @@
+{
+ "case_id": "ctr_ho_004",
+ "specialist": "commercial_terms_reviewer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "terms_doc": {
+   "path": "docs/conditions_of_sale.pdf",
+   "title": "Supplier terms"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "risky_clauses": [
+   {
+    "topic": "warranty",
+    "risk": "high",
+    "quoted_contains": "The equipment is supplied as is, without warranty of any kind."
+   },
+   {
+    "topic": "escalation",
+    "risk": "medium",
+    "quoted_contains": "Prices escalate against the published Producer Price Index series name"
+   },
+   {
+    "topic": "delivery",
+    "risk": "high",
+    "quoted_contains": "Delivery is subject to availability and the dates given are estimates."
+   },
+   {
+    "topic": "title_risk",
+    "risk": "high",
+    "quoted_contains": "Risk of loss passes to the buyer when the goods leave our factory. Tit"
+   },
+   {
+    "topic": "termination",
+    "risk": "high",
+    "quoted_contains": "Orders are non-cancellable and non-returnable in all circumstances."
+   }
+  ],
+  "risk_basis": "high = matches a high_risk_if sentence in data/processed/terms_checklist.yaml; medium = departs from the 'acceptable' numbers but is not in high_risk_if"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30104,
+  "sources": [
+   "data/processed/terms_checklist.yaml"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "Payment is net 45 days from receipt of a correct invoice."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "The equipment is supplied as is, without warranty of any kind."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "Liquidated damages for late delivery are 0.5 percent of the price per week, capped at 8 percent of the price."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "The seller's total liability is limited to 100 percent of the contract price, except for death, personal injury, fraud and wilful default."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "Prices escalate against the published Producer Price Index series named in Schedule 2 from the base date of 1 February 2027, capped at 12 percent."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "This quotation is valid for 90 days from its date."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "Delivery is subject to availability and the dates given are estimates."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "Risk of loss passes to the buyer when the goods leave our factory. Title passes on the date the final payment is credited, which we may change by notice."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "Orders are non-cancellable and non-returnable in all circumstances."
+   },
+   {
+    "doc": "docs/conditions_of_sale.pdf",
+    "text": "The seller indemnifies the buyer against third-party claims for intellectual-property infringement, bodily injury and property damage caused by the goods or the seller's work."
+   }
+  ],
+  "doc_format": "pdf"
+ },
+ "notes": "10-topic terms document with 5 risky clauses (the rest comply)."
+}

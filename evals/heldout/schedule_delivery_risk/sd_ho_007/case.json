@@ -1,0 +1,251 @@
+{
+ "case_id": "sd_ho_007",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-02-01",
+  "milestones": [
+   "A0850",
+   "A0860",
+   "A0880",
+   "A0900"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4503425",
+    "vendor": {
+     "name": "Rakeavar Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "pad-mounted-transformer-2500-kva-4260",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 278000.0,
+      "promised_date": "2027-03-18",
+      "need_date": "2027-03-13"
+     },
+     {
+      "line": "20",
+      "item_key": "paralleling-switchgear-480-v-c3d7",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 545000.0,
+      "promised_date": "2027-08-30",
+      "need_date": "2027-07-18"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4503445",
+    "vendor": {
+     "name": "Geron Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "ups-module-800-kva-8992",
+      "description": "UPS module, 800 kVA",
+      "qty": 4.0,
+      "unit_price": 623000.0,
+      "promised_date": "2027-03-27",
+      "need_date": "2027-03-13"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4503451",
+    "vendor": {
+     "name": "Kilean Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw-d5cc",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 71000.0,
+      "promised_date": "2027-04-04",
+      "need_date": "2027-03-20"
+     },
+     {
+      "line": "20",
+      "item_key": "busway-run-3000-a-46c9",
+      "description": "Busway run, 3000 A",
+      "qty": 3.0,
+      "unit_price": 847000.0,
+      "promised_date": "2027-08-01",
+      "need_date": "2027-07-26"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4503460",
+    "vendor": {
+     "name": "Renveawax Electrical Products",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "remote-power-panel-225-a-f9f3",
+      "description": "Remote power panel, 225 A",
+      "qty": 6.0,
+      "unit_price": 321000.0,
+      "promised_date": "2027-04-15",
+      "need_date": "2027-04-28"
+     },
+     {
+      "line": "20",
+      "item_key": "mv-switchgear-lineup-15-kv-c97a",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 540000.0,
+      "promised_date": "2027-04-13",
+      "need_date": "2027-04-28"
+     },
+     {
+      "line": "30",
+      "item_key": "battery-cabinet-string-600-v-dc-e009",
+      "description": "Battery cabinet string, 600 V DC",
+      "qty": 4.0,
+      "unit_price": 768000.0,
+      "promised_date": "2027-07-11",
+      "need_date": "2027-07-31"
+     },
+     {
+      "line": "40",
+      "item_key": "power-distribution-unit-500-kva-74dd",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 362000.0,
+      "promised_date": "2027-04-06",
+      "need_date": "2027-04-11"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4503495",
+    "vendor": {
+     "name": "Mokos Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "low-voltage-switchboard-4000-a-c3a7",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 760000.0,
+      "promised_date": "2027-04-25",
+      "need_date": "2027-04-28"
+     },
+     {
+      "line": "20",
+      "item_key": "load-bank-2000-kw-707c",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 188000.0,
+      "promised_date": "2027-03-23",
+      "need_date": "2027-04-11"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4503505",
+    "vendor": {
+     "name": "Wiomeax Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "epms-metering-gateway-na-cf2f",
+      "description": "EPMS metering gateway",
+      "qty": 2.0,
+      "unit_price": 267000.0,
+      "promised_date": "2027-04-01",
+      "need_date": "2027-04-11"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "paralleling-switchgear-480-v-c3d7",
+   "diesel-generator-set-2000-kw-d5cc",
+   "ups-module-800-kva-8992",
+   "busway-run-3000-a-46c9"
+  ],
+  "milestone_impacts": {
+   "A0850": 15,
+   "A0860": 43,
+   "A0880": 43,
+   "A0900": 43
+  },
+  "item_milestone_impact_days": {
+   "paralleling-switchgear-480-v-c3d7": 43,
+   "diesel-generator-set-2000-kw-d5cc": 15,
+   "ups-module-800-kva-8992": 14,
+   "busway-run-3000-a-46c9": 6,
+   "pad-mounted-transformer-2500-kva-4260": 0
+  },
+  "late_items_ranked": [
+   "paralleling-switchgear-480-v-c3d7",
+   "diesel-generator-set-2000-kw-d5cc",
+   "ups-module-800-kva-8992",
+   "busway-run-3000-a-46c9",
+   "pad-mounted-transformer-2500-kva-4260"
+  ],
+  "delay_days": {
+   "paralleling-switchgear-480-v-c3d7": 43,
+   "diesel-generator-set-2000-kw-d5cc": 15,
+   "ups-module-800-kva-8992": 14,
+   "busway-run-3000-a-46c9": 6,
+   "pad-mounted-transformer-2500-kva-4260": 5
+  },
+  "total_float_days": {
+   "paralleling-switchgear-480-v-c3d7": 0,
+   "diesel-generator-set-2000-kw-d5cc": 0,
+   "ups-module-800-kva-8992": 0,
+   "busway-run-3000-a-46c9": 0,
+   "pad-mounted-transformer-2500-kva-4260": 37
+  },
+  "activity_of_item": {
+   "paralleling-switchgear-480-v-c3d7": "A0410",
+   "diesel-generator-set-2000-kw-d5cc": "A0130",
+   "ups-module-800-kva-8992": "A0100",
+   "busway-run-3000-a-46c9": "A0460",
+   "pad-mounted-transformer-2500-kva-4260": "A0070"
+  },
+  "milestone_baseline_finish_day": {
+   "A0850": 124,
+   "A0860": 205,
+   "A0880": 217,
+   "A0900": 225
+  },
+  "project_duration_days": 225,
+  "n_activities": 90,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10247,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 4 seeded critical items, 1 late-but-absorbed, rest on time.",
+ "trap": false
+}

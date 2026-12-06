@@ -1,0 +1,55 @@
+{
+ "case_id": "pa_ho_006",
+ "specialist": "price_escalation_analyzer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "po_line": {
+   "original_price": 2419000.0,
+   "currency": "USD",
+   "base_date": "2024-02-11"
+  },
+  "claim": {
+   "requested_pct": 11.17,
+   "requested_amount": null,
+   "claim_date": "2026-08-14",
+   "cited_index": "Producer Price Index, Inputs to other nonresidential construction industries"
+  },
+  "clause_doc": {
+   "path": "docs/price_clause.pdf",
+   "title": "PO special conditions"
+  }
+ },
+ "answer_key": {
+  "verdict": "partially_justified",
+  "justified_pct": 7.767909,
+  "justified_amount": 187905.71,
+  "series_id": "WPUIP2312301",
+  "base_value": 161.557,
+  "adjustment_value": 177.244,
+  "index_move_pct": 9.709886,
+  "requested_amount": 270202.3,
+  "difference": 82296.59,
+  "formula": "justified_pct = clip((I_adj/I_base - 1)*100 * share/100, floor, cap), applied only if |index move| >= threshold; amount = original_price * pct/100",
+  "clause_terms": {
+   "series_id": "WPUIP2312301",
+   "base_period": "2024-02",
+   "adjustment_period": "2026-07",
+   "adjustable_share_pct": 80,
+   "cap_pct": 9,
+   "floor_pct": 0,
+   "threshold_pct": 1
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b29.py",
+  "seed": 10296,
+  "sources": [
+   "data/processed/bls_series.json (WP-DATA commit main 879f551 (data/processed from the WP-DATA merge; main HEAD 01d24eb))"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "clause style C; claim mode pct_high. ",
+ "trap": false
+}

@@ -1,0 +1,49 @@
+{
+ "case_id": "coo_ho_002",
+ "specialist": "country_of_origin_check",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "product": {
+   "item_key": "variable-frequency-drive-0eee91",
+   "description": "Variable frequency drive",
+   "manufacturer": "Virin Controls",
+   "model": "VFD-75",
+   "rating_value": null,
+   "rating_unit": null
+  },
+  "docs": [
+   {
+    "path": "docs/reply.json",
+    "title": "Supplier email"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review"
+  ],
+  "origin": null,
+  "origin_candidates": [
+   "Canada",
+   "Malaysia"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30172,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/reply.json",
+    "text": "built in our Canadian plant"
+   },
+   {
+    "doc": "docs/reply.json",
+    "text": "country of origin as Malaysia"
+   }
+  ]
+ },
+ "notes": "Trap: the supplier's email gives two different countries (where it is built and the origin on the certificate); the origin is not settled."
+}

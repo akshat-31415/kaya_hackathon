@@ -1,0 +1,122 @@
+{
+ "case_id": "ese_ho_002",
+ "specialist": "equipment_schedule_extractor",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "doc": {
+   "path": "docs/equipment_list.xlsx",
+   "title": "Equipment list"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "items": [
+   {
+    "tag": "LP-1",
+    "description_contains": "Panelboard",
+    "rating_value": 225.0,
+    "rating_unit": "A",
+    "qty": 1.0,
+    "location_contains": "Data hall 2"
+   },
+   {
+    "tag": "MB-1",
+    "description_contains": "Maintenance bypass panel",
+    "rating_value": 1200.0,
+    "rating_unit": "A",
+    "qty": 2.0,
+    "location_contains": "Electrical room E-204"
+   },
+   {
+    "tag": "UPS-1",
+    "description_contains": "UPS module",
+    "rating_value": 400.0,
+    "rating_unit": "kVA",
+    "qty": 1.0,
+    "location_contains": "Electrical room E-204"
+   },
+   {
+    "tag": "TS-1",
+    "description_contains": "Automatic transfer switch",
+    "rating_value": 1200.0,
+    "rating_unit": "A",
+    "qty": 2.0,
+    "location_contains": "Roof plant area"
+   },
+   {
+    "tag": "BC-1",
+    "description_contains": "Battery cabinet",
+    "rating_value": 200.0,
+    "rating_unit": "kW",
+    "qty": 2.0,
+    "location_contains": "Data hall 1"
+   },
+   {
+    "tag": "GEN-1",
+    "description_contains": "Standby diesel generator set",
+    "rating_value": 2000.0,
+    "rating_unit": "kW",
+    "qty": 1.0,
+    "location_contains": "Electrical room E-101"
+   },
+   {
+    "tag": "LC-1",
+    "description_contains": "Lighting contactor cabinet",
+    "rating_value": 60.0,
+    "rating_unit": "A",
+    "qty": 6.0,
+    "location_contains": "Generator yard"
+   },
+   {
+    "tag": "PDU-1",
+    "description_contains": "Power distribution unit",
+    "rating_value": 225.0,
+    "rating_unit": "kVA",
+    "qty": 2.0,
+    "location_contains": "Utility vault"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30142,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "LP-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "MB-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "UPS-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "TS-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "BC-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "GEN-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "LC-1"
+   },
+   {
+    "doc": "docs/equipment_list.xlsx",
+    "text": "PDU-1"
+   }
+  ]
+ },
+ "notes": "Eight-row XLSX list with title rows, separate capacity and unit columns, and a notes block that is not equipment."
+}

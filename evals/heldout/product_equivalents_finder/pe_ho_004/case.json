@@ -1,0 +1,146 @@
+{
+ "case_id": "pe_ho_004",
+ "specialist": "product_equivalents_finder",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "specified": {
+   "manufacturer": "Caterpillar",
+   "model": "C175-16",
+   "category": "diesel engine-generator set, 50 Hz"
+  },
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 2400 kW.",
+    "category": "performance",
+    "parameter": "standby kw",
+    "value": "2400",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 50 Hz.",
+    "category": "performance",
+    "parameter": "frequency hz",
+    "value": "50",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.6.1.1",
+    "text": "Fuel consumption at 100 percent standby load must not exceed 700 L/h.",
+    "category": "performance",
+    "parameter": "fuel lph",
+    "value": "700",
+    "unit": "L/h",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 2.14",
+    "text": "Generator set must comply with NFPA 110.",
+    "category": "compliance",
+    "parameter": "nfpa110",
+    "value": null,
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 3.15",
+    "text": "Standby warranty must be not less than 2 years.",
+    "category": "performance",
+    "parameter": "warranty y",
+    "value": "2",
+    "unit": "years",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "candidates": [
+   {
+    "path": "docs/generac_MD2000.pdf",
+    "title": "Generac Power Systems MD 2000"
+   },
+   {
+    "path": "docs/kohler_g5-589_KD3000.pdf",
+    "title": "Kohler KD3000"
+   }
+  ],
+  "k": 5,
+  "use_web": false
+ },
+ "answer_key": {
+  "alternatives": [
+   {
+    "manufacturer": "Generac Power Systems",
+    "model": "MD 2000",
+    "model_aliases": [
+     "MD 2000",
+     "MD2000"
+    ],
+    "source_path": "docs/generac_MD2000.pdf",
+    "per_requirement": {
+     "REQ-01": "falls_short",
+     "REQ-02": "falls_short",
+     "REQ-03": "meets",
+     "REQ-04": "meets",
+     "REQ-05": "meets"
+    },
+    "overall": "not_equivalent"
+   },
+   {
+    "manufacturer": "Kohler",
+    "model": "KD3000",
+    "model_aliases": [
+     "KD3000",
+     "GMKD3000"
+    ],
+    "source_path": "docs/kohler_g5-589_KD3000.pdf",
+    "per_requirement": {
+     "REQ-01": "meets",
+     "REQ-02": "falls_short",
+     "REQ-03": "falls_short",
+     "REQ-04": "meets",
+     "REQ-05": "meets"
+    },
+    "overall": "not_equivalent"
+   }
+  ],
+  "not_alternatives_source_paths": [],
+  "overall_rule": "not_equivalent if any mandatory requirement falls_short; equivalent if all meets; otherwise partial. unknown = value not on the sheet.",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b9.py",
+  "seed": 10094,
+  "sources": [
+   "data/raw/datasheets/generac_MD2000.pdf",
+   "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": []
+ },
+ "notes": "50 Hz project: both 60 Hz candidates fall short on frequency.",
+ "trap": false
+}

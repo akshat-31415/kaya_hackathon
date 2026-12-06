@@ -1,0 +1,232 @@
+{
+ "case_id": "sd_ho_001",
+ "specialist": "schedule_delivery_risk",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "schedule": {
+   "path": "docs/schedule.csv",
+   "title": "Electrical fit-out schedule"
+  },
+  "project_start": "2027-03-15",
+  "milestones": [
+   "A0900",
+   "A0910",
+   "A0930",
+   "A0950"
+  ],
+  "pos": [
+   {
+    "po_number": "PO-4501894",
+    "vendor": {
+     "name": "Gubra Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "paralleling-switchgear-480-v-3e0c",
+      "description": "Paralleling switchgear, 480 V",
+      "qty": 1.0,
+      "unit_price": 164000.0,
+      "promised_date": "2027-05-26",
+      "need_date": "2027-04-18"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501895",
+    "vendor": {
+     "name": "Weagio Distribution Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "static-transfer-switch-800-a-2055",
+      "description": "Static transfer switch, 800 A",
+      "qty": 2.0,
+      "unit_price": 518000.0,
+      "promised_date": "2027-05-08",
+      "need_date": "2027-04-18"
+     },
+     {
+      "line": "20",
+      "item_key": "pad-mounted-transformer-2500-kva-028b",
+      "description": "Pad-mounted transformer, 2500 kVA",
+      "qty": 2.0,
+      "unit_price": 310000.0,
+      "promised_date": "2027-05-18",
+      "need_date": "2027-05-30"
+     },
+     {
+      "line": "30",
+      "item_key": "battery-cabinet-string-600-v-dc-b895",
+      "description": "Battery cabinet string, 600 V DC",
+      "qty": 4.0,
+      "unit_price": 185000.0,
+      "promised_date": "2027-08-23",
+      "need_date": "2027-07-04"
+     },
+     {
+      "line": "40",
+      "item_key": "mv-switchgear-lineup-15-kv-4b2f",
+      "description": "MV switchgear lineup, 15 kV",
+      "qty": 1.0,
+      "unit_price": 256000.0,
+      "promised_date": "2027-04-06",
+      "need_date": "2027-04-29"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501908",
+    "vendor": {
+     "name": "Dilandes Grid Equipment",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "power-distribution-unit-500-kva-3c9a",
+      "description": "Power distribution unit, 500 kVA",
+      "qty": 4.0,
+      "unit_price": 313000.0,
+      "promised_date": "2027-04-21",
+      "need_date": "2027-04-18"
+     },
+     {
+      "line": "20",
+      "item_key": "diesel-generator-set-2000-kw-b129",
+      "description": "Diesel generator set, 2000 kW",
+      "qty": 3.0,
+      "unit_price": 232000.0,
+      "promised_date": "2027-06-03",
+      "need_date": "2027-06-25"
+     },
+     {
+      "line": "30",
+      "item_key": "low-voltage-switchboard-4000-a-5de5",
+      "description": "Low-voltage switchboard, 4000 A",
+      "qty": 2.0,
+      "unit_price": 557000.0,
+      "promised_date": "2027-04-06",
+      "need_date": "2027-04-29"
+     }
+    ]
+   },
+   {
+    "po_number": "PO-4501937",
+    "vendor": {
+     "name": "Tiosibair Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "generator-fuel-storage-tank-30000-gal-fa09",
+      "description": "Generator fuel storage tank, 30000 gal",
+      "qty": 1.0,
+      "unit_price": 244000.0,
+      "promised_date": "2027-05-12",
+      "need_date": "2027-05-30"
+     },
+     {
+      "line": "20",
+      "item_key": "epms-metering-gateway-na-3538",
+      "description": "EPMS metering gateway",
+      "qty": 2.0,
+      "unit_price": 492000.0,
+      "promised_date": "2027-06-26",
+      "need_date": "2027-05-30"
+     },
+     {
+      "line": "30",
+      "item_key": "load-bank-2000-kw-0927",
+      "description": "Load bank, 2000 kW",
+      "qty": 1.0,
+      "unit_price": 645000.0,
+      "promised_date": "2027-05-24",
+      "need_date": "2027-05-30"
+     },
+     {
+      "line": "40",
+      "item_key": "automatic-transfer-switch-3000-a-49c0",
+      "description": "Automatic transfer switch, 3000 A",
+      "qty": 2.0,
+      "unit_price": 686000.0,
+      "promised_date": "2027-06-30",
+      "need_date": "2027-07-04"
+     }
+    ]
+   }
+  ],
+  "updates": null,
+  "lead_times": null
+ },
+ "answer_key": {
+  "critical_items": [
+   "paralleling-switchgear-480-v-3e0c",
+   "battery-cabinet-string-600-v-dc-b895",
+   "epms-metering-gateway-na-3538"
+  ],
+  "milestone_impacts": {
+   "A0900": 38,
+   "A0910": 38,
+   "A0930": 38,
+   "A0950": 38
+  },
+  "item_milestone_impact_days": {
+   "paralleling-switchgear-480-v-3e0c": 38,
+   "battery-cabinet-string-600-v-dc-b895": 37,
+   "epms-metering-gateway-na-3538": 27,
+   "static-transfer-switch-800-a-2055": 0,
+   "power-distribution-unit-500-kva-3c9a": 0
+  },
+  "late_items_ranked": [
+   "paralleling-switchgear-480-v-3e0c",
+   "battery-cabinet-string-600-v-dc-b895",
+   "epms-metering-gateway-na-3538",
+   "static-transfer-switch-800-a-2055",
+   "power-distribution-unit-500-kva-3c9a"
+  ],
+  "delay_days": {
+   "paralleling-switchgear-480-v-3e0c": 38,
+   "battery-cabinet-string-600-v-dc-b895": 50,
+   "epms-metering-gateway-na-3538": 27,
+   "static-transfer-switch-800-a-2055": 20,
+   "power-distribution-unit-500-kva-3c9a": 3
+  },
+  "total_float_days": {
+   "paralleling-switchgear-480-v-3e0c": 0,
+   "battery-cabinet-string-600-v-dc-b895": 13,
+   "epms-metering-gateway-na-3538": 0,
+   "static-transfer-switch-800-a-2055": 94,
+   "power-distribution-unit-500-kva-3c9a": 84
+  },
+  "activity_of_item": {
+   "paralleling-switchgear-480-v-3e0c": "A0060",
+   "battery-cabinet-string-600-v-dc-b895": "A0500",
+   "epms-metering-gateway-na-3538": "A0320",
+   "static-transfer-switch-800-a-2055": "A0110",
+   "power-distribution-unit-500-kva-3c9a": "A0140"
+  },
+  "milestone_baseline_finish_day": {
+   "A0900": 106,
+   "A0910": 149,
+   "A0930": 160,
+   "A0950": 169
+  },
+  "project_duration_days": 169,
+  "n_activities": 95,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b24.py",
+  "seed": 10241,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "CPM by calendar days, finish-to-start, no lags; need_date = project_start + early start of the activity that sets the item; item impact = largest milestone EF shift when only that item's delay is applied; milestone_impacts apply all delays together. 3 seeded critical items, 2 late-but-absorbed, rest on time.",
+ "trap": false
+}

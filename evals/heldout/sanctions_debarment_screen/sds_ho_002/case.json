@@ -1,0 +1,68 @@
+{
+ "case_id": "sds_ho_002",
+ "specialist": "sanctions_debarment_screen",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "BROTHHER METAL S.A.",
+   "Jintin Power Products",
+   "GRANDEZ TRDAING LIMITED",
+   "Beijing Tianhadia Technology Co., Ltd.",
+   "Brennonbios Electrical Products",
+   "UNIQUE STAITON TRADING",
+   "Shanghai Zhicun Electronic Technology Co., Ltd.",
+   "Brionwi Mechanical Supply"
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "matches": [
+   {
+    "query": "GRANDEZ TRDAING LIMITED",
+    "matched_name": "GRANDEZ TRADING LIMITED",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "typo"
+   },
+   {
+    "query": "Shanghai Zhicun Electronic Technology Co., Ltd.",
+    "matched_name": "Shanghai Zhichun Electronic Technology Co., Ltd.",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "typo"
+   },
+   {
+    "query": "Beijing Tianhadia Technology Co., Ltd.",
+    "matched_name": "Beijing Tianhaida Technology Co., Ltd.",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "typo"
+   },
+   {
+    "query": "UNIQUE STAITON TRADING",
+    "matched_name": "UNIQUE STATION TRADING",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "typo"
+   },
+   {
+    "query": "BROTHHER METAL S.A.",
+    "matched_name": "BROTHER METAL S.A.",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "typo"
+   }
+  ],
+  "clear": [
+   "Brennonbios Electrical Products",
+   "Jintin Power Products",
+   "Brionwi Mechanical Supply"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30055,
+  "sources": [
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "One-character typos (swap, drop or duplicate) in a distinctive token of real list entries."
+}

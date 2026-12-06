@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_008",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Automatic transfer switch manufacturers with a manufacturing facility in Canada, rated 1,200 A to 4,000 A",
+  "category": "automatic transfer switches",
+  "region": "Canada",
+  "k": 8,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: the company manufactures automatic transfer switches and the page shows a Canadian facility or Canadian CSA certification of its products in the stated current range. Not relevant: generator-only firms, distributors, installers.",
+  "category": "automatic transfer switches",
+  "region": "Canada",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10068,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Automatic transfer switch manufacturers with a manufacturing facility in Canada, rated 1,200 A to 4,000 A",
+ "trap": false
+}

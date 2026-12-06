@@ -1,0 +1,47 @@
+{
+ "case_id": "vp_ho_005",
+ "specialist": "vendor_prequalification",
+ "split": "heldout",
+ "kind": "seeded",
+ "input": {
+  "vendor": {
+   "name": "Sadid Carat Sabr Engineering Company",
+   "website": null,
+   "country": "Iran",
+   "state": null,
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions"
+  ]
+ },
+ "answer_key": {
+  "overall": "flag",
+  "checks": {
+   "sanctions": "flag"
+  },
+  "screening_top_match": {
+   "score_token_set": 92.9,
+   "score_wratio": 92.9,
+   "score_token_sort": 92.9,
+   "listed_name": "SADID CARAN SABA ENGINEERING COMPANY",
+   "list": "SDN",
+   "list_country_or_program": "NPWMD] [IFSR"
+  },
+  "expected_status": [
+   "ok",
+   "needs_review"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b7.py",
+  "seed": 10075,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "Second borderline typo variant of an SDN entity in the same country. Expect flag.",
+ "trap": false
+}

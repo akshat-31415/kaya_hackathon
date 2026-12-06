@@ -1,0 +1,147 @@
+{
+ "case_id": "plb_ho_004",
+ "specialist": "procurement_log_builder",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "items": [
+   {
+    "item_key": "transformer-40mva-3089b9",
+    "description": "Power transformer, 40 MVA",
+    "rating_value": 40,
+    "rating_unit": "MVA",
+    "qty": 1,
+    "tag": "XFMR-1",
+    "need_on_site_date": "2029-08-06"
+   },
+   {
+    "item_key": "switchgear-15kv-6581ba",
+    "description": "Medium-voltage switchgear, 15 kV",
+    "rating_value": 15,
+    "rating_unit": "kV",
+    "qty": 1,
+    "tag": "MVS-1",
+    "need_on_site_date": "2027-10-29"
+   },
+   {
+    "item_key": "generator-3000kw-6ef0c6",
+    "description": "Standby generator set, 3000 kW",
+    "rating_value": 3000,
+    "rating_unit": "kW",
+    "qty": 3,
+    "tag": "GEN-A",
+    "need_on_site_date": "2028-04-12"
+   },
+   {
+    "item_key": "bus-duct-887bd9",
+    "description": "Isolated phase bus duct",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 1,
+    "need_on_site_date": "2027-09-03"
+   },
+   {
+    "item_key": "relay-panel-002e4d",
+    "description": "Protection relay panels",
+    "rating_value": null,
+    "rating_unit": null,
+    "qty": 6,
+    "need_on_site_date": "2027-11-09"
+   }
+  ],
+  "lead_times": [
+   {
+    "item_key": "transformer-40mva-3089b9",
+    "p10_weeks": 80,
+    "p50_weeks": 100,
+    "p90_weeks": 128,
+    "as_of": "2027-02-01"
+   },
+   {
+    "item_key": "switchgear-15kv-6581ba",
+    "p10_weeks": 36,
+    "p50_weeks": 44,
+    "p90_weeks": 56,
+    "as_of": "2027-02-01"
+   },
+   {
+    "item_key": "generator-3000kw-6ef0c6",
+    "p10_weeks": 50,
+    "p50_weeks": 60,
+    "p90_weeks": 72,
+    "as_of": "2027-02-01"
+   },
+   {
+    "item_key": "bus-duct-887bd9",
+    "p10_weeks": 16,
+    "p50_weeks": 20,
+    "p90_weeks": 26,
+    "as_of": "2027-02-01"
+   },
+   {
+    "item_key": "relay-panel-002e4d",
+    "p10_weeks": 12,
+    "p50_weeks": 16,
+    "p90_weeks": 22,
+    "as_of": "2027-02-01"
+   }
+  ],
+  "submittal_review_days": 28,
+  "shipping_days": 21,
+  "today": "2027-02-01"
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "log": {
+   "transformer-40mva-3089b9": {
+    "need_by": "2029-08-06",
+    "order_by_p50": "2027-07-19",
+    "order_by_p90": "2027-01-04",
+    "days_of_float_today": 168,
+    "long_lead": true,
+    "status": "at_risk"
+   },
+   "switchgear-15kv-6581ba": {
+    "need_by": "2027-10-29",
+    "order_by_p50": "2026-11-06",
+    "order_by_p90": "2026-08-14",
+    "days_of_float_today": -87,
+    "long_lead": true,
+    "status": "late"
+   },
+   "generator-3000kw-6ef0c6": {
+    "need_by": "2028-04-12",
+    "order_by_p50": "2026-12-30",
+    "order_by_p90": "2026-10-07",
+    "days_of_float_today": -33,
+    "long_lead": true,
+    "status": "late"
+   },
+   "bus-duct-887bd9": {
+    "need_by": "2027-09-03",
+    "order_by_p50": "2027-02-26",
+    "order_by_p90": "2027-01-15",
+    "days_of_float_today": 25,
+    "long_lead": false,
+    "status": "at_risk"
+   },
+   "relay-panel-002e4d": {
+    "need_by": "2027-11-09",
+    "order_by_p50": "2027-06-01",
+    "order_by_p90": "2027-04-20",
+    "days_of_float_today": 120,
+    "long_lead": false,
+    "status": "on_track"
+   }
+  },
+  "rules": "order_by = need_by - (weeks*7 + review_days + shipping_days); long_lead if p50 >= 26 weeks; late if today > order_by_p50; at_risk if order_by_p90 < today <= order_by_p50; else on_track"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_time_vendor.py",
+  "seed": 30044,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Long-lead package, review 28 days, shipping 21 days, different 'today'; mix of late, at risk and on track."
+}

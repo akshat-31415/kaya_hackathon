@@ -1,0 +1,95 @@
+{
+ "case_id": "ctr_ho_001",
+ "specialist": "commercial_terms_reviewer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "terms_doc": {
+   "path": "docs/quotation.pdf",
+   "title": "Supplier terms"
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "risky_clauses": [
+   {
+    "topic": "payment",
+    "risk": "high",
+    "quoted_contains": "Invoices are payable within 15 days of the invoice date."
+   },
+   {
+    "topic": "warranty",
+    "risk": "high",
+    "quoted_contains": "Warranty: 6 months from the date of shipment, covering parts only. Lab"
+   },
+   {
+    "topic": "liability_cap",
+    "risk": "high",
+    "quoted_contains": "Liability is limited to the value of the defective part only."
+   },
+   {
+    "topic": "escalation",
+    "risk": "medium",
+    "quoted_contains": "Prices escalate against the published Producer Price Index series name"
+   },
+   {
+    "topic": "indemnity",
+    "risk": "high",
+    "quoted_contains": "The seller gives no intellectual-property indemnity."
+   }
+  ],
+  "risk_basis": "high = matches a high_risk_if sentence in data/processed/terms_checklist.yaml; medium = departs from the 'acceptable' numbers but is not in high_risk_if"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30101,
+  "sources": [
+   "data/processed/terms_checklist.yaml"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Invoices are payable within 15 days of the invoice date."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Warranty: 6 months from the date of shipment, covering parts only. Labour, travel and freight are charged to the buyer."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Liquidated damages for late delivery are 0.5 percent of the price per week, capped at 8 percent of the price."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Liability is limited to the value of the defective part only."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Prices escalate against the published Producer Price Index series named in Schedule 2 from the base date of 1 February 2027, capped at 12 percent."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "This quotation is valid for 90 days from its date."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Delivery is firm in week 38 of 2027, delivered duty paid to the named site."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "Title and risk of loss pass to the buyer on delivery to the named place of delivery."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "The buyer may terminate for the seller's material breach after a 30-day cure period, and for convenience on payment of a charge limited to 8 percent of the price based on costs incurred."
+   },
+   {
+    "doc": "docs/quotation.pdf",
+    "text": "The seller gives no intellectual-property indemnity."
+   }
+  ],
+  "doc_format": "pdf"
+ },
+ "notes": "10-topic terms document with 5 risky clauses (the rest comply)."
+}

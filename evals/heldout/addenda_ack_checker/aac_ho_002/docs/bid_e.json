@@ -1,0 +1,7 @@
+{
+ "from": "estimating@braingar.example",
+ "to": "bids@owner.example",
+ "date": "2027-03-02",
+ "subject": "Bid submission",
+ "body": "Hello,\n\nPlease accept our bid of $301,750.00. We confirm that Addenda 1-5 have been received and reviewed.\n\nRegards,\nBraingar Controls estimating\n\n-- \nSynthetic test document, Kaya hackathon"
+}

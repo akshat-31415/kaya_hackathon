@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_004",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Static UPS manufacturers offering systems of 500 kW and above with UL 1778 listing, for installation in the United States",
+  "category": "uninterruptible power supply",
+  "region": "United States",
+  "k": 8,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: a UPS manufacturer whose fetched page shows three-phase UPS products of 500 kW or more or states UL 1778 listing for large UPS. Not relevant: sellers of small single-phase UPS, battery-only vendors, integrators without their own product.",
+  "category": "uninterruptible power supply",
+  "region": "United States",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10064,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Static UPS manufacturers offering systems of 500 kW and above with UL 1778 listing, for installation in the United States",
+ "trap": false
+}

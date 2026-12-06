@@ -1,0 +1,258 @@
+{
+ "case_id": "bl_ho_008",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "package": {
+   "name": "Static UPS package, 800 kVA",
+   "scope_items": [
+    {
+     "item_key": "ups-module-800-kva-1f0a",
+     "description": "UPS module, 800 kVA, 480 V, double-conversion",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800,
+     "rating_unit": "kVA",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "battery-cabinets-15min-7710",
+     "description": "Battery cabinets, 15 minute runtime at full load",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 4.0,
+     "tag": null
+    },
+    {
+     "item_key": "maintenance-bypass-cabinet-1a24",
+     "description": "External maintenance bypass cabinet",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "remote-monitoring-card-975d",
+     "description": "Network management and remote monitoring",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-d715",
+     "description": "Startup and load bank commissioning",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-d273",
+     "description": "Freight and delivery to site",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "seismic-anchorage-kit-3fdf",
+     "description": "Seismic anchorage kit with certification",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_zigem.xlsx",
+    "title": "Bid from Zigem Power Products"
+   },
+   {
+    "path": "docs/bid_2_kafar.pdf",
+    "title": "Bid from Kafar Mechanical Supply"
+   },
+   {
+    "path": "docs/bid_3_gajebox.pdf",
+    "title": "Bid from Gajebox Switchgear Works"
+   },
+   {
+    "path": "docs/bid_4_valex.pdf",
+    "title": "Bid from Valex Mechanical Supply"
+   },
+   {
+    "path": "docs/bid_5_breanten.xlsx",
+    "title": "Bid from Breanten Power Equipment"
+   },
+   {
+    "path": "docs/bid_6_cantreagox.pdf",
+    "title": "Bid from Cantreagox Distribution Equipment"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Zigem Power Products",
+    "item_key": "freight-to-site-d273",
+    "text_contains": "Delivery is ex-factory only; freight to site is not included",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Kafar Mechanical Supply",
+    "item_key": "startup-commissioning-d715",
+    "text_contains": "We have not included site startup or load-bank commissioning",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Kafar Mechanical Supply",
+    "item_key": "battery-cabinets-15min-7710",
+    "text_contains": "Batteries are not included; they are to be supplied by the Owner's battery vendor",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Kafar Mechanical Supply",
+    "item_key": null,
+    "text_contains": "Our price is conditional on the Owner placing the order within 30 days of this proposal",
+    "type": "condition"
+   },
+   {
+    "bidder": "Valex Mechanical Supply",
+    "item_key": "maintenance-bypass-cabinet-1a24",
+    "text_contains": "The external maintenance bypass is excluded from our quotation",
+    "type": "exclusion"
+   },
+   {
+    "bidder": "Breanten Power Equipment",
+    "item_key": "seismic-anchorage-kit-3fdf",
+    "text_contains": "Seismic anchorage hardware and calculations are excluded",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Zigem Power Products": 1100800.0,
+   "Kafar Mechanical Supply": 698700.0,
+   "Gajebox Switchgear Works": 1202300.0,
+   "Valex Mechanical Supply": 949900.0,
+   "Breanten Power Equipment": 725600.0,
+   "Cantreagox Distribution Equipment": 1060200.0
+  },
+  "leveled_totals": {
+   "Zigem Power Products": 1120400.0,
+   "Kafar Mechanical Supply": 1044300.0,
+   "Gajebox Switchgear Works": 1202300.0,
+   "Valex Mechanical Supply": 1044300.0,
+   "Breanten Power Equipment": 1041700.0,
+   "Cantreagox Distribution Equipment": 1072000.0
+  },
+  "award": "Breanten Power Equipment",
+  "ranking": [
+   "Breanten Power Equipment",
+   "Kafar Mechanical Supply",
+   "Valex Mechanical Supply",
+   "Cantreagox Distribution Equipment",
+   "Zigem Power Products",
+   "Gajebox Switchgear Works"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Breanten Power Equipment",
+    "item_key": "battery-cabinets-15min-7710"
+   },
+   {
+    "bidder": "Cantreagox Distribution Equipment",
+    "item_key": "remote-monitoring-card-975d"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Zigem Power Products",
+    "item_key": "freight-to-site-d273",
+    "amount": 19600.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Kafar Mechanical Supply",
+    "item_key": "battery-cabinets-15min-7710",
+    "amount": 305800.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Kafar Mechanical Supply",
+    "item_key": "startup-commissioning-d715",
+    "amount": 39800.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Valex Mechanical Supply",
+    "item_key": "maintenance-bypass-cabinet-1a24",
+    "amount": 94400.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Breanten Power Equipment",
+    "item_key": "battery-cabinets-15min-7710",
+    "amount": 305800.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Breanten Power Equipment",
+    "item_key": "seismic-anchorage-kit-3fdf",
+    "amount": 10300.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Cantreagox Distribution Equipment",
+    "item_key": "remote-monitoring-card-975d",
+    "amount": 11800.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [
+   {
+    "bidder": "Breanten Power Equipment",
+    "line_no": "2",
+    "kind": "extension"
+   }
+  ],
+  "stated_totals": {
+   "Zigem Power Products": 1100800,
+   "Kafar Mechanical Supply": 698700,
+   "Gajebox Switchgear Works": 1202300,
+   "Valex Mechanical Supply": 949900,
+   "Breanten Power Equipment": 679800,
+   "Cantreagox Distribution Equipment": 1060200
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10158,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "6 bidders, package ups. exclusions seeded in letter prose/notes, silent omissions plugged by median; math errors seeded: [{'bidder': 'Breanten Power Equipment', 'line_no': '2', 'kind': 'extension'}]",
+ "trap": false
+}

@@ -1,0 +1,240 @@
+{
+ "case_id": "sc_ho_008",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "text": "Standby output must be not less than 1500 kW.",
+    "category": "performance",
+    "parameter": "standby output power",
+    "value": "1500",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "text": "Generator set frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "frequency",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2.1",
+    "text": "Engine must meet EPA Tier 2 or better.",
+    "category": "compliance",
+    "parameter": "EPA emissions certification",
+    "value": "Tier 2",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 3.15",
+    "text": "Standby warranty must be not less than 5 years.",
+    "category": "performance",
+    "parameter": "standby warranty",
+    "value": "5",
+    "unit": "years",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 3.8",
+    "text": "Start-up must be performed by a factory trained start-up engineer employed by the manufacturer.",
+    "category": "compliance",
+    "parameter": "start-up engineer",
+    "value": "factory trained, manufacturer employed",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.8.2",
+    "text": "Set must operate at a maximum ambient temperature of at least 50 degrees C.",
+    "category": "performance",
+    "parameter": "maximum operating ambient temperature",
+    "value": "50",
+    "unit": "degC",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 2.3",
+    "text": "Sound pressure level of the open set must not exceed 85 dB(A) at 7 m.",
+    "category": "performance",
+    "parameter": "sound pressure level at 7 m",
+    "value": "85",
+    "unit": "dB(A)",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 32 15 2.14",
+    "text": "Generator set must meet NFPA 110 Level 1.",
+    "category": "compliance",
+    "parameter": "NFPA 110 level",
+    "value": "Level 1",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 32 15 2.16.1",
+    "text": "Steady-state voltage regulation must not exceed plus or minus 0.5 percent.",
+    "category": "performance",
+    "parameter": "voltage regulation",
+    "value": "0.5",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 32 15 2.16.3",
+    "text": "Any one harmonic must be less than 3.0 percent of the fundamental.",
+    "category": "performance",
+    "parameter": "individual harmonic distortion",
+    "value": "3.0",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/product_data.pdf",
+    "title": "Product data"
+   },
+   {
+    "path": "docs/warranty_statement.pdf",
+    "title": "Warranty and service statement"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "26 32 15 2.1.3",
+    "parameter": "standby output power",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "26 32 15 2.1.2",
+    "parameter": "frequency",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "26 32 15 2.1.2.1",
+    "parameter": "EPA emissions certification",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "26 32 15 3.15",
+    "parameter": "standby warranty",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "26 32 15 3.8",
+    "parameter": "start-up engineer",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "26 32 15 2.8.2",
+    "parameter": "maximum operating ambient temperature",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "26 32 15 2.3",
+    "parameter": "sound pressure level at 7 m",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "26 32 15 2.14",
+    "parameter": "NFPA 110 level",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "26 32 15 2.16.1",
+    "parameter": "voltage regulation",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "26 32 15 2.16.3",
+    "parameter": "individual harmonic distortion",
+    "status": "missing"
+   }
+  ],
+  "wrong_product": false,
+  "counts": {
+   "complies": 6,
+   "deviates": 2,
+   "missing": 2,
+   "not_applicable": 0
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10218,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [
+   "1,500 kW",
+   "92 dB(A)",
+   "five-year basic limited warranty"
+  ],
+  "absent_patterns": [
+   "ambient",
+   "harmonic"
+  ]
+ },
+ "notes": "Synthetic generator submittal in two documents: the warranty and start-up requirements are met only by the second document.",
+ "trap": false
+}

@@ -1,0 +1,29 @@
+{
+ "case_id": "vd_ho_003",
+ "specialist": "vendor_discovery",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "need": "Manufacturers of three-phase pad-mounted distribution transformers with a plant in the United States (not distributors)",
+  "category": "pad-mounted transformers",
+  "region": "United States",
+  "k": 10,
+  "exclude": []
+ },
+ "answer_key": {
+  "rubric": "Relevant: the company manufactures pad-mounted liquid-filled transformers in a US facility; the page states manufacturing in the US. Not relevant: distributors, resellers, repair-only shops, dry-type-only manufacturers.",
+  "category": "pad-mounted transformers",
+  "region": "United States",
+  "needs_web_search": true,
+  "verification_rule": "every returned company name must appear in a fetched snapshot at the cited URL; judged relevance of the top 5 uses the rubric",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b6.py",
+  "seed": 10063,
+  "sources": [],
+  "names": "n/a"
+ },
+ "notes": "Open web needs; no vendor list in the key (never from memory). Manufacturers of three-phase pad-mounted distribution transformers with a plant in the United States (not distributors)",
+ "trap": false
+}

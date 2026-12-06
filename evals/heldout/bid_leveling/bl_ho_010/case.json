@@ -1,0 +1,194 @@
+{
+ "case_id": "bl_ho_010",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "package": {
+   "name": "Standby generator package, 2000 kW",
+   "scope_items": [
+    {
+     "item_key": "diesel-generator-set-2000-kw-e98b",
+     "description": "Diesel generator set, 2000 kW standby, 480/277 V, 60 Hz",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000,
+     "rating_unit": "kW",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "subbase-fuel-tank-24h-491a",
+     "description": "Sub-base double-wall fuel tank, 24 hour runtime",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "nfpa110-annunciator-controls-5803",
+     "description": "NFPA 110 remote annunciator and controls package",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "factory-witness-test-eb96",
+     "description": "Factory witness test, 4 hour load test",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "startup-commissioning-55f9",
+     "description": "Startup and commissioning by manufacturer's technician",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-b151",
+     "description": "Freight and delivery to site, unloaded",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "operator-training-d52c",
+     "description": "Operator and maintenance training, 8 hours",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_traizir.pdf",
+    "title": "Bid from Traizir Grid Equipment"
+   },
+   {
+    "path": "docs/bid_2_banhe.pdf",
+    "title": "Bid from Banhe Backup Power"
+   },
+   {
+    "path": "docs/bid_3_zurax.pdf",
+    "title": "Bid from Zurax Power Products"
+   },
+   {
+    "path": "docs/bid_4_trinmicir.pdf",
+    "title": "Bid from Trinmicir Backup Power"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Banhe Backup Power",
+    "item_key": "operator-training-d52c",
+    "text_contains": "Owner training is excluded",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Traizir Grid Equipment": 1456300.0,
+   "Banhe Backup Power": 1861300.0,
+   "Zurax Power Products": 1514600.0
+  },
+  "leveled_totals": {
+   "Traizir Grid Equipment": 1724700.0,
+   "Banhe Backup Power": 1869200.0,
+   "Zurax Power Products": 1826800.0
+  },
+  "award": "Traizir Grid Equipment",
+  "ranking": [
+   "Traizir Grid Equipment",
+   "Zurax Power Products",
+   "Banhe Backup Power"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Traizir Grid Equipment",
+    "item_key": "subbase-fuel-tank-24h-491a"
+   },
+   {
+    "bidder": "Zurax Power Products",
+    "item_key": "subbase-fuel-tank-24h-491a"
+   },
+   {
+    "bidder": "Zurax Power Products",
+    "item_key": "startup-commissioning-55f9"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Traizir Grid Equipment",
+    "item_key": "subbase-fuel-tank-24h-491a",
+    "amount": 268400.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Banhe Backup Power",
+    "item_key": "operator-training-d52c",
+    "amount": 7900.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Zurax Power Products",
+    "item_key": "subbase-fuel-tank-24h-491a",
+    "amount": 268400.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Zurax Power Products",
+    "item_key": "startup-commissioning-55f9",
+    "amount": 43800.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Traizir Grid Equipment": 1456300,
+   "Banhe Backup Power": 1861300,
+   "Zurax Power Products": 1514600
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "unreadable_bidders": [
+   "Trinmicir Backup Power"
+  ],
+  "trap_reason": "one bidder gives only a lump sum with the breakdown deferred; it cannot be leveled to the common scope",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10160,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf"
+  ]
+ },
+ "notes": "4 bidders, package gen. exclusions seeded in letter prose/notes, silent omissions plugged by median;  Trap: one bidder gives only a lump sum with the breakdown deferred; it cannot be leveled to the common scope",
+ "trap": true
+}

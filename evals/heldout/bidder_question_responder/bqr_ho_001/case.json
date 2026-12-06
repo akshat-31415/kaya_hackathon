@@ -1,0 +1,42 @@
+{
+ "case_id": "bqr_ho_001",
+ "specialist": "bidder_question_responder",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "question": "For a switchboard installed indoors, what is the minimum thickness of the concrete mounting slab?",
+  "spec_docs": [
+   {
+    "path": "docs/26_24_13.SEC",
+    "title": "UFGS 26 24 13"
+   },
+   {
+    "path": "docs/26_20_00.SEC",
+    "title": "UFGS 26 20 00"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "needs_addendum": false,
+  "answer_contains": [
+   "100 mm"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30031,
+  "sources": [
+   "data/processed/ufgs_sec/26 24 13.SEC",
+   "data/processed/ufgs_sec/26 20 00.SEC"
+  ],
+  "seeded_facts": [
+   {
+    "doc": "docs/26_24_13.SEC",
+    "text": "at least 100 mm"
+   }
+  ]
+ },
+ "notes": "Answerable from paragraph 3.4.2 (interior location); 3.4.1 gives a different exterior value as a distractor."
+}

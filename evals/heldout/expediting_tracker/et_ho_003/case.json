@@ -1,0 +1,243 @@
+{
+ "case_id": "et_ho_003",
+ "specialist": "expediting_tracker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "state_id": "ho_et_003_10253",
+  "pos": [
+   {
+    "po_number": "4502384",
+    "vendor": {
+     "name": "Mokos Controls",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "diesel-generator-set-2000-kw",
+      "description": "Diesel generator set 2000 kW",
+      "qty": 4.0,
+      "unit_price": 778000.0,
+      "promised_date": "2027-08-31",
+      "need_date": "2027-09-25"
+     },
+     {
+      "line": "20",
+      "item_key": "automatic-transfer-switch-3000-a",
+      "description": "Automatic transfer switch 3000 A",
+      "qty": 3.0,
+      "unit_price": 429000.0,
+      "promised_date": "2028-01-30",
+      "need_date": "2028-01-27"
+     }
+    ]
+   },
+   {
+    "po_number": "4502400",
+    "vendor": {
+     "name": "Kewokion Fabrication",
+     "country": "US"
+    },
+    "lines": [
+     {
+      "line": "10",
+      "item_key": "ups-module-800-kva",
+      "description": "UPS module 800 kVA",
+      "qty": 3.0,
+      "unit_price": 634000.0,
+      "promised_date": "2028-01-29",
+      "need_date": "2028-03-07"
+     },
+     {
+      "line": "20",
+      "item_key": "low-voltage-switchboard-4000-a",
+      "description": "Low-voltage switchboard 4000 A",
+      "qty": 1.0,
+      "unit_price": 778000.0,
+      "promised_date": "2027-10-04",
+      "need_date": "2027-10-28"
+     },
+     {
+      "line": "30",
+      "item_key": "battery-cabinet-string-600-v-dc",
+      "description": "Battery cabinet string 600 V DC",
+      "qty": 2.0,
+      "unit_price": 486000.0,
+      "promised_date": "2027-11-20",
+      "need_date": "2027-12-17"
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "message_id": "<25c68e5.8@kewokion.example>",
+    "received_at": "2027-05-08T18:52:00Z",
+    "from_addr": "tripon.gailton@kewokion-mail.example",
+    "subject": "RE: 4502400",
+    "body": "Thanks for your note. Nothing new on PO 4502400 line 20; the date we gave you on 25 Sep 2027 stands as discussed.\n\n\nBest regards,\nTripon Gailton\nOrder Desk, Kewokion Fabrication"
+   },
+   {
+    "message_id": "<58ebe21.1@kewokion.example>",
+    "received_at": "2027-05-08T21:46:00Z",
+    "from_addr": "tripon.gailton@kewokion-mail.example",
+    "subject": "RE: PO 4502400 status",
+    "body": "We pulled in PO#4502400 ln 30: new confirmed ship date Nov 12, 2027.\n\nBest regards,\nTripon Gailton\nOrder Desk, Kewokion Fabrication"
+   },
+   {
+    "message_id": "<5a49504.9@kewokion.example>",
+    "received_at": "2027-05-09T15:10:00Z",
+    "from_addr": "tripon.gailton@kewokion-mail.example",
+    "subject": "Conditional date 4502400",
+    "body": "PO 4502400 line 10: we can hold March 16, 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nTripon Gailton\nOrder Desk, Kewokion Fabrication"
+   },
+   {
+    "message_id": "<5e5909a.2@mokos.example>",
+    "received_at": "2027-05-09T17:29:00Z",
+    "from_addr": "niopen.lemdale@mokos-mail.example",
+    "subject": "RE: PO 4502384 status",
+    "body": "Following the shop review, Diesel generator set 2000 kW on PO 4502384 (line 10) will now ship on Sep 29, 2027. This is our firm commitment.\n\nBest regards,\nNiopen Lemdale\nOrder Desk, Mokos Controls"
+   },
+   {
+    "message_id": "<47f947c.7@mokos.example>",
+    "received_at": "2027-05-11T19:27:00Z",
+    "from_addr": "niopen.lemdale@mokos-mail.example",
+    "subject": "Fwd: ship date PO 5370712",
+    "body": "FYI, see below, not sure if this concerns your job.\n\n---------- Forwarded message ----------\nFrom: logistics@mokos-mail.example\nSubject: ship date PO 5370712\n\nPO 5370712 line 10 now ships March 24, 2028.\n\n\nBest regards,\nNiopen Lemdale\nOrder Desk, Mokos Controls"
+   },
+   {
+    "message_id": "<175d4ba.3@mokos.example>",
+    "received_at": "2027-05-12T17:07:00Z",
+    "from_addr": "niopen.lemdale@mokos-mail.example",
+    "subject": "RE: PO 4502384 status",
+    "body": "Following the shop review, your order 4502384, item 20 (Automatic transfer switch 3000 A) will now ship on 8 Feb 2028. This is our firm commitment.\n\nBest regards,\nNiopen Lemdale\nOrder Desk, Mokos Controls"
+   },
+   {
+    "message_id": "<2a14f69.10@mokos.example>",
+    "received_at": "2027-05-12T22:00:00Z",
+    "from_addr": "niopen.lemdale@mokos-mail.example",
+    "subject": "Conditional date 4502384",
+    "body": "your order 4502384, item 10 (Diesel generator set 2000 kW): we can hold 2027-11-03 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nNiopen Lemdale\nOrder Desk, Mokos Controls"
+   },
+   {
+    "message_id": "<5cefd87.6@mokos.example>",
+    "received_at": "2027-05-14T20:59:00Z",
+    "from_addr": "niopen.lemdale@mokos-mail.example",
+    "subject": "Conditional date 4502384",
+    "body": "PO 4502384 line 20: we can hold 2 Apr 2028 only if approved drawings are returned by Friday. Otherwise the date will move. We will confirm.\n\nBest regards,\nNiopen Lemdale\nOrder Desk, Mokos Controls"
+   },
+   {
+    "message_id": "<5521866.4@mokos.example>",
+    "received_at": "2027-05-15T17:06:00Z",
+    "from_addr": "niopen.lemdale@mokos-mail.example",
+    "subject": "Shipped: PO 4502384",
+    "body": "Shipping notice: PO#4502384 ln 20 left our dock today. Tracking to follow.\n\nBest regards,\nNiopen Lemdale\nOrder Desk, Mokos Controls"
+   },
+   {
+    "message_id": "<463cbfb.5@kewokion.example>",
+    "received_at": "2027-05-15T20:11:00Z",
+    "from_addr": "tripon.gailton@kewokion-mail.example",
+    "subject": "Schedule update 4502400",
+    "body": "Hi, quick note. Production slot for PO 4502400 line 20 moved. Please change the promise date to 2027-10-15.\n\nBest regards,\nTripon Gailton\nOrder Desk, Kewokion Fabrication"
+   }
+  ]
+ },
+ "answer_key": {
+  "final_promised": {
+   "4502384|10": "2027-09-29",
+   "4502384|20": "2028-02-08",
+   "4502400|10": "2028-01-29",
+   "4502400|20": "2027-10-15",
+   "4502400|30": "2027-11-12"
+  },
+  "slips": [
+   {
+    "po_number": "4502384",
+    "line": "10",
+    "slip_days": 29,
+    "flag_on_message_id": "<5e5909a.2@mokos.example>",
+    "vs_need_date_days": 4
+   },
+   {
+    "po_number": "4502384",
+    "line": "20",
+    "slip_days": 9,
+    "flag_on_message_id": "<175d4ba.3@mokos.example>",
+    "vs_need_date_days": 12
+   },
+   {
+    "po_number": "4502400",
+    "line": "20",
+    "slip_days": 11,
+    "flag_on_message_id": "<463cbfb.5@kewokion.example>",
+    "vs_need_date_days": -13
+   }
+  ],
+  "restart_after_message": 4,
+  "n_messages": 10,
+  "updates": [
+   {
+    "po_number": "4502400",
+    "line": "30",
+    "field": "promised_date",
+    "old": "2027-11-20",
+    "new": "2027-11-12",
+    "message_id": "<58ebe21.1@kewokion.example>"
+   },
+   {
+    "po_number": "4502384",
+    "line": "10",
+    "field": "promised_date",
+    "old": "2027-08-31",
+    "new": "2027-09-29",
+    "message_id": "<5e5909a.2@mokos.example>"
+   },
+   {
+    "po_number": "4502384",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2028-01-30",
+    "new": "2028-02-08",
+    "message_id": "<175d4ba.3@mokos.example>"
+   },
+   {
+    "po_number": "4502384",
+    "line": "20",
+    "field": "status",
+    "old": null,
+    "new": "shipped",
+    "message_id": "<5521866.4@mokos.example>"
+   },
+   {
+    "po_number": "4502400",
+    "line": "20",
+    "field": "promised_date",
+    "old": "2027-10-04",
+    "new": "2027-10-15",
+    "message_id": "<463cbfb.5@kewokion.example>"
+   }
+  ],
+  "final_qty": {
+   "4502384|10": 4.0,
+   "4502384|20": 3.0,
+   "4502400|10": 3.0,
+   "4502400|20": 1.0,
+   "4502400|30": 2.0
+  },
+  "lines_after_need_date": [
+   "4502384|10",
+   "4502384|20"
+  ],
+  "idempotent_refeed": "feeding the same message_ids again must leave final_promised and state_version unchanged",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b25.py",
+  "seed": 10253,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10-day thread, 10 messages with quoted replies, forwards, tentative/conditional dates (not updates). slip = firm promised date moved later; flagged on the message that states it. ",
+ "trap": false
+}

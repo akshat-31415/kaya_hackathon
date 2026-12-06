@@ -1,0 +1,251 @@
+{
+ "case_id": "srb_ho_003",
+ "specialist": "submittal_register_builder",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "spec_docs": [
+   {
+    "path": "docs/26_20_00.SEC",
+    "title": "UFGS 26 20 00"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "submittals": [
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Panelboards",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Transformers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Busway",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Cable Trays",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Motor Control Centers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Wireways",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Load Centers for Housing Units",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-02",
+    "description": "Marking Strips Drawings",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Switches",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Receptacles",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Circuit Breakers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Fuses",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Residential Load Center Circuit Breakers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Housing Unit Load Center Circuit Breakers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Enclosed Circuit Breakers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Transformers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Motor Controllers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Combination Motor Controllers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Load Centers for Housing Units",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Manual Motor Starters",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Residential Load Centers",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Metering",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Meter Base Only",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "CATV Outlets",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Secondary Bonding Busbar",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Surge Protective Devices",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-03",
+    "description": "Cable Trays",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-05",
+    "description": "Cable Tray Design",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-06",
+    "description": "600-volt Wiring Test",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-06",
+    "description": "Grounding System Test",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-06",
+    "description": "Transformer Tests",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-06",
+    "description": "Ground-fault Receptacle Test",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-06",
+    "description": "Arc-fault Receptacle Test",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-07",
+    "description": "Fuses",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-09",
+    "description": "Transformer Factory Tests",
+    "government_approval": false
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-10",
+    "description": "Electrical Systems, Data Package 5",
+    "government_approval": true
+   },
+   {
+    "spec_section": "26 20 00",
+    "sd_type": "SD-10",
+    "description": "Metering, Data Package 5",
+    "government_approval": true
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30013,
+  "sources": [
+   "data/processed/ufgs_sec/26 20 00.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Key is the deterministic parse of the SUBMITTALS paragraph of real held-out UFGS sections (data/processed/ufgs_parsed)."
+}

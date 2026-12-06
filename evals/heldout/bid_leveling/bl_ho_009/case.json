@@ -1,0 +1,195 @@
+{
+ "case_id": "bl_ho_009",
+ "specialist": "bid_leveling",
+ "split": "heldout",
+ "kind": "trap",
+ "input": {
+  "package": {
+   "name": "Low-voltage switchgear package, 4000 A",
+   "scope_items": [
+    {
+     "item_key": "lv-switchgear-lineup-4000-a-35dc",
+     "description": "Low-voltage switchgear lineup, 4000 A main, 480 V, 65 kA",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000,
+     "rating_unit": "A",
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "ground-fault-relaying-9195",
+     "description": "Ground fault relaying and zone selective interlocking",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 2.0,
+     "tag": null
+    },
+    {
+     "item_key": "power-metering-package-0ada",
+     "description": "Power metering with communications",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "seismic-anchorage-kit-2a17",
+     "description": "Seismic anchorage and certification",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "arc-flash-study-support-7661",
+     "description": "Arc-flash study data and labels",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "field-testing-9776",
+     "description": "Field testing and acceptance, by manufacturer",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    },
+    {
+     "item_key": "freight-to-site-f13a",
+     "description": "Freight and delivery to site",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": null,
+     "rating_unit": null,
+     "qty": 1.0,
+     "tag": null
+    }
+   ]
+  },
+  "bids": [
+   {
+    "path": "docs/bid_1_bolol.pdf",
+    "title": "Bid from Bolol Backup Power"
+   },
+   {
+    "path": "docs/bid_2_zeanziopi.pdf",
+    "title": "Bid from Zeanziopi Power Equipment"
+   },
+   {
+    "path": "docs/bid_3_ciorul.xlsx",
+    "title": "Bid from Ciorul Grid Equipment"
+   },
+   {
+    "path": "docs/bid_4_nenwel.pdf",
+    "title": "Bid from Nenwel Backup Power"
+   }
+  ],
+  "currency": "USD"
+ },
+ "answer_key": {
+  "exclusions": [
+   {
+    "bidder": "Ciorul Grid Equipment",
+    "item_key": "seismic-anchorage-kit-2a17",
+    "text_contains": "Seismic certification and anchorage are excluded",
+    "type": "exclusion"
+   }
+  ],
+  "base_totals": {
+   "Bolol Backup Power": 1125700.0,
+   "Zeanziopi Power Equipment": 1291500.0,
+   "Ciorul Grid Equipment": 1182300.0
+  },
+  "leveled_totals": {
+   "Bolol Backup Power": 1137150.0,
+   "Zeanziopi Power Equipment": 1356600.0,
+   "Ciorul Grid Equipment": 1196300.0
+  },
+  "award": "Bolol Backup Power",
+  "ranking": [
+   "Bolol Backup Power",
+   "Ciorul Grid Equipment",
+   "Zeanziopi Power Equipment"
+  ],
+  "not_mentioned_items": [
+   {
+    "bidder": "Bolol Backup Power",
+    "item_key": "arc-flash-study-support-7661"
+   },
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "power-metering-package-0ada"
+   },
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "freight-to-site-f13a"
+   }
+  ],
+  "adjustments": [
+   {
+    "bidder": "Bolol Backup Power",
+    "item_key": "arc-flash-study-support-7661",
+    "amount": 11450.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "power-metering-package-0ada",
+    "amount": 32250.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Zeanziopi Power Equipment",
+    "item_key": "freight-to-site-f13a",
+    "amount": 32850.0,
+    "basis": "median of other bidders' prices"
+   },
+   {
+    "bidder": "Ciorul Grid Equipment",
+    "item_key": "seismic-anchorage-kit-2a17",
+    "amount": 14000.0,
+    "basis": "median of other bidders' prices"
+   }
+  ],
+  "math_errors": [],
+  "stated_totals": {
+   "Bolol Backup Power": 1125700,
+   "Zeanziopi Power Equipment": 1291500,
+   "Ciorul Grid Equipment": 1182300
+  },
+  "leveling_rule": "excluded or not_mentioned scope item plugged with the median of the other bidders' prices for it; conditions/alternates are not plugged; base total = sum of qty*unit price; bidders ranked by leveled total, lowest wins",
+  "unreadable_bidders": [
+   "Nenwel Backup Power"
+  ],
+  "trap_reason": "price schedule page is a degraded image; the bidder's prices cannot be read and the bid cannot be leveled",
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b15.py",
+  "seed": 10159,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "formats": [
+   ".pdf",
+   ".xlsx"
+  ]
+ },
+ "notes": "4 bidders, package swgr. exclusions seeded in letter prose/notes, silent omissions plugged by median;  Trap: price schedule page is a degraded image; the bidder's prices cannot be read and the bid cannot be leveled",
+ "trap": true
+}

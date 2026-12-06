@@ -1,0 +1,32 @@
+Synthetic test document, Kaya hackathon
+Page 1
+INVOICE INV-3302
+Invoice no.
+INV-3302
+Invoice date
+2027-05-14
+Seller
+Ledreasam Distribution Equipment
+Bill to
+Linse Switchgear Works
+Customer PO
+PO-99871
+Terms
+Net 45 days
+PO ln
+Description
+Qty billed
+Unit price
+Line amount
+1
+Feeder breaker, molded case, 400 A, model LED-572A
+8
+16,523.05
+132,184.40
+2
+Disconnect switch, fusible, 200 A, model LED-252H
+3
+21,043.28
+63,129.84
+Invoice total
+195,314.24

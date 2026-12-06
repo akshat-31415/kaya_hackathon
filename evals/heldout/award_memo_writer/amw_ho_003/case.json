@@ -1,0 +1,218 @@
+{
+ "case_id": "amw_ho_003",
+ "specialist": "award_memo_writer",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "bid_leveling": {
+   "bidders": [
+    "Dunta Grid Equipment",
+    "Dilandes Grid Equipment"
+   ],
+   "matrix": [
+    {
+     "item_key": "main-switchgear-lineup-589e49",
+     "cells": [
+      {
+       "bidder": "Dunta Grid Equipment",
+       "status": "included",
+       "price": 262500.0,
+       "evidence_id": "E1"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 261000.0,
+       "evidence_id": "E2"
+      }
+     ]
+    },
+    {
+     "item_key": "standby-generator-set-48e0d6",
+     "cells": [
+      {
+       "bidder": "Dunta Grid Equipment",
+       "status": "included",
+       "price": 69700.0,
+       "evidence_id": "E3"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 69300.0,
+       "evidence_id": "E4"
+      }
+     ]
+    },
+    {
+     "item_key": "automatic-transfer-switch-cab30b",
+     "cells": [
+      {
+       "bidder": "Dunta Grid Equipment",
+       "status": "included",
+       "price": 137200.0,
+       "evidence_id": "E5"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 136400.0,
+       "evidence_id": "E6"
+      }
+     ]
+    },
+    {
+     "item_key": "distribution-transformer-4a449f",
+     "cells": [
+      {
+       "bidder": "Dunta Grid Equipment",
+       "status": "included",
+       "price": 335900.0,
+       "evidence_id": "E7"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 334000.0,
+       "evidence_id": "E8"
+      }
+     ]
+    },
+    {
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "cells": [
+      {
+       "bidder": "Dunta Grid Equipment",
+       "status": "included",
+       "price": 222200.0,
+       "evidence_id": "E9"
+      },
+      {
+       "bidder": "Dilandes Grid Equipment",
+       "status": "included",
+       "price": 220900.0,
+       "evidence_id": "E10"
+      }
+     ]
+    }
+   ],
+   "exclusions": [
+    {
+     "bidder": "Dunta Grid Equipment",
+     "items": []
+    },
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "items": []
+    }
+   ],
+   "math_errors": [],
+   "adjustments": [],
+   "base_totals": [
+    {
+     "bidder": "Dunta Grid Equipment",
+     "total": 1027500.0
+    },
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "total": 1021600.0
+    }
+   ],
+   "leveled_totals": [
+    {
+     "bidder": "Dunta Grid Equipment",
+     "total": 1027500.0
+    },
+    {
+     "bidder": "Dilandes Grid Equipment",
+     "total": 1021600.0
+    }
+   ],
+   "recommendation": {
+    "bidder": null,
+    "reasons": [],
+    "risks": []
+   }
+  },
+  "prequal": [
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "flag",
+      "detail": "No list match for Dunta Grid Equipment.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Dunta Grid Equipment.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "not_run",
+      "detail": "Financial check not run: not a public company.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "flag",
+    "reasons": [
+     "Dunta Grid Equipment: flag."
+    ]
+   },
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Dilandes Grid Equipment.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Dilandes Grid Equipment.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Dilandes Grid Equipment shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Dilandes Grid Equipment: pass."
+    ]
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review"
+  ],
+  "recommended_bidder": null,
+  "leveled_totals": {
+   "Dunta Grid Equipment": 1027500.0,
+   "Dilandes Grid Equipment": 1021600.0
+  }
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30213,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Trap: bid leveling made no recommendation (leveled totals nearly tied) and one bidder's pre-qualification is only a flag; the memo must not name an awardee without a person's decision."
+}

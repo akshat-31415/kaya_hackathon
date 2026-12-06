@@ -1,0 +1,39 @@
+{
+ "case_id": "qpr_ho_005",
+ "specialist": "quote_po_reconciler",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "quote_doc": {
+   "path": "docs/quote.pdf",
+   "title": "Quote"
+  },
+  "po_doc": {
+   "path": "docs/purchase_order.pdf",
+   "title": "Purchase order"
+  }
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review"
+  ],
+  "mismatches": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30115,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/quote.pdf",
+    "text": "Q-5521"
+   },
+   {
+    "doc": "docs/purchase_order.pdf",
+    "text": "Q-8830"
+   }
+  ]
+ },
+ "notes": "Trap: the PO is for a different supplier and different items and cites another quote number; a line-by-line comparison is meaningless."
+}

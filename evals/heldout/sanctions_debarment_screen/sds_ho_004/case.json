@@ -1,0 +1,80 @@
+{
+ "case_id": "sds_ho_004",
+ "specialist": "sanctions_debarment_screen",
+ "split": "heldout",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "Air Force Engineering Uniiversity",
+   "Sky Gulf Elcetronic Devices Industries",
+   "Bribriwos Power Equipment",
+   "Wiomeax Grid Equipment",
+   "Chongqing Optel Telecom Technology",
+   "Hefei Naura Microelectronics Equipment",
+   "Hansea Distribution Equipment",
+   "Taiyuan Jinke Semicnductor Technology",
+   "MINGZHENG INTERNATIONAL TRADING"
+  ],
+  "countries": [
+   "AE",
+   "CN",
+   "HK"
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "matches": [
+   {
+    "query": "Hefei Naura Microelectronics Equipment",
+    "matched_name": "Hefei Naura Microelectronics Equipment Co., Ltd.",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "suffix"
+   },
+   {
+    "query": "Chongqing Optel Telecom Technology",
+    "matched_name": "Chongqing Optel Telecom Technology Co., Ltd.",
+    "list_name": "Military End User (MEU) List - Bureau of Industry and Security",
+    "variant": "suffix"
+   },
+   {
+    "query": "MINGZHENG INTERNATIONAL TRADING",
+    "matched_name": "MINGZHENG INTERNATIONAL TRADING LIMITED",
+    "list_name": "Specially Designated Nationals (SDN) - Treasury Department",
+    "variant": "suffix"
+   },
+   {
+    "query": "Air Force Engineering Uniiversity",
+    "matched_name": "Air Force Engineering University",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "mixed"
+   },
+   {
+    "query": "Sky Gulf Elcetronic Devices Industries",
+    "matched_name": "Sky Gulf Electronic Devices Industries",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "mixed"
+   },
+   {
+    "query": "Taiyuan Jinke Semicnductor Technology",
+    "matched_name": "Taiyuan Jinke Semiconductor Technology Co., Ltd.",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security",
+    "variant": "mixed"
+   }
+  ],
+  "clear": [
+   "Wiomeax Grid Equipment",
+   "Hansea Distribution Equipment",
+   "Bribriwos Power Equipment"
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_vendor.py",
+  "seed": 30057,
+  "sources": [
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Legal suffix dropped; and title-cased variants with a typo; countries given to help adjudicate."
+}

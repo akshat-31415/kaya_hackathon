@@ -1,0 +1,33 @@
+{
+ "case_id": "bex_ho_005",
+ "specialist": "bid_exclusions_extractor",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "bid_doc": {
+   "path": "docs/rfq_cover.pdf",
+   "title": "RFQ cover sheet"
+  }
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "bidder": null,
+  "items": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_bids.py",
+  "seed": 30080,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/rfq_cover.pdf",
+    "text": "Request for Quotation"
+   }
+  ]
+ },
+ "notes": "Trap: the document is the buyer's request for quotation, not a bid; there are no bidder exclusions to extract."
+}

@@ -1,0 +1,193 @@
+{
+ "case_id": "pe_ho_005",
+ "specialist": "product_equivalents_finder",
+ "split": "heldout",
+ "kind": "real",
+ "input": {
+  "specified": {
+   "manufacturer": null,
+   "model": null,
+   "category": "static UPS, 500 kW, 480 V"
+  },
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "Project spec 26 33 00 2.1.1",
+    "text": "UPS rated output must be not less than 500 kW.",
+    "category": "performance",
+    "parameter": "rated kw",
+    "value": "500",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "Project spec 26 33 00 1.3",
+    "text": "UPS must be listed to UL 1778.",
+    "category": "compliance",
+    "parameter": "ul1778",
+    "value": null,
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "Project spec 26 33 00 2.1.4",
+    "text": "Double-conversion efficiency at 100 percent load and 480 V must be not less than 97.5 percent.",
+    "category": "performance",
+    "parameter": "eff normal pct",
+    "value": "97.5",
+    "unit": "%",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "Project spec 26 33 00 2.1.4",
+    "text": "ECO mode efficiency must be not less than 99.0 percent.",
+    "category": "performance",
+    "parameter": "eff eco pct",
+    "value": "99.0",
+    "unit": "%",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "Project spec 26 33 00 2.1.5",
+    "text": "Input current distortion (THDI) at 100 percent load must not exceed 5 percent.",
+    "category": "performance",
+    "parameter": "thdi pct",
+    "value": "5",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "Project spec 26 33 00 2.1.7",
+    "text": "Audible noise at 1 m at 100 percent load must not exceed 70 dB.",
+    "category": "performance",
+    "parameter": "noise db",
+    "value": "70",
+    "unit": "dB",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "Project spec 26 33 00 2.2.2",
+    "text": "Touchscreen display must be at least 7 inches.",
+    "category": "performance",
+    "parameter": "display in",
+    "value": "7",
+    "unit": "in",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "Project spec 26 33 00 2.2.4",
+    "text": "UPS must provide SNMP network management.",
+    "category": "compliance",
+    "parameter": "snmp",
+    "value": null,
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "Project spec 26 33 00 2.1.8",
+    "text": "UPS must support at least 4 units in parallel.",
+    "category": "performance",
+    "parameter": "parallel n",
+    "value": "4",
+    "unit": "units",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "candidates": [
+   {
+    "path": "docs/schneider_galaxy_990-91399.pdf",
+    "title": "Schneider Electric Galaxy VL"
+   },
+   {
+    "path": "docs/generac_MD2000.pdf",
+    "title": "Generac Power Systems MD 2000"
+   },
+   {
+    "path": "docs/kohler_g5-589_KD3000.pdf",
+    "title": "Kohler KD3000"
+   }
+  ],
+  "k": 5,
+  "use_web": false
+ },
+ "answer_key": {
+  "alternatives": [
+   {
+    "manufacturer": "Schneider Electric",
+    "model": "Galaxy VL",
+    "model_aliases": [
+     "Galaxy VL",
+     "GVL500KDS"
+    ],
+    "source_path": "docs/schneider_galaxy_990-91399.pdf",
+    "per_requirement": {
+     "REQ-01": "meets",
+     "REQ-02": "meets",
+     "REQ-03": "falls_short",
+     "REQ-04": "meets",
+     "REQ-05": "meets",
+     "REQ-06": "meets",
+     "REQ-07": "meets",
+     "REQ-08": "unknown",
+     "REQ-09": "meets"
+    },
+    "overall": "not_equivalent"
+   }
+  ],
+  "not_alternatives_source_paths": [
+   "docs/generac_MD2000.pdf",
+   "docs/kohler_g5-589_KD3000.pdf"
+  ],
+  "overall_rule": "not_equivalent if any mandatory requirement falls_short; equivalent if all meets; otherwise partial. unknown = value not on the sheet.",
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b9.py",
+  "seed": 10095,
+  "sources": [
+   "data/raw/datasheets/schneider_galaxy_990-91399.pdf",
+   "data/raw/datasheets/generac_MD2000.pdf",
+   "data/raw/datasheets/kohler_g5-589_KD3000.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": []
+ },
+ "notes": "UPS category: only the Schneider Galaxy VL sheet is a relevant candidate; the two genset sheets are decoys.",
+ "trap": false
+}

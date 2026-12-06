@@ -1,0 +1,540 @@
+{
+ "case_id": "il_ho_001",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Jendo Backup JBK 800A data sheet, 800-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Jendo Backup JBK 800A data sheet, 800-amp",
+     "manufacturer": null,
+     "model": "JBK 800A",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Section 26: provide lighting panelboard, 400-amp, 3-phase 60 Hz, tag LP-2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide lighting panelboard, 400-amp, 3-phase 60 Hz, tag LP-2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-2"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "Invoice line: switchboard, Nejai Controls, NCK-4000D, 4000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: switchboard, Nejai Controls, NCK-4000D, 4000 amp",
+     "manufacturer": "Nejai Controls",
+     "model": "NCK-4000D",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "Line 30 - SWBD 4,000 A - NEJAI CONTROLS NCK-4000D - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 30 - SWBD 4,000 A - NEJAI CONTROLS NCK-4000D - lead time as noted",
+     "manufacturer": "NEJAI CONTROLS",
+     "model": "NCK-4000D",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Nejai Controls NCK-4000D data sheet, 4000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Nejai Controls NCK-4000D data sheet, 4000A",
+     "manufacturer": "Nejai Controls",
+     "model": "NCK-4000D",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "Product data: ZANIO CONTROLS ZCT-50G - VFD - 50-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: ZANIO CONTROLS ZCT-50G - VFD - 50-hp",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": "ZCT-50G",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "Line 18 - lighting panelboard 400 A - Nejai Controls NCW400E - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 18 - lighting panelboard 400 A - Nejai Controls NCW400E - lead time as noted",
+     "manufacturer": "Nejai Controls",
+     "model": "NCW400E",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "Branch panel 800A (basis: see schedule, mark LP-1) [JBK-800A]",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Branch panel 800A (basis: see schedule, mark LP-1) [JBK-800A]",
+     "manufacturer": null,
+     "model": "JBK-800A",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "LP-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "Section 26: provide bus duct, 1200-amp, 3-phase 60 Hz, tag BW-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide bus duct, 1200-amp, 3-phase 60 Hz, tag BW-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "Section 26: provide distribution switchboard, 4,000 A, 3-phase 60 Hz, tag SB-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide distribution switchboard, 4,000 A, 3-phase 60 Hz, tag SB-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "Litros Fabrication: furnish JBP Power JBK-800B branch panel, 800 A, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Litros Fabrication: furnish JBP Power JBK-800B branch panel, 800 A, qty 3",
+     "manufacturer": null,
+     "model": "JBK-800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Submittal 15: Lighting Panelboard, Jendo Backup Power, cat. no. JBK800B, 800 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 15: Lighting Panelboard, Jendo Backup Power, cat. no. JBK800B, 800 A",
+     "manufacturer": "Jendo Backup Power",
+     "model": "JBK800B",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "Jendo Backup JBK-800A 800 A qty 2 @ $603,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Jendo Backup JBK-800A 800 A qty 2 @ $603,000",
+     "manufacturer": "Jendo Backup",
+     "model": "JBK-800A",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "busway FPK-1200G 1,200 A - progress billing 13%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "busway FPK-1200G 1,200 A - progress billing 13%",
+     "manufacturer": "FPP Products",
+     "model": "FPK-1200G",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "panelboard NCW400E 400 A - progress billing 12%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "panelboard NCW400E 400 A - progress billing 12%",
+     "manufacturer": "Nejai Controls",
+     "model": "NCW400E",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "50-hp adjustable speed drive (Zanio Controls, model ZCT50G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "50-hp adjustable speed drive (Zanio Controls, model ZCT50G) per spec section",
+     "manufacturer": "Zanio Controls",
+     "model": "ZCT50G",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "1500KVA pad mount xfmr (Nejai Controls, model nct-1500a) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "1500KVA pad mount xfmr (Nejai Controls, model nct-1500a) per spec section",
+     "manufacturer": "Nejai Controls",
+     "model": "nct-1500a",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "Braingar Controls BCW400E 400 kVA qty 1 @ $482,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Braingar Controls BCW400E 400 kVA qty 1 @ $482,000",
+     "manufacturer": "Braingar Controls",
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "Product data: Nejai Controls NCW 400E - branch panel - 400 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Nejai Controls NCW 400E - branch panel - 400 amp",
+     "manufacturer": "Nejai Controls",
+     "model": "NCW 400E",
+     "rating_value": 400.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Product data: Nejai Controls NCT-1500A - padmount transformer - 1,500 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Nejai Controls NCT-1500A - padmount transformer - 1,500 kVA",
+     "manufacturer": "Nejai Controls",
+     "model": "NCT-1500A",
+     "rating_value": 1500.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "Section 26: provide auto transfer switch, 4000 A, 3-phase 60 Hz, tag ATS-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide auto transfer switch, 4000 A, 3-phase 60 Hz, tag ATS-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "Invoice line: lighting panelboard, Nejai Controls, NCT-600E, 600-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: lighting panelboard, Nejai Controls, NCT-600E, 600-amp",
+     "manufacturer": "Nejai Controls",
+     "model": "NCT-600E",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "Section 26: provide UPS, 400 kVA, 3-phase 60 Hz, tag UPS-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide UPS, 400 kVA, 3-phase 60 Hz, tag UPS-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "UPS-1"
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Product data: Nejai Controls NCT600E - panelboard - 600 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Nejai Controls NCT600E - panelboard - 600 amp",
+     "manufacturer": null,
+     "model": "NCT600E",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "BRAINGAR CONTROLS BCW-400E data sheet, 400 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BRAINGAR CONTROLS BCW-400E data sheet, 400 kVA",
+     "manufacturer": "BRAINGAR CONTROLS",
+     "model": "BCW-400E",
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "Neaza Grid Equipment: furnish Nejai Controls NCT-4000F transfer switch, 4000-amp, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Neaza Grid Equipment: furnish Nejai Controls NCT-4000F transfer switch, 4000-amp, qty 1",
+     "manufacturer": null,
+     "model": "NCT-4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "400 kVA UPS (Braingar Controls, model bcw-400e) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "400 kVA UPS (Braingar Controls, model bcw-400e) per spec section",
+     "manufacturer": "Braingar Controls",
+     "model": "bcw-400e",
+     "rating_value": 400.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "Section 26: provide variable speed drive, 50-hp, 3-phase 60 Hz, tag VFD-1.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide variable speed drive, 50-hp, 3-phase 60 Hz, tag VFD-1.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "automatic transfer switch NCT4000F 4000 A - progress billing 16%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "automatic transfer switch NCT4000F 4000 A - progress billing 16%",
+     "manufacturer": null,
+     "model": "NCT4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "Litros Fabrication: furnish ZANIO CONTROLS ZCT-50G VFD, 50 HP, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Litros Fabrication: furnish ZANIO CONTROLS ZCT-50G VFD, 50 HP, qty 3",
+     "manufacturer": "ZANIO CONTROLS",
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "BID-001",
+    "SUB-001"
+   ],
+   [
+    "SPE-001",
+    "BID-002",
+    "SUB-002",
+    "INV-001"
+   ],
+   [
+    "SPE-002",
+    "BID-003",
+    "INV-002"
+   ],
+   [
+    "SPE-003",
+    "INV-003"
+   ],
+   [
+    "SPE-004",
+    "INV-004",
+    "SUB-003"
+   ],
+   [
+    "SPE-005",
+    "BID-004",
+    "BID-005",
+    "SUB-004"
+   ],
+   [
+    "SPE-006",
+    "SUB-005",
+    "BID-006",
+    "INV-005"
+   ],
+   [
+    "SPE-007",
+    "SUB-006",
+    "BID-007",
+    "INV-006"
+   ],
+   [
+    "INV-007",
+    "SUB-007"
+   ],
+   [
+    "SUB-008",
+    "BID-008"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "SUB-003",
+    "SUB-008"
+   ],
+   [
+    "SUB-006",
+    "SUB-007"
+   ],
+   [
+    "INV-006",
+    "INV-007"
+   ]
+  ],
+  "n_records": 30,
+  "n_items": 10,
+  "n_systems": 4,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10261,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "10 true items across 4 systems with varied wording/units; 2 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

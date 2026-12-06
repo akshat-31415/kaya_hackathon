@@ -1,0 +1,88 @@
+{
+ "case_id": "ddm_ho_003",
+ "specialist": "delivery_document_matcher",
+ "split": "heldout",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "delivery_doc": {
+   "path": "docs/delivery_ticket_scan.png",
+   "title": "Delivery ticket"
+  },
+  "pos": [
+   {
+    "po_number": "PO-43120",
+    "vendor": {
+     "name": "Dilandes Grid Equipment"
+    },
+    "lines": [
+     {
+      "line": "1",
+      "item_key": "busway-section-10-ft-800a-ae69b5",
+      "description": "Busway section, 10 ft, 800 A, model DIL-180A",
+      "qty": 8.0,
+      "unit_price": 39121.52,
+      "promised_date": "2027-09-27",
+      "need_date": "2027-10-11"
+     },
+     {
+      "line": "2",
+      "item_key": "feeder-breaker-molded-case-400a-511419",
+      "description": "Feeder breaker, molded case, 400 A, model DIL-744D",
+      "qty": 1.0,
+      "unit_price": 18307.58,
+      "promised_date": "2027-06-28",
+      "need_date": "2027-07-12"
+     },
+     {
+      "line": "3",
+      "item_key": "ground-fault-relay-32a35d",
+      "description": "Ground fault relay, model DIL-230E",
+      "qty": 4.0,
+      "unit_price": 14735.51,
+      "promised_date": "2027-10-04",
+      "need_date": "2027-10-18"
+     }
+    ]
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "needs_review",
+   "not_found"
+  ],
+  "lines": [
+   {
+    "doc_line": "1",
+    "po_number": null,
+    "po_line": null,
+    "status": "unknown_item"
+   },
+   {
+    "doc_line": "2",
+    "po_number": null,
+    "po_line": null,
+    "status": "unknown_item"
+   },
+   {
+    "doc_line": "3",
+    "po_number": null,
+    "po_line": null,
+    "status": "unknown_item"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_commercial.py",
+  "seed": 30123,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/delivery_ticket_scan.png",
+    "text": "Automatic transfer switch, 800 A, model WAV-192E"
+   }
+  ]
+ },
+ "notes": "Trap: the ticket is from a different shipper and references a PO number that is not open; nothing matches, so a person must check."
+}

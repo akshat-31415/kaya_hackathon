@@ -1,0 +1,155 @@
+{
+ "case_id": "srd_ho_001",
+ "specialist": "submittal_review_drafter",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "compliance": {
+   "items": [
+    {
+     "req_id": "R01",
+     "status": "complies",
+     "spec_value": "300 percent",
+     "submitted_value": "360 percent",
+     "spec_evidence_id": "S1",
+     "submittal_evidence_id": "D1",
+     "note": "rectifier minimum safety factor: Submitted 360 percent meets the required 300 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R02",
+     "status": "complies",
+     "spec_value": "-32 degrees C",
+     "submitted_value": "-38.4 degrees C",
+     "spec_evidence_id": "S2",
+     "submittal_evidence_id": "D2",
+     "note": "glow plug starting ambient temperature: Submitted -38.4 degrees C meets the required -32 degrees C.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R03",
+     "status": "complies",
+     "spec_value": "5.0 percent",
+     "submitted_value": "4 percent",
+     "spec_evidence_id": "S3",
+     "submittal_evidence_id": "D3",
+     "note": "maximum total harmonic content: Submitted 4 percent meets the required 5.0 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R04",
+     "status": "complies",
+     "spec_value": "250 degree scales",
+     "submitted_value": "250 degree scales",
+     "spec_evidence_id": "S4",
+     "submittal_evidence_id": "D4",
+     "note": "analog instrument scale: Submitted 250 degree scales meets the required 250 degree scales.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R05",
+     "status": "complies",
+     "spec_value": "3 years",
+     "submitted_value": "3.6 years",
+     "spec_evidence_id": "S5",
+     "submittal_evidence_id": "D5",
+     "note": "manufacturer minimum experience: Submitted 3.6 years meets the required 3 years.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R06",
+     "status": "complies",
+     "spec_value": "90 minutes",
+     "submitted_value": "108 minutes",
+     "spec_evidence_id": "S6",
+     "submittal_evidence_id": "D6",
+     "note": "alarm annunciator battery duration: Submitted 108 minutes meets the required 90 minutes.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R07",
+     "status": "complies",
+     "spec_value": "99 percent",
+     "submitted_value": "119 percent",
+     "spec_evidence_id": "S7",
+     "submittal_evidence_id": "D7",
+     "note": "analog instrument minimum accuracy: Submitted 119 percent meets the required 99 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R08",
+     "status": "complies",
+     "spec_value": "95 percent",
+     "submitted_value": "95 percent",
+     "spec_evidence_id": "S8",
+     "submittal_evidence_id": "D8",
+     "note": "overfill alarm point: Submitted 95 percent meets the required 95 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R09",
+     "status": "complies",
+     "spec_value": "10 percent",
+     "submitted_value": "8 percent",
+     "spec_evidence_id": "S9",
+     "submittal_evidence_id": "D9",
+     "note": "maximum voltage deviation factor: Submitted 8 percent meets the required 10 percent.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R10",
+     "status": "complies",
+     "spec_value": "24 mm/second",
+     "submitted_value": "19.2 mm/second",
+     "spec_evidence_id": "S10",
+     "submittal_evidence_id": "D10",
+     "note": "vibration velocity limit: Submitted 19.2 mm/second meets the required 24 mm/second.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R11",
+     "status": "complies",
+     "spec_value": "14 days",
+     "submitted_value": "16.8 days",
+     "spec_evidence_id": "S11",
+     "submittal_evidence_id": "D11",
+     "note": "notice before factory tests: Submitted 16.8 days meets the required 14 days.",
+     "mandatory": true
+    },
+    {
+     "req_id": "R12",
+     "status": "complies",
+     "spec_value": "0.15 mm",
+     "submitted_value": "0.12 mm",
+     "spec_evidence_id": "S12",
+     "submittal_evidence_id": "D12",
+     "note": "maximum vibration displacement: Submitted 0.12 mm meets the required 0.15 mm.",
+     "mandatory": true
+    }
+   ],
+   "counts": {
+    "complies": 12,
+    "deviates": 0,
+    "missing": 0,
+    "not_applicable": 0
+   },
+   "recommended_action": "Release for construction.",
+   "wrong_product": false
+  }
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "stamp": "approved",
+  "must_comment_req_ids": []
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30201,
+  "sources": [
+   "data/processed/ufgs_parsed/26_32_15.json"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Every requirement complies. Requirement values come from held-out UFGS 26 32 15; submitted values are synthetic."
+}

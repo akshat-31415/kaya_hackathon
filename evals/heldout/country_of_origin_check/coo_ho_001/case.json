@@ -1,0 +1,48 @@
+{
+ "case_id": "coo_ho_001",
+ "specialist": "country_of_origin_check",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "product": {
+   "item_key": "feeder-protection-relay-d5bf5d",
+   "description": "Feeder protection relay",
+   "manufacturer": "Jibear Distribution Equipment",
+   "model": "FPR-300",
+   "rating_value": null,
+   "rating_unit": null
+  },
+  "docs": [
+   {
+    "path": "docs/datasheet.pdf",
+    "title": "Data sheet"
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "origin": "Mexico",
+  "domestic_content_claim_contains": "41 percent of component cost is of US origin"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_t3docs.py",
+  "seed": 30171,
+  "sources": [],
+  "seeded_facts": [
+   {
+    "doc": "docs/datasheet.pdf",
+    "text": "Country of origin"
+   },
+   {
+    "doc": "docs/datasheet.pdf",
+    "text": "Mexico"
+   },
+   {
+    "doc": "docs/datasheet.pdf",
+    "text": "41 percent of component cost is of US origin"
+   }
+  ]
+ },
+ "notes": "Data sheet with an explicit country-of-origin line and a domestic-content statement."
+}

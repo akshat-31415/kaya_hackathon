@@ -1,0 +1,299 @@
+{
+ "case_id": "sc_ho_004",
+ "specialist": "submittal_compliance",
+ "split": "heldout",
+ "kind": "seeded",
+ "input": {
+  "requirements": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "Project spec 26 33 00 2.1.1",
+    "text": "UPS rated output must be not less than 500 kW.",
+    "category": "performance",
+    "parameter": "rated output power",
+    "value": "500",
+    "unit": "kW",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "Project spec 26 33 00 1.3",
+    "text": "UPS must be listed to UL 1778.",
+    "category": "compliance",
+    "parameter": "listing",
+    "value": "UL 1778",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "Project spec 26 33 00 2.1.4",
+    "text": "Double-conversion efficiency at 100 percent load and 480 V must be not less than 97.5 percent.",
+    "category": "performance",
+    "parameter": "normal mode efficiency at 100% load",
+    "value": "97.5",
+    "unit": "%",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "Project spec 26 33 00 2.1.4",
+    "text": "ECO mode efficiency at 100 percent load must be not less than 99.0 percent.",
+    "category": "performance",
+    "parameter": "ECO mode efficiency",
+    "value": "99.0",
+    "unit": "%",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "Project spec 26 33 00 2.1.5",
+    "text": "Input current distortion (THDI) at 100 percent load must not exceed 5 percent.",
+    "category": "performance",
+    "parameter": "input THDI",
+    "value": "5",
+    "unit": "%",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "Project spec 26 33 00 2.1.7",
+    "text": "Audible noise at 1 m at 100 percent load must not exceed 65 dB.",
+    "category": "performance",
+    "parameter": "audible noise at 1 m",
+    "value": "65",
+    "unit": "dB",
+    "comparator": "max",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "Project spec 26 33 00 2.2.2",
+    "text": "Control panel must be a touchscreen display of at least 7 inches.",
+    "category": "performance",
+    "parameter": "display size",
+    "value": "7",
+    "unit": "in",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "Project spec 26 33 00 2.2.4",
+    "text": "UPS must provide SNMP network management.",
+    "category": "compliance",
+    "parameter": "SNMP support",
+    "value": "SNMP",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "Project spec 26 33 00 2.1.2",
+    "text": "UPS output frequency must be 60 Hz.",
+    "category": "performance",
+    "parameter": "output frequency",
+    "value": "60",
+    "unit": "Hz",
+    "comparator": "eq",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "Project spec 26 33 00 2.1.8",
+    "text": "UPS must support at least 4 units in parallel for capacity.",
+    "category": "performance",
+    "parameter": "parallel capacity",
+    "value": "4",
+    "unit": "units",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-11",
+    "section_ref": "Project spec 26 33 00 1.6",
+    "text": "Manufacturer warranty must be not less than 2 years.",
+    "category": "performance",
+    "parameter": "warranty",
+    "value": "2",
+    "unit": "years",
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-12",
+    "section_ref": "Project spec 26 33 00 2.1.3",
+    "text": "Output power factor must be not less than 0.9.",
+    "category": "performance",
+    "parameter": "output power factor",
+    "value": "0.9",
+    "unit": null,
+    "comparator": "min",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   },
+   {
+    "req_id": "REQ-13",
+    "section_ref": "Project spec 26 33 00 2.2.4",
+    "text": "UPS must provide BACnet communications.",
+    "category": "compliance",
+    "parameter": "BACnet support",
+    "value": "BACnet",
+    "unit": null,
+    "comparator": "text",
+    "value_max": null,
+    "mandatory": true,
+    "evidence_id": null
+   }
+  ],
+  "spec_doc": null,
+  "submittal_docs": [
+   {
+    "path": "docs/schneider_galaxy_990-91399.pdf",
+    "title": "schneider_galaxy_990-91399.pdf"
+   }
+  ]
+ },
+ "answer_key": {
+  "items": [
+   {
+    "req_id": "REQ-01",
+    "section_ref": "Project spec 26 33 00 2.1.1",
+    "parameter": "rated output power",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-02",
+    "section_ref": "Project spec 26 33 00 1.3",
+    "parameter": "listing",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-03",
+    "section_ref": "Project spec 26 33 00 2.1.4",
+    "parameter": "normal mode efficiency at 100% load",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-04",
+    "section_ref": "Project spec 26 33 00 2.1.4",
+    "parameter": "ECO mode efficiency",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-05",
+    "section_ref": "Project spec 26 33 00 2.1.5",
+    "parameter": "input THDI",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-06",
+    "section_ref": "Project spec 26 33 00 2.1.7",
+    "parameter": "audible noise at 1 m",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-07",
+    "section_ref": "Project spec 26 33 00 2.2.2",
+    "parameter": "display size",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-08",
+    "section_ref": "Project spec 26 33 00 2.2.4",
+    "parameter": "SNMP support",
+    "status": "missing"
+   },
+   {
+    "req_id": "REQ-09",
+    "section_ref": "Project spec 26 33 00 2.1.2",
+    "parameter": "output frequency",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-10",
+    "section_ref": "Project spec 26 33 00 2.1.8",
+    "parameter": "parallel capacity",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-11",
+    "section_ref": "Project spec 26 33 00 1.6",
+    "parameter": "warranty",
+    "status": "deviates"
+   },
+   {
+    "req_id": "REQ-12",
+    "section_ref": "Project spec 26 33 00 2.1.3",
+    "parameter": "output power factor",
+    "status": "complies"
+   },
+   {
+    "req_id": "REQ-13",
+    "section_ref": "Project spec 26 33 00 2.2.4",
+    "parameter": "BACnet support",
+    "status": "missing"
+   }
+  ],
+  "wrong_product": false,
+  "counts": {
+   "complies": 7,
+   "deviates": 4,
+   "missing": 2,
+   "not_applicable": 0
+  },
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b21.py",
+  "seed": 10214,
+  "sources": [
+   "data/raw/datasheets/schneider_galaxy_990-91399.pdf"
+  ],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)",
+  "seeded_facts": [],
+  "absent_patterns": [
+   "SNMP",
+   "BACnet"
+  ],
+  "seeded_edits": [
+   {
+    "file": "schneider_galaxy_990-91399.pdf",
+    "page": 25,
+    "old": "7 inch touchscreen display",
+    "new": "5 inch touchscreen display"
+   }
+  ]
+ },
+ "notes": "Real Schneider Galaxy VL (990-91399) with one seeded edit (display size 7 inch changed to 5 inch). Project spec section is a synthetic label; requirements are numeric.",
+ "trap": false
+}

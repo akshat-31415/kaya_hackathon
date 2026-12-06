@@ -1,0 +1,161 @@
+{
+ "case_id": "sre_ho_004",
+ "specialist": "spec_requirements_extractor",
+ "split": "heldout",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "spec_doc": {
+   "path": "docs/26_12_19.SEC",
+   "title": "UFGS 26 12 19"
+  },
+  "focus": null
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "section_number": "26 12 19",
+  "requirements": [
+   {
+    "section_ref": "26 12 19 1.5.3",
+    "parameter": "years in commercial use before bid opening",
+    "value": "2 years",
+    "unit": "years"
+   },
+   {
+    "section_ref": "26 12 19 1.5.3.1",
+    "parameter": "field operation record for alternative qualification",
+    "value": "6000 hours",
+    "unit": "hours"
+   },
+   {
+    "section_ref": "26 12 19 1.5.3.2",
+    "parameter": "maximum equipment age at delivery",
+    "value": "3 years",
+    "unit": "years"
+   },
+   {
+    "section_ref": "26 12 19 2.2",
+    "parameter": "pad-mounted transformer standards",
+    "value": "IEEE C57.12.34",
+    "unit": null
+   },
+   {
+    "section_ref": "26 12 19 2.2.2",
+    "parameter": "temperature rise",
+    "value": "65 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 12 19 2.2.2",
+    "parameter": "reference ambient temperature",
+    "value": "30 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 12 19 2.2.2",
+    "parameter": "frequency",
+    "value": "60 hertz",
+    "unit": "Hz"
+   },
+   {
+    "section_ref": "26 12 19 2.2.2.1",
+    "parameter": "no-load loss reference temperature",
+    "value": "20 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 12 19 2.2.2.1",
+    "parameter": "load loss reference temperature",
+    "value": "55 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 12 19 2.2.2.1",
+    "parameter": "efficiency reference load",
+    "value": "50 percent",
+    "unit": "percent"
+   },
+   {
+    "section_ref": "26 12 19 2.2.3",
+    "parameter": "fluid fire point",
+    "value": "300 degrees C",
+    "unit": "degC"
+   },
+   {
+    "section_ref": "26 12 19 2.2.3",
+    "parameter": "fluid dielectric strength",
+    "value": "33 kV",
+    "unit": "kV"
+   },
+   {
+    "section_ref": "26 12 19 2.2.4",
+    "parameter": "stainless base zone above pad",
+    "value": "75 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 12 19 2.5",
+    "parameter": "grounding standard",
+    "value": "UL 467",
+    "unit": null
+   },
+   {
+    "section_ref": "26 12 19 2.7",
+    "parameter": "concrete compressive strength",
+    "value": "30 MPa",
+    "unit": "MPa"
+   },
+   {
+    "section_ref": "26 12 19 2.8.1",
+    "parameter": "notice before manufacturer test",
+    "value": "30 calendar days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 12 19 2.8.1",
+    "parameter": "notice of changes to test date",
+    "value": "15 calendar days",
+    "unit": "days"
+   },
+   {
+    "section_ref": "26 12 19 3.2.2",
+    "parameter": "ground rod spacing",
+    "value": "3000 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 12 19 3.5",
+    "parameter": "maximum warning sign spacing",
+    "value": "9 meters",
+    "unit": "m"
+   },
+   {
+    "section_ref": "26 12 19 3.6",
+    "parameter": "slab minimum thickness",
+    "value": "200 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 12 19 3.6",
+    "parameter": "gravel base thickness",
+    "value": "150 mm",
+    "unit": "mm"
+   },
+   {
+    "section_ref": "26 12 19 3.7.2",
+    "parameter": "notice before checking and testing",
+    "value": "5 working days",
+    "unit": "days"
+   }
+  ]
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_spec.py",
+  "seed": 30004,
+  "sources": [
+   "data/processed/ufgs_sec/26 12 19.SEC"
+  ],
+  "seeded_facts": []
+ },
+ "notes": "Real held-out UFGS SEC (pad-mounted liquid-filled transformers). 22 hand-checked requirements."
+}

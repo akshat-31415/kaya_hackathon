@@ -1,0 +1,1230 @@
+{
+ "case_id": "il_ho_009",
+ "specialist": "item_record_linker",
+ "split": "heldout",
+ "kind": "synthetic",
+ "input": {
+  "records": [
+   {
+    "system": "submittal",
+    "record_id": "SUB-003",
+    "text": "Product data: JONGEDI FABRICATION JFW1000E - transformer - 1,000 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: JONGEDI FABRICATION JFW1000E - transformer - 1,000 kVA",
+     "manufacturer": "JONGEDI FABRICATION",
+     "model": "JFW1000E",
+     "rating_value": 1000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-004",
+    "text": "Line 16 - variable speed drive 50-hp - WINDRAN POWER WPT-50B - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 16 - variable speed drive 50-hp - WINDRAN POWER WPT-50B - lead time as noted",
+     "manufacturer": "WINDRAN POWER",
+     "model": "WPT-50B",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-008",
+    "text": "busway dem-800a 800A - progress billing 33%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "busway dem-800a 800A - progress billing 33%",
+     "manufacturer": "DRIOKIBEN ELECTROMECHANICAL",
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-007",
+    "text": "Distribution switchboard 2000-amp (basis: see schedule, mark SB-1)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Distribution switchboard 2000-amp (basis: see schedule, mark SB-1)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-1"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-003",
+    "text": "ATS-2 Automatic Transfer Switch - rated 600-amp. Provide per paragraph 2.2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "ATS-2 Automatic Transfer Switch - rated 600-amp. Provide per paragraph 2.2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "ATS-2"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-001",
+    "text": "3,000 kVA pad mount xfmr (CEBIOME POWER, model CPM-3000G) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "3,000 kVA pad mount xfmr (CEBIOME POWER, model CPM-3000G) per spec section",
+     "manufacturer": "CEBIOME POWER",
+     "model": "CPM-3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-008",
+    "text": "Rec'd 1 EA Windran Power Products WPR 3000A s/n 105358",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 1 EA Windran Power Products WPR 3000A s/n 105358",
+     "manufacturer": null,
+     "model": "WPR 3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-006",
+    "text": "VFD-2 Variable Frequency Drive - rated 150 hp. Provide per paragraph 2.2.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-2 Variable Frequency Drive - rated 150 hp. Provide per paragraph 2.2.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-2"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-009",
+    "text": "800 A bus duct (DRIOKIBEN ELECTROMECHANICAL, model DEM-800A) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "800 A bus duct (DRIOKIBEN ELECTROMECHANICAL, model DEM-800A) per spec section",
+     "manufacturer": "DRIOKIBEN ELECTROMECHANICAL",
+     "model": "DEM-800A",
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-001",
+    "text": "Product data: CPE Equipment CPM-3000G - pad mount xfmr - 3 MVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: CPE Equipment CPM-3000G - pad mount xfmr - 3 MVA",
+     "manufacturer": "CPE Equipment",
+     "model": "CPM-3000G",
+     "rating_value": 3.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-010",
+    "text": "Vavaix Mechanical VMW500B data sheet, 500 kW",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Vavaix Mechanical VMW500B data sheet, 500 kW",
+     "manufacturer": "Vavaix Mechanical",
+     "model": "VMW500B",
+     "rating_value": 500.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-008",
+    "text": "BW-2 Busway - rated 800-amp. Provide per paragraph 2.9.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BW-2 Busway - rated 800-amp. Provide per paragraph 2.9.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 800.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-2"
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-007",
+    "text": "WINDRAN POWER switchboard, WPR 3000A, 3000-amp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "WINDRAN POWER switchboard, WPR 3000A, 3000-amp, ship to site",
+     "manufacturer": "WINDRAN POWER",
+     "model": "WPR 3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-002",
+    "text": "automatic transfer switch VMK 4000F 4000A - progress billing 39%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "automatic transfer switch VMK 4000F 4000A - progress billing 39%",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "VMK 4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-001",
+    "text": "CPE Equipment transformer, CPM-3000G, 3000KVA, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CPE Equipment transformer, CPM-3000G, 3000KVA, ship to site",
+     "manufacturer": "CPE Equipment",
+     "model": "CPM-3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-005",
+    "text": "Delivery ticket: transfer switch DEX-600F (Driokiben Electromechanical) 600 A crate 2 of 2",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: transfer switch DEX-600F (Driokiben Electromechanical) 600 A crate 2 of 2",
+     "manufacturer": "Driokiben Electromechanical",
+     "model": "DEX-600F",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-010",
+    "text": "TRANSFORMER 750KVA VAVAIX MECHANICAL SUPPLY VMM-750H",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "TRANSFORMER 750KVA VAVAIX MECHANICAL SUPPLY VMM-750H",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "VMM-750H",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-014",
+    "text": "pad-mounted transformer VMM-750H 750 kVA - progress billing 29%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "pad-mounted transformer VMM-750H 750 kVA - progress billing 29%",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "VMM-750H",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-005",
+    "text": "busway DEW-1200H 1200-amp - progress billing 37%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "busway DEW-1200H 1200-amp - progress billing 37%",
+     "manufacturer": "DILINCAS ELECTROMECHANICAL",
+     "model": "DEW-1200H",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-008",
+    "text": "DRIOKIBEN ELECTROMECHANICAL bus duct, DEX3000D, 3000 A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "DRIOKIBEN ELECTROMECHANICAL bus duct, DEX3000D, 3000 A, ship to site",
+     "manufacturer": null,
+     "model": "DEX3000D",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-013",
+    "text": "Vavaix Mechanical Supply vmw-500b 0.5 MW qty 1 @ $844,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Vavaix Mechanical Supply vmw-500b 0.5 MW qty 1 @ $844,000",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "vmw-500b",
+     "rating_value": 0.5,
+     "rating_unit": "MW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-005",
+    "text": "BW-1 Busway - rated 1200 A. Provide per paragraph 2.8.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BW-1 Busway - rated 1200 A. Provide per paragraph 2.8.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-1"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-005",
+    "text": "Funpubrox Backup Power: furnish DILINCAS ELECTROMECHANICAL DEW1200H plug-in busway, 1200A, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Funpubrox Backup Power: furnish DILINCAS ELECTROMECHANICAL DEW1200H plug-in busway, 1200A, qty 1",
+     "manufacturer": "DILINCAS ELECTROMECHANICAL",
+     "model": "DEW1200H",
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-012",
+    "text": "Cebiome Power CPM-3000B 3 MVA qty 2 @ $33,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Cebiome Power CPM-3000B 3 MVA qty 2 @ $33,000",
+     "manufacturer": "Cebiome Power",
+     "model": "CPM-3000B",
+     "rating_value": 3.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-005",
+    "text": "Product data: Windran Power WPT-50B - variable speed drive - 50-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Windran Power WPT-50B - variable speed drive - 50-hp",
+     "manufacturer": "Windran Power",
+     "model": "WPT-50B",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-004",
+    "text": "Product data: DRIOKIBEN ELECTROMECHANICAL DEX 600F - transfer switch - 600-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: DRIOKIBEN ELECTROMECHANICAL DEX 600F - transfer switch - 600-amp",
+     "manufacturer": "DRIOKIBEN ELECTROMECHANICAL",
+     "model": null,
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-007",
+    "text": "Trainlain Grid Equipment: furnish DILINCAS ELECTROMECHANICAL DER-2000C SWBD, 2,000 A, qty 1",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Trainlain Grid Equipment: furnish DILINCAS ELECTROMECHANICAL DER-2000C SWBD, 2,000 A, qty 1",
+     "manufacturer": "DILINCAS ELECTROMECHANICAL",
+     "model": "DER-2000C",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-001",
+    "text": "T-2 Pad-Mounted Transformer - rated 2 MVA. Provide per paragraph 2.8.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "T-2 Pad-Mounted Transformer - rated 2 MVA. Provide per paragraph 2.8.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": "T-2"
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-004",
+    "text": "Windran Power Products wpt-50b 50 HP qty 2 @ $308,000",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Windran Power Products wpt-50b 50 HP qty 2 @ $308,000",
+     "manufacturer": "Windran Power Products",
+     "model": "wpt-50b",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-006",
+    "text": "Dilincas Electromechanical distribution switchboard, DER2000C, 2000 amp, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Dilincas Electromechanical distribution switchboard, DER2000C, 2000 amp, ship to site",
+     "manufacturer": "Dilincas Electromechanical",
+     "model": "DER2000C",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-006",
+    "text": "150 HP variable speed drive (CPE Equipment, model CPR-150D) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "150 HP variable speed drive (CPE Equipment, model CPR-150D) per spec section",
+     "manufacturer": "CPE Equipment",
+     "model": "CPR-150D",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-002",
+    "text": "Rec'd 2 EA VMS Supply vmw-500e s/n 620089",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA VMS Supply vmw-500e s/n 620089",
+     "manufacturer": "VMS Supply",
+     "model": "vmw-500e",
+     "rating_value": 500.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-009",
+    "text": "Invoice line: SWBD, WINDRAN POWER, WPR-3000A, 3000-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: SWBD, WINDRAN POWER, WPR-3000A, 3000-amp",
+     "manufacturer": null,
+     "model": "WPR-3000A",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-008",
+    "text": "Vavaix Mechanical VMK 4000B data sheet, 4000 amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Vavaix Mechanical VMK 4000B data sheet, 4000 amp",
+     "manufacturer": "Vavaix Mechanical",
+     "model": "VMK 4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-003",
+    "text": "600A ATS (Driokiben Electromechanical, model DEX-600F) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "600A ATS (Driokiben Electromechanical, model DEX-600F) per spec section",
+     "manufacturer": "Driokiben Electromechanical",
+     "model": "DEX-600F",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-010",
+    "text": "automatic transfer switch VMK 4000B 4,000 A - progress billing 26%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "automatic transfer switch VMK 4000B 4,000 A - progress billing 26%",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "VMK 4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-010",
+    "text": "4,000 A auto transfer switch (VAVAIX MECHANICAL, model VMK4000B) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "4,000 A auto transfer switch (VAVAIX MECHANICAL, model VMK4000B) per spec section",
+     "manufacturer": "VAVAIX MECHANICAL",
+     "model": "VMK4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-009",
+    "text": "GENERATOR SET 0.5 MW VMS SUPPLY VMW-500B",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "GENERATOR SET 0.5 MW VMS SUPPLY VMW-500B",
+     "manufacturer": null,
+     "model": "VMW-500B",
+     "rating_value": 0.5,
+     "rating_unit": "MW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-001",
+    "text": "CEBIOME POWER CPM-3000G - 3000KVA - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CEBIOME POWER CPM-3000G - 3000KVA - signed for",
+     "manufacturer": "Cebiome Power",
+     "model": "CPM-3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-007",
+    "text": "Invoice line: distribution switchboard, Dilincas Electromechanical, DER-2000C, 2000 A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: distribution switchboard, Dilincas Electromechanical, DER-2000C, 2000 A",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-001",
+    "text": "Invoice line: padmount transformer, CPE Equipment, CPM-3000G, 3000KVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: padmount transformer, CPE Equipment, CPM-3000G, 3000KVA",
+     "manufacturer": null,
+     "model": "CPM-3000G",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-012",
+    "text": "Trugenmo Backup Power: furnish Vavaix Mechanical VMW-500B engine-generator, 500 kW, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Trugenmo Backup Power: furnish Vavaix Mechanical VMW-500B engine-generator, 500 kW, qty 3",
+     "manufacturer": "Vavaix Mechanical",
+     "model": "VMW-500B",
+     "rating_value": 500.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-004",
+    "text": "BUS DUCT 1200 amp DILINCAS ELECTROMECHANICAL DEW-1200H",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BUS DUCT 1200 amp DILINCAS ELECTROMECHANICAL DEW-1200H",
+     "manufacturer": "Dilincas Electromechanical",
+     "model": null,
+     "rating_value": 1200.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-008",
+    "text": "2,000 A SWBD (Dilincas Electromechanical, model der-2000c) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "2,000 A SWBD (Dilincas Electromechanical, model der-2000c) per spec section",
+     "manufacturer": "Dilincas Electromechanical",
+     "model": "der-2000c",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-010",
+    "text": "BW-7 Busway - rated 3000-amp. Provide per paragraph 2.4.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "BW-7 Busway - rated 3000-amp. Provide per paragraph 2.4.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "BW-7"
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-009",
+    "text": "Delivery ticket: ATS VMK4000B (VMS Supply) 4,000 A crate 8 of 4",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: ATS VMK4000B (VMS Supply) 4,000 A crate 8 of 4",
+     "manufacturer": "VMS Supply",
+     "model": "VMK4000B",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-006",
+    "text": "Invoice line: VFD, Cebiome Power, CPR150D, 150-hp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Invoice line: VFD, Cebiome Power, CPR150D, 150-hp",
+     "manufacturer": "Cebiome Power",
+     "model": "CPR150D",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-004",
+    "text": "VAVAIX MECHANICAL SUPPLY VMK-4000F - 4000 A - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VAVAIX MECHANICAL SUPPLY VMK-4000F - 4000 A - signed for",
+     "manufacturer": null,
+     "model": "VMK-4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-002",
+    "text": "VMS Supply ATS, VMK-4000F, 4000A, ship to site",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VMS Supply ATS, VMK-4000F, 4000A, ship to site",
+     "manufacturer": "VMS Supply",
+     "model": "VMK-4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-011",
+    "text": "Rec'd 2 EA VAVAIX MECHANICAL VMM-750H s/n 720014",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA VAVAIX MECHANICAL VMM-750H s/n 720014",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-010",
+    "text": "VAVAIX MECHANICAL SUPPLY VMW 500B - 500 ekW - signed for",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VAVAIX MECHANICAL SUPPLY VMW 500B - 500 ekW - signed for",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "VMW 500B",
+     "rating_value": 500.0,
+     "rating_unit": "kW",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-006",
+    "text": "CPE Equipment CPR-150D data sheet, 150 HP",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CPE Equipment CPR-150D data sheet, 150 HP",
+     "manufacturer": "CPE Equipment",
+     "model": "CPR-150D",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-009",
+    "text": "CEBIOME POWER cpm-3000b data sheet, 3000 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "CEBIOME POWER cpm-3000b data sheet, 3000 kVA",
+     "manufacturer": "CEBIOME POWER",
+     "model": "cpm-3000b",
+     "rating_value": 3000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-002",
+    "text": "Funpubrox Backup Power: furnish Vavaix Mechanical VMK-4000F transfer switch, 4000 amp, qty 3",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Funpubrox Backup Power: furnish Vavaix Mechanical VMK-4000F transfer switch, 4000 amp, qty 3",
+     "manufacturer": "Vavaix Mechanical",
+     "model": "VMK-4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-003",
+    "text": "VARIABLE SPEED DRIVE 50 hp WINDRAN POWER WPT-50B",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VARIABLE SPEED DRIVE 50 hp WINDRAN POWER WPT-50B",
+     "manufacturer": "WINDRAN POWER",
+     "model": "WPT-50B",
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "po",
+    "record_id": "PO-005",
+    "text": "VARIABLE SPEED DRIVE 150 HP CEBIOME POWER EQUIPMENT CPR 150D",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VARIABLE SPEED DRIVE 150 HP CEBIOME POWER EQUIPMENT CPR 150D",
+     "manufacturer": "Cebiome Power Equipment",
+     "model": null,
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-006",
+    "text": "Rec'd 2 EA Cebiome Power CPR150D s/n 947925",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 2 EA Cebiome Power CPR150D s/n 947925",
+     "manufacturer": "Cebiome Power",
+     "model": "CPR150D",
+     "rating_value": 150.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-011",
+    "text": "Section 26: provide transformer, 750KVA, 3-phase 60 Hz, tag T-7.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Section 26: provide transformer, 750KVA, 3-phase 60 Hz, tag T-7.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": "T-7"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-009",
+    "text": "Distribution switchboard 3000 A (basis: see schedule, mark SB-2)",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Distribution switchboard 3000 A (basis: see schedule, mark SB-2)",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": "SB-2"
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-002",
+    "text": "T-3 Pad-Mounted Transformer - rated 1 MVA. Provide per paragraph 2.3.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "T-3 Pad-Mounted Transformer - rated 1 MVA. Provide per paragraph 2.3.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 1.0,
+     "rating_unit": "MVA",
+     "qty": null,
+     "tag": "T-3"
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-011",
+    "text": "Line 30 - busway 3000 amp - DRIOKIBEN ELECTROMECHANICAL DEX-3000D - lead time as noted",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Line 30 - busway 3000 amp - DRIOKIBEN ELECTROMECHANICAL DEX-3000D - lead time as noted",
+     "manufacturer": null,
+     "model": "DEX-3000D",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-007",
+    "text": "Delivery ticket: distribution switchboard der-2000c (Dilincas Electromechanical) 2000-amp crate 3 of 7",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Delivery ticket: distribution switchboard der-2000c (Dilincas Electromechanical) 2000-amp crate 3 of 7",
+     "manufacturer": "Dilincas Electromechanical",
+     "model": "der-2000c",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "bid",
+    "record_id": "BID-013",
+    "text": "750 kVA padmount transformer (VAVAIX MECHANICAL, model VMM750H) per spec section",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "750 kVA padmount transformer (VAVAIX MECHANICAL, model VMM750H) per spec section",
+     "manufacturer": "VAVAIX MECHANICAL",
+     "model": "VMM750H",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-011",
+    "text": "busway DEX-3000D 3000-amp - progress billing 49%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "busway DEX-3000D 3000-amp - progress billing 49%",
+     "manufacturer": "Driokiben Electromechanical",
+     "model": "DEX-3000D",
+     "rating_value": 3000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-002",
+    "text": "Product data: VMS Supply VMK4000F - transfer switch - 4000-amp",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: VMS Supply VMK4000F - transfer switch - 4000-amp",
+     "manufacturer": "VMS Supply",
+     "model": "VMK4000F",
+     "rating_value": 4000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-007",
+    "text": "Product data: Dilincas Electromechanical DER 2000C - distribution switchboard - 2000A",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Product data: Dilincas Electromechanical DER 2000C - distribution switchboard - 2000A",
+     "manufacturer": "Dilincas Electromechanical",
+     "model": "DER 2000C",
+     "rating_value": 2000.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "invoice",
+    "record_id": "INV-003",
+    "text": "automatic transfer switch DEX600F 600 A - progress billing 19%",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "automatic transfer switch DEX600F 600 A - progress billing 19%",
+     "manufacturer": "Driokiben Electromechanical",
+     "model": "DEX600F",
+     "rating_value": 600.0,
+     "rating_unit": "A",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "delivery",
+    "record_id": "DEL-003",
+    "text": "Rec'd 3 EA VAVAIX MECHANICAL VMK2000H s/n 536148",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Rec'd 3 EA VAVAIX MECHANICAL VMK2000H s/n 536148",
+     "manufacturer": "VAVAIX MECHANICAL",
+     "model": "VMK2000H",
+     "rating_value": 2000.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "submittal",
+    "record_id": "SUB-011",
+    "text": "Submittal 15: Padmount Transformer, Vavaix Mechanical Supply, cat. no. VMM 750H, 750 kVA",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "Submittal 15: Padmount Transformer, Vavaix Mechanical Supply, cat. no. VMM 750H, 750 kVA",
+     "manufacturer": "Vavaix Mechanical Supply",
+     "model": "VMM 750H",
+     "rating_value": 750.0,
+     "rating_unit": "kVA",
+     "qty": null,
+     "tag": null
+    }
+   },
+   {
+    "system": "spec",
+    "record_id": "SPE-004",
+    "text": "VFD-1 Variable Frequency Drive - rated 50 HP. Provide per paragraph 2.4.",
+    "attributes": {
+     "item_key": "unassigned",
+     "description": "VFD-1 Variable Frequency Drive - rated 50 HP. Provide per paragraph 2.4.",
+     "manufacturer": null,
+     "model": null,
+     "rating_value": 50.0,
+     "rating_unit": "hp",
+     "qty": null,
+     "tag": "VFD-1"
+    }
+   }
+  ]
+ },
+ "answer_key": {
+  "clusters": [
+   [
+    "BID-001",
+    "SUB-001",
+    "PO-001",
+    "DEL-001",
+    "INV-001"
+   ],
+   [
+    "DEL-002"
+   ],
+   [
+    "SPE-001",
+    "DEL-003"
+   ],
+   [
+    "PO-002",
+    "DEL-004",
+    "BID-002",
+    "INV-002",
+    "SUB-002"
+   ],
+   [
+    "SPE-002",
+    "SUB-003"
+   ],
+   [
+    "SPE-003",
+    "BID-003",
+    "DEL-005",
+    "INV-003",
+    "SUB-004"
+   ],
+   [
+    "SPE-004",
+    "SUB-005",
+    "PO-003",
+    "BID-004",
+    "INV-004"
+   ],
+   [
+    "SPE-005",
+    "INV-005",
+    "PO-004",
+    "BID-005"
+   ],
+   [
+    "SPE-006",
+    "DEL-006",
+    "INV-006",
+    "BID-006",
+    "SUB-006",
+    "PO-005"
+   ],
+   [
+    "SPE-007",
+    "PO-006",
+    "INV-007",
+    "BID-007",
+    "BID-008",
+    "SUB-007",
+    "DEL-007"
+   ],
+   [
+    "SPE-008",
+    "INV-008",
+    "BID-009"
+   ],
+   [
+    "SPE-009",
+    "DEL-008",
+    "PO-007",
+    "INV-009"
+   ],
+   [
+    "BID-010",
+    "SUB-008",
+    "INV-010",
+    "DEL-009"
+   ],
+   [
+    "SPE-010",
+    "INV-011",
+    "PO-008",
+    "BID-011"
+   ],
+   [
+    "SUB-009",
+    "INV-012"
+   ],
+   [
+    "SUB-010",
+    "DEL-010",
+    "INV-013",
+    "PO-009",
+    "BID-012"
+   ],
+   [
+    "SPE-011",
+    "SUB-011",
+    "DEL-011",
+    "BID-013",
+    "PO-010",
+    "INV-014"
+   ]
+  ],
+  "near_miss_pairs": [
+   [
+    "SUB-001",
+    "SUB-009"
+   ],
+   [
+    "INV-001",
+    "INV-012"
+   ],
+   [
+    "DEL-002",
+    "DEL-010"
+   ],
+   [
+    "DEL-003",
+    "DEL-011"
+   ],
+   [
+    "SPE-001",
+    "SPE-011"
+   ],
+   [
+    "DEL-004",
+    "DEL-009"
+   ],
+   [
+    "BID-002",
+    "BID-010"
+   ],
+   [
+    "SUB-002",
+    "SUB-008"
+   ],
+   [
+    "INV-002",
+    "INV-010"
+   ],
+   [
+    "SPE-008",
+    "SPE-010"
+   ],
+   [
+    "BID-009",
+    "BID-011"
+   ],
+   [
+    "INV-008",
+    "INV-011"
+   ]
+  ],
+  "n_records": 70,
+  "n_items": 17,
+  "n_systems": 6,
+  "expected_status": "ok"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build/b26.py",
+  "seed": 10269,
+  "sources": [],
+  "names": "WP-DATA fictional_names_heldout.txt (main 879f551)"
+ },
+ "notes": "17 true items across 6 systems with varied wording/units; 5 near-miss groups (same maker and category, different rating or model).",
+ "trap": false
+}

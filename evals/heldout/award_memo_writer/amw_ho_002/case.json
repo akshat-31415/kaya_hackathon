@@ -1,0 +1,479 @@
+{
+ "case_id": "amw_ho_002",
+ "specialist": "award_memo_writer",
+ "split": "heldout",
+ "kind": "synthetic",
+ "trap": false,
+ "input": {
+  "bid_leveling": {
+   "bidders": [
+    "Daifemes Switchgear Works",
+    "Dondir Distribution Equipment",
+    "Ronhanseal Fabrication",
+    "Liodrion Power Products"
+   ],
+   "matrix": [
+    {
+     "item_key": "main-switchgear-lineup-589e49",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "included",
+       "price": 237500.0,
+       "evidence_id": "E1"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 198900.0,
+       "evidence_id": "E2"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 230400.0,
+       "evidence_id": "E3"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "included",
+       "price": 211900.0,
+       "evidence_id": "E4"
+      }
+     ]
+    },
+    {
+     "item_key": "standby-generator-set-48e0d6",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "included",
+       "price": 256100.0,
+       "evidence_id": "E5"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 214500.0,
+       "evidence_id": "E6"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 248500.0,
+       "evidence_id": "E7"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "included",
+       "price": 228500.0,
+       "evidence_id": "E8"
+      }
+     ]
+    },
+    {
+     "item_key": "automatic-transfer-switch-cab30b",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E9"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 216200.0,
+       "evidence_id": "E10"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 250500.0,
+       "evidence_id": "E11"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "included",
+       "price": 230400.0,
+       "evidence_id": "E12"
+      }
+     ]
+    },
+    {
+     "item_key": "distribution-transformer-4a449f",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "included",
+       "price": 231500.0,
+       "evidence_id": "E13"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 193900.0,
+       "evidence_id": "E14"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 224600.0,
+       "evidence_id": "E15"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "included",
+       "price": 206500.0,
+       "evidence_id": "E16"
+      }
+     ]
+    },
+    {
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "included",
+       "price": 339700.0,
+       "evidence_id": "E17"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 284500.0,
+       "evidence_id": "E18"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 329600.0,
+       "evidence_id": "E19"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E20"
+      }
+     ]
+    },
+    {
+     "item_key": "delivery-to-site-and-offloading-1dccca",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "not_mentioned",
+       "price": null,
+       "evidence_id": "E21"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 227000.0,
+       "evidence_id": "E22"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 263000.0,
+       "evidence_id": "E23"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "included",
+       "price": 241800.0,
+       "evidence_id": "E24"
+      }
+     ]
+    },
+    {
+     "item_key": "operation-and-maintenance-manuals-ab059a",
+     "cells": [
+      {
+       "bidder": "Daifemes Switchgear Works",
+       "status": "excluded",
+       "price": null,
+       "evidence_id": "E25"
+      },
+      {
+       "bidder": "Dondir Distribution Equipment",
+       "status": "included",
+       "price": 194400.0,
+       "evidence_id": "E26"
+      },
+      {
+       "bidder": "Ronhanseal Fabrication",
+       "status": "included",
+       "price": 225200.0,
+       "evidence_id": "E27"
+      },
+      {
+       "bidder": "Liodrion Power Products",
+       "status": "included",
+       "price": 207100.0,
+       "evidence_id": "E28"
+      }
+     ]
+    }
+   ],
+   "exclusions": [
+    {
+     "bidder": "Daifemes Switchgear Works",
+     "items": [
+      {
+       "type": "exclusion",
+       "text": "Price excludes automatic transfer switch.",
+       "affects": "Automatic transfer switch",
+       "evidence_id": "E9"
+      },
+      {
+       "type": "exclusion",
+       "text": "Price excludes operation and maintenance manuals.",
+       "affects": "Operation and maintenance manuals",
+       "evidence_id": "E25"
+      }
+     ]
+    },
+    {
+     "bidder": "Dondir Distribution Equipment",
+     "items": []
+    },
+    {
+     "bidder": "Ronhanseal Fabrication",
+     "items": []
+    },
+    {
+     "bidder": "Liodrion Power Products",
+     "items": [
+      {
+       "type": "exclusion",
+       "text": "Price excludes factory acceptance test and commissioning.",
+       "affects": "Factory acceptance test and commissioning",
+       "evidence_id": "E20"
+      }
+     ]
+    }
+   ],
+   "math_errors": [],
+   "adjustments": [
+    {
+     "bidder": "Daifemes Switchgear Works",
+     "item_key": "automatic-transfer-switch-cab30b",
+     "amount": 230400.0,
+     "basis": "median of the other bidders' prices for this item"
+    },
+    {
+     "bidder": "Liodrion Power Products",
+     "item_key": "factory-acceptance-test-and-commissioning-35d38a",
+     "amount": 329600.0,
+     "basis": "median of the other bidders' prices for this item"
+    },
+    {
+     "bidder": "Daifemes Switchgear Works",
+     "item_key": "delivery-to-site-and-offloading-1dccca",
+     "amount": 241800.0,
+     "basis": "median of the other bidders' prices for this item"
+    },
+    {
+     "bidder": "Daifemes Switchgear Works",
+     "item_key": "operation-and-maintenance-manuals-ab059a",
+     "amount": 207100.0,
+     "basis": "median of the other bidders' prices for this item"
+    }
+   ],
+   "base_totals": [
+    {
+     "bidder": "Daifemes Switchgear Works",
+     "total": 1064800.0
+    },
+    {
+     "bidder": "Dondir Distribution Equipment",
+     "total": 1529400.0
+    },
+    {
+     "bidder": "Ronhanseal Fabrication",
+     "total": 1771800.0
+    },
+    {
+     "bidder": "Liodrion Power Products",
+     "total": 1326200.0
+    }
+   ],
+   "leveled_totals": [
+    {
+     "bidder": "Daifemes Switchgear Works",
+     "total": 1744100.0
+    },
+    {
+     "bidder": "Dondir Distribution Equipment",
+     "total": 1529400.0
+    },
+    {
+     "bidder": "Ronhanseal Fabrication",
+     "total": 1771800.0
+    },
+    {
+     "bidder": "Liodrion Power Products",
+     "total": 1655800.0
+    }
+   ],
+   "recommendation": {
+    "bidder": "Dondir Distribution Equipment",
+    "reasons": [
+     "Lowest leveled total at $1,529,400.00 after adjustments."
+    ],
+    "risks": [
+     "Daifemes Switchgear Works excluded scope that was priced at the median of the other bids.",
+     "Liodrion Power Products excluded scope that was priced at the median of the other bids."
+    ]
+   }
+  },
+  "prequal": [
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Daifemes Switchgear Works.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Daifemes Switchgear Works.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Daifemes Switchgear Works shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Daifemes Switchgear Works: pass."
+    ]
+   },
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Dondir Distribution Equipment.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Dondir Distribution Equipment.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Dondir Distribution Equipment shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Dondir Distribution Equipment: pass."
+    ]
+   },
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Ronhanseal Fabrication.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Ronhanseal Fabrication.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Ronhanseal Fabrication shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Ronhanseal Fabrication: pass."
+    ]
+   },
+   {
+    "scorecard": [
+     {
+      "check": "sanctions",
+      "outcome": "pass",
+      "detail": "No list match for Liodrion Power Products.",
+      "evidence_ids": [
+       "P1"
+      ]
+     },
+     {
+      "check": "debarment",
+      "outcome": "pass",
+      "detail": "No debarment entry found for Liodrion Power Products.",
+      "evidence_ids": [
+       "P2"
+      ]
+     },
+     {
+      "check": "financial",
+      "outcome": "pass",
+      "detail": "Liodrion Power Products shows no distress indicators in the data supplied.",
+      "evidence_ids": []
+     }
+    ],
+    "overall": "pass",
+    "reasons": [
+     "Liodrion Power Products: pass."
+    ]
+   }
+  ]
+ },
+ "answer_key": {
+  "expected_status": "ok",
+  "recommended_bidder": "Dondir Distribution Equipment",
+  "leveled_totals": {
+   "Daifemes Switchgear Works": 1744100.0,
+   "Dondir Distribution Equipment": 1529400.0,
+   "Ronhanseal Fabrication": 1771800.0,
+   "Liodrion Power Products": 1655800.0
+  },
+  "base_totals": {
+   "Daifemes Switchgear Works": 1064800.0,
+   "Dondir Distribution Equipment": 1529400.0,
+   "Ronhanseal Fabrication": 1771800.0,
+   "Liodrion Power Products": 1326200.0
+  },
+  "lowest_base_bidder": "Daifemes Switchgear Works"
+ },
+ "provenance": {
+  "generator": "evals/heldout/_build_ho2/b_results.py",
+  "seed": 30212,
+  "sources": [],
+  "seeded_facts": []
+ },
+ "notes": "Four bidders: the lowest base bidder excluded three items, so after leveling another bidder is cheapest and is recommended."
+}

@@ -1,0 +1,33 @@
+Synthetic test document, Kaya hackathon
+Page 1
+DELIVERY TICKET / PACKING LIST
+Delivery ticket
+DT-18172
+Ship date
+2027-04-23
+Shipper
+Liokionon Power Equipment
+Consignee
+Vinhowiox Power Equipment
+Carrier
+Contract freight
+Line
+Your PO
+Description of goods
+Qty shipped
+1
+PO-45275
+Panelboard, 42 circuit, 225 A, model LIO-832A
+4
+2
+PO-41004
+Cable tray, ladder type, 24 in., model LIO-773F
+2
+3
+PO-41004
+Distribution transformer, dry type, 500 kVA, model LIO-445G
+11
+4
+PO-45275
+Power factor correction bank, 300 kVAR, model LIO-732D
+10
