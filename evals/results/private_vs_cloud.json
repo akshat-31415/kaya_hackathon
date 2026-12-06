@@ -1,0 +1,169 @@
+{
+  "label": "dev, qwen3:4b (kaya-private-fast), thinking off, n small",
+  "split": "dev",
+  "tier": 0,
+  "generated_at": "2026-12-06T03:12:31Z",
+  "hardware": "13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic",
+  "web_dependent_excluded": [
+    "lead_time_predictor",
+    "vendor_discovery",
+    "vendor_prequalification",
+    "supplier_risk_monitor"
+  ],
+  "summary": {
+    "specialists": 3,
+    "cases": 6,
+    "cloud_primary_mean": 0.9559,
+    "private_primary_mean": 0.5453,
+    "invented_cloud": 0,
+    "invented_private": 10,
+    "private_speed": {
+      "generation_tok_s": 2.9,
+      "prompt_tok_s": 31.8,
+      "output_tokens": 4232,
+      "prompt_tokens": 28640
+    },
+    "private_latency_p50_s": 605.68,
+    "private_latency_p95_s": 1799.11,
+    "primary_diff_mean": -0.4106
+  },
+  "rows": [
+    {
+      "specialist": "spec_requirements_extractor",
+      "tier": 2,
+      "case_ids": [
+        "sre_dev_001",
+        "sre_dev_002"
+      ],
+      "cloud": {
+        "n": 2,
+        "primary": 0.9161,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 2
+        },
+        "latency_p50_s": 98.29,
+        "latency_p95_s": 504.35,
+        "models": [
+          "gemini:gemini-3.6-flash",
+          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+        ]
+      },
+      "private": {
+        "n": 2,
+        "primary": 0.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 1,
+        "statuses": {
+          "failed": 1,
+          "needs_review": 1
+        },
+        "latency_p50_s": 1054.96,
+        "latency_p95_s": 1799.11,
+        "models": [
+          "ollama:kaya-private-fast"
+        ]
+      },
+      "primary_diff": -0.9161,
+      "private_speed": {
+        "generation_tok_s": 4.11,
+        "prompt_tok_s": 73.8,
+        "output_tokens": 18,
+        "prompt_tokens": 10807
+      }
+    },
+    {
+      "specialist": "product_equivalents_finder",
+      "tier": 1,
+      "case_ids": [
+        "epf_dev_001",
+        "epf_dev_002"
+      ],
+      "cloud": {
+        "n": 2,
+        "primary": 1.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 2
+        },
+        "latency_p50_s": 36.47,
+        "latency_p95_s": 57.56,
+        "models": [
+          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+        ]
+      },
+      "private": {
+        "n": 2,
+        "primary": 0.72,
+        "schema_valid": 1.0,
+        "invented_entities": 10,
+        "failed": 0,
+        "statuses": {
+          "ok": 2
+        },
+        "latency_p50_s": 484.94,
+        "latency_p95_s": 687.46,
+        "models": [
+          "ollama:kaya-private-fast"
+        ]
+      },
+      "primary_diff": -0.28,
+      "private_speed": {
+        "generation_tok_s": 2.0,
+        "prompt_tok_s": 21.4,
+        "output_tokens": 1333,
+        "prompt_tokens": 10568
+      }
+    },
+    {
+      "specialist": "submittal_compliance",
+      "tier": 1,
+      "case_ids": [
+        "scc_dev_001",
+        "scc_dev_002"
+      ],
+      "cloud": {
+        "n": 2,
+        "primary": 0.9515,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 2
+        },
+        "latency_p50_s": 39.67,
+        "latency_p95_s": 46.08,
+        "models": [
+          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+        ]
+      },
+      "private": {
+        "n": 2,
+        "primary": 0.916,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 2
+        },
+        "latency_p50_s": 444.03,
+        "latency_p95_s": 605.68,
+        "models": [
+          "ollama:kaya-private-fast"
+        ]
+      },
+      "primary_diff": -0.0355,
+      "private_speed": {
+        "generation_tok_s": 3.66,
+        "prompt_tok_s": 28.0,
+        "output_tokens": 2881,
+        "prompt_tokens": 7265
+      }
+    }
+  ]
+}
