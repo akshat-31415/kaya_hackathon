@@ -252,9 +252,9 @@ on them, and no case was re-run after seeing its score (STATUS.md decision 34). 
 (public documents with seeded edits), not real client projects. The 14 held-out cases of the 4 beta specialists were
 not run. n is 3, 5 or 10 per specialist, so one case moves a score by 0.1 to 0.33: the numbers are indicative, not precise.
 
-Scores are each specialist's primary metric (defined in plan.md section 13 and implemented in `evals/scorers/`).
-A `needs_review` answer on a case that has an answer scores 0; it is only correct on trap cases. Target is from plan.md
-section 10.4 and exists only for the 10 Tier 1 specialists. Model `none` means no model call was needed. Per-case
+Scores are each specialist's primary metric (implemented in `evals/scorers/`).
+A `needs_review` answer on a case that has an answer scores 0; it is only correct on trap cases. Targets were set in our
+build spec before any held-out run and exist only for the 10 Tier 1 specialists. Model `none` means no model call was needed. Per-case
 details are not published here; `evals/heldout/` is accessed only through scripts.
 
 | # | Specialist | Tier | n | Primary metric | Score | Target | Schema valid | Citation validity | Invented entities | Traps handled | Model |
@@ -371,4 +371,4 @@ details are not published here; `evals/heldout/` is accessed only through script
 `kaya/engine/` runner, LLM client, grounding, ledger, private guard · `kaya/specialists/<id>/` one folder per
 specialist · `kaya/schemas/` shared schemas · `evals/` cases, scorers, harness, scoreboard · `config/` models and
 prices · `docs/` MCP and private setup · `demo/` demo chain and replay cache · `DATA.md` data and seeds ·
-`plan.md` and `STATUS.md` build spec and log.
+`STATUS.md` build log.

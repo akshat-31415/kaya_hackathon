@@ -100,7 +100,7 @@ and `spec_requirements_extractor` processes only as many paragraphs as fit 2 cal
 
 ## Bigger machine or GPU server
 
-The same script works. With an NVIDIA GPU use a larger tag (plan.md section 4 table, for example `qwen3:14b` or
+The same script works. With an NVIDIA GPU use a larger tag (for example `qwen3:14b` or
 `gpt-oss:20b`) through `KAYA_PRIVATE_BASE=<tag> bash scripts/deploy_private.sh`, and raise `private.max_llm_calls`,
 `private.max_output_tokens` and `KAYA_MAX_INPUT_TOKENS` in `config/settings.yaml`. vLLM: the engine also speaks the OpenAI-compatible API (cloud code path, `KAYA_CLOUD_PROVIDER=custom` with `KAYA_BASE_URL`),
 so a vLLM server can be used, but that path does not install the private network guard and the private profile talks to

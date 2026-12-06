@@ -2,7 +2,7 @@
 
 Written by the orchestrator, 2026-12-05. Dev cases (written by each WP) and held-out cases (written by WP-HO1/HO2,
 who never see the scorers) use the **same `answer_key` field names**, so a scorer written on dev runs unchanged on
-held-out. A scorer must implement its WP card's primary metric exactly (plan.md 13) using these fields. Extra fields
+held-out. A scorer must implement its specialist's primary metric exactly using these fields. Extra fields
 are allowed; these are required unless marked optional.
 
 ## Common to every case

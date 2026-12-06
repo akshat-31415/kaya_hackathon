@@ -93,7 +93,7 @@ for pair in "UFGS specs|https://legacy.wbdg.org/dod/ufgs" "OFAC|https://sanction
 done
 
 echo "== Repo contents"
-for f in plan.md CLAUDE.md requirements.txt .env.example data/raw/specs/UFGS_DIVISION_26.zip data/raw/lists/ofac_sdn.csv data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf; do
+for f in requirements.txt .env.example data/raw/specs/UFGS_DIVISION_26.zip data/raw/lists/ofac_sdn.csv data/raw/datasheets/cummins_s-6786_C600-C1000_D6E.pdf; do
   if [ -e "$f" ]; then ok "$f"; else fail "$f missing: copy the whole kaya folder, including data/raw/"; fi
 done
 

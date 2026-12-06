@@ -1,6 +1,6 @@
 # Scoreboard
 
-Updated 2026-12-06T03:37:42Z. Primary metric per specialist as defined in plan.md section 13; headline numbers are held-out only. Latency is wall time per run; cost is the paid-tier equivalent (the free tier bills $0).
+Updated 2026-12-06T03:37:42Z. Primary metric per specialist as implemented in `evals/scorers/`; headline numbers are held-out only. Latency is wall time per run; cost is the paid-tier equivalent (the free tier bills $0).
 
 | split | profile | specialist | tier | n | primary | schema valid | citation validity | invented entities | traps handled | median tokens | median cost $ | latency p50 / p95 s | model |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

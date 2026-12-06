@@ -109,14 +109,11 @@ NVIDIA free endpoint has no published paid price ("not priced").
 
 1. Read this file and skim `README.md`.
 2. Push: `git push origin main --tags`, then make the GitHub repo public or share it with the judges.
-3. Record the demo video (5 minutes or less) following `demo/VIDEO_SCRIPT.md`. It includes a 40-second private-mode
+3. Record the demo video (5 minutes or less). It includes a 40-second private-mode
    segment recorded with networking switched off. Pre-warm the local model first, as the script says.
-4. Open `deck/deck.pptx`: add team names, affiliations and division on slide 1; check the hardware line on the private
-   deployment slide (slide 8).
+4. Deck: `deck/beamer/kaya_deck.pdf` (Beamer source `deck/beamer/kaya_deck.tex`), with team names, affiliations and
+   division on slide 1.
 5. Submit the form: repo link, video, deck, track "Track 03: Vertical Agents", division and team details.
-
-The watchdog (`scripts/keep_building.sh`) stops by itself once this file exists (it was drafted as HANDOFF.draft.md so the watchdog kept running); `touch runs/STOP_WATCHDOG` stops it
-at once.
 
 ## 6. Known issues
 
@@ -135,6 +132,6 @@ at once.
 
 ## 7. Where things are
 
-`STATUS.md` (every decision with its reason), `plan.md` (the spec), `evals/ANSWER_KEYS.md` (answer-key contract),
+`STATUS.md` (every decision with its reason), `evals/ANSWER_KEYS.md` (answer-key contract),
 `evals/results/` (scoreboards, calibration, private vs cloud), `demo/out/report.html` (demo with clickable citations;
 `python -m kaya demo --replay` re-runs it with no key), `docs/MCP_SETUP.md`, `docs/PRIVATE_DEPLOYMENT.md`.

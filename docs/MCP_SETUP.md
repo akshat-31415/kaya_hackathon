@@ -70,7 +70,7 @@ To use another provider, set `KAYA_CLOUD_PROVIDER` (and that provider's key and 
 
 The private profile talks only to a local Ollama server (`OLLAMA_BASE_URL`, default localhost; model from
 `KAYA_MODEL_PRIVATE`). It never contacts a non-local host and never falls back to a cloud provider; web research
-steps report `not_run`. Start Ollama and pull the model first (see `SETUP.md`).
+steps report `not_run`. Start Ollama and pull the model first (see `docs/PRIVATE_DEPLOYMENT.md`).
 
 ## 4. Check it works
 

@@ -7,7 +7,7 @@ contract below. Engine code lives in `kaya/engine/` and is read-only for special
 
 | File | Required | What it holds |
 | --- | --- | --- |
-| `spec.yaml` | yes | id, tier, status (`beta` until it passes G2, then `active`), description Amber routes on, model role, effort, tools, `max_turns`, `timeout_s`, `confidence_threshold` (plan.md 7.3) |
+| `spec.yaml` | yes | id, tier, status (`beta` until it passes G2, then `active`), description Amber routes on, model role, effort, tools, `max_turns`, `timeout_s`, `confidence_threshold` |
 | `models.py` | yes | `Input` and `Result` (frozen at G1; flat, `X | None = None` optionals, `Literal` enums, no numeric constraints) |
 | `prompt.md` | if the LLM is used | the job description; `engine/base_prompt.md` (shared rules) is prepended automatically |
 | `hooks.py` | optional | deterministic pre/post work and custom LLM flows (below) |
@@ -92,7 +92,7 @@ mean of the findings (or of `main_finding_ids`).
 
 ## 6. Dev cases, scorer, running
 
-- Cases: `evals/dev/<id>/<case_id>/case.json` (plan.md 10.1) with documents in `docs/` (or relative paths to
+- Cases: `evals/dev/<id>/<case_id>/case.json` with documents in `docs/` (or relative paths to
   `data/raw/...` dev sources). `answer_key` fields are fixed in `evals/ANSWER_KEYS.md`; every case has
   `expected_status`. Optional `eval_env` sets environment variables for that case only. A small builder script next
   to the cases (see `evals/dev/spec_requirements_extractor/build_cases.py`) keeps them reproducible.

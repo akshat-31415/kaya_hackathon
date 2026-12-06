@@ -18,14 +18,14 @@ All steps are deterministic and need no model calls.
 Format: `{"fetched_at", "source_url", "series": {id: {"title", "points": [{"period": "YYYY-MM", "value"}]}}}`.
 BLS API v1 (no key) allows at most 10 years per query, so two queries were made (2015-2024 and 2025-2026); the raw
 responses are `data/raw/indexes/bls_ppi_2015_2024.json` and `bls_ppi_2025_2026.json`. M13 (annual average) points are
-dropped. Titles come from the series labels in plan.md 11.2 and the NAICS names of the PCU codes, because the v1
+dropped. Titles come from our series labels and the NAICS names of the PCU codes, because the v1
 response carries no titles. Values for the last months are preliminary (BLS footnote P). WPU10260314 has 141 points
 because BLS returned no row for one month in 2015-2024 (119 monthly rows in that query); we did not fill it. Dev series: WPU1174, PCU335311335311; the rest are held-out
 (`data/splits.yaml`).
 
 ## lead_time_reference.csv
-Columns: `category,low_weeks,mid_weeks,high_weeks,as_of,source_url,quote,kind`. Only the plan.md 11.3 sources are
-used. A row is kept only if its quote is found verbatim (whitespace-normalised) in a saved source under
+Columns: `category,low_weeks,mid_weeks,high_weeks,as_of,source_url,quote,kind`. Only the lead-time sources listed in
+`data/raw/SOURCES.md` are used. A row is kept only if its quote is found verbatim (whitespace-normalised) in a saved source under
 `data/raw/leadtime/`; 13 rows were kept and 0 dropped. The Wood Mackenzie/ACP PDF and the NIAC text were cached
 earlier; the four web pages were saved as text with URL and fetch time on 2026-12-05. Cells are empty when the source
 gives one number (an average goes in `mid_weeks`). Conversions made in Python: 1 month = 4.345 weeks, 1 year = 52.14

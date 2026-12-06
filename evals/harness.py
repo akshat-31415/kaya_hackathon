@@ -320,8 +320,8 @@ def write_scoreboard(rows: list[dict]) -> None:
         data["rows"][f"{r['split']}|{r['profile']}|{r['specialist']}"] = r
     data["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     path.write_text(json.dumps(data, indent=2) + "\n")
-    lines = ["# Scoreboard", "", f"Updated {data['updated_at']}. Primary metric per specialist as defined in plan.md "
-             "section 13; headline numbers are held-out only. Latency is wall time per run; cost is the paid-tier "
+    lines = ["# Scoreboard", "", f"Updated {data['updated_at']}. Primary metric per specialist as implemented in "
+             "`evals/scorers/`; headline numbers are held-out only. Latency is wall time per run; cost is the paid-tier "
              "equivalent (the free tier bills $0).", "",
              "| split | profile | specialist | tier | n | primary | schema valid | citation validity | invented "
              "entities | traps handled | median tokens | median cost $ | latency p50 / p95 s | model |",
