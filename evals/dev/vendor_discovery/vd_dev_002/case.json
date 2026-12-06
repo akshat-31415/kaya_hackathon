@@ -1,0 +1,28 @@
+{
+ "case_id": "vd_dev_002",
+ "specialist": "vendor_discovery",
+ "split": "dev",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "need": "standby generator set dealers that also provide service and maintenance",
+  "category": "standby generators",
+  "region": "Colorado",
+  "k": 5,
+  "exclude": []
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "rubric": "A dealer or distributor of standby or emergency generator sets that offers installation, service or maintenance, located in or serving Colorado. Manufacturers without a dealer or service role are weakly relevant.",
+  "category": "standby generators",
+  "region": "Colorado"
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_discovery.build_cases",
+  "seed": 101,
+  "sources": []
+ },
+ "notes": "web research case; needs_review is accepted on non-trap cases only when web search is unavailable (the scorer marks it capability-skipped)"
+}

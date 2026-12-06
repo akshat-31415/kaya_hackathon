@@ -1,0 +1,28 @@
+{
+ "case_id": "vd_dev_004",
+ "specialist": "vendor_discovery",
+ "split": "dev",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "need": "fire alarm and life-safety system installers for commercial buildings",
+  "category": "fire alarm systems",
+  "region": "Pacific Northwest",
+  "k": 5,
+  "exclude": []
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "rubric": "A contractor that installs or services commercial fire alarm or life-safety systems in Washington, Oregon or Idaho. Product manufacturers without installation services are weakly relevant.",
+  "category": "fire alarm systems",
+  "region": "Pacific Northwest"
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_discovery.build_cases",
+  "seed": 103,
+  "sources": []
+ },
+ "notes": "web research case; needs_review is accepted on non-trap cases only when web search is unavailable (the scorer marks it capability-skipped)"
+}
