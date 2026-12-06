@@ -51,10 +51,10 @@ We did not tune on these results (STATUS.md decision 34). The weak specialists a
 ## 3. Cloud versus private
 
 <!-- PRIVATE -->
-Generated 2026-12-06T11:29:49Z. Split: **heldout**, tier 1. Hardware: 13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic.
+Generated 2026-12-06T12:37:49Z. Split: **heldout**, tier 1. Hardware: 13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic.
 Models: cloud: nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; private: ollama:kaya-private-fast.
 
-Compared 18 cases over 6 specialists, only cases that ran in both profiles. Specialists that need web research are excluded on both sides (private mode has no web): none in this selection. `failed` counts runs that ended in status failed; they score 0 on the primary metric.
+Compared 24 cases over 8 specialists, only cases that ran in both profiles. Specialists that need web research are excluded on both sides (private mode has no web): none in this selection. `failed` counts runs that ended in status failed; they score 0 on the primary metric.
 
 | specialist | n | primary cloud | primary private | difference | invented cloud / private | schema valid cloud / private | failed cloud / private | latency p50 / p95 s cloud | latency p50 / p95 s private | private tok/s (prompt / generation) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -64,13 +64,15 @@ Compared 18 cases over 6 specialists, only cases that ran in both profiles. Spec
 | bid_leveling | 3 | 0.0833 | 0.0 | -0.0833 | 0 / 0 | 1.0 / 1.0 | 1 / 2 | 260.48 / 419.12 | 357.56 / 833.18 | 22.3 / 3.01 |
 | submittal_compliance | 3 | 0.2407 | 0.0 | -0.2407 | 0 / 0 | 1.0 / 1.0 | 0 / 2 | 52.98 / 129.61 | 1799.11 / 1799.12 | 43.5 / 2.13 |
 | schedule_delivery_risk | 3 | 1.0 | 1.0 | 0.0 | 0 / 0 | 1.0 / 1.0 | 0 / 0 | 35.61 / 49.31 | 80.9 / 106.1 | 41.4 / 5.65 |
+| item_record_linker | 3 | 0.9321 | 0.7544 | -0.1777 | 0 / 0 | 1.0 / 1.0 | 0 / 0 | 70.35 / 125.8 | 261.34 / 1772.06 | 20.1 / 2.82 |
+| price_escalation_analyzer | 3 | 1.0 | 0.6667 | -0.3333 | 0 / 0 | 1.0 / 1.0 | 0 / 0 | 24.37 / 32.54 | 104.37 / 171.82 | 51.3 / 4.45 |
 
-**All compared cases.** Primary mean: cloud 0.6281, private 0.5, difference -0.1281 (mean of per-specialist means, n=18 cases). Invented entities: cloud 3, private 1. Private latency p50 106.1 s, p95 1799.11 s. Private speed: prompt 26.7 tok/s, generation 2.55 tok/s (Ollama counters).
+**All compared cases.** Primary mean: cloud 0.7126, private 0.5526, difference -0.16 (mean of per-specialist means, n=24 cases). Invented entities: cloud 3, private 1. Private latency p50 234.95 s, p95 1799.11 s. Private speed: prompt 26.7 tok/s, generation 2.76 tok/s (Ollama counters).
 
 Limitations: small n, so differences of a few points are noise; private runs use thinking off, at most 2 model calls per run and no tool phase, so specialists whose cloud path needs more turns are handicapped by design.
 <!-- /PRIVATE -->
 
-How this run was made: model `qwen3:4b` (alias `kaya-private-fast`), chosen over `qwen3.5:9b` because the 9B is about twice as slow on this CPU and would hit the 1,800 s run limit; thinking off; one case at a time. The first run was stopped at about 07:10 UTC because the laptop ran out of memory (the local model server held about 11 GB next to the build tools), after 13 of the 18 planned cases. After the hand-off the team ran the remaining 5 (product_equivalents_finder cases 2-3, bid_leveling cases 1-3) from 10:31 to 11:29 UTC with the same model, settings and cache, so all 18 are included. vendor_discovery is excluded because it needs the web. Treat these numbers as a small sample.
+How this run was made: model `qwen3:4b` (alias `kaya-private-fast`), chosen over `qwen3.5:9b` because the 9B is about twice as slow on this CPU and would hit the 1,800 s run limit; thinking off; one case at a time. The first run was stopped at about 07:10 UTC because the laptop ran out of memory (the local model server held about 11 GB next to the build tools), after 13 of the 18 planned cases. After the hand-off the team ran the remaining 5 (product_equivalents_finder cases 2-3, bid_leveling cases 1-3) from 10:31 to 11:29 UTC with the same model, settings and cache, so all 18 are included. Then, as plan 10.8 allows ("add our 3 Tier 1 specialists if time allows"), it added price_escalation_analyzer and item_record_linker, 3 cases each (11:53-12:37 UTC), for 24 cases in total. vendor_discovery is excluded because it needs the web. Treat these numbers as a small sample.
 
 Hardware: CPU-only laptop, 13th Gen Intel i5-1334U (12 threads), 14 GiB usable RAM, no GPU. One command:
 `bash scripts/deploy_private.sh` (needs Ollama installed; pulls `qwen3.5:9b` once). Network guard: zero violations in
@@ -83,12 +85,12 @@ every private run.
 Quota day 2026-12-06 (starts 08:00 UTC). Profile cloud. Tag untagged (cap none).
 
 Model calls (attempts, failed included):
-  ollama:kaya-private-fast                                last minute   0   today     9
+  ollama:kaya-private-fast                                last minute   0   today    16
 
-Main-role calls per tag today: EVAL-HO-PRIV=9
+Main-role calls per tag today: EVAL-HO-PRIV=16
 
-Ledger today: 9 LLM attempts (9 ok), 33323 input / 5643 output tokens, paid-equivalent $0.0000
-  ok calls by tag/role: EVAL-HO-PRIV/main=9
+Ledger today: 16 LLM attempts (15 ok), 55919 input / 7987 output tokens, paid-equivalent $0.0000
+  ok calls by tag/role: EVAL-HO-PRIV/main=15
 Web searches this month: tavily 130, ddgs 0
 
 Circuit breakers:

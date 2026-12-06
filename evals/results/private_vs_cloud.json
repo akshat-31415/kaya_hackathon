@@ -2,25 +2,25 @@
   "label": "held-out",
   "split": "heldout",
   "tier": 1,
-  "generated_at": "2026-12-06T11:29:49Z",
+  "generated_at": "2026-12-06T12:37:49Z",
   "hardware": "13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic",
   "web_dependent_excluded": [],
   "summary": {
-    "specialists": 6,
-    "cases": 18,
-    "cloud_primary_mean": 0.6281,
-    "private_primary_mean": 0.5,
+    "specialists": 8,
+    "cases": 24,
+    "cloud_primary_mean": 0.7126,
+    "private_primary_mean": 0.5526,
     "invented_cloud": 3,
     "invented_private": 1,
     "private_speed": {
-      "generation_tok_s": 2.55,
+      "generation_tok_s": 2.76,
       "prompt_tok_s": 26.7,
-      "output_tokens": 4640,
-      "prompt_tokens": 37822
+      "output_tokens": 5671,
+      "prompt_tokens": 54338
     },
-    "private_latency_p50_s": 106.1,
+    "private_latency_p50_s": 234.95,
     "private_latency_p95_s": 1799.11,
-    "primary_diff_mean": -0.1281
+    "primary_diff_mean": -0.16
   },
   "rows": [
     {
@@ -295,6 +295,99 @@
         "prompt_tok_s": 41.4,
         "output_tokens": 785,
         "prompt_tokens": 3769
+      }
+    },
+    {
+      "specialist": "item_record_linker",
+      "tier": 1,
+      "case_ids": [
+        "il_ho_001",
+        "il_ho_002",
+        "il_ho_003"
+      ],
+      "cloud": {
+        "n": 3,
+        "primary": 0.9321,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 70.35,
+        "latency_p95_s": 125.8,
+        "models": [
+          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+        ]
+      },
+      "private": {
+        "n": 3,
+        "primary": 0.7544,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 261.34,
+        "latency_p95_s": 1772.06,
+        "models": [
+          "ollama:kaya-private-fast"
+        ]
+      },
+      "primary_diff": -0.1777,
+      "private_speed": {
+        "generation_tok_s": 2.82,
+        "prompt_tok_s": 20.1,
+        "output_tokens": 14,
+        "prompt_tokens": 9881
+      }
+    },
+    {
+      "specialist": "price_escalation_analyzer",
+      "tier": 1,
+      "case_ids": [
+        "pa_ho_001",
+        "pa_ho_002",
+        "pa_ho_003"
+      ],
+      "cloud": {
+        "n": 3,
+        "primary": 1.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 24.37,
+        "latency_p95_s": 32.54,
+        "models": [
+          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+        ]
+      },
+      "private": {
+        "n": 3,
+        "primary": 0.6667,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "needs_review": 1,
+          "ok": 2
+        },
+        "latency_p50_s": 104.37,
+        "latency_p95_s": 171.82,
+        "models": [
+          "ollama:kaya-private-fast"
+        ]
+      },
+      "primary_diff": -0.3333,
+      "private_speed": {
+        "generation_tok_s": 4.45,
+        "prompt_tok_s": 51.3,
+        "output_tokens": 1017,
+        "prompt_tokens": 6635
       }
     }
   ]

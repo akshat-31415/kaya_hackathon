@@ -163,3 +163,8 @@
     command, model (kaya-private-fast), settings and cache (logs runs/eval_heldout_private_part2.log and _part3.log).
     No code changed. scripts/finalize_docs.py refreshed README, HANDOFF and the deck: cloud vs private now on 18 cases
     over 6 specialists (cloud mean 0.6281, private 0.5). The new private cases all scored 0 (4 failed, 1 needs_review).
+46. After hand-off (team, 11:53-12:37 UTC): plan 10.8's optional extension. price_escalation_analyzer and
+    item_record_linker ran in the private profile, 3 held-out cases each, same command/model/cache
+    (runs/eval_heldout_private_part4.log). Cloud vs private now on 24 cases over 8 specialists: cloud mean 0.7126,
+    private 0.5526. scripts/private_vs_cloud.py now skips a run whose step log was truncated at the run store's size
+    limit when computing tokens per second (it crashed on il_ho_003's log); scores are unaffected.

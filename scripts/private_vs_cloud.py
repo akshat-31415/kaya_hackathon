@@ -72,7 +72,10 @@ def speed(recs: list[dict]) -> dict:
     """Tokens per second from the Ollama counters in the run logs (private runs only)."""
     p_tok = p_s = o_tok = o_s = 0.0
     for r in recs:
-        run = runstore.get_run(r["envelope"].get("run_id", "")) or {}
+        try:
+            run = runstore.get_run(r["envelope"].get("run_id", "")) or {}
+        except ValueError:  # a step log truncated at the store's size limit: leave this run out of the speed figures
+            continue
         for st in run.get("steps", []):
             d = st["data"]
             if st["kind"] == "llm_response" and d.get("eval_s"):
