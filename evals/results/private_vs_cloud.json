@@ -1,167 +1,248 @@
 {
-  "label": "dev, qwen3:4b (kaya-private-fast), thinking off, n=2 per specialist",
-  "split": "dev",
-  "tier": 0,
-  "generated_at": "2026-12-06T05:13:09Z",
+  "label": "held-out",
+  "split": "heldout",
+  "tier": 1,
+  "generated_at": "2026-12-06T07:15:35Z",
   "hardware": "13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic",
-  "web_dependent_excluded": [
-    "lead_time_predictor",
-    "vendor_discovery",
-    "vendor_prequalification",
-    "supplier_risk_monitor"
-  ],
+  "web_dependent_excluded": [],
   "summary": {
-    "specialists": 3,
-    "cases": 6,
-    "cloud_primary_mean": 0.9559,
-    "private_primary_mean": 0.5453,
-    "invented_cloud": 0,
-    "invented_private": 10,
+    "specialists": 5,
+    "cases": 13,
+    "cloud_primary_mean": 0.7148,
+    "private_primary_mean": 0.6,
+    "invented_cloud": 3,
+    "invented_private": 1,
     "private_speed": {
-      "generation_tok_s": 2.9,
-      "prompt_tok_s": 28.6,
-      "output_tokens": 4222,
-      "prompt_tokens": 21524
+      "generation_tok_s": 2.35,
+      "prompt_tok_s": 27.8,
+      "output_tokens": 2996,
+      "prompt_tokens": 31447
     },
-    "private_latency_p50_s": 484.94,
+    "private_latency_p50_s": 54.76,
     "private_latency_p95_s": 1799.11,
-    "primary_diff_mean": -0.4106
+    "primary_diff_mean": -0.1148
   },
   "rows": [
     {
-      "specialist": "spec_requirements_extractor",
-      "tier": 2,
+      "specialist": "lead_time_predictor",
+      "tier": 1,
       "case_ids": [
-        "sre_dev_001",
-        "sre_dev_002"
+        "lt_ho_001",
+        "lt_ho_002",
+        "lt_ho_003"
       ],
       "cloud": {
-        "n": 2,
-        "primary": 0.9161,
+        "n": 3,
+        "primary": 1.0,
         "schema_valid": 1.0,
         "invented_entities": 0,
         "failed": 0,
         "statuses": {
-          "ok": 2
+          "ok": 3
         },
-        "latency_p50_s": 98.29,
-        "latency_p95_s": 504.35,
-        "models": [
-          "gemini:gemini-3.6-flash",
-          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
-        ]
+        "latency_p50_s": 0.04,
+        "latency_p95_s": 0.1,
+        "models": []
       },
       "private": {
-        "n": 2,
-        "primary": 0.0,
+        "n": 3,
+        "primary": 1.0,
         "schema_valid": 1.0,
         "invented_entities": 0,
-        "failed": 2,
+        "failed": 0,
         "statuses": {
-          "failed": 2
+          "ok": 3
         },
-        "latency_p50_s": 1.93,
-        "latency_p95_s": 1799.11,
-        "models": [
-          "ollama:kaya-private-fast"
-        ]
+        "latency_p50_s": 0.01,
+        "latency_p95_s": 0.02,
+        "models": []
       },
-      "primary_diff": -0.9161,
+      "primary_diff": 0.0,
       "private_speed": {
-        "generation_tok_s": 3.97,
-        "prompt_tok_s": 12611.3,
-        "output_tokens": 8,
-        "prompt_tokens": 3691
+        "generation_tok_s": null,
+        "prompt_tok_s": null,
+        "output_tokens": 0,
+        "prompt_tokens": 0
+      }
+    },
+    {
+      "specialist": "vendor_prequalification",
+      "tier": 1,
+      "case_ids": [
+        "vp_ho_001",
+        "vp_ho_002",
+        "vp_ho_003"
+      ],
+      "cloud": {
+        "n": 3,
+        "primary": 1.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 11.98,
+        "latency_p95_s": 17.47,
+        "models": []
+      },
+      "private": {
+        "n": 3,
+        "primary": 1.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 0.06,
+        "latency_p95_s": 1.55,
+        "models": []
+      },
+      "primary_diff": 0.0,
+      "private_speed": {
+        "generation_tok_s": null,
+        "prompt_tok_s": null,
+        "output_tokens": 0,
+        "prompt_tokens": 0
       }
     },
     {
       "specialist": "product_equivalents_finder",
       "tier": 1,
       "case_ids": [
-        "epf_dev_001",
-        "epf_dev_002"
+        "pe_ho_001"
       ],
       "cloud": {
-        "n": 2,
-        "primary": 1.0,
+        "n": 1,
+        "primary": 0.3333,
         "schema_valid": 1.0,
-        "invented_entities": 0,
+        "invented_entities": 3,
         "failed": 0,
         "statuses": {
-          "ok": 2
+          "ok": 1
         },
-        "latency_p50_s": 36.47,
-        "latency_p95_s": 57.56,
+        "latency_p50_s": 77.8,
+        "latency_p95_s": 77.8,
         "models": [
           "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
         ]
       },
       "private": {
-        "n": 2,
-        "primary": 0.72,
+        "n": 1,
+        "primary": 0.0,
         "schema_valid": 1.0,
-        "invented_entities": 10,
+        "invented_entities": 1,
         "failed": 0,
         "statuses": {
-          "ok": 2
+          "needs_review": 1
         },
-        "latency_p50_s": 484.94,
-        "latency_p95_s": 687.46,
+        "latency_p50_s": 1112.79,
+        "latency_p95_s": 1112.79,
         "models": [
           "ollama:kaya-private-fast"
         ]
       },
-      "primary_diff": -0.28,
+      "primary_diff": -0.3333,
       "private_speed": {
-        "generation_tok_s": 2.0,
-        "prompt_tok_s": 21.4,
-        "output_tokens": 1333,
-        "prompt_tokens": 10568
+        "generation_tok_s": 1.6,
+        "prompt_tok_s": 19.2,
+        "output_tokens": 625,
+        "prompt_tokens": 13826
       }
     },
     {
       "specialist": "submittal_compliance",
       "tier": 1,
       "case_ids": [
-        "scc_dev_001",
-        "scc_dev_002"
+        "sc_ho_001",
+        "sc_ho_002",
+        "sc_ho_003"
       ],
       "cloud": {
-        "n": 2,
-        "primary": 0.9515,
+        "n": 3,
+        "primary": 0.2407,
         "schema_valid": 1.0,
         "invented_entities": 0,
         "failed": 0,
         "statuses": {
-          "ok": 2
+          "needs_review": 2,
+          "ok": 1
         },
-        "latency_p50_s": 39.67,
-        "latency_p95_s": 46.08,
+        "latency_p50_s": 52.98,
+        "latency_p95_s": 129.61,
         "models": [
           "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
         ]
       },
       "private": {
-        "n": 2,
-        "primary": 0.916,
+        "n": 3,
+        "primary": 0.0,
         "schema_valid": 1.0,
         "invented_entities": 0,
-        "failed": 0,
+        "failed": 2,
         "statuses": {
-          "ok": 2
+          "failed": 2,
+          "needs_review": 1
         },
-        "latency_p50_s": 444.03,
-        "latency_p95_s": 605.68,
+        "latency_p50_s": 1799.11,
+        "latency_p95_s": 1799.12,
         "models": [
           "ollama:kaya-private-fast"
         ]
       },
-      "primary_diff": -0.0355,
+      "primary_diff": -0.2407,
       "private_speed": {
-        "generation_tok_s": 3.66,
-        "prompt_tok_s": 28.0,
-        "output_tokens": 2881,
-        "prompt_tokens": 7265
+        "generation_tok_s": 2.13,
+        "prompt_tok_s": 43.5,
+        "output_tokens": 1586,
+        "prompt_tokens": 13852
+      }
+    },
+    {
+      "specialist": "schedule_delivery_risk",
+      "tier": 1,
+      "case_ids": [
+        "sd_ho_001",
+        "sd_ho_002",
+        "sd_ho_003"
+      ],
+      "cloud": {
+        "n": 3,
+        "primary": 1.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 35.61,
+        "latency_p95_s": 49.31,
+        "models": [
+          "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+        ]
+      },
+      "private": {
+        "n": 3,
+        "primary": 1.0,
+        "schema_valid": 1.0,
+        "invented_entities": 0,
+        "failed": 0,
+        "statuses": {
+          "ok": 3
+        },
+        "latency_p50_s": 80.9,
+        "latency_p95_s": 106.1,
+        "models": [
+          "ollama:kaya-private-fast"
+        ]
+      },
+      "primary_diff": 0.0,
+      "private_speed": {
+        "generation_tok_s": 5.65,
+        "prompt_tok_s": 41.4,
+        "output_tokens": 785,
+        "prompt_tokens": 3769
       }
     }
   ]
