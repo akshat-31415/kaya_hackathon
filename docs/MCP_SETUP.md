@@ -1,6 +1,6 @@
-# Connecting an MCP client to Kaya
+# Connecting an MCP client to PiedPiper
 
-Kaya serves its procurement specialists as MCP tools over stdio. Any MCP client that can start a local command
+PiedPiper serves its procurement specialists as MCP tools over stdio. Any MCP client that can start a local command
 (Claude Desktop, Claude Code, Cursor, Amber's own MCP connector) can use it. Replace `<abs>` with the absolute path of
 your checkout (for example the folder that holds `kaya/`, `config/` and `.venv/`).
 
@@ -22,7 +22,7 @@ expose them over MCP as well.
 ```json
 {
   "mcpServers": {
-    "kaya": {
+    "piedpiper": {
       "command": "<abs>/.venv/bin/python",
       "args": ["-m", "kaya", "serve"],
       "cwd": "<abs>"
@@ -37,7 +37,7 @@ file is needed:
 ```json
 {
   "mcpServers": {
-    "kaya": {
+    "piedpiper": {
       "command": "<abs>/.venv/bin/python",
       "args": ["-m", "kaya", "serve"],
       "cwd": "<abs>",
@@ -59,7 +59,7 @@ To use another provider, set `KAYA_CLOUD_PROVIDER` (and that provider's key and 
 ```json
 {
   "mcpServers": {
-    "kaya-private": {
+    "piedpiper-private": {
       "command": "<abs>/.venv/bin/python",
       "args": ["-m", "kaya", "serve", "--profile", "private"],
       "cwd": "<abs>"
@@ -75,7 +75,7 @@ steps report `not_run`. Start Ollama and pull the model first (see `docs/PRIVATE
 ## 4. Check it works
 
 - Run `<abs>/.venv/bin/python -m kaya list` and confirm the specialists appear.
-- In the client, ask it to list the Kaya tools, then call one with a request that matches the tool's input schema.
+- In the client, ask it to list the PiedPiper tools, then call one with a request that matches the tool's input schema.
   Every tool returns the same envelope: status, confidence, result, findings, verbatim evidence with locators,
   handoff (a question for a person when status is `needs_review`) and usage.
 - The server writes nothing but protocol messages to stdout; logs go to stderr.

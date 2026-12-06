@@ -1,6 +1,6 @@
-# Kaya: procurement specialist agents over MCP (Track 03)
+# PiedPiper: procurement specialist agents over MCP (Kaya Grand Challenge, Track 03)
 
-Kaya is a suite of 26 procurement specialist agents for Amber, Kaya's procurement orchestrator, covering construction and data-center
+PiedPiper is a suite of 26 procurement specialist agents for Amber, Kaya's procurement orchestrator, covering construction and data-center
 projects from specification to invoice. Each specialist does one job (extract spec requirements, level bids, flag
 long-lead items, screen sanctions, check a submittal, and so on), is served as one MCP tool (and a CLI command), takes
 structured input and returns a structured, validated JSON envelope. Every finding carries a verbatim quote and a
