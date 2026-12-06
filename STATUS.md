@@ -1,22 +1,10 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 05:45 · **Phase:** P4 · private held-out run 12/18 (3 specialists done: 1.0/1.0/1.0 private vs cloud) · fresh-clone test running
-- **Final steps:** when the private run ends → `python scripts/finalize_docs.py` (fills README/HANDOFF private + quota,
-  rebuilds deck) → review numbers in VIDEO_SCRIPT narration → `git add -f evals/heldout` → `git mv HANDOFF.draft.md
-  HANDOFF.md` → commit → `git tag v1.0` → clean tree.
-- **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
-  21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
-  dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
-- **(ENDED ~05:50) LOW-USAGE MODE until 06:50 UTC (team, ~03:50): ≤1 subagent, sonnet only, no opus reviews (orchestrator checks),
-  short briefs, no polling loops (long jobs in background, check rarely with one short command); defer token-heavy
-  writing (HANDOFF, deck rebuild, README private results) until after 06:50 unless quick. After 06:50: back to ≤3.**
-- **USAGE PACING (team, 02:30): at most 3 subagents at a time; let running ones finish before starting more; merge
-  nearly-done work first; sonnet for WPs, opus only for reviews; short briefs/reviews. P3+P4 (held-out eval, HANDOFF,
-  README, deck, video script by 14:30) are protected above all: cut WPs rather than squeeze them.**
-- **Next action (old restart plan, now paced):** resume WP-C, WP-F, WP-D, WP-A (they keep their context) → re-review
-  WP-B fixes (940fed3) and merge → as slots free: WP-G (#29 T1, #18 T2), WP-P resume, WP-H (#12 only).
-- Worktrees: ../kaya-wp-{0,0m,data,e} done; ../kaya-wp-{a,b,c,d,f,p} in progress.
+- **UTC:** 2026-12-06 07:18 · **Phase:** G4 DONE · HANDOFF.md written · tag v1.0
+- 26 active specialists (all 10 Tier 1), 4 beta. Held-out cloud run 1 = headline. Private held-out subset: 13 cases
+  (stopped by Claude Code for low memory at ~07:10; not restarted per its instruction). Fresh-clone test passed.
+- **Next action:** none for agents. People: follow HANDOFF.md section 5.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
@@ -168,3 +156,6 @@
 41. HANDOFF drafted as HANDOFF.draft.md (the watchdog stops when HANDOFF.md exists). scripts/finalize_docs.py tested on
     partial private results (works; outputs reverted).
 42. Fresh-clone test PASSED on 17e94cf (clone, venv, pip install, kaya list, offline pytest, MCP smoke).
+43. Private held-out run stopped by Claude Code (memory pressure; llama-server held ~11 GB) at ~07:10 after 13/18 cases;
+    not restarted (tool instruction). Reported with n. Model unloaded (`ollama stop`). Held-out set committed (05d3f62).
+44. G4 at 07:18 UTC: HANDOFF.md written (renamed from the draft), v1.0 tagged.

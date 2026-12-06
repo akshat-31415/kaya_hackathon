@@ -220,7 +220,7 @@ Details, speeds and the long-prompt check are in [`docs/PRIVATE_DEPLOYMENT.md`](
 ### Cloud versus private
 
 <!-- PRIVATE_RESULTS -->
-Generated 2026-12-06T07:15:35Z. Split: **heldout**, tier 1. Hardware: 13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic.
+Generated 2026-12-06T07:16:40Z. Split: **heldout**, tier 1. Hardware: 13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic.
 Models: cloud: nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; private: ollama:kaya-private-fast.
 
 Compared 13 cases over 5 specialists, only cases that ran in both profiles. Specialists that need web research are excluded on both sides (private mode has no web): none in this selection. `failed` counts runs that ended in status failed; they score 0 on the primary metric.

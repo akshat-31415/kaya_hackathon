@@ -51,7 +51,7 @@ We did not tune on these results (STATUS.md decision 34). The weak specialists a
 ## 3. Cloud versus private
 
 <!-- PRIVATE -->
-Generated 2026-12-06T07:15:35Z. Split: **heldout**, tier 1. Hardware: 13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic.
+Generated 2026-12-06T07:16:40Z. Split: **heldout**, tier 1. Hardware: 13th Gen Intel(R) Core(TM) i5-1334U, 12 threads, 14.8 GiB RAM, no NVIDIA GPU, Linux 7.0.0-44-generic.
 Models: cloud: nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b; private: ollama:kaya-private-fast.
 
 Compared 13 cases over 5 specialists, only cases that ran in both profiles. Specialists that need web research are excluded on both sides (private mode has no web): none in this selection. `failed` counts runs that ended in status failed; they score 0 on the primary metric.
@@ -86,7 +86,7 @@ Model calls (attempts, failed included):
   gemini:gemini-3.6-flash                                 last minute   0   today    34
   nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b           last minute   0   today   455
   ollama:kaya-private                                     last minute   0   today     1
-  ollama:kaya-private-fast                                last minute   1   today    34
+  ollama:kaya-private-fast                                last minute   0   today    34
 
 Main-role calls per tag today: EVAL-HO=210, EVAL-HO-PRIV=16, ORCH=5, WP-0=26, WP-A=43, WP-B=51, WP-C=11, WP-D=8, WP-E=24, WP-F=40, WP-G=27, WP-P=19
 
