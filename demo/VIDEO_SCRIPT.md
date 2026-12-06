@@ -12,7 +12,26 @@ what to **SAY** over it. Say only the words in quotes (about 140 words a minute)
 | *(off camera)* | wait 1-3 minutes until the answer has printed | | off | |
 | **Part 3** | 7, second half, then 8-9: answer, guard log, cost, Round 2, close | 3:40-4:55 | off | the closing line |
 
-Editing is just joining the three files end to end and trimming the start and end of each. If your recorder can pause
+**Who records where (we are in two places):**
+
+| Part | Recorded with | Screen | Voices |
+| --- | --- | --- | --- |
+| Part 1 | Zoom call, recorded locally by the friend, who hosts and shares the screen | Friend's Ubuntu laptop; the friend does every SHOW action | Segments 1-4: teammate on the call. Segments 5-6: friend. |
+| Parts 2-3 | OBS on the friend's laptop, Wi-Fi off (Zoom would drop) | Friend's laptop | Friend |
+
+Zoom settings:
+- Recording: **Record on this computer**.
+- Settings → Recording: turn off "Place video next to the shared screen"; turn on "Optimize for 3rd party video
+  editor".
+- Mute whoever is not speaking. Use a terminal font of 20 pt or more, because Zoom compresses text.
+- **Before Part 1, rebuild the deck with the team names** (FIXES.md A1). Slide 1 is the first thing on screen.
+
+Join the Zoom MP4 and the OBS MKV with a re-encode, because they come from different recorders:
+```bash
+ffmpeg -i part1.mp4 -i part23.mkv -filter_complex "[0:v]scale=1920:1080,setsar=1,fps=30[v0];[1:v]scale=1920:1080,setsar=1,fps=30[v1];[v0][0:a][v1][1:a]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" kaya_demo.mp4
+```
+
+Editing is just joining the files end to end and trimming the start and end of each. If your recorder can pause
 (OBS can), pause during the wait instead of stopping; then Parts 2 and 3 are one file and there are only 2 parts.
 
 Nothing needs speeding up:
