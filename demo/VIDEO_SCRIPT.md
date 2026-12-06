@@ -1,89 +1,140 @@
-# Demo video script (4:30, limit is 5:00)
+# Demo video script (4:35; the limit is 5:00)
 
-Commands run from the repo root with the venv Python (`.venv/bin/python`). Numbers on screen come from files in the repo
-(`evals/results/scoreboard.md`, `demo/out/transcript.txt`). Say only what is on screen. Total: 0:20 + 0:35 + 1:20 +
-0:35 + 0:40 + 0:40 + 0:20 = 4:30.
+**Who uses this:** the person recording and the narrator. **Who watches:** the Kaya judges, who score accuracy (40%),
+customer value (30%), trustworthiness (20%) and build quality (10%), and asked for "the agent solving a realistic
+example from start to finish". The script spends its time in that order of value.
 
-## Before recording (not on camera)
-1. Cloud keys are in `.env` (do not show the file). Close other heavy programs: the private segment needs RAM.
-2. **Pre-warm the local model**, because the first call after a cold start loads the model into memory and takes minutes:
-   `ollama run kaya-private-fast "ok" --keepalive 30m` (or send one request to the alias the deploy script created and
-   check `ollama ps` shows it loaded). Do this about 10 minutes before the private segment. The deploy script's smoke test is
-   skipped in the video (`--skip-smoke`) for the same reason.
-3. `.venv/bin/python -m kaya demo --replay` once, so `demo/out/report.html` exists. Open the report in a browser tab.
-4. Open `evals/results/scoreboard.md` in a viewer and an MCP client (Claude Desktop or Claude Code) configured as in
-   `docs/MCP_SETUP.md`. Terminal font large (at least 18 pt).
-5. Record the private segment last, separately, with networking off, and cut it in.
+Rules for the recording:
+- Say only what is on screen or in the repo. Every number below comes from `demo/out/transcript.txt`,
+  `evals/results/scoreboard.md` or `evals/results/private_vs_cloud.md` (checked 2026-12-06).
+- Narration is about 140 words a minute. Each segment's script fits its time; do not add lines.
+- Never show `.env`, API keys, or personal details. Terminal font at least 18 pt.
 
-## 0:00 to 0:20  Intro
-Screen: the title slide (`deck/deck.pptx` slide 1), then the repo folder in a terminal.
-> "Procurement teams lose days comparing bids, chasing late equipment and checking submittals by hand. Kaya is 26
-> procurement specialists that another agent, like Amber, can call over MCP. Each one returns structured output, cites
-> its sources, gives a confidence score, and hands the decision to a person when it is not sure."
+| Segment | Time | Length | Scores on |
+| --- | --- | --- | --- |
+| 1. The problem | 0:00-0:20 | 20 s | customer value |
+| 2. What Kaya is | 0:20-0:40 | 20 s | build quality |
+| 3. One project, start to finish | 0:40-2:00 | 80 s | customer value, accuracy |
+| 4. When it is not sure | 2:00-2:35 | 35 s | trustworthiness |
+| 5. Held-out accuracy, honestly | 2:35-3:15 | 40 s | accuracy |
+| 6. Private mode, offline | 3:15-4:05 | 50 s | the brief's private-deployment specialist |
+| 7. Cost, running it, close | 4:05-4:35 | 30 s | build quality |
 
-## 0:20 to 0:55  The tools, over MCP
-Command: `.venv/bin/python -m kaya list`
-Screen: the list of 26 specialists with tier and status. Then the MCP client showing the same tools under the `kaya`
-server (ask it to list the Kaya tools).
-> "One command lists the specialists. The same list shows up as MCP tools in any client. Tier 1 are the seven the brief
-> names plus three we added. Four more are written but marked beta and not shipped."
+---
 
-## 0:55 to 2:15  The demo chain
-Command: `.venv/bin/python -m kaya demo --replay` (runs offline from cache in seconds; say so).
-Screen: the terminal output step by step (it matches `demo/out/transcript.txt`): requirements extracted from a UFGS spec,
-vendors found on the web, a vendor pre-qualified, three bids leveled, a data sheet checked against the spec, lead times,
-supplier emails, schedule risk, a price escalation claim.
-> "Ten steps, each specialist feeding the next: the spec requirements go into compliance checking, discovered vendors go
-> into pre-qualification, and the bids are leveled to a common scope. This replay uses cached model answers, so it runs
-> with no key and no internet."
+## Before recording (not on camera, about 15 minutes)
 
-Then open `demo/out/report.html` in the browser. Scroll to the bid leveling card, expand its citations, and click a source
-link on the vendor discovery card.
-> "Every finding has citations: a verbatim quote and where it came from, a document and a row or page, or a URL. A
-> grounding validator checks that each quote really appears at that location. The model never marks its own work as
-> verified."
+1. Close Chrome, WhatsApp and other heavy apps: the local model needs about 7 GB of RAM.
+2. Build the demo report once: `.venv/bin/python -m kaya demo --replay`. Open `demo/out/report.html` in a browser tab.
+3. Open `evals/results/scoreboard.md` (or deck slide 7) and `deck/deck.pptx` in viewers, ready to switch to.
+4. Optional for segment 2: an MCP client (Claude Desktop or Claude Code) set up as in `docs/MCP_SETUP.md`.
+5. **Pre-warm the local model** about 10 minutes before segment 6: `ollama run kaya-private-fast "ok" --keepalive 30m`,
+   then `ollama ps` should list it.
+6. Record segment 6 **separately, with networking off**, and cut it in. Record the other segments in one take if you can.
 
-## 2:15 to 2:50  One needs_review, explained
-Screen: report.html, step `#7a vendor_prequalification` (status needs_review, confidence 0.60), then the "needs a person" line.
-> "This one stops on purpose. We asked it to pre-qualify a fictional vendor. Sanctions and debarment lists were screened
-> and passed, but the safety, licence, financial and news checks could not run, because a data file or key was missing.
-> It does not guess and it does not count a check that did not run as a pass. It returns needs_review with a specific
-> question for a person: which of the four checks should be completed by hand."
+---
 
-## 2:50 to 3:25  Held-out scoreboard
-Screen: `evals/results/scoreboard.md` (heldout rows) or deck slide 7.
-> "These are held-out cases, built by separate agents from different templates than the ones we developed on, scored in
-> a single run, with no tuning afterwards. Across all 26 specialists, every output was schema-valid, citations that were
-> present were verified, and invented entities were zero except one specialist with three, which we report. The
-> trap cases are handled in 34 of 38. Four of the ten Tier 1 specialists met their targets. Bid leveling, spec
-> extraction, vendor discovery and submittal compliance are weak, and the scoreboard says so. When they are unsure
-> they go to needs_review instead of inventing."
+## 1. The problem (0:00-0:20)
 
-(Check the figures against `evals/results/scoreboard.json` before recording; if the held-out run is repeated, update them.)
+**Screen:** deck slide 1 (title), then slide 2 (the procurement problem).
 
-## 3:25 to 4:05  Private mode, 40 seconds (recorded with networking off)
-Setup: show the network indicator off, or run `nmcli networking off` (restore with `nmcli networking on`). Ollama and the
-model are already on the machine and pre-warmed.
-Commands:
-1. `bash scripts/deploy_private.sh --no-serve --skip-smoke`
-   (checks Ollama, finds the model and alias already present, runs the private API check; no download is needed.)
-2. `.venv/bin/python -m kaya --profile private run lead_time_predictor --input <case.json from evals/dev/lead_time_predictor/>`
-   `lead_time_predictor` is a Python-only specialist, so it answers fast on a CPU-only laptop; the LLM-based Tier 1 specialists
-   take minutes per case there (see `docs/PRIVATE_DEPLOYMENT.md`). Swap `price_escalation_analyzer` if its input is handier.
-3. `cat runs/private_violations.jsonl` (empty or missing: zero network violations).
-> "Networking is off. One command brings up the private profile on an open-weight model served locally by Ollama. This is a
-> CPU-only laptop, no GPU. Here is a Tier 1 specialist answering with sources, and the network guard log, which stays
-> empty: any connection to a non-local address would be refused and recorded. On this hardware the model-based
-> specialists take minutes per case, and a GPU server runs the same script with a larger model."
+> "On a construction project, procurement is where schedules slip: a late generator, a submittal that doesn't match the
+> spec, a bid that looks cheapest until you level the scope. Teams check all of this by hand. Kaya does that checking,
+> and shows its evidence."
 
-## 4:05 to 4:30  Close
-Screen: deck slide 10 (method and roadmap), then the repo README.
-> "Everything here was built on free tiers, from public sources and synthetic documents, with a split between development
-> and held-out cases. Kaya is the set of specialists Amber can call without a person re-checking every answer, and with a
-> person in the loop exactly where the evidence runs out. Next: bigger local models on a GPU server, more real data, and
-> closer integration with Amber."
+## 2. What Kaya is (0:20-0:40)
 
-## Timing notes
-- If the demo replay output is long, speed up the video during scrolling; keep narration steady.
-- If the private model is slow, cut the recording at the answer (show timestamps on the terminal clock).
-- Do not show `.env`, API keys or personal details.
+**Screen:** terminal, run `.venv/bin/python -m kaya list`. Optionally, cut to the MCP client listing the same tools.
+
+> "Kaya is a suite of 26 procurement specialists. Any agent, like Amber, can call them over MCP. Each one takes
+> structured input, returns structured output, cites its sources, gives a confidence score, and hands the decision to a
+> person when it isn't sure."
+
+## 3. One project, start to finish (0:40-2:00)
+
+**Screen:** terminal, run `.venv/bin/python -m kaya demo --replay`. Let the ten steps scroll (speed up the scroll in
+editing if needed, keep the narration at normal speed). Then switch to `demo/out/report.html` and scroll through the
+cards for steps #1, #15, #24 and #29.
+
+> "Here is one electrical package for a data centre, from spec to price claim. The spec is a real public one, UFGS
+> 26 33 53; the bids, data sheets, emails and purchase orders are synthetic.
+>
+> First, the spec requirements extractor pulls 122 requirements for the UPS. Those feed the submittal compliance check
+> of the UPS data sheet. Vendor discovery finds switchgear suppliers on the web, and pre-qualification screens them
+> against sanctions and debarment lists.
+>
+> Bid leveling puts three switchgear bids on a common scope and recommends the lowest leveled total, with 27 citations.
+> Lead times come from published reference data. The expediting tracker reads supplier emails against the purchase
+> orders, and schedule risk finds that a generator arriving 23 days late pushes the energization milestone by 23 days.
+>
+> Last, a supplier asks for 6 percent price escalation. Kaya finds about 3.4 percent justified by the price index, and
+> says so with its sources.
+>
+> This replay uses cached model answers, so it runs with no API key and no internet."
+
+## 4. When it is not sure (2:00-2:35)
+
+**Screen:** report.html. Open the bid leveling card's citations and click one, to show the quoted text and its location.
+Then go to step **#7a vendor_prequalification** (status needs_review, confidence 0.60) and show its "needs a person"
+line. Then step **#21 submittal_compliance** (needs_review, confidence 0.81 below the 0.85 threshold).
+
+> "Every finding has a verbatim quote and where it came from. A validator checks the quote really is there; the model
+> never marks its own work as verified.
+>
+> And when the evidence runs out, it stops. This vendor passed the sanctions screens, but four checks couldn't run, so
+> it doesn't call that a pass. It asks a person which checks to finish by hand. Here, the compliance result is below its
+> confidence threshold, so it goes to review instead of guessing."
+
+## 5. Held-out accuracy, honestly (2:35-3:15)
+
+**Screen:** deck slide 7, or `evals/results/scoreboard.md` held-out rows.
+
+> "We scored Kaya on 166 held-out cases, built separately from our development cases, in one run with no tuning
+> afterwards. Every output was schema-valid. Every citation present was verified. Trap cases were handled in 34 of 38.
+> One specialist invented three entities; every other one invented none.
+>
+> We report the weak spots too. Four of the ten Tier 1 specialists met their targets. Bid leveling, vendor discovery
+> and submittal compliance are below target, and the scoreboard says so."
+
+## 6. Private mode, offline (3:15-4:05), recorded with networking off
+
+**Setup:** show the network icon turned off, or run `nmcli networking off` (restore afterwards with
+`nmcli networking on`). The local model is already pre-warmed.
+
+**Screen and commands:**
+1. `bash scripts/deploy_private.sh --no-serve --skip-smoke` (checks Ollama and the model; downloads nothing).
+2. `.venv/bin/python -m kaya --profile private run price_escalation_analyzer --input evals/dev/price_escalation_analyzer/pe_dev_001/case.json`
+   This takes one to three minutes on this laptop. Keep the terminal clock visible, cut the wait in editing, and show
+   the answer with its citations.
+3. `cat runs/private_violations.jsonl` (empty or "No such file": zero network violations).
+4. Deck slide 8 (private deployment) for the comparison numbers.
+
+> "Networking is off. One command brings up the private profile: an open-weight model, Qwen3 4B, served locally by
+> Ollama, on a laptop CPU with no GPU. Here's the price escalation specialist answering with its sources, and the
+> network guard log, which is empty: any connection off this machine would be blocked and recorded.
+>
+> On the same 24 held-out cases, the cloud scored 0.71 and the private model 0.55. Three specialists matched the cloud
+> exactly; the long-document ones fall behind on this hardware. A GPU server runs the same script with a bigger model."
+
+(Edited-out wait: say nothing about speed beyond what is on screen. The report's private p50 is about 4 minutes per
+case.)
+
+## 7. Cost, running it, close (4:05-4:35)
+
+**Screen:** deck slide 9 (cost and latency), then the README's quick start, then deck slide 10.
+
+> "The whole build ran on free tiers, so each run costs nothing; private mode costs only the hardware. Simple
+> specialists answer in under a second; model-based ones take from half a minute to several minutes. It installs from a
+> clean clone with one requirements file.
+>
+> Kaya: specialists Amber can call without someone re-checking every answer, and with a person in the loop exactly
+> where the evidence runs out."
+
+---
+
+## Editing checklist
+
+- Total length 4:35 or less; never over 5:00. If you run long, shorten segment 3's scroll, not the narration.
+- Mark speed-ups on screen ("sped up") so nothing looks faster than it is.
+- Check each number against the files named at the top if anything was re-run after 2026-12-06.
+- Afterwards: `nmcli networking on`.
