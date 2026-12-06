@@ -229,6 +229,18 @@ def _dev_source_text() -> str:
                 d = json.loads(f.read_text())
                 parts += [p.get("text", "") for p in d.get("paragraphs", [])]
                 parts += [x.get("description", "") for x in d.get("submittals", [])]
+        # runtime data used by both splits: screening-list names (source column) and the companies of cached filings
+        csl = root / "data" / "raw" / "lists" / "trade_gov_consolidated_screening_list.csv"
+        if csl.is_file():
+            import csv as _csv
+
+            with csl.open(encoding="utf-8", errors="ignore") as fh:
+                parts += sorted({r.get("source", "") for r in _csv.DictReader(fh)})
+        for f in (root / "data" / "raw" / "filings").glob("sec_submissions_*.json"):
+            try:
+                parts.append(json.loads(f.read_text()).get("name", ""))
+            except (OSError, ValueError):
+                pass
         ref = root / "data" / "processed" / "lead_time_reference.csv"  # shared reference data (both splits, by design)
         if ref.is_file():
             parts.append(ref.read_text(encoding="utf-8", errors="ignore"))

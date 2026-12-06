@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 02:45 · **Phase:** P2 · active on main: 10 (#1, #2, #4, #5, #9, #10, #11, #21, #22, #24)
+- **UTC:** 2026-12-06 03:00 · **Phase:** P2 · active on main: 14 (#1, #2, #4, #5, #6, #7, #8, #9, #10, #11, #21, #22, #24, #30)
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
@@ -39,7 +39,7 @@
 | WP-C | merged 02:40 (c03b458; orchestrator check, no separate review subagent per pacing) | wp-c | #5/#24/#4 dev 1.0; #5 median P90/P10 = 5.45 (wide, reflects sources); LOO coverage 13/15 | wp-c | dev 1.0/1.0/1.0 on wp-0's unmerged engine (overlay); ~10 requests. After G1: merge main, re-run eval via harness, MCP check, then review |
 | WP-A | fixing after review 1 FAIL (due 04:15): wide bid tabs silently wrong; bullet lists merged | wp-a | #15 1.0 (n=5), #16 0.97, #17 1.0, #19/#20 smoke 1.0; #15 001-002 and #16 need re-runs; wide PDF bid tabs unsupported |
 | WP-B | merged 02:05 (fixes 940fed3, checked by orchestrator) | wp-b | #21 dev gate on main: 0.903/1/1/1/trap 1 (nemotron), cites 100% | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
-| WP-D | review (e2a1980): all 4 active on dev (1.0, n=2-5) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
+| WP-D | merged 02:58 (review 1 FAIL: 1 blocking #30 fix + #8 sibling-drop + docstring, applied by orchestrator 46fa786) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
 | WP-P | resumed 02:20 (report by 05:30) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
 | WP-F | review 1 FAIL (5f24a34); fix message QUEUED until a slot frees: #23 extended convention, #25 stale state log, #26 hard rule for unknown units (+5 non-blocking) | wp-f | sonnet; cap 80 |
@@ -116,3 +116,7 @@
     starts until ≤2 are running.
 26. WP-C merged after an orchestrator check instead of an opus review (pacing): numbers are pure Python, scorers checked
     against the card. Leakage: shared lead-time reference text/URLs exempt (LOSO cases name them by design).
+27. WP-D's review fixes applied by the orchestrator (small; saves an agent slot). Not done (non-blocking): #7 flags
+    borderline matches without #8 adjudication (e.g. a real manufacturer vs a similar BIS name); LEGAL_TAIL suffixes;
+    private-mode fictional vendor sanctions-only = pass (README limitation). Leakage: screening-list names and the
+    cached SEC filing's company are shared runtime data (exempt).
