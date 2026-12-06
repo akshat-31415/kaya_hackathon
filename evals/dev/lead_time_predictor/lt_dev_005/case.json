@@ -1,0 +1,35 @@
+{
+  "case_id": "lt_dev_005",
+  "specialist": "lead_time_predictor",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "item": {
+      "item_key": "generator-997407",
+      "description": "Standby diesel generator set, 2 MW"
+    },
+    "category": "generator",
+    "region": "US",
+    "order_date": "2026-12-05"
+  },
+  "answer_key": {
+    "category": "generator",
+    "published_value_weeks": null,
+    "excluded_source_url": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/",
+    "expected_status": [
+      "needs_review"
+    ]
+  },
+  "provenance": {
+    "generator": "kaya.specialists.lead_time_predictor.datagen",
+    "seed": null,
+    "sources": [
+      "data/processed/lead_time_reference.csv"
+    ]
+  },
+  "notes": "Only one reference row left after the exclusion: fewer than 2 rows means needs_review.",
+  "eval_env": {
+    "KAYA_LEADTIME_EXCLUDE_URLS": "https://capacityglobal.com/news/two-year-generator-waits-push-data-centre-builders-tp-procure/"
+  }
+}

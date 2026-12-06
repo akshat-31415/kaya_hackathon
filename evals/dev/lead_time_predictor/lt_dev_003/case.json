@@ -1,0 +1,33 @@
+{
+  "case_id": "lt_dev_003",
+  "specialist": "lead_time_predictor",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "item": {
+      "item_key": "item-cc4c47",
+      "description": "Substation power transformer, 50 MVA, oil-filled"
+    },
+    "category": null,
+    "region": "US",
+    "order_date": "2026-12-05"
+  },
+  "answer_key": {
+    "category": "transformer",
+    "published_value_weeks": 120.0,
+    "excluded_source_url": "https://www.woodmac.com/link/0b3844ecff9f4be986bafa4a487c060a.aspx",
+    "expected_status": "ok"
+  },
+  "provenance": {
+    "generator": "kaya.specialists.lead_time_predictor.datagen",
+    "seed": null,
+    "sources": [
+      "data/processed/lead_time_reference.csv"
+    ]
+  },
+  "notes": "Leave one source out: the excluded source's published value must fall inside P10-P90.",
+  "eval_env": {
+    "KAYA_LEADTIME_EXCLUDE_URLS": "https://www.woodmac.com/link/0b3844ecff9f4be986bafa4a487c060a.aspx"
+  }
+}

@@ -3,18 +3,18 @@ number: 5
 name: Lead time prediction
 tier: 1
 wp: WP-C
-status: beta
+status: active
 version: 0.1.0
 description: >
   Estimates the delivery lead time of an item as a P10, P50 and P90 range in weeks. Call it with an item, optional category, region and order date. Returns the category, the range, drivers, number of reference data points and the method; with fewer than two reference rows it returns needs_review.
 input_model: kaya.specialists.lead_time_predictor.models:Input
 result_model: kaya.specialists.lead_time_predictor.models:Result
 prompt: prompt.md
-tools: [search_documents, calculator, web_search, web_fetch]
-model_role: main
+tools: []
+model_role: light
 effort: high
-max_tokens: 16000
-max_turns: 12
-timeout_s: 420
+max_tokens: 2000
+max_turns: 2
+timeout_s: 180
 confidence_threshold: 0.70
 consumes: []
