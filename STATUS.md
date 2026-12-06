@@ -42,7 +42,7 @@
 | WP-D | review (e2a1980): all 4 active on dev (1.0, n=2-5) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
 | WP-P | resumed 02:20 (report by 05:30) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
-| WP-F | review (5f24a34): all 5 active on dev (#26 0.997, #25 1.0, #23 1.0, #27/#28 1.0) | wp-f | sonnet; cap 80 |
+| WP-F | review 1 FAIL (5f24a34); fix message QUEUED until a slot frees: #23 extended convention, #25 stale state log, #26 hard rule for unknown units (+5 non-blocking) | wp-f | sonnet; cap 80 |
 | WP-G | running (~02:10) | wp-g | sonnet; cap 80; #29 by 05:00, #18 by 06:30 |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
 
