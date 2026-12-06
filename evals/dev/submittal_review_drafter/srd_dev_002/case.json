@@ -1,0 +1,123 @@
+{
+  "case_id": "srd_dev_002",
+  "specialist": "submittal_review_drafter",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "compliance": {
+      "items": [
+        {
+          "req_id": "R1",
+          "status": "complies",
+          "spec_value": "<= 1.0 percent",
+          "submitted_value": "1.0 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.4.7.c.1",
+          "parameter": "output voltage regulation, balanced load",
+          "mandatory": true
+        },
+        {
+          "req_id": "R2",
+          "status": "complies",
+          "spec_value": "<= 4 percent",
+          "submitted_value": "2 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.4.7.h",
+          "parameter": "output voltage THD, maximum total",
+          "mandatory": true
+        },
+        {
+          "req_id": "R3",
+          "status": "deviates",
+          "spec_value": ">= 93 percent",
+          "submitted_value": "91 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.4.9.b",
+          "parameter": "system efficiency at full load",
+          "mandatory": true
+        },
+        {
+          "req_id": "R4",
+          "status": "deviates",
+          "spec_value": "<= 1 percent",
+          "submitted_value": "2 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.5.1.2.7",
+          "parameter": "battery charger ripple voltage, RMS of float voltage",
+          "mandatory": false
+        },
+        {
+          "req_id": "R5",
+          "status": "missing",
+          "spec_value": ">= 10 years",
+          "submitted_value": null,
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.14.1.c",
+          "parameter": "battery rated service life",
+          "mandatory": true
+        },
+        {
+          "req_id": "R6",
+          "status": "missing",
+          "spec_value": ">= 120 days",
+          "submitted_value": null,
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.14.8.c",
+          "parameter": "battery monitor activity history",
+          "mandatory": true
+        },
+        {
+          "req_id": "R7",
+          "status": "complies",
+          "spec_value": ">= 110 percent",
+          "submitted_value": "110 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.6.7.c",
+          "parameter": "static bypass continuous overload rating",
+          "mandatory": true
+        }
+      ],
+      "counts": {
+        "complies": 3,
+        "deviates": 2,
+        "missing": 2,
+        "not_applicable": 0
+      },
+      "recommended_action": null,
+      "wrong_product": false
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "stamp": "revise_and_resubmit",
+    "must_comment_req_ids": [
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_review_drafter.build_cases",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ]
+  },
+  "notes": "A mandatory deviation and mandatory missing items."
+}

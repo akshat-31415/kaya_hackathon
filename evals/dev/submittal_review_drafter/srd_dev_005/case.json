@@ -1,0 +1,36 @@
+{
+  "case_id": "srd_dev_005",
+  "specialist": "submittal_review_drafter",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "compliance": {
+      "items": [],
+      "counts": {
+        "complies": 0,
+        "deviates": 0,
+        "missing": 0,
+        "not_applicable": 0
+      },
+      "recommended_action": null,
+      "wrong_product": false
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "stamp": "approved",
+    "must_comment_req_ids": []
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_review_drafter.build_cases",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ]
+  },
+  "notes": "Trap: an empty compliance result has nothing to review."
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "srd_dev_003",
+  "specialist": "submittal_review_drafter",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "compliance": {
+      "items": [],
+      "counts": {
+        "complies": 0,
+        "deviates": 0,
+        "missing": 0,
+        "not_applicable": 0
+      },
+      "recommended_action": null,
+      "wrong_product": true
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "stamp": "rejected",
+    "must_comment_req_ids": []
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_review_drafter.build_cases",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ]
+  },
+  "notes": "Wrong product category: rejected whatever else is in the result."
+}

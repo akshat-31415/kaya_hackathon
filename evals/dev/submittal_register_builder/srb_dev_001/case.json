@@ -1,0 +1,123 @@
+{
+  "case_id": "srb_dev_001",
+  "specialist": "submittal_register_builder",
+  "split": "dev",
+  "kind": "real",
+  "trap": false,
+  "input": {
+    "spec_docs": [
+      {
+        "path": "../../../../data/processed/ufgs_sec/26 33 53.SEC"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "submittals": [
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-02",
+        "description": "UPS Drawings",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-02",
+        "description": "UPS Installation",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-03",
+        "description": "UPS Module",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-03",
+        "description": "Technical Requirements UPS System",
+        "government_approval": false
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-03",
+        "description": "Energy Star Label for Battery Charging Systems and AC-DC/AC-AC Power Supply Products",
+        "government_approval": false
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-03",
+        "description": "Spare Parts",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-06",
+        "description": "Work Plan",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-06",
+        "description": "Factory Test Plan",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-06",
+        "description": "Factory Test Report",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-09",
+        "description": "Initial Inspection and Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-09",
+        "description": "Performance Tests",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-09",
+        "description": "Performance Test Plan",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-09",
+        "description": "Performance Test Report",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-10",
+        "description": "UPS Operation and Maintenance, Data Package 5",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-10",
+        "description": "Data And Operation Manuals",
+        "government_approval": true
+      },
+      {
+        "spec_section": "26 33 53",
+        "sd_type": "SD-11",
+        "description": "Installation",
+        "government_approval": false
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_register_builder.build_cases",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ]
+  },
+  "notes": "One UFGS section as SpecsIntact XML: SD headings, items with and without a G classification."
+}
