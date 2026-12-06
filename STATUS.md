@@ -1,15 +1,13 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-05 19:20 · **Phase:** P2 · active on main: 4 (#1, #9, #10, #11)
-- **Next action:** wait for WP reports (A, B, C, D, E running; 5 > 4 briefly, mostly waiting on nemotron). On each:
-  review subagent (opus) → fixes → merge (pytest + leakage + MCP smoke). Next to start when a slot frees: WP-P, then F, G, H.
-  Pilot dev row 0.944 (n=3; 001 gemini-cached 0.923, 002 nemotron 0.909 in 504 s, 003 trap OK).
-  Final held-out eval must use `--workers 6` (nemotron ~1.5–8 min per case; 180 cases).
-- Worktrees: ../kaya-wp-0, ../kaya-wp-0m (done), ../kaya-wp-data (merged), ../kaya-wp-c.
-- At G1 merge: SendMessage WP-C, WP-A (and HO2) that main has the engine; re-run HO1 check_all vs main.
-- Worktrees also: ../kaya-wp-a, ../kaya-wp-b, ../kaya-wp-d, ../kaya-wp-e, ../kaya-wp-p, ../kaya-wp-f.
-- At G1 also message WP-D; WP-B was told to add `mandatory` to #21 items.
+- **UTC:** 2026-12-06 02:00 · **Phase:** P2 (restart after outage) · active on main: 4 (#1, #9, #10, #11)
+- **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
+  21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
+  dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
+- **Next action (restart plan, ≤4 subagents):** resume WP-C, WP-F, WP-D, WP-A (they keep their context) → re-review
+  WP-B fixes (940fed3) and merge → as slots free: WP-G (#29 T1, #18 T2), WP-P resume, WP-H (#12 only).
+- Worktrees: ../kaya-wp-{0,0m,data,e} done; ../kaya-wp-{a,b,c,d,f,p} in progress.
 
 ## Clock
 - Actual launch: 2026-12-05 17:09 UTC (2h09 later than the planned 15:00). G1 target = 21:40 UTC.
@@ -102,3 +100,7 @@
     sets contain PNG scans for #16, #21, #23, #27, #28, #29; without OCR those would all end needs_review. Works offline.
 22. #22 stamp: a non-mandatory missing item is minor → approved_as_noted (recorded in ANSWER_KEYS.md). Possible later
     engine change: ingest exposes nested UFGS SUBMITTALS items as units (#2 currently cites a unit it appends itself).
+23. **Cut decisions for the lost ~6.5 h (plan 15):** Tier 1 and Tier 2 first. WP-H cut to #12 rfq_package_drafter (T2);
+    #3, #13, #14 stay beta (models only). WP-A's Tier 3 (#19, #20) and WP-F's Tier 3 (#27, #28) only if done by 05:00,
+    else beta. WP-D #30 (T3) beta unless done by 05:00. Rule 4 at 05:00 UTC: any Tier 1 not past G2 gets a dedicated
+    subagent. Rule 5 at 08:00: anything not past G2 → beta. Subagents capped at 4 (usage limit hit at 6).
