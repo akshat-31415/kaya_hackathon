@@ -82,3 +82,5 @@ are allowed; these are required unless marked optional.
   unless the item's note says it is advisory/optional.
 - sanctions_debarment_screen and supplier_risk_monitor: a clean "nothing found" result may be `ok` or `not_found`;
   keys list the acceptable statuses explicitly.
+- submittal_review_drafter stamp: a non-mandatory `missing` item is minor, like a non-mandatory deviation → it alone
+  gives `approved_as_noted`; any mandatory deviates/missing → `revise_and_resubmit`; wrong product → `rejected`.
