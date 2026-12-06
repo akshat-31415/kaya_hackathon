@@ -3,7 +3,7 @@ number: 8
 name: Sanctions and debarment screen
 tier: 2
 wp: WP-D
-status: beta
+status: active
 version: 0.1.0
 description: >
   Screens company or person names against the OFAC SDN list and the trade.gov Consolidated Screening List (BIS Entity,

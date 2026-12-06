@@ -3,7 +3,7 @@ number: 7
 name: Vendor pre-qualification
 tier: 1
 wp: WP-D
-status: beta
+status: active
 version: 0.1.0
 description: >
   Pre-qualifies one vendor across sanctions, debarment, safety (OSHA), license, financial and adverse-news checks. Call it

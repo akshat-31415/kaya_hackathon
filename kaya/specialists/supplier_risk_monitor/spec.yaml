@@ -3,7 +3,7 @@ number: 30
 name: Supplier risk monitor
 tier: 3
 wp: WP-D
-status: beta
+status: active
 version: 0.1.0
 description: >
   Looks for recent risk events for named suppliers using web search. Call it with vendor names and a start date. Returns alerts such as bankruptcy, plant outage, strike, recall, acquisition or sanction, each with a source URL; an unknown vendor yields no alerts.

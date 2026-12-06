@@ -3,7 +3,7 @@ number: 6
 name: Vendor and subcontractor discovery
 tier: 1
 wp: WP-D
-status: beta
+status: active
 version: 0.1.0
 description: >
   Finds vendors, manufacturers or subcontractors for a stated need and region using web search. Call it with the need, category, region, a count and names to exclude. Returns vendors whose names appear in a fetched page, with website, location, relevance reason and citations; without web search it returns needs_review.
