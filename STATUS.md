@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 03:46 · **Phase:** P3/P4 · active: 26 · cloud held-out done · README, DATA, deck, video script merged
+- **UTC:** 2026-12-06 05:16 · **Phase:** P3/P4 · active: 26 · private held-out subset running (runs/eval_heldout_private.log)
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
@@ -44,7 +44,7 @@
 | WP-B | merged 02:05 | wp-b | #21 dev on main (nemotron): 0.903/1/1/1/trap 1, spec-only case 0.457 in 557 s → mean ~0.89; spec-only route is weak/slow (README limitation) | wp-b | #21 dev 0.98 (n=5 nemotron), #2 1.0 (deterministic), #22 1.0; gaps: images → needs_review (now OCR exists), spec-only route times out |
 | WP-D | merged 02:58 (review 1 FAIL: 1 blocking #30 fix + #8 sibling-drop + docstring, applied by orchestrator 46fa786) | wp-d | sonnet; cap 80; ≤60 searches; message at G1 |
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
-| WP-P | resumed 02:20 (report by 05:30) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
+| WP-P | merged 05:14 (95bf59d, orchestrator-checked) | wp-p | deploy script OK on 9B (smoke ok 301 s, 0 guard violations); dev private vs cloud (4B, n=2): #21 0.92 vs 0.95, #9 0.72 vs 1.0, #1 fails at 1800 s | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
 | WP-G | merged 02:33 (fixes 59780ee, orchestrator-checked) | wp-g | #29 1.0 (n=7), #18 0.926 (n=3) |
 | WP-DOCS1 | merged (ffce938) | wp-docs1 | README (PRIVATE_RESULTS placeholder), DATA.md |
@@ -155,3 +155,8 @@
     held-out subset (plan 10.8) → fill README PRIVATE_RESULTS + rebuild deck → fresh-clone test → commit evals/heldout
     (git add -f) → HANDOFF.md → tag v1.0.
 38. Low-usage mode recorded (usage ~70% of the window resetting 06:50 UTC). Only WP-P running.
+39. Private held-out subset started 05:16 (plan 10.8): 6 named Tier 1 specialists × first 3 held-out cases (vendor_discovery
+    excluded: web), model qwen3:4b (`kaya-private-fast`, KAYA_MODEL_PRIVATE_OVERRIDE) because the 9B is ~2x slower and would
+    hit the 1800 s run limit; fresh cache dir .cache-private-ho (WP-P: cache key ignores the think flag); sequential,
+    nice 10, deadline 11:45Z, --no-scoreboard (cloud scoreboard stays the headline). Report: scripts/private_vs_cloud.py.
+    Thinking off (WP-P: thinking on hit the run limit on 2/2 cases).
