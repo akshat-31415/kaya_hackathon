@@ -5,7 +5,7 @@
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
-- **LOW-USAGE MODE until 06:50 UTC (team, ~03:50): ≤1 subagent, sonnet only, no opus reviews (orchestrator checks),
+- **(ENDED ~05:50) LOW-USAGE MODE until 06:50 UTC (team, ~03:50): ≤1 subagent, sonnet only, no opus reviews (orchestrator checks),
   short briefs, no polling loops (long jobs in background, check rarely with one short command); defer token-heavy
   writing (HANDOFF, deck rebuild, README private results) until after 06:50 unless quick. After 06:50: back to ≤3.**
 - **USAGE PACING (team, 02:30): at most 3 subagents at a time; let running ones finish before starting more; merge
@@ -160,3 +160,5 @@
     hit the 1800 s run limit; fresh cache dir .cache-private-ho (WP-P: cache key ignores the think flag); sequential,
     nice 10, deadline 11:45Z, --no-scoreboard (cloud scoreboard stays the headline). Report: scripts/private_vs_cloud.py.
     Thinking off (WP-P: thinking on hit the run limit on 2/2 cases).
+40. ~05:50: team ended low-usage mode: medium pace (≤2 subagents, sonnet; opus only if really needed) until 06:50, then ≤3.
+    Deferred work started: HANDOFF.md draft (orchestrator), README private section + deck rebuild prepared, fresh-clone test.
