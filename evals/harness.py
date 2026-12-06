@@ -338,7 +338,7 @@ def write_scoreboard(rows: list[dict]) -> None:
 def main(args: argparse.Namespace) -> int:
     """CLI entry (called by kaya.cli)."""
     if args.specialist == "all":
-        specs = registry.all_specs() if getattr(args, "include_beta", True) else registry.active_specs()
+        specs = registry.all_specs() if getattr(args, "include_beta", False) else registry.active_specs()
         ids = [s.id for s in specs if not args.tier or s.tier == args.tier]
     else:
         ids = [args.specialist]

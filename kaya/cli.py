@@ -119,7 +119,8 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--per-specialist", type=int, dest="per_specialist", help="first N cases per specialist")
     s.add_argument("--deadline", help="stop starting new cases after this UTC time (HH:MM[Z] or ISO)")
     s.add_argument("--rerun", action="store_true", help="ignore stored per-case results")
-    s.add_argument("--include-beta", action="store_true", default=True, dest="include_beta")
+    s.add_argument("--include-beta", action="store_true", default=False, dest="include_beta",
+                   help="also evaluate beta specialists (default: active only)")
     s.add_argument("--no-scoreboard", action="store_true", help="do not write evals/results/scoreboard.*")
     s.add_argument("--case", help="run only this case id")
     s.add_argument("--workers", type=int, default=1, help="cases run in parallel worker processes (default 1)")

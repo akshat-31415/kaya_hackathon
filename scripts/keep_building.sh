@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 # Keeps the overnight Claude Code build going without a person.
 #
-# It watches the tmux session where Claude Code runs (default: "kaya"). Every 5 minutes it checks:
+# It watches the tmux session where Claude Code runs (default: "kaya"). Every minute it checks:
+#   - A permission dialog ("Do you want to proceed?") has been open for 2 checks in a row: answer "1. Yes", and log the
+#     command it approved. The team chose this on 2026-12-06 so a prompt cannot stall the build. Denied actions
+#     (sudo, git push, reading .env) never show a dialog, so this cannot approve them.
 #   - Claude has exited (crash, or someone quit it): start it again and paste the resume prompt.
 #   - Claude is idle (its screen has not changed for 10 minutes and no project file changed either), which is what a
 #     usage-limit pause or a finished turn looks like: type a short "continue" message. While the limit lasts, Claude
@@ -19,8 +22,9 @@ cd "$ROOT" || exit 1
 
 SESSION="${KAYA_TMUX_SESSION:-kaya}"
 DEADLINE_UTC="${KAYA_WATCH_DEADLINE:-2026-12-06T15:00:00Z}"   # 20:30 IST Sunday (hand-off 14:30 UTC): people take over after this
-CHECK_EVERY=300            # seconds between checks
-IDLE_CHECKS=2              # unchanged checks in a row before Claude counts as idle (2 x 5 min = 10 min)
+CHECK_EVERY=60             # seconds between checks
+IDLE_CHECKS=10             # unchanged checks in a row before Claude counts as idle (10 x 1 min = 10 min)
+DIALOG_CHECKS=2            # checks in a row a permission dialog must be open before it is answered (about 1-2 min)
 NUDGE_GAP=1200             # at least 20 minutes between two nudges
 CLAUDE_CMD="claude --model opus --effort medium"
 RESUME_PROMPT="Read CLAUDE.md, plan.md and STATUS.md, then continue from the next action in STATUS.md. Same rules: work autonomously and don't ask me questions."
@@ -38,6 +42,8 @@ files_changed() { # any project or worktree file changed in the last 10 minutes?
        -o -type f -mmin -10 -print -quit 2>/dev/null | grep -q .
 }
 type_line() { tmux send-keys -t "$SESSION" -l "$1" && sleep 1 && tmux send-keys -t "$SESSION" Enter; }
+dialog_open() { tmux capture-pane -p -t "$SESSION" 2>/dev/null | grep -q 'Do you want to proceed'; }
+yes_highlighted() { tmux capture-pane -p -t "$SESSION" 2>/dev/null | grep -qE '❯ 1\. Yes'; }
 past_deadline() { [ "$(date -u +%s)" -ge "$(date -u -d "$DEADLINE_UTC" +%s)" ]; }
 
 state() {
@@ -52,7 +58,7 @@ state() {
 if [ "${1:-}" = "--check" ]; then state; exit 0; fi
 
 log "watchdog started: session=$SESSION deadline=$DEADLINE_UTC"
-last_hash=""; same=0; last_nudge=0
+last_hash=""; same=0; last_nudge=0; dialog=0
 while true; do
   if [ -f HANDOFF.md ];          then log "HANDOFF.md exists: build finished, watchdog stops"; exit 0; fi
   if past_deadline;              then log "deadline $DEADLINE_UTC passed: watchdog stops"; exit 0; fi
@@ -71,7 +77,17 @@ while true; do
     sleep 30
     type_line "$RESUME_PROMPT"
     last_nudge=$now; same=0; last_hash=""
+  elif dialog_open; then
+    dialog=$((dialog+1)); same=0
+    if [ "$dialog" -ge "$DIALOG_CHECKS" ] && yes_highlighted; then
+      log "permission dialog open for $dialog checks: answering Yes. It asked about:"
+      tmux capture-pane -p -t "$SESSION" -S -40 2>/dev/null | grep -v '^\s*$' | sed -n '/Bash command\|Read file\|Edit file\|Write file\|Fetch\|Run shell/,/Do you want to proceed/p' \
+        | head -30 | sed 's/^/    | /' | tee -a "$LOG"
+      tmux send-keys -t "$SESSION" Enter
+      dialog=0
+    fi
   else
+    dialog=0
     h=$(screen_hash)
     if [ "$h" = "$last_hash" ] && ! files_changed; then same=$((same+1)); else same=0; fi
     last_hash="$h"
