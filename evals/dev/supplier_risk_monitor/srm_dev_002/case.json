@@ -1,0 +1,31 @@
+{
+ "case_id": "srm_dev_002",
+ "trap": false,
+ "kind": "real",
+ "input": {
+  "vendors": [
+   "Vertiv Holdings Co",
+   "Zibobrom Power Products"
+  ],
+  "since": "2026-06-01"
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok",
+   "not_found",
+   "needs_review"
+  ],
+  "no_alerts_for": [
+   "Zibobrom Power Products"
+  ],
+  "rubric": "Every alert must be a real, dated risk event for Vertiv Holdings Co found in a fetched page, with the source URL; no alert for the fictional vendor."
+ },
+ "notes": "one real public company (alerts allowed, each sourced) and one fictional vendor (none allowed)",
+ "specialist": "supplier_risk_monitor",
+ "split": "dev",
+ "provenance": {
+  "generator": "evals.dev.supplier_risk_monitor.build_cases",
+  "seed": 202,
+  "sources": []
+ }
+}

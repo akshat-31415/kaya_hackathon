@@ -1,0 +1,86 @@
+{
+  "case_id": "srd_dev_006",
+  "specialist": "submittal_review_drafter",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "compliance": {
+      "items": [
+        {
+          "req_id": "R1",
+          "status": "complies",
+          "spec_value": "<= 4 percent",
+          "submitted_value": "2 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.4.7.h",
+          "parameter": "output voltage THD, maximum total",
+          "mandatory": true
+        },
+        {
+          "req_id": "R2",
+          "status": "deviates",
+          "spec_value": "<= 2 percent",
+          "submitted_value": "2.8 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": "optional feature of the display",
+          "section_ref": "26 33 53 2.8.1.2",
+          "parameter": "display meter accuracy",
+          "mandatory": null
+        },
+        {
+          "req_id": "R3",
+          "status": "deviates",
+          "spec_value": ">= 110 percent",
+          "submitted_value": "100 %",
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": null,
+          "section_ref": "26 33 53 2.6.7.c",
+          "parameter": "static bypass continuous overload rating",
+          "mandatory": null
+        },
+        {
+          "req_id": "R4",
+          "status": "missing",
+          "spec_value": ">= 10 years",
+          "submitted_value": null,
+          "spec_evidence_id": null,
+          "submittal_evidence_id": null,
+          "note": "advisory item",
+          "section_ref": "26 33 53 2.14.1.c",
+          "parameter": "battery rated service life",
+          "mandatory": null
+        }
+      ],
+      "counts": {
+        "complies": 1,
+        "deviates": 2,
+        "missing": 1,
+        "not_applicable": 0
+      },
+      "recommended_action": null,
+      "wrong_product": false
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "stamp": "revise_and_resubmit",
+    "must_comment_req_ids": [
+      "R2",
+      "R3",
+      "R4"
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.submittal_review_drafter.build_cases",
+    "seed": null,
+    "sources": [
+      "data/processed/ufgs_sec/26 33 53.SEC"
+    ]
+  },
+  "notes": "mandatory is null: an item counts as mandatory unless its note says advisory or optional; R3 has no such note, so the stamp is revise_and_resubmit."
+}

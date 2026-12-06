@@ -1,0 +1,74 @@
+{
+ "case_id": "sds_dev_001",
+ "specialist": "sanctions_debarment_screen",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "Pikatris Power Products",
+   "Kionbras Grid Equipment",
+   "Librai Switchgear Works",
+   "MSE OVEREAS PTE. LTD.",
+   "Shnezhen Xinkailai Industrial Machinery Co., Ltd.",
+   "SKY TRADE",
+   "CO PEACE SHIPPING WORTH LIMITED",
+   "Zunleatrer Power Equipment",
+   "RAMNIKLAL S GOSALIA AND COMPANY"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "matches": [
+   {
+    "query": "RAMNIKLAL S GOSALIA AND COMPANY",
+    "matched_name": "RAMNIKLAL S GOSALIA AND COMPANY",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "MSE OVEREAS PTE. LTD.",
+    "matched_name": "MSE OVERSEAS PTE. LTD.",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "CO PEACE SHIPPING WORTH LIMITED",
+    "matched_name": "PEACE WORTH SHIPPING CO., LIMITED",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "SKY TRADE",
+    "matched_name": "SKY TRADE COMPANY",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "Shnezhen Xinkailai Industrial Machinery Co., Ltd.",
+    "matched_name": "Shenzhen Xinkailai Industrial Machinery Co., Ltd.",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security"
+   }
+  ],
+  "clear": [
+   "Pikatris Power Products",
+   "Librai Switchgear Works",
+   "Zunleatrer Power Equipment",
+   "Kionbras Grid Equipment"
+  ]
+ },
+ "provenance": {
+  "generator": "evals.dev.sanctions_debarment_screen.build_cases",
+  "seed": 11,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "variants": [
+   "exact",
+   "typo",
+   "reorder",
+   "drop_suffix",
+   "typo"
+  ]
+ },
+ "notes": "real list entries with seeded variants mixed with clean fictional names"
+}
