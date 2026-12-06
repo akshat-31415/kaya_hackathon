@@ -585,9 +585,10 @@ def _ollama_request(e: dict, messages: list, tools: list | None, result_model: t
     s = config.settings()
     timeout = min(float(s.get("llm", {}).get("private_call_timeout_s", 900)), max(5.0, _remaining(deadline) - 1))
     msgs = ([_schema_note(result_model)] if result_model is not None else []) + messages
+    out_cap = int(s.get("private", {}).get("max_output_tokens", 3000))  # bounds a CPU run's worst-case generation time
     keep_alive = config.env("KAYA_OLLAMA_KEEP_ALIVE") or s.get("private", {}).get("keep_alive", "30m")
     body: dict = {"model": e["model"], "messages": _to_ollama_messages(msgs), "stream": False, "keep_alive": keep_alive,
-                  "options": {"num_ctx": int(e.get("num_ctx") or 16384), "num_predict": int(max_tokens)}}
+                  "options": {"num_ctx": int(e.get("num_ctx") or 16384), "num_predict": int(min(max_tokens, out_cap))}}
     think = config.env_flag("KAYA_PRIVATE_THINK", bool(s.get("private", {}).get("think", False)))
     if e.get("features", {}).get("think_param", True):
         body["think"] = think
