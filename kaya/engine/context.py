@@ -15,7 +15,7 @@ from typing import Any
 from pydantic import BaseModel
 
 from kaya.engine import config, ingest, runstore
-from kaya.engine.llm import CallUsage, LLMResponse, complete
+from kaya.engine.llm import CallUsage, LLMError, LLMResponse, complete
 from kaya.schemas import DocumentRef, Evidence, Finding, Locator
 
 
@@ -40,6 +40,10 @@ class Final:
     main_finding_ids: list[str] | None = None
 
 
+class PrivateCallBudgetExceeded(LLMError):
+    """A private-profile run tried to make more model calls than settings private.max_llm_calls allows."""
+
+
 class RunContext:
     """Everything a specialist run needs: inputs, documents, evidence, the model, the run log."""
 
@@ -49,7 +53,10 @@ class RunContext:
         self.base_dir = Path(base_dir) if base_dir else Path.cwd()
         self.profile = config.profile()
         self.started = time.monotonic()
-        self.deadline = self.started + float(timeout_s or getattr(spec, "timeout_s", 420) or 420)
+        run_timeout = float(timeout_s or getattr(spec, "timeout_s", 420) or 420)
+        if self.profile == "private" and not timeout_s:  # the local CPU model needs minutes per call
+            run_timeout = max(run_timeout, float(config.settings().get("private", {}).get("run_timeout_s", 1800)))
+        self.deadline = self.started + run_timeout
         self.documents: dict[str, ingest.Document] = {}
         self.evidence: list[Evidence] = []
         self.warnings: list[str] = []
@@ -60,6 +67,7 @@ class RunContext:
         self.allowed_urls: set[str] = set()
         self.input_text = ""
         self._step = 0
+        self._inflight = 0
         self._lock = threading.Lock()
         self._finding_n = 0
 
@@ -121,15 +129,27 @@ class RunContext:
             role: str | None = None, effort: str | None = None, max_tokens: int | None = None) -> LLMResponse:
         """One model call with this run's role, effort, deadline and usage accounting (see llm.complete)."""
         role = config.env("KAYA_FORCE_ROLE") or role or getattr(self.spec, "model_role", "main")
+        if self.profile == "private":
+            budget = int(config.settings().get("private", {}).get("max_llm_calls", 2))
+            with self._lock:
+                if budget > 0 and len(self.calls) + self._inflight >= budget:
+                    raise PrivateCallBudgetExceeded(
+                        f"private profile allows at most {budget} model calls per run (settings private.max_llm_calls)")
+                self._inflight += 1
         effort = effort or getattr(self.spec, "effort", None)
         if role == "light" and effort is None:
             effort = "low"
         self.log("llm_request", {"role": role, "messages": len(messages), "tools": len(tools or []),
                                  "result_model": result_model.__name__ if result_model else None,
                                  "est_tokens": ingest.estimate_tokens(str(messages))})
-        resp = complete(role, messages, tools=tools, result_model=result_model, effort=effort,
-                        max_tokens=max_tokens or getattr(self.spec, "max_tokens", 8000),
-                        specialist=getattr(self.spec, "id", None), deadline=self.deadline)
+        try:
+            resp = complete(role, messages, tools=tools, result_model=result_model, effort=effort,
+                            max_tokens=max_tokens or getattr(self.spec, "max_tokens", 8000),
+                            specialist=getattr(self.spec, "id", None), deadline=self.deadline)
+        finally:
+            if self.profile == "private":
+                with self._lock:
+                    self._inflight -= 1
         with self._lock:
             self.calls.append(resp.usage)
             self.warnings.extend(resp.warnings)
@@ -137,6 +157,7 @@ class RunContext:
                                   "finish_reason": resp.finish_reason, "tool_calls": len(resp.tool_calls),
                                   "input_tokens": resp.usage.input_tokens, "output_tokens": resp.usage.output_tokens,
                                   "latency_s": resp.usage.latency_s, "cache_hit": resp.usage.cache_hit,
+                                  "prompt_eval_s": resp.usage.prompt_eval_s, "eval_s": resp.usage.eval_s,
                                   "content": resp.content[:2000]})
         return resp
 

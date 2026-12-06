@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T16:38:14Z",
+  "checked_at": "2026-12-06T02:29:37Z",
   "openai_sdk": "3.65.0",
   "profiles": {
     "cloud": {
@@ -118,6 +118,37 @@
         "ddgs": {
           "ok": false,
           "error": "DDGSException: No results found."
+        }
+      }
+    },
+    "private": {
+      "provider": "ollama",
+      "roles": {
+        "main": {
+          "provider": "ollama",
+          "base_url": "http://localhost:11434",
+          "model": "kaya-private",
+          "num_ctx": 16384,
+          "features": {
+            "think_param": true
+          },
+          "checks": {
+            "structured_output": {
+              "ok": true,
+              "detail": "Paris; prompt 30 tok at 76.9 tok/s, output 21 tok at 4.6 tok/s, total 5 s",
+              "seconds": 5.0
+            },
+            "tool_loop_then_structured": {
+              "ok": true,
+              "detail": "tool result used; prompt 120 tok at 237.7 tok/s, output 34 tok at 4.0 tok/s, total 9 s",
+              "seconds": 16.9
+            },
+            "long_context": {
+              "ok": true,
+              "detail": "fact at the start of a long prompt recalled; prompt 12288 tok at 11.9 tok/s, output 15 tok at 2.6 tok/s, total 1036 s",
+              "seconds": 1036.2
+            }
+          }
         }
       }
     }

@@ -1,0 +1,4 @@
+# Private-profile alias (plan.md section 5). Created by scripts/deploy_private.sh: ollama create kaya-private -f config/Modelfile.private
+# num_ctx is set here as well as per request because Ollama silently truncates long prompts at its default context.
+FROM qwen3.5:9b
+PARAMETER num_ctx 16384

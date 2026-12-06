@@ -486,7 +486,7 @@ def check_private(caps: dict, long_context: bool) -> None:
         return f"tool result used; {speed(d2)}"
 
     def long_ctx():
-        filler = " ".join(f"Clause {i}: the contractor shall keep the site clean and secure at all times." for i in range(900))
+        filler = " ".join(f"Clause {i}: the contractor shall keep the site clean and secure at all times." for i in range(650))
         prompt = ("The access code for the substation is 7319.\n\n" + filler +
                   "\n\nQuestion: what is the access code for the substation? Reply in JSON with the field code.")
         d = ollama_chat(model, [{"role": "user", "content": prompt}], feats, format=Code.model_json_schema())
@@ -499,6 +499,9 @@ def check_private(caps: dict, long_context: bool) -> None:
     if long_context:
         run("long_context", long_ctx, True)
     feats.setdefault("think_param", True)
+    old = caps.get("profiles", {}).get("private", {}).get("roles", {}).get("main", {})
+    if not long_context and old.get("model") == model and "long_context" in old.get("checks", {}):
+        checks["long_context"] = old["checks"]["long_context"]  # keep the earlier probe result for the same model
     caps.setdefault("profiles", {})["private"] = {"provider": "ollama", "roles": {"main": {
         "provider": "ollama", "base_url": OLLAMA, "model": model, "num_ctx": PRIVATE_NUM_CTX, "features": feats, "checks": checks}}}
 

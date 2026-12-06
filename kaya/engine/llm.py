@@ -60,6 +60,8 @@ class CallUsage:
     latency_s: float = 0.0
     cost_usd: float | None = 0.0
     cache_hit: bool = False
+    prompt_eval_s: float = 0.0  # Ollama counters (private profile): prompt processing and generation time
+    eval_s: float = 0.0
 
 
 @dataclass
@@ -121,13 +123,18 @@ def _estimate_tokens(messages: list) -> int:
     return len(json.dumps(messages, default=str)) // 4
 
 
+DEFAULT_PRIVATE_ALIAS = "kaya-private"  # alias created by scripts/deploy_private.sh from config/Modelfile.private
+
+
 def private_entry() -> dict:
     """The local Ollama model entry (capabilities.json profiles.private, else environment defaults)."""
     caps = config.capabilities().get("profiles", {}).get("private", {})
     entry = dict(caps.get("roles", {}).get("main", {}))
     entry.setdefault("provider", "ollama")
     entry["base_url"] = (config.env("OLLAMA_BASE_URL") or entry.get("base_url") or "http://localhost:11434").rstrip("/")
-    entry["model"] = config.env("KAYA_MODEL_PRIVATE_OVERRIDE") or entry.get("model") or config.env("KAYA_MODEL_PRIVATE") or "kaya-private"
+    # the model id comes from capabilities.json (written by api_check --profile private); the environment only overrides it
+    entry["model"] = (config.env("KAYA_MODEL_PRIVATE_OVERRIDE") or entry.get("model") or config.env("KAYA_MODEL_PRIVATE")
+                      or DEFAULT_PRIVATE_ALIAS)
     entry["num_ctx"] = config.env_int("KAYA_PRIVATE_NUM_CTX") or entry.get("num_ctx") or 16384
     entry.setdefault("features", {})
     return entry
@@ -578,9 +585,10 @@ def _ollama_request(e: dict, messages: list, tools: list | None, result_model: t
     s = config.settings()
     timeout = min(float(s.get("llm", {}).get("private_call_timeout_s", 900)), max(5.0, _remaining(deadline) - 1))
     msgs = ([_schema_note(result_model)] if result_model is not None else []) + messages
+    out_cap = int(s.get("private", {}).get("max_output_tokens", 3000))  # bounds a CPU run's worst-case generation time
     keep_alive = config.env("KAYA_OLLAMA_KEEP_ALIVE") or s.get("private", {}).get("keep_alive", "30m")
     body: dict = {"model": e["model"], "messages": _to_ollama_messages(msgs), "stream": False, "keep_alive": keep_alive,
-                  "options": {"num_ctx": int(e.get("num_ctx") or 16384), "num_predict": int(max_tokens)}}
+                  "options": {"num_ctx": int(e.get("num_ctx") or 16384), "num_predict": int(min(max_tokens, out_cap))}}
     think = config.env_flag("KAYA_PRIVATE_THINK", bool(s.get("private", {}).get("think", False)))
     if e.get("features", {}).get("think_param", True):
         body["think"] = think
@@ -613,7 +621,8 @@ def _ollama_request(e: dict, messages: list, tools: list | None, result_model: t
                                            "arguments": json.dumps(c["function"].get("arguments") or {})}}
                              for i, c in enumerate(m["tool_calls"])]
     usage = CallUsage(profile="private", provider="ollama", model=e["model"], effort="none",
-                      input_tokens=d.get("prompt_eval_count", 0) or 0, output_tokens=d.get("eval_count", 0) or 0)
+                      input_tokens=d.get("prompt_eval_count", 0) or 0, output_tokens=d.get("eval_count", 0) or 0,
+                      prompt_eval_s=(d.get("prompt_eval_duration") or 0) / 1e9, eval_s=(d.get("eval_duration") or 0) / 1e9)
     finish = "length" if d.get("done_reason") == "length" else "stop"
     resp = LLMResponse(message=msg, parsed=None, finish_reason=finish, usage=usage)
     if result_model is not None and finish != "length":
@@ -628,6 +637,8 @@ def _ollama_request(e: dict, messages: list, tools: list | None, result_model: t
             c2 = re.sub(r"<think>.*?</think>", "", (d2.get("message") or {}).get("content") or "", flags=re.S)
             usage.input_tokens += d2.get("prompt_eval_count", 0) or 0
             usage.output_tokens += d2.get("eval_count", 0) or 0
+            usage.prompt_eval_s += (d2.get("prompt_eval_duration") or 0) / 1e9
+            usage.eval_s += (d2.get("eval_duration") or 0) / 1e9
             try:
                 resp.parsed = result_model.model_validate_json(strip_json(c2))
                 resp.message = {"role": "assistant", "content": c2}
