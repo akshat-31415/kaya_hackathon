@@ -8,6 +8,8 @@ Findings and mismatches cite the quote line and the PO line.
 """
 from __future__ import annotations
 
+import re
+
 from pydantic import BaseModel
 from rapidfuzz import fuzz
 
@@ -47,6 +49,9 @@ def _lines(ctx: RunContext, ex: extract.DocExtraction, doc, segs, side: str) -> 
             ctx.warn(f"a {side} line had an invalid segment reference and was ignored")
             continue
         quote, loc = q
+        if l.model and re.sub(r"[^a-z0-9]", "", l.model.lower()) not in re.sub(r"[^a-z0-9]", "", quote.lower()):
+            ctx.warn(f"{side} line {l.line_label or i}: model {l.model} is not in the cited text and was ignored")
+            l.model = None
         for bad in extract.check_line(l, quote):
             ctx.warn(f"{side} line {l.line_label or i}: {bad} is not stated in the cited text and was ignored")
             setattr(l, bad, None)

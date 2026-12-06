@@ -46,7 +46,7 @@ def read_events(path: Path) -> list[dict]:
             ev = json.loads(line)
         except json.JSONDecodeError:
             continue
-        if isinstance(ev, dict) and ev.get("type") in ("baseline", "message"):
+        if isinstance(ev, dict) and ev.get("type") in ("header", "baseline", "message"):
             events.append(ev)
     return events
 
@@ -202,6 +202,17 @@ def _resolve(lines: dict, po_number: str, line: str | None) -> list[LineState]:
     return exact if exact else cands  # an unreadable line label falls back to the whole PO (narrowed by the text)
 
 
+def strip_quoted(text: str) -> str:
+    """The text without quoted lines (starting with '>') and everything after a forwarded-message marker."""
+    out = []
+    for ln in text.splitlines():
+        if re.match(r"\s*-+\s*(forwarded|original) message", ln, re.IGNORECASE):
+            break
+        if not ln.lstrip().startswith(">"):
+            out.append(ln)
+    return "\n".join(out)
+
+
 def mentioned_lines(cands: list[LineState], text: str) -> list[LineState]:
     """The candidate lines a text names explicitly ("line 2", "item 2" or the line's description)."""
     low = re.sub(r"\s+", " ", text.lower())
@@ -215,9 +226,28 @@ def mentioned_lines(cands: list[LineState], text: str) -> list[LineState]:
     return out
 
 
+def fingerprint(profile: str, model: str, pos) -> dict:  # noqa: ANN001
+    """What a log was built from: the profile, the model and a hash of each PO line's baseline fields."""
+    lines = {f"{po.po_number}|{ln.line}": hashlib.sha1(json.dumps(
+        [ln.description, ln.qty, ln.promised_date, ln.need_date], sort_keys=True).encode()).hexdigest()[:12]
+        for po in pos for ln in po.lines}
+    return {"type": "header", "profile": profile, "model": model, "lines": lines}
+
+
+def log_is_stale(header: dict | None, fp: dict) -> bool:
+    """True when the log was made under another profile or model, or a known PO line has since changed."""
+    if header is None:
+        return True
+    if header.get("profile") != fp["profile"] or header.get("model") != fp["model"]:
+        return True
+    old = header.get("lines", {})
+    return any(old[k] != v for k, v in fp["lines"].items() if k in old)
+
+
 def replay(events: list[dict]) -> Replay:
     """Recompute the state and the update/slip lists from the events."""
     rp = Replay()
+    events = [e for e in events if e["type"] != "header"]
     for ev in events:
         if ev["type"] == "baseline":
             key = (ev["po_number"], str(ev["line"]))
@@ -237,7 +267,7 @@ def replay(events: list[dict]) -> Replay:
             targets = _resolve(rp.lines, ch.get("po_number", ""), ch.get("line"))
             if targets:
                 po_lines = _resolve(rp.lines, ch.get("po_number", ""), None)
-                text = f"{m.get('subject', '')} {m.get('body', '')}"
+                text = f"{m.get('subject', '')} {strip_quoted(m.get('body', ''))}"
                 named = mentioned_lines(po_lines, ch.get("quote", "")) or mentioned_lines(po_lines, text)
                 label_ok = not str(ch.get("line") or "").strip() or any(
                     norm_line(x.line) == norm_line(ch["line"]) for x in po_lines)

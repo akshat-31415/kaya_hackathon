@@ -162,3 +162,25 @@ def test_state_id_is_made_safe(state_dir):
 
 def test_hooks_models_import():
     assert hooks.CHUNK > 0
+
+
+def test_stale_log_is_replaced_when_profile_or_pos_change(state_dir, fake_llm, monkeypatch):
+    install(fake_llm)
+    run_specialist(SPEC, req(M, "stale"))
+    n = len(fake_llm.calls)
+    run_specialist(SPEC, req(M, "stale"))
+    assert len(fake_llm.calls) == n  # same profile, model and POs: the log is reused
+    import copy
+    pos2 = copy.deepcopy(POS)
+    pos2[0]["lines"][0]["need_date"] = "2027-03-06"
+    env = run_specialist(SPEC, {"state_id": "stale", "pos": pos2, "messages": M})
+    assert len(fake_llm.calls) > n and any("fresh log" in w for w in env.warnings)
+    monkeypatch.setenv("KAYA_FORCE_ROLE", "light")
+    n = len(fake_llm.calls)
+    run_specialist(SPEC, {"state_id": "stale", "pos": pos2, "messages": M})
+    assert len(fake_llm.calls) > n  # another model: not reused
+
+
+def test_quoted_text_does_not_name_lines():
+    from kaya.specialists.expediting_tracker.core import strip_quoted
+    assert "line 2" not in strip_quoted("Line 1 is late.\n> line 2 was fine\n-- Forwarded message --\nline 2")

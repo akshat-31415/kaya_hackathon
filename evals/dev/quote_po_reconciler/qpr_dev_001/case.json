@@ -16,9 +16,21 @@
     "expected_status": "ok",
     "mismatches": [
       {
+        "field": "extended",
+        "line_keys": [
+          "2"
+        ]
+      },
+      {
         "field": "qty",
         "line_keys": [
           "2"
+        ]
+      },
+      {
+        "field": "extended",
+        "line_keys": [
+          "3"
         ]
       },
       {

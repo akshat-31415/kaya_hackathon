@@ -2,8 +2,8 @@
 
 Lines are matched one-to-one: first by #26's scorer (model number, tag, similarity, ratings; records with a rating
 conflict never match), then leftover pairs that differ only in model number are matched by description so the model
-difference can be reported. Fields are compared in Python with tolerances; `extended` is compared only when quantity
-and unit price agree (otherwise the extension differs as a consequence, and is not a separate finding).
+difference can be reported. Fields are compared in Python with tolerances; `extended` is reported whenever the two extensions
+differ (a printed one, else quantity times unit price), also when a quantity or price change causes it.
 """
 from __future__ import annotations
 
@@ -126,6 +126,15 @@ def same_incoterms(a: str | None, b: str | None) -> bool:
     return re.sub(r"[^a-z0-9]", "", (a or "").lower()) == re.sub(r"[^a-z0-9]", "", (b or "").lower())
 
 
+def _ext(l: LineRec) -> float | None:
+    """The printed extension, else quantity times unit price computed here."""
+    if l.extended is not None:
+        return l.extended
+    if l.qty is not None and l.unit_price is not None:
+        return round(l.qty * l.unit_price, 2)
+    return None
+
+
 def compare_model(q: LineRec, p: LineRec) -> bool:
     """True when both lines state a model number and the numbers differ."""
     qm, pm = linker.norm_model(q.model), linker.norm_model(p.model)
@@ -142,10 +151,9 @@ def compare_pair(q: LineRec, p: LineRec) -> list[tuple[str, str | None, str | No
     price_differs = q.unit_price is not None and p.unit_price is not None and abs(q.unit_price - p.unit_price) > PRICE_TOL
     if price_differs:
         out.append(("unit_price", fmt_num(q.unit_price), fmt_num(p.unit_price)))
-    same_basis = (q.qty is not None and p.qty is not None and abs(q.qty - p.qty) <= 1e-9 and q.unit_price is not None
-                  and p.unit_price is not None and not price_differs)
-    if same_basis and q.extended is not None and p.extended is not None and abs(q.extended - p.extended) > EXT_TOL:
-        out.append(("extended", fmt_num(q.extended), fmt_num(p.extended)))
+    qe, pe = _ext(q), _ext(p)
+    if qe is not None and pe is not None and abs(qe - pe) > EXT_TOL:
+        out.append(("extended", fmt_num(qe), fmt_num(pe)))
     if q.delivery and p.delivery and q.delivery != p.delivery:
         out.append(("delivery_date", q.delivery, p.delivery))
     return out

@@ -9,11 +9,12 @@ Idempotent: a message_id already in the log is never processed again; the result
 from __future__ import annotations
 
 import hashlib
+import time
 from typing import Literal
 
 from pydantic import BaseModel, Field
 
-from kaya.engine import ingest
+from kaya.engine import config, ingest
 from kaya.engine.context import Final, RunContext
 from kaya.engine.grounding import quote_matches
 from kaya.specialists.expediting_tracker import core
@@ -61,10 +62,29 @@ def _msg_doc(ev: dict) -> ingest.Document:
                                 f"message {ev['message_id']}", f"message:{ev['message_id']}", kind="text")
 
 
+def _model_id(ctx: RunContext) -> str:
+    """Provider and model the run will use first (for the log fingerprint)."""
+    try:
+        role = config.env("KAYA_FORCE_ROLE") or ctx.spec.model_role
+        chain = config.capabilities()["profiles"][ctx.profile]["chain"]
+        return f"{role}:{chain[0]['provider']}:{chain[0]['model']}"
+    except Exception:
+        return f"{ctx.profile}:unknown"
+
+
 def prepare(inp: Input, ctx: RunContext) -> Final | dict:
     """Baselines for new PO lines; stash the unprocessed messages."""
     path = core.state_path(inp.state_id)
     events = core.read_events(path)
+    fp = core.fingerprint(ctx.profile, _model_id(ctx), inp.pos)
+    header = next((e for e in events if e["type"] == "header"), None)
+    if events and core.log_is_stale(header, fp):  # built by another profile/model or from changed POs: start fresh
+        path.rename(path.with_name(f"{path.stem}.stale-{int(time.time())}.jsonl"))
+        ctx.warn("the stored state was built under a different profile, model or PO data; a fresh log was started")
+        events = []
+    if not events:
+        core.append_events(path, [fp])
+        events = [fp]
     known = {(e["po_number"], str(e["line"])) for e in events if e["type"] == "baseline"}
     new_base = []
     for po in inp.pos:
@@ -179,7 +199,7 @@ def run(inp: Input, ctx: RunContext) -> Final:
         ctx.warn(d)
     slips = [Slip(**s) for s in rp.slips]
     chase = [ChaseEmail(**c) for c in (core.chase_email(s) for s in rp.lines.values()) if c]
-    result = Result(updates=updates, slips=slips, chase_emails=chase, state_version=len(events))
+    result = Result(updates=updates, slips=slips, chase_emails=chase, state_version=len([e for e in events if e['type'] != 'header']))
     if not updates:
         if rp.dropped or failed or rejected or (not fresh and not msg_events):
             return Final(result=result, status="needs_review", reason="no usable schedule change could be applied",

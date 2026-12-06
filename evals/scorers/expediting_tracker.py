@@ -7,8 +7,8 @@ date on the PO line in the input. Also reported: slips flagged on the right mess
 first promise), and idempotence (re-feeding the same input leaves updates, slips and state_version unchanged; it
 needs no model call because every message is already in the log). A non-trap case must end `ok`; a trap case
 (expected_status without `ok`) scores 1 when its status is acceptable and no promised date was changed.
-Kill-and-resume (answer_key.restart_after_message) is exercised by tests/specialists/test_expediting_tracker.py and
-evals/dev/expediting_tracker/restart_check.py, not here.
+Kill-and-resume (answer_key.restart_after_message) is exercised by tests/specialists/test_expediting_tracker.py,
+not here.
 """
 from __future__ import annotations
 

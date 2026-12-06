@@ -67,6 +67,18 @@ def _to_base(value: float, unit: str) -> tuple[str, float] | None:
         return None
 
 
+_RAW_UNITS = ("tons", "ton", "tr", "psi", "psig", "gpm", "cfm", "scfm", "lpm", "btu/h", "btu/hr", "btuh", "mbh", "bar",
+              "rpm", "kwh", "ah", "mpa", "kpa", "l/s", "m3/h", "kcmil", "awg")
+_RAW_RE = re.compile(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*-?\s*(" + "|".join(
+    re.escape(u) for u in sorted(_RAW_UNITS, key=len, reverse=True)) + r")(?![A-Za-z0-9])", re.IGNORECASE)
+
+
+def raw_unit_key(unit: str) -> str:
+    """Key for a unit the converter does not know: lower case, plural dropped (tons -> ton)."""
+    u = re.sub(r"\s+", "", unit.lower())
+    return "raw:" + (u[:-1] if u.endswith("s") and len(u) > 3 else u)
+
+
 def normalized_rating(value: float | None, unit: str | None) -> tuple[str, float] | None:
     """(dimension, value in the dimension's base unit) for a rating, or None when not convertible."""
     if value is None or not unit:
@@ -83,9 +95,14 @@ def prepare(record) -> Rec:  # noqa: ANN001 (ItemRecord)
         r = _to_base(v, u)
         if r:
             dims.setdefault(r[0], []).append(r[1])
+    for m in _RAW_RE.finditer(text):
+        v = float(m.group(1).replace(",", "") + ("." + m.group(2) if m.group(2) else ""))
+        dims.setdefault(raw_unit_key(m.group(3)), []).append(v)
     r = normalized_rating(a.rating_value, a.rating_unit)
     if r:
         dims.setdefault(r[0], []).append(r[1])
+    elif a.rating_value is not None and a.rating_unit:  # unit the converter does not know: compare as written
+        dims.setdefault(raw_unit_key(a.rating_unit), []).append(float(a.rating_value))
     model = norm_model(a.model)
     if model is None:
         m = _MODEL_KW.search(record.text)

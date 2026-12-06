@@ -146,6 +146,8 @@ def run(inp: Input, ctx: RunContext) -> Final:
         return Final(result=Result(approve=False), status="needs_review", reason="no invoice line matches a PO line",
                      question="Is this invoice for the PO given?")
     found: list[tuple[Discrepancy, str, dict]] = []
+    unchecked: list[str] = [f"invoice line {x.line_label or '?'} was ignored" for x in ex.lines if x not in
+                            [l for l, _, _ in lines]]
 
     def add(kind, po_line, exp, got, note, quote, loc):  # noqa: ANN001
         found.append((Discrepancy(kind=kind, po_line=po_line, expected=exp, found=got, note=note), quote, loc))
@@ -158,6 +160,8 @@ def run(inp: Input, ctx: RunContext) -> Final:
                 f"invoice line {label} does not match any PO line", quote, loc)
             continue
         pl = po.lines[j]
+        if l.qty is None or l.unit_price is None:
+            unchecked.append(f"quantity or price of invoice line {label} could not be read")
         got_recv = recv.get(pl.line)
         if not got_recv:
             add("unreceived_line", pl.line, "0" if got_recv is None else _fmt(got_recv), _fmt(l.qty),
@@ -187,6 +191,9 @@ def run(inp: Input, ctx: RunContext) -> Final:
         if abs(tot[0] - expected_total) > MONEY_TOL:
             add("total_error", None, _fmt(expected_total), _fmt(tot[0]),
                 "the invoice total differs from the sum of its lines and charges", tot[1], tot[2])
+    if (ex.total and ex.total.value is not None and not tot) or (ex.subtotal and ex.subtotal.value is not None
+                                                                  and not sub):
+        unchecked.append("a printed total could not be verified")
     discrepancies, findings = [], []
     for d, quote, loc in found:
         eid = ctx.add_evidence(doc.source_id, quote, loc, doc.title)
@@ -199,6 +206,10 @@ def run(inp: Input, ctx: RunContext) -> Final:
         eid = ctx.add_evidence(doc.source_id, quote, loc, doc.title)
         findings.append(ctx.finding(f"All {len(match)} invoice line(s) agree with the PO and the receipt",
                                     [eid], 0.85, label="matched"))
+    if unchecked and not discrepancies:
+        return Final(result=Result(approve=False), findings=findings, status="needs_review",
+                     reason="some checks could not run: " + "; ".join(unchecked),
+                     question="Please check the invoice manually: " + "; ".join(unchecked) + ".")
     return Final(result=Result(discrepancies=discrepancies, approve=not discrepancies), findings=findings)
 
 

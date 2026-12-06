@@ -2,9 +2,9 @@
 
     .venv/bin/python -m evals.dev.quote_po_reconciler.build_cases
 
-A PO is derived from a quote with seeded mismatches (the key lists exactly the seeded ones). `extended` is seeded only
-as an independent arithmetic difference (quantity and price equal); a quantity or price seed changes the PO extension
-consistently and the key lists only the seeded field.
+A PO is derived from a quote with seeded mismatches (the key lists exactly the seeded ones). A quantity or price seed
+changes the PO extension consistently, so the key lists an `extended` entry next to it; `extended` can also be seeded
+alone as an arithmetic difference.
 """
 from __future__ import annotations
 
@@ -49,10 +49,11 @@ def seed_mismatches(quote: dict, spec: list[tuple[str, int | None]], rng: random
             po["payment"] = rng.choice([p for p in PAYMENT if p != quote["payment"]])
         elif field == "incoterms":
             po["incoterms"] = rng.choice([p for p in INCOTERMS if p.split()[0] != quote["incoterms"].split()[0]])
-        entry = {"field": field}
-        if i is not None:
-            entry["line_keys"] = [po["lines"][i]["line"]]
-        key.append(entry)
+        for f in (["extended"] if field in ("qty", "unit_price") else []) + [field]:
+            entry = {"field": f}
+            if i is not None:
+                entry["line_keys"] = [po["lines"][i]["line"]]
+            key.append(entry)
     return po, key
 
 

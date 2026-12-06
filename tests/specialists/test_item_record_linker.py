@@ -111,3 +111,16 @@ def test_scorer():
     bad = {"status": "ok", "result": {"clusters": [{"member_ids": ["a", "b", "c"]}]}}
     assert score(case, bad)["primary"] == 0.0 and not score(case, bad)["passed"]
     assert score(case, {"status": "needs_review", "result": {}})["primary"] == 0.0
+
+
+def test_unconvertible_units_conflict():
+    a = _prep(text="chiller 300 tons")
+    b = _prep(text="chiller 500 tons")
+    c = _prep(text="chiller, 300 ton")
+    assert core.hard_conflict(a, b) == "ratings differ" and core.rating_relation(a, c) == "equal"
+    d = _prep(text="vessel", rating_value=150, rating_unit="psi")
+    e = _prep(text="vessel", rating_value=300, rating_unit="PSI")
+    assert core.hard_conflict(d, e)
+    f = _prep(text="pump 500 gpm")
+    g = _prep(text="pump 750 gpm")
+    assert core.hard_conflict(f, g)

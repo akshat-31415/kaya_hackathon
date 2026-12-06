@@ -156,15 +156,13 @@ def postprocess(final: Final, inp: Input, ctx: RunContext) -> Final:
         return final
     recs = {r.record_id: core.prepare(r) for r in inp.records}
     ok = ctx.verified_evidence_ids()
-    if not ok:
-        return final
     keep, dropped = [], []
     for c in res.clusters:
-        bad = any(core.hard_conflict(recs[x], recs[y]) for i, x in enumerate(c.member_ids)
+        bad = not ok or any(core.hard_conflict(recs[x], recs[y]) for i, x in enumerate(c.member_ids)
                   for y in c.member_ids[i + 1:])
         (dropped if bad else keep).append(c)
     if dropped:
-        ctx.warn("a cluster violated the model-number/rating rule and was split")
+        ctx.warn("a cluster violated the model-number/rating rule or had unverified evidence and was split")
         res.clusters = keep
         res.unmatched += [x for c in dropped for x in c.member_ids]
     return final

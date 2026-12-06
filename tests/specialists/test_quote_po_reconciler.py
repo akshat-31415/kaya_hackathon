@@ -53,7 +53,7 @@ def test_seeded_mismatches_found(tmp_path, state_dir, fake_llm):
     env = run_specialist(SPEC, inp)
     assert env.status == "ok", (env.handoff, env.warnings)
     got = {(m["field"], tuple(m["line_keys"])): (m["quote_value"], m["po_value"]) for m in env.result["mismatches"]}
-    assert got == {("qty", ("1",)): ("4", "5"), ("delivery_date", ("1",)): ("2027-05-01", "2027-05-15"),
+    assert got == {("qty", ("1",)): ("4", "5"), ("extended", ("1",)): ("400", "500"), ("delivery_date", ("1",)): ("2027-05-01", "2027-05-15"),
                    ("payment_terms", ()): ("Net 30 days", "Net 45")}
     assert all(e.verified for e in env.evidence) and len(env.evidence) >= 4
 
