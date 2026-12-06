@@ -229,6 +229,9 @@ def _dev_source_text() -> str:
                 d = json.loads(f.read_text())
                 parts += [p.get("text", "") for p in d.get("paragraphs", [])]
                 parts += [x.get("description", "") for x in d.get("submittals", [])]
+        ref = root / "data" / "processed" / "lead_time_reference.csv"  # shared reference data (both splits, by design)
+        if ref.is_file():
+            parts.append(ref.read_text(encoding="utf-8", errors="ignore"))
         return re.sub(r"\s+", " ", " \n ".join(parts).lower())
     except Exception:
         return ""
@@ -239,7 +242,7 @@ def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
     _, needles = collect(Path(heldout_dir))
     public = _dev_source_text()
     needles = {k: v for k, v in needles.items()
-               if not (v in ("quote", "name") and public and re.sub(r"\s+", " ", k) in public)}
+               if not (v in ("quote", "name", "model") and public and re.sub(r"\s+", " ", k) in public)}
     if not needles:
         return []
     heldout_resolved = Path(heldout_dir).resolve()
