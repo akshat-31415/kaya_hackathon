@@ -72,6 +72,9 @@ def prepare(inp: Input, ctx: RunContext) -> Final | dict:
     for n in dict.fromkeys(names):
         hits += screening.screen(n, threshold=core.THRESHOLD, country=countries.get(n))
     matches = core.dedupe(hits)
+    # a query that already has a strong match: its borderline siblings are near-certainly noise (precision)
+    strong = {m.query for m in matches if core.band(m.score) == "strong"}
+    matches = [m for m in matches if not (m.query in strong and core.band(m.score) == "borderline")]
     ctx.facts["names"] = list(dict.fromkeys(names))
     ctx.facts["matches"] = matches
     if not core.borderline(matches):

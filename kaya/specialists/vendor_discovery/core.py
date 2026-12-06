@@ -108,7 +108,7 @@ _REGION_STOP = {"united", "states", "region", "area", "north", "south", "east", 
 
 
 def region_words(region: str) -> list[str]:
-    """Distinctive words of a region string ("Pacific Northwest, USA" -> ["pacific", "northwest"])."""
+    """Distinctive words of a region string ("Great Lakes region, USA" -> ["great", "lakes"])."""
     return [w for w in norm(region).split() if len(w) >= 4 and w not in _REGION_STOP]
 
 

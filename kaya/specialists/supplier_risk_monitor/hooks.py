@@ -61,13 +61,15 @@ def run(inp: Input, ctx: RunContext) -> Final:
         vendors = vendors[:MAX_VENDORS]
     pages_by_vendor: dict[str, list[web.Page]] = {}
     errors: list[str] = []
+    fetched = 0
     for v in vendors:
         pages, errs = web.gather(ctx, [f'"{v}" news bankruptcy OR strike OR recall OR plant OR acquisition OR sanctions '
                                        f'since {inp.since[:4]}'], max_pages=3)
         errors += errs
+        fetched += len(pages)
         pages_by_vendor[v] = [p for p in pages if name_in_text(v, p.text)]
     if not any(pages_by_vendor.values()):
-        if errors and not any(pages_by_vendor.values()):
+        if fetched == 0 and errors:  # research itself failed; a few failed fetches alone do not
             return Final(result=Result(), status="needs_review", reason=f"web research unavailable ({errors[0]})",
                          question="Web research failed; retry later.")
         return Final(result=Result(), status="not_found",
