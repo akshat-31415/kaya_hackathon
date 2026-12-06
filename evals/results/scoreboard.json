@@ -21,7 +21,28 @@
         "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
       ],
       "updated_at": "2026-12-05T18:38:47Z"
+    },
+    "dev|cloud|price_escalation_analyzer": {
+      "specialist": "price_escalation_analyzer",
+      "tier": 1,
+      "status": "beta",
+      "split": "dev",
+      "profile": "cloud",
+      "n": 7,
+      "primary": 1.0,
+      "schema_valid": 1.0,
+      "citation_validity": 1.0,
+      "invented_entities": 0,
+      "traps_handled": "4/4",
+      "median_tokens": 1802,
+      "median_cost_usd": 0.001411,
+      "latency_p50_s": 2.74,
+      "latency_p95_s": 3.35,
+      "models": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "updated_at": "2026-12-06T02:03:38Z"
     }
   },
-  "updated_at": "2026-12-05T18:38:47Z"
+  "updated_at": "2026-12-06T02:03:38Z"
 }

@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.price_escalation_analyzer.models:Input
 result_model: kaya.specialists.price_escalation_analyzer.models:Result
 prompt: prompt.md
-tools: [read_document, search_documents, calculator]
+tools: []
 model_role: main
-effort: high
-max_tokens: 16000
-max_turns: 12
+effort: low
+max_tokens: 4000
+max_turns: 3
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

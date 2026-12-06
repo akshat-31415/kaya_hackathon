@@ -1,0 +1,38 @@
+{
+  "case_id": "pe_dev_001",
+  "specialist": "price_escalation_analyzer",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "po_line": {
+      "original_price": 250000.0,
+      "currency": "USD",
+      "base_date": "2024-03-15"
+    },
+    "claim": {
+      "requested_pct": 6.0,
+      "claim_date": "2026-07-02",
+      "cited_index": "WPU1174"
+    },
+    "clause_doc": {
+      "path": "docs/escalation_clause.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "verdict": "partially_justified",
+    "justified_pct": 3.413085,
+    "justified_amount": 8532.71,
+    "series_id": "WPU1174",
+    "index_move_pct": 5.6885
+  },
+  "provenance": {
+    "generator": "evals.dev.price_escalation_analyzer.build_cases",
+    "seed": 11,
+    "sources": [
+      "data/processed/bls_series.json"
+    ]
+  },
+  "notes": "Partially justified: the claim exceeds the share-weighted move; threshold met."
+}

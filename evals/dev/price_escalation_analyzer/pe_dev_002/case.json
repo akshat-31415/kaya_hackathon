@@ -1,0 +1,38 @@
+{
+  "case_id": "pe_dev_002",
+  "specialist": "price_escalation_analyzer",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "po_line": {
+      "original_price": 480000.0,
+      "currency": "USD",
+      "base_date": "2024-09-30"
+    },
+    "claim": {
+      "requested_pct": 5.0,
+      "claim_date": "2026-10-20",
+      "cited_index": null
+    },
+    "clause_doc": {
+      "path": "docs/escalation_clause.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "verdict": "justified",
+    "justified_pct": 5,
+    "justified_amount": 24000.0,
+    "series_id": "PCU335311335311",
+    "index_move_pct": 12.5893
+  },
+  "provenance": {
+    "generator": "evals.dev.price_escalation_analyzer.build_cases",
+    "seed": 12,
+    "sources": [
+      "data/processed/bls_series.json"
+    ]
+  },
+  "notes": "Cap binds; adjustment month is the claim month; claim equals the cap."
+}
