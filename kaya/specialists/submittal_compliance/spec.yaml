@@ -16,5 +16,5 @@ effort: high
 max_tokens: 16000
 max_turns: 12
 timeout_s: 900
-confidence_threshold: 0.70
+confidence_threshold: 0.85  # calibrated on dev (plan 10.7)
 consumes: [spec_requirements_extractor]

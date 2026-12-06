@@ -1,0 +1,190 @@
+{
+  "rule": "max accuracy (primary >= 0.8) on answered dev cases with >= 60% answered; ties -> lowest; < 5 non-trap cases -> unchanged",
+  "specialists": {
+    "spec_requirements_extractor": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "submittal_register_builder": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "procurement_log_builder": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "lead_time_predictor": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 3,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "vendor_discovery": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "vendor_prequalification": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "sanctions_debarment_screen": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "product_equivalents_finder": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "certification_check": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 3,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "country_of_origin_check": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "bid_leveling": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "bid_exclusions_extractor": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "bid_math_checker": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "commercial_terms_reviewer": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "award_memo_writer": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 1,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "negotiation_brief": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 1,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "submittal_compliance": {
+      "threshold": 0.85,
+      "previous": 0.7,
+      "n": 5,
+      "answered": 4,
+      "accuracy_answered": 1.0
+    },
+    "submittal_review_drafter": {
+      "threshold": 0.4,
+      "previous": 0.7,
+      "n": 5,
+      "answered": 5,
+      "accuracy_answered": 1.0
+    },
+    "quote_po_reconciler": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "schedule_delivery_risk": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "expediting_tracker": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "item_record_linker": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 4,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "delivery_document_matcher": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "invoice_three_way_match": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 2,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "price_escalation_analyzer": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 3,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    },
+    "supplier_risk_monitor": {
+      "threshold": 0.7,
+      "previous": 0.7,
+      "n": 1,
+      "note": "fewer than 5 non-trap dev cases; threshold unchanged"
+    }
+  },
+  "bands": [
+    {
+      "band": "0.00-0.30",
+      "n": 0,
+      "accuracy": null
+    },
+    {
+      "band": "0.30-0.50",
+      "n": 0,
+      "accuracy": null
+    },
+    {
+      "band": "0.50-0.70",
+      "n": 0,
+      "accuracy": null
+    },
+    {
+      "band": "0.70-0.85",
+      "n": 6,
+      "accuracy": 0.833
+    },
+    {
+      "band": "0.85-1.00",
+      "n": 66,
+      "accuracy": 0.985
+    }
+  ]
+}
