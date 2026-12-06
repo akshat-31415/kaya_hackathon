@@ -17,3 +17,4 @@ evals/heldout/
 
 # per-worktree settings (ledger tag), see plan.md section 12.3
 .kaya-local.env
+.cache-private-ho/
