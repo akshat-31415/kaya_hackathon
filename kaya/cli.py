@@ -110,7 +110,8 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("specialist")
     s.add_argument("--input", required=True, help="input JSON (or a case.json)")
     s.add_argument("--out", help="write the envelope here")
-    sub.add_parser("serve", help="MCP server over stdio")
+    s = sub.add_parser("serve", help="MCP server over stdio")
+    s.add_argument("--profile", dest="sub_profile", choices=["cloud", "private"], help="same as the global --profile")
     s = sub.add_parser("eval", help="run evaluation cases and write the scoreboard")
     s.add_argument("--specialist", default="all", help="specialist id or 'all'")
     s.add_argument("--split", default="dev", choices=["dev", "heldout"])
@@ -134,7 +135,7 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     """Entry point for python -m kaya."""
     args = build_parser().parse_args(argv)
-    profile = args.profile or getattr(args, "eval_profile", None)
+    profile = args.profile or getattr(args, "eval_profile", None) or getattr(args, "sub_profile", None)
     if profile:
         os.environ["KAYA_PROFILE"] = profile
     from kaya.engine.fake import install_from_env
