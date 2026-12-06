@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T02:04:19Z",
+  "checked_at": "2026-12-06T02:29:37Z",
   "openai_sdk": "3.65.0",
   "profiles": {
     "cloud": {
@@ -135,13 +135,13 @@
           "checks": {
             "structured_output": {
               "ok": true,
-              "detail": "Paris; prompt 30 tok at 75.4 tok/s, output 17 tok at 4.5 tok/s, total 4 s",
-              "seconds": 4.2
+              "detail": "Paris; prompt 30 tok at 76.9 tok/s, output 21 tok at 4.6 tok/s, total 5 s",
+              "seconds": 5.0
             },
             "tool_loop_then_structured": {
               "ok": true,
-              "detail": "tool result used; prompt 120 tok at 152.8 tok/s, output 35 tok at 3.3 tok/s, total 11 s",
-              "seconds": 20.2
+              "detail": "tool result used; prompt 120 tok at 237.7 tok/s, output 34 tok at 4.0 tok/s, total 9 s",
+              "seconds": 16.9
             },
             "long_context": {
               "ok": true,
