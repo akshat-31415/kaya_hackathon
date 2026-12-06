@@ -1,0 +1,279 @@
+% Kaya pitch deck (Beamer). Build: cd deck/beamer && pdflatex kaya_deck.tex && pdflatex kaya_deck.tex
+% Every number comes from the repo: evals/results/scoreboard.md, evals/results/private_vs_cloud.md,
+% demo/out/transcript.txt, HANDOFF.md and deck/deck.md (checked 2026-12-06).
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme[progressbar=frametitle,numbering=fraction]{metropolis}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,tabularx,graphicx,tikz,xcolor}
+\usetikzlibrary{arrows.meta,positioning}
+
+% ---- Fill these in before submitting -------------------------------------------------------
+\newcommand{\teamnames}{<team names and affiliations>}
+\newcommand{\division}{<Student or Professional>}
+% --------------------------------------------------------------------------------------------
+
+\definecolor{kblue}{HTML}{1F4E8C}
+\definecolor{kgreen}{HTML}{1E7B45}
+\definecolor{kred}{HTML}{B03A2E}
+\definecolor{kgrey}{HTML}{EEF2F7}
+\setbeamercolor{frametitle}{bg=kblue}
+\setbeamercolor{progress bar}{fg=kgreen}
+\setbeamercolor{alerted text}{fg=kred}
+\newcommand{\good}[1]{\textcolor{kgreen}{\textbf{#1}}}
+\newcommand{\weak}[1]{\textcolor{kred}{\textbf{#1}}}
+\newcommand{\spec}[1]{\texttt{\small #1}}
+\newcommand{\stat}[2]{\begin{minipage}[t]{0.23\textwidth}\centering{\Large\textbf{\textcolor{kblue}{#1}}}\\[2pt]{\scriptsize #2}\end{minipage}}
+
+\title{Kaya: procurement specialists Amber can rely on}
+\subtitle{Kaya Grand Challenge \textbullet{} Track 03: Vertical Agents}
+\author{\teamnames}
+\institute{Division: \division}
+\date{6 December 2026}
+
+\begin{document}
+
+% 1 ------------------------------------------------------------------------------------------
+\maketitle
+
+% 2 ------------------------------------------------------------------------------------------
+\begin{frame}{The problem: procurement is where schedules slip}
+\begin{columns}[T]
+\column{0.52\textwidth}
+\textbf{Done by hand today}
+\begin{itemize}\small
+  \item Bids for one package cover different things; hidden exclusions get missed.
+  \item Warning signs of late equipment are spread across the schedule and the POs.
+  \item Supplier documents are checked against the spec line by line; misses cause rework.
+  \item When a product is late, finding true equivalents depends on who you know.
+\end{itemize}
+\column{0.44\textwidth}
+\begin{block}{What Amber needs from a specialist}
+\small
+\begin{itemize}
+  \item structured output another agent can use
+  \item a source for every answer
+  \item a confidence score
+  \item a hand-off to a person when unsure
+  \item \textbf{nothing invented}
+\end{itemize}
+\end{block}
+\end{columns}
+\vspace{2pt}
+\centering\footnotesize\emph{Amber cannot have a person re-check every answer. Every design choice follows from that.}
+\end{frame}
+
+% 3 ------------------------------------------------------------------------------------------
+\begin{frame}{26 specialists across the workflow, one MCP server}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.3cm}X@{}}
+\toprule
+Read the spec, plan (3) & spec requirements extractor, submittal register builder, procurement log builder\\
+Time and delivery (3) & \good{lead time predictor}, \good{schedule \& delivery risk}, expediting tracker\\
+Suppliers, products (7) & \good{vendor discovery}, \good{vendor pre-qualification}, sanctions \& debarment screen, supplier risk monitor, \good{product equivalents finder}, certification check, country of origin\\
+Bid and award (6) & \good{bid leveling}, bid exclusions, bid math checker, commercial terms reviewer, award memo, negotiation brief\\
+Check what arrives (2) & \good{submittal compliance}, submittal review drafter\\
+Records and cost (5) & quote--PO reconciler, item record linker, delivery documents, three-way invoice match, price escalation\\
+\bottomrule
+\end{tabularx}
+\vspace{6pt}
+
+\small
+\good{Green} = the seven specialists the brief names: \textbf{all seven are live.}
+One shared envelope, so one specialist's output feeds the next. Four more are written but held back as beta.
+\end{frame}
+
+% 4 ------------------------------------------------------------------------------------------
+\begin{frame}{Architecture: deeper than an API call}
+\centering
+\begin{tikzpicture}[node distance=4mm, box/.style={draw=kblue, fill=kgrey, rounded corners=2pt, align=center,
+  font=\scriptsize, minimum height=10mm, text width=17mm}, >={Stealth}]
+  \node[box] (a) {Amber or any MCP client};
+  \node[box, right=of a] (b) {MCP server\\(stdio)};
+  \node[box, right=of b] (c) {Engine: ingest, OCR, limits, ledger, guard};
+  \node[box, right=of c] (d) {Hooks (Python) + LLM};
+  \node[box, right=of d] (e) {Grounding validator};
+  \node[box, right=of e, fill=kgreen!15, draw=kgreen] (f) {Envelope: result, evidence, confidence};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,e/f} \draw[->, thick, kblue] (\x) -- (\y);
+\end{tikzpicture}
+\vspace{6pt}
+
+\begin{columns}[T]
+\column{0.5\textwidth}\small
+\begin{itemize}
+  \item \textbf{Python computes, the model reads:} arithmetic, dates, critical path, list screening, units.
+  \item \textbf{Documents:} PDF specs, data sheets, bid tabs, XLSX bids, scanned pages via OCR.
+  \item \textbf{Forecasts as ranges:} lead times as P10/P50/P90 from cited reference data.
+\end{itemize}
+\column{0.5\textwidth}\small
+\begin{itemize}
+  \item \textbf{Record linking} across spec, bid, PO, delivery and invoice systems.
+  \item \textbf{Every step logged}; provider failover in the engine.
+  \item \textbf{Two profiles, one code path:} cloud (free APIs) and private (local model, no internet).
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% 5 ------------------------------------------------------------------------------------------
+\begin{frame}{Trust: cited, calibrated, honest when unsure}
+\begin{columns}[T]
+\column{0.55\textwidth}\footnotesize
+\begin{itemize}
+  \item \textbf{Citations:} every finding has a verbatim quote and a locator (document + page, file + row, or URL).
+        A validator checks the quote is really there; \emph{only the validator sets ``verified''}.
+  \item \textbf{Confidence} per answer; thresholds calibrated on development cases.
+  \item \textbf{Below threshold or evidence missing:} \texttt{needs\_review} or \texttt{not\_found}, with a specific
+        question for a person. A check that did not run never counts as a pass.
+  \item Document and web text is data, never instructions.
+\end{itemize}
+\column{0.42\textwidth}
+\begin{exampleblock}{Demo, step 7a: vendor pre-qualification}
+\scriptsize
+Sanctions: pass. Debarment: pass.\\
+Safety, licence, financial, news: \textbf{could not run}.\\[3pt]
+$\Rightarrow$ \texttt{needs\_review}, confidence 0.60:\\
+\emph{``Which of the checks that did not run should be completed?''}
+\end{exampleblock}
+\vspace{-2pt}\centering\includegraphics[width=0.78\linewidth]{../../evals/results/calibration.png}
+\end{columns}
+\end{frame}
+
+% 6 ------------------------------------------------------------------------------------------
+\begin{frame}{One project, start to finish: a data-centre electrical package}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+Step & What Kaya found & Status\\
+\midrule
+\#1 spec requirements & 122 UPS requirements from UFGS 26 33 53, each cited & ok 0.94\\
+\#6 vendor discovery & Low-voltage switchgear makers found on the web, with quotes & ok 0.90\\
+\#7a pre-qualification & Fictional vendor: 4 checks could not run, asks a person & \textbf{needs review} 0.60\\
+\#15 bid leveling & Three bids on a common scope; lowest leveled total recommended; 27 citations & ok 0.88\\
+\#21 submittal compliance & UPS data sheet vs requirements; below its 0.85 threshold & \textbf{needs review} 0.81\\
+\#5 lead time & Generator 42.5 / 79.7 / 119.9 weeks (P10/P50/P90); no data for the UPS, so says so & not found\\
+\#25 expediting & Supplier emails processed against three POs & ok 0.90\\
+\#24 schedule risk & Generator 23 days late $\Rightarrow$ energization milestone +23 days & ok 0.90\\
+\#29 price escalation & 6\% claim: about 3.4\% justified by the price index & ok 0.92\\
+\bottomrule
+\end{tabularx}
+\vspace{2pt}
+
+\footnotesize Real public spec; synthetic bids, data sheets, emails and POs.
+\texttt{python -m kaya demo --replay} runs all ten steps offline, with no API key.
+\end{frame}
+
+% 7 ------------------------------------------------------------------------------------------
+\begin{frame}{Held-out accuracy: 166 unseen cases, scored once}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\includegraphics[width=\linewidth]{../heldout_chart.png}
+\column{0.5\textwidth}
+\centering
+\stat{100\%}{schema valid}\hfill\stat{100\%}{citations verified}\hfill\stat{34/38}{traps caught}\\[4pt]
+\stat{13}{specialists $\geq$ 0.9}\hfill\stat{25/26}{invented nothing}\hfill\stat{4/10}{Tier 1 targets met}
+\vspace{4pt}
+
+\raggedright\footnotesize
+\begin{itemize}
+  \item Strong: \good{schedule risk 1.00}, \good{vendor pre-qualification 1.00}, \good{item record linker 0.93}.
+  \item Weak, and reported: \weak{bid leveling 0.33}, \weak{vendor discovery 0.43}, \weak{submittal compliance 0.56}.
+  \item Built by separate agents from different templates; never tuned on.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% 8 ------------------------------------------------------------------------------------------
+\begin{frame}{Private deployment: fully offline, measured honestly}
+\begin{columns}[T]
+\column{0.46\textwidth}\footnotesize
+\begin{itemize}
+  \item \textbf{One command:} \texttt{bash scripts/deploy\_private.sh}
+  \item \textbf{Model:} Qwen3 4B, open weights, served by Ollama.
+  \item \textbf{Hardware:} CPU-only laptop, Intel i5-1334U, 14 GiB RAM, no GPU.
+  \item \textbf{Offline proof:} a network guard blocks and logs any non-local connection; zero violations.
+  \item On this CPU a model-based case takes about 4 minutes (p50); a GPU server runs the same script with a larger model.
+\end{itemize}
+\column{0.52\textwidth}
+\scriptsize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Same held-out cases (n = 3 each) & cloud & private\\
+\midrule
+lead time predictor & 1.00 & \good{1.00}\\
+vendor pre-qualification & 1.00 & \good{1.00}\\
+schedule \& delivery risk & 1.00 & \good{1.00}\\
+item record linker & 0.93 & 0.75\\
+price escalation & 1.00 & 0.67\\
+product equivalents & 0.44 & \weak{0.00}\\
+submittal compliance & 0.24 & \weak{0.00}\\
+bid leveling & 0.08 & \weak{0.00}\\
+\midrule
+\textbf{Mean, 24 cases} & \textbf{0.71} & \textbf{0.55}\\
+\bottomrule
+\end{tabular}
+\end{columns}
+\end{frame}
+
+% 9 ------------------------------------------------------------------------------------------
+\begin{frame}{Models, cost and response time per run}
+\begin{columns}[T]
+\column{0.5\textwidth}\small
+\textbf{Models}
+\begin{itemize}
+  \item Cloud main: NVIDIA \texttt{nemotron-3.5-super-vl-120b-a12b}
+  \item Cloud light: Google \texttt{gemini-3.5-flash-lite}
+  \item Private: \texttt{qwen3:4b} via Ollama
+  \item Automatic failover between cloud providers; private never falls back to the cloud.
+\end{itemize}
+\textbf{Cost:} \$0 per run on free tiers; private mode costs only the hardware.
+\column{0.48\textwidth}
+\scriptsize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Tier 1 specialist (cloud) & p50 s & tokens\\
+\midrule
+lead time (Python only) & 0.04 & 0\\
+vendor pre-qual (Python only) & 11 & 0\\
+price escalation & 24 & 5,408\\
+schedule risk & 25 & 5,058\\
+submittal compliance & 51 & 12,806\\
+product equivalents & 73 & 43,326\\
+item record linker & 93 & 8,628\\
+bid leveling & 185 & 45,092\\
+\bottomrule
+\end{tabular}
+\vspace{4pt}
+
+All 26: median p50 28 s; range 0.02--397 s.
+\end{columns}
+\end{frame}
+
+% 10 -----------------------------------------------------------------------------------------
+\begin{frame}{Data, method and Round 2}
+\begin{columns}[T]
+\column{0.5\textwidth}\footnotesize
+\textbf{Data}
+\begin{itemize}
+  \item Public sources only: UFGS specs, OFAC and trade.gov lists, BLS price indexes, state DOT bid tabs, SEC filings,
+        manufacturer data sheets, lead-time reports; each with URL, date and hash.
+  \item Synthetic documents are labelled as synthetic. No confidential data.
+\end{itemize}
+\textbf{Method}
+\begin{itemize}
+  \item Development cases to build and calibrate; held-out cases to score, never tuned on.
+  \item A leakage check keeps test answers out of the code.
+\end{itemize}
+\column{0.46\textwidth}\footnotesize
+\textbf{Round 2}
+\begin{itemize}
+  \item Fix the weak specialists: bid leveling on wide PDF bid tabs, vendor discovery search, submittal compliance.
+  \item Larger local models on a GPU server.
+  \item More real data: SAM.gov, OSHA, contractor licences.
+  \item Ship the four beta specialists; closer integration with Amber.
+\end{itemize}
+\vspace{6pt}
+\textbf{Try it:} \texttt{python -m kaya demo --replay}\\
+\texttt{python -m kaya serve} (MCP)
+\end{columns}
+\end{frame}
+
+\end{document}
