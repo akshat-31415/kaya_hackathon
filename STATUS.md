@@ -5,6 +5,9 @@
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
+- **LOW-USAGE MODE until 06:50 UTC (team, ~03:50): ≤1 subagent, sonnet only, no opus reviews (orchestrator checks),
+  short briefs, no polling loops (long jobs in background, check rarely with one short command); defer token-heavy
+  writing (HANDOFF, deck rebuild, README private results) until after 06:50 unless quick. After 06:50: back to ≤3.**
 - **USAGE PACING (team, 02:30): at most 3 subagents at a time; let running ones finish before starting more; merge
   nearly-done work first; sonnet for WPs, opus only for reviews; short briefs/reviews. P3+P4 (held-out eval, HANDOFF,
   README, deck, video script by 14:30) are protected above all: cut WPs rather than squeeze them.**
@@ -151,3 +154,4 @@
 37. CLI: `serve --profile private` now accepted (docs/MCP_SETUP.md form). Remaining: WP-P report → merge → private
     held-out subset (plan 10.8) → fill README PRIVATE_RESULTS + rebuild deck → fresh-clone test → commit evals/heldout
     (git add -f) → HANDOFF.md → tag v1.0.
+38. Low-usage mode recorded (usage ~70% of the window resetting 06:50 UTC). Only WP-P running.
