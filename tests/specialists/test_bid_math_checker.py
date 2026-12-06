@@ -411,7 +411,7 @@ def test_pipeline_wide_tab_is_split_by_bidder_and_unnamed_wide_tab_needs_review(
     env = run_specialist("bid_math_checker", {"bids": [{"path": str(good)}]}, base_dir=tmp_path).model_dump(mode="json")
     assert ("Cedar Co", "extension") in {(e["bidder"], e["kind"]) for e in env["result"]["errors"]}
     assert env["usage"]["llm_calls"] == 0
-    assert all(e["verified"] for e in env["evidence"])
+    assert all(e["verified"] for e in env["evidence"]), [e for e in env["evidence"] if not e["verified"]]
     wb2 = Workbook()
     ws2 = wb2.active
     ws2.append(["Item", "Description", "Qty", "Unit Price", "Amount", "Unit Price", "Amount"])

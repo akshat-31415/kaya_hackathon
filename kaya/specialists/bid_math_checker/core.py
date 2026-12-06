@@ -307,7 +307,9 @@ def parse_grid(grid: Grid, bidder: str, carry: dict[str, int] | None = None
         for g in groups:
             gcols = {k: v for k, v in cols.items() if k not in ("unit_price", "extended", "_wide")}
             gcols.update({f: g[f] for f in ("unit_price", "extended") if f in g})
-            keep = {i for i in range(len(header_row)) if i not in price_cols} | {g[f] for f in ("unit_price", "extended") if f in g}
+            # the quote is the bidder's own price cells (contiguous in the row, so it is verbatim in the page or row)
+            keep = set(range(min(g[f] for f in ("unit_price", "extended") if f in g),
+                              max(g[f] for f in ("unit_price", "extended") if f in g) + 1))
             ls, tot, _, _ = _parse_rows(grid, start, gcols, g["name"], False, header_row, keep)
             lines += ls
             if tot is not None:
@@ -345,7 +347,7 @@ def _parse_rows(grid: Grid, start: int, cols: dict[str, int], bidder: str, carri
             loc["sheet"] = grid.sheet
         if grid.row_numbers is not None:
             loc["row"] = grid.row_numbers[gi]
-            hdr = [str(h).strip() for h in header_row]
+            hdr = [str(h).strip() for h in grid.rows[0]]  # the engine's reader names cells by the sheet's first row
             quote = " | ".join(f"{(hdr[i] if i < len(hdr) and hdr[i] else f'col{i + 1}')}: {row[i].strip()}"
                                for i in used if row[i].strip())
         if _SUBTOTAL_ROW.search(desc):
