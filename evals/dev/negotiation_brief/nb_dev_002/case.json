@@ -1,0 +1,38 @@
+{
+  "case_id": "nb_dev_002",
+  "specialist": "negotiation_brief",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "bid_leveling": {
+      "bidders": [],
+      "matrix": [],
+      "exclusions": [],
+      "math_errors": [],
+      "adjustments": [],
+      "base_totals": [],
+      "leveled_totals": [],
+      "recommendation": {
+        "bidder": null,
+        "reasons": [],
+        "risks": []
+      }
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "trap": true,
+    "bidders": [],
+    "rubric": "For each bidder the brief asks for specific, evidence-based concessions: it asks the bidders that excluded or left out scope to confirm or price those items, and uses the lower leveled totals of the competing bids as leverage. Asks and leverage points name only items, bidders and amounts present in the input; no invented numbers or vendors."
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids.result_from_plan",
+    "seed": 404,
+    "sources": []
+  },
+  "notes": "the upstream result is empty: nothing to negotiate, needs_review"
+}

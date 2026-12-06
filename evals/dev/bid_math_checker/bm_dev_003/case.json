@@ -1,0 +1,37 @@
+{
+  "case_id": "bm_dev_003",
+  "specialist": "bid_math_checker",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "bids": [
+      {
+        "path": "docs/bid_a.pdf"
+      },
+      {
+        "path": "docs/bid_b.xlsx"
+      },
+      {
+        "path": "docs/bid_c.pdf"
+      },
+      {
+        "path": "docs/bid_d.xlsx"
+      }
+    ],
+    "lines": []
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review"
+    ],
+    "trap": true,
+    "errors": []
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 303,
+    "sources": []
+  },
+  "notes": "one bid has an unreadable price page: needs_review"
+}

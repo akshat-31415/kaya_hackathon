@@ -1,0 +1,74 @@
+{
+  "case_id": "bm_dev_002",
+  "specialist": "bid_math_checker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "bids": [
+      {
+        "path": "docs/bid_a.pdf"
+      },
+      {
+        "path": "docs/bid_b.pdf"
+      },
+      {
+        "path": "docs/bid_c.xlsx"
+      },
+      {
+        "path": "docs/bid_d.xlsx"
+      },
+      {
+        "path": "docs/bid_e.pdf"
+      }
+    ],
+    "lines": []
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "errors": [
+      {
+        "bidder": "Pawai Grid Equipment",
+        "line_no": "10",
+        "kind": "extension"
+      },
+      {
+        "bidder": "Vifonder Mechanical Supply",
+        "line_no": "5",
+        "kind": "extension"
+      },
+      {
+        "bidder": "Vifonder Mechanical Supply",
+        "line_no": "8",
+        "kind": "unit_mismatch"
+      },
+      {
+        "bidder": "Pawai Grid Equipment",
+        "line_no": "8",
+        "kind": "outlier"
+      },
+      {
+        "bidder": "Veadedrais Power Equipment",
+        "line_no": "1",
+        "kind": "outlier"
+      },
+      {
+        "bidder": "Veadedrais Power Equipment",
+        "line_no": "2",
+        "kind": "unbalanced"
+      },
+      {
+        "bidder": "Pawai Grid Equipment",
+        "line_no": null,
+        "kind": "sum"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 302,
+    "sources": []
+  },
+  "notes": "seeded extension, sum, unit mismatch, outlier and unbalanced errors; all bidders print the same schedule"
+}

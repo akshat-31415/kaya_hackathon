@@ -1,0 +1,45 @@
+{
+  "case_id": "be_dev_002",
+  "specialist": "bid_exclusions_extractor",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "bid_doc": {
+      "path": "docs/bid.xlsx"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "bidder": "Gacolear Fabrication",
+    "items": [
+      {
+        "type": "condition",
+        "text_contains": "Prices are subject to adjustment if the order is not released within the validity period"
+      },
+      {
+        "type": "assumption",
+        "text_contains": "We have assumed that the owner will provide a concrete pad ready for installation"
+      },
+      {
+        "type": "validity",
+        "text_contains": "This proposal is valid for 45 days from the bid date"
+      },
+      {
+        "type": "condition",
+        "text_contains": "The price for operator training is conditional on the owner providing temporary power for testing"
+      },
+      {
+        "type": "alternate",
+        "text_contains": "Battery run-time test on site is offered as an alternate and is not part of the base price"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids",
+    "seed": 202,
+    "sources": []
+  },
+  "notes": "exclusions, conditions, alternates, assumptions and a validity statement buried in bid-letter prose"
+}

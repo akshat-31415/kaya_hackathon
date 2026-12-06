@@ -45,6 +45,7 @@
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
 | WP-G | merged 02:33 (fixes 59780ee, orchestrator-checked) | wp-g | #29 1.0 (n=7), #18 0.926 (n=3) |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
+| WP-INT helper | running (~02:36) | wp-int | sonnet; demo chain + replay cache, fresh_clone_test.sh, docs/MCP_SETUP.md; due 05:30 |
 
 ## Quota
 - 17:47: gemini-3.6-flash 13 attempts today (WP-0 7, WP-C 6), flash-lite 8; Tavily 1; paid-equivalent $0.19.
@@ -122,3 +123,7 @@
     cached SEC filing's company are shared runtime data (exempt).
 28. Leakage: regex quantifiers ignored; `evals/leakage_allowlist.txt` holds orchestrator-reviewed coincidences (2 generic
     equipment descriptions in WP-F's dev generator). WP-F merged after orchestrator check of the review-specified fixes.
+29. P3 plan (orchestrator): once WP-A merges (~04:30) → freeze specialist code for the eval (only fixes a failing test
+    demands); recalibrate thresholds on dev; then the cloud held-out eval `python -m kaya eval --split heldout
+    --specialist all --workers 6` (nemotron; does not need the 08:00 Gemini reset) starting ~05:00, Tier 1 first.
+    Private held-out subset (21 cases, WP-P tooling) from ~06:00 in the background. WP-DOCS drafts from ~08:00.

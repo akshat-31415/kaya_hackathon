@@ -1,0 +1,586 @@
+{
+  "case_id": "aw_dev_001",
+  "specialist": "award_memo_writer",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "bid_leveling": {
+      "bidders": [
+        "Zibobrom Power Products",
+        "Maizios Grid Equipment",
+        "Drebo Fabrication",
+        "Wobove Power Products"
+      ],
+      "matrix": [
+        {
+          "item_key": "ups-item01-6b2640",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 240504.2,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 255266.08,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 274318.68,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "included",
+              "price": 244308.16,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item02-decba2",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 140781.96,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 148892.64,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 155288.94,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "included",
+              "price": 138669.18,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item03-fa4477",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 28058.69,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "alternate",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 31524.08,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "not_mentioned",
+              "price": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item04-759192",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 15069.33,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 14597.81,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 16478.77,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "included",
+              "price": 14738.3,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item05-a391ad",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 5074.44,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 5408.56,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "included",
+              "price": 5020.97,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item06-8034f6",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 6789.82,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 7053.0,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 7299.43,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "not_mentioned",
+              "price": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item07-f7fafe",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 7786.12,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 7952.54,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "alternate",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "not_mentioned",
+              "price": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item08-415e38",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "qualified",
+              "price": 12237.73,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "excluded",
+              "price": null,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 13700.16,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "qualified",
+              "price": 12065.82,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item09-5378fd",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 15893.18,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 16357.49,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 16870.52,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "included",
+              "price": 15308.28,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item10-4c5694",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 2315.52,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 2331.12,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 2551.92,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "alternate",
+              "price": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "item_key": "ups-item11-17c3a1",
+          "cells": [
+            {
+              "bidder": "Zibobrom Power Products",
+              "status": "included",
+              "price": 9827.68,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Maizios Grid Equipment",
+              "status": "included",
+              "price": 9443.35,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Drebo Fabrication",
+              "status": "included",
+              "price": 10580.55,
+              "evidence_id": null
+            },
+            {
+              "bidder": "Wobove Power Products",
+              "status": "included",
+              "price": 9196.22,
+              "evidence_id": null
+            }
+          ]
+        }
+      ],
+      "exclusions": [
+        {
+          "bidder": "Zibobrom Power Products",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 30 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "The price for freight and delivery to site is conditional on the delivery date being held to one scheduled window.",
+              "affects": "freight and delivery to site",
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Permit and inspection fees are by others.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Maizios Grid Equipment",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 60 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "alternate",
+              "text": "We have priced the static bypass cabinet as an alternate rather than in the base bid.",
+              "affects": "the static bypass cabinet",
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "The price shown does not cover freight and delivery to site.",
+              "affects": "freight and delivery to site",
+              "evidence_id": null
+            },
+            {
+              "type": "assumption",
+              "text": "Our price assumes a single delivery to a site with paved access and an unloading area.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Performance and payment bonds are not included in the price.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Sales and use taxes are excluded from the prices shown.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Drebo Fabrication",
+          "items": [
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 30 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Performance and payment bonds are not included in the price.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "alternate",
+              "text": "We have priced battery run-time test on site as an alternate rather than in the base bid.",
+              "affects": "battery run-time test on site",
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "The price shown does not cover remote monitoring card and software.",
+              "affects": "remote monitoring card and software",
+              "evidence_id": null
+            },
+            {
+              "type": "assumption",
+              "text": "Our price assumes a single delivery to a site with paved access and an unloading area.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "exclusion",
+              "text": "Permit and inspection fees are by others.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "items": [
+            {
+              "type": "clarification",
+              "text": "For clarity, the unit prices shown are firm only for the quantities shown in the schedule.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "alternate",
+              "text": "We have priced operator training as an alternate rather than in the base bid.",
+              "affects": "operator training",
+              "evidence_id": null
+            },
+            {
+              "type": "condition",
+              "text": "The price for freight and delivery to site is conditional on the owner providing temporary power for testing.",
+              "affects": "freight and delivery to site",
+              "evidence_id": null
+            },
+            {
+              "type": "assumption",
+              "text": "We have assumed that the owner will provide a concrete pad ready for installation.",
+              "affects": null,
+              "evidence_id": null
+            },
+            {
+              "type": "validity",
+              "text": "This proposal is valid for 60 days from the bid date.",
+              "affects": null,
+              "evidence_id": null
+            }
+          ]
+        }
+      ],
+      "math_errors": [],
+      "adjustments": [
+        {
+          "bidder": "Maizios Grid Equipment",
+          "item_key": "ups-item03-fa4477",
+          "amount": 29791.39,
+          "basis": "median of 2 other bidder price(s) for this item; item is alternate"
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "item_key": "ups-item03-fa4477",
+          "amount": 29791.39,
+          "basis": "median of 2 other bidder price(s) for this item; item is not_mentioned"
+        },
+        {
+          "bidder": "Drebo Fabrication",
+          "item_key": "ups-item05-a391ad",
+          "amount": 5074.44,
+          "basis": "median of 3 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "item_key": "ups-item06-8034f6",
+          "amount": 7053.0,
+          "basis": "median of 3 other bidder price(s) for this item; item is not_mentioned"
+        },
+        {
+          "bidder": "Drebo Fabrication",
+          "item_key": "ups-item07-f7fafe",
+          "amount": 7869.33,
+          "basis": "median of 2 other bidder price(s) for this item; item is alternate"
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "item_key": "ups-item07-f7fafe",
+          "amount": 7869.33,
+          "basis": "median of 2 other bidder price(s) for this item; item is not_mentioned"
+        },
+        {
+          "bidder": "Maizios Grid Equipment",
+          "item_key": "ups-item08-415e38",
+          "amount": 12237.73,
+          "basis": "median of 3 other bidder price(s) for this item; item is excluded"
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "item_key": "ups-item10-4c5694",
+          "amount": 2331.12,
+          "basis": "median of 3 other bidder price(s) for this item; item is alternate"
+        }
+      ],
+      "base_totals": [
+        {
+          "bidder": "Zibobrom Power Products",
+          "total": 484338.67
+        },
+        {
+          "bidder": "Maizios Grid Equipment",
+          "total": 467302.59
+        },
+        {
+          "bidder": "Drebo Fabrication",
+          "total": 528613.05
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "total": 439306.93
+        }
+      ],
+      "leveled_totals": [
+        {
+          "bidder": "Zibobrom Power Products",
+          "total": 484338.67
+        },
+        {
+          "bidder": "Maizios Grid Equipment",
+          "total": 509331.71
+        },
+        {
+          "bidder": "Drebo Fabrication",
+          "total": 541556.82
+        },
+        {
+          "bidder": "Wobove Power Products",
+          "total": 486351.77
+        }
+      ],
+      "recommendation": {
+        "bidder": "Zibobrom Power Products",
+        "reasons": [
+          "Zibobrom Power Products has the lowest leveled total of 484,338.67 against a base total of 484,338.67."
+        ],
+        "risks": []
+      }
+    },
+    "prequal": null
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "trap": false,
+    "recommended_bidder": "Zibobrom Power Products"
+  },
+  "provenance": {
+    "generator": "evals.dev.bid_leveling.gen_bids.result_from_plan",
+    "seed": 401,
+    "sources": []
+  },
+  "notes": "memo for the lowest leveled bidder; every number must come from the input"
+}

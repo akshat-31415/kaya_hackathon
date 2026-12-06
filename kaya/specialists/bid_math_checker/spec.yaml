@@ -3,14 +3,14 @@ number: 17
 name: Bid math and anomaly checker
 tier: 2
 wp: WP-A
-status: beta
+status: active
 version: 0.1.0
 description: >
-  Recomputes bid arithmetic and flags anomalies. Call it with bid documents or extracted bid lines. Returns errors of kind extension, sum, unit_mismatch, unbalanced or outlier with expected and found values.
+  Recomputes bid arithmetic and flags anomalies, in Python. Call it with bid documents (PDF, XLSX or CSV price tables, including bid tabs) or already extracted bid lines. Returns errors of kind extension, sum, unit_mismatch, outlier (a unit price above 2x or below 0.5x the median of the other bidders) or unbalanced (a price far above the others on one line, offset by prices far below elsewhere, with the bid total not above the median), with expected and found values and the bid row cited; needs_review when a bid's price page cannot be read.
 input_model: kaya.specialists.bid_math_checker.models:Input
 result_model: kaya.specialists.bid_math_checker.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
+tools: []
 model_role: main
 effort: medium
 max_tokens: 16000
