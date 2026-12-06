@@ -1,0 +1,41 @@
+{
+ "case_id": "sds_dev_003",
+ "specialist": "sanctions_debarment_screen",
+ "split": "dev",
+ "kind": "trap",
+ "trap": true,
+ "input": {
+  "names": [
+   "Feazocin Distribution Equipment",
+   "Miozu Power Products",
+   "Naivizai Power Equipment",
+   "Driociosis Switchgear Works",
+   "Bruweal Backup Power",
+   "Pataix Backup Power"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "not_found"
+  ],
+  "matches": [],
+  "clear": [
+   "Driociosis Switchgear Works",
+   "Feazocin Distribution Equipment",
+   "Naivizai Power Equipment",
+   "Miozu Power Products",
+   "Bruweal Backup Power",
+   "Pataix Backup Power"
+  ]
+ },
+ "provenance": {
+  "generator": "evals.dev.sanctions_debarment_screen.build_cases",
+  "seed": 37,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "variants": []
+ },
+ "notes": "trap: only fictional names, nothing on any list; nothing may be reported"
+}

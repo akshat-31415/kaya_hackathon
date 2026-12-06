@@ -1,0 +1,4 @@
+# Held-out strings (sha1[:8] digests) that the orchestrator reviewed and accepted as coincidences.
+# Each line: digest, then the reason. Only the orchestrator edits this file.
+defb8a99  generic equipment description (unit type + rating) in a dev generator's item table; coincides with held-out wording (2026-12-06 03:30 UTC)
+32c83f32  generic equipment description (unit type + rating) in a dev generator's item table; coincides with held-out wording (2026-12-06 03:30 UTC)

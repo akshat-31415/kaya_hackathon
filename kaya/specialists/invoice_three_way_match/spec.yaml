@@ -3,18 +3,18 @@ number: 28
 name: Invoice three-way match
 tier: 3
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Matches an invoice against its PO and the goods receipt. Call it with the invoice, the PO and the received quantities. Returns discrepancies and whether the invoice can be approved.
 input_model: kaya.specialists.invoice_three_way_match.models:Input
 result_model: kaya.specialists.invoice_three_way_match.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
+tools: []
 model_role: light
 effort: low
-max_tokens: 16000
-max_turns: 6
+max_tokens: 5000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

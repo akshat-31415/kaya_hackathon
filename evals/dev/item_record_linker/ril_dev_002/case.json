@@ -1,0 +1,443 @@
+{
+  "case_id": "ril_dev_002",
+  "specialist": "item_record_linker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "records": [
+      {
+        "system": "bid",
+        "record_id": "R010",
+        "text": "Item: ctrf. pump - 75 HP - Tanhear Controls, model fl-9297. Quantity 1",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "ctrf. pump",
+          "manufacturer": "Tanhear Controls",
+          "model": "FL-9297",
+          "rating_value": 75,
+          "rating_unit": "hp",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R025",
+        "text": "Wobove Power Products AS 6446 uninterruptible power supply 80KVA, qty 2, unit price as quoted",
+        "attributes": {
+          "item_key": "ups-bid",
+          "description": "uninterruptible power supply",
+          "manufacturer": "Wobove Power Products",
+          "model": "AS-6446",
+          "rating_value": 80,
+          "rating_unit": "kVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R021",
+        "text": "Provide one main switchboard, distribution with nominal rating 1600A.",
+        "attributes": {
+          "item_key": "switchboard-spec",
+          "description": "main switchboard, distribution",
+          "rating_value": 1600,
+          "rating_unit": "A"
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R009",
+        "text": "centrifugal pump 7.5 HP (Tanhear Controls) model jj-9372 qty 6",
+        "attributes": {
+          "item_key": "pump-invoice",
+          "description": "centrifugal pump",
+          "manufacturer": "Tanhear Controls",
+          "model": "JJ-9372",
+          "rating_value": 7.5,
+          "rating_unit": "hp",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R011",
+        "text": "Invoice line: Tanhear Controls FL9297 55.9 kW x6",
+        "attributes": {
+          "item_key": "pump-invoice",
+          "description": "pump, centrifugal",
+          "manufacturer": "Tanhear Controls",
+          "model": "FL-9297",
+          "rating_value": 55.9,
+          "rating_unit": "kW",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R023",
+        "text": "PO line: Bronzen Mechanical Supply switchboard model HG-9476 rated 1600A",
+        "attributes": {
+          "item_key": "switchboard-po",
+          "description": "switchboard",
+          "manufacturer": "Bronzen Mechanical Supply",
+          "model": "HG-9476",
+          "rating_value": 1600,
+          "rating_unit": "A",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R026",
+        "text": "uninterruptible power supply, 80KVA, Wobove Power Products, cat no. AS6446",
+        "attributes": {
+          "item_key": "ups-po",
+          "description": "uninterruptible power supply",
+          "manufacturer": "Wobove Power Products",
+          "model": "AS-6446",
+          "rating_value": 80,
+          "rating_unit": "kVA",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R007",
+        "text": "PO line: Tanhear Controls centrifugal pump model JJ9372 rated 7.5 hp",
+        "attributes": {
+          "item_key": "pump-po",
+          "description": "centrifugal pump",
+          "manufacturer": "Tanhear Controls",
+          "model": "JJ-9372",
+          "rating_value": 7.5,
+          "rating_unit": "hp",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R002",
+        "text": "transformer, dry type, 150 kVA, Drisiohos Distribution Equipment, cat no. KP8226",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "transformer, dry type",
+          "manufacturer": "Drisiohos Distribution Equipment",
+          "model": "KP-8226",
+          "rating_value": 150,
+          "rating_unit": "kVA",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R024",
+        "text": "Invoice line: Bronzen Mechanical Supply HG-9476 1600 A x6",
+        "attributes": {
+          "item_key": "switchboard-invoice",
+          "description": "low-voltage switchboard",
+          "manufacturer": "Bronzen Mechanical Supply",
+          "model": "HG-9476",
+          "rating_value": 1600,
+          "rating_unit": "A",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R022",
+        "text": "Item: switchboard - 1600A - Bronzen Mechanical Supply, model HG-9476. Quantity 2",
+        "attributes": {
+          "item_key": "switchboard-bid",
+          "description": "switchboard",
+          "manufacturer": "Bronzen Mechanical Supply",
+          "model": "HG-9476",
+          "rating_value": 1600,
+          "rating_unit": "A",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R014",
+        "text": "variable frequency drive, Wedri Grid Equipment, model LG2993, 4 ea received",
+        "attributes": {
+          "item_key": "drive-delivery",
+          "description": "variable frequency drive",
+          "manufacturer": "Wedri Grid Equipment",
+          "model": "LG-2993",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R019",
+        "text": "Delivered: zt-3583 generator x2",
+        "attributes": {
+          "item_key": "genset-delivery",
+          "description": "generator, diesel",
+          "manufacturer": "Jigen Distribution Equipment",
+          "model": "ZT-3583",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R004",
+        "text": "Furnish XFMR dry-type rated 2000KVA, indoor, factory tested.",
+        "attributes": {
+          "item_key": "transformer-spec",
+          "description": "XFMR dry-type",
+          "rating_value": 2000,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R005",
+        "text": "dry transformer, 2 MVA, Drisiohos Distribution Equipment, cat no. vt-8715",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "dry transformer",
+          "manufacturer": "Drisiohos Distribution Equipment",
+          "model": "VT-8715",
+          "rating_value": 2.0,
+          "rating_unit": "MVA",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R003",
+        "text": "Delivered: KP 8226 XFMR dry-type x2",
+        "attributes": {
+          "item_key": "transformer-delivery",
+          "description": "XFMR dry-type",
+          "manufacturer": "Drisiohos Distribution Equipment",
+          "model": "KP-8226",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R001",
+        "text": "Provide one dry-type transformer with nominal rating 150 kVA.",
+        "attributes": {
+          "item_key": "transformer-spec",
+          "description": "dry-type transformer",
+          "rating_value": 150,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R027",
+        "text": "Product data for UPS, Wobove Power Products, 80KVA, model as-6446",
+        "attributes": {
+          "item_key": "ups-submittal",
+          "description": "UPS",
+          "manufacturer": "Wobove Power Products",
+          "model": "AS-6446",
+          "rating_value": 80,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R006",
+        "text": "Item: end-suction pump - 7.5 HP - Tanhear Controls, model jj-9372. Quantity 1",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "end-suction pump",
+          "manufacturer": "Tanhear Controls",
+          "model": "JJ-9372",
+          "rating_value": 7.5,
+          "rating_unit": "hp",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R013",
+        "text": "PO line: Wedri Grid Equipment AC drive model lg-2993 rated 10HP",
+        "attributes": {
+          "item_key": "drive-po",
+          "description": "AC drive",
+          "manufacturer": "Wedri Grid Equipment",
+          "model": "LG-2993",
+          "rating_value": 10,
+          "rating_unit": "hp",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R015",
+        "text": "Provide one adjustable speed drive with nominal rating 111.9 kW.",
+        "attributes": {
+          "item_key": "drive-spec",
+          "description": "adjustable speed drive",
+          "rating_value": 111.9,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R020",
+        "text": "Invoice line: Jigen Distribution Equipment zt-3583 1000 kilowatts x5",
+        "attributes": {
+          "item_key": "genset-invoice",
+          "description": "diesel generator set",
+          "manufacturer": "Jigen Distribution Equipment",
+          "model": "ZT-3583",
+          "rating_value": 1000,
+          "rating_unit": "kW",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R016",
+        "text": "PO line: Wedri Grid Equipment VFD model VW 3304 rated 111.9 kW",
+        "attributes": {
+          "item_key": "drive-po",
+          "description": "VFD",
+          "manufacturer": "Wedri Grid Equipment",
+          "model": "VW-3304",
+          "rating_value": 111.9,
+          "rating_unit": "kW",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R017",
+        "text": "Furnish generator, diesel rated 1000 kW, indoor, factory tested.",
+        "attributes": {
+          "item_key": "genset-spec",
+          "description": "generator, diesel",
+          "rating_value": 1000,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R012",
+        "text": "Provide one VFD with nominal rating 10HP.",
+        "attributes": {
+          "item_key": "drive-spec",
+          "description": "VFD",
+          "rating_value": 10,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R008",
+        "text": "Delivered: JJ-9372 ctrf. pump x6",
+        "attributes": {
+          "item_key": "pump-delivery",
+          "description": "ctrf. pump",
+          "manufacturer": "Tanhear Controls",
+          "model": "JJ-9372",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R018",
+        "text": "Submittal: Jigen Distribution Equipment engine generator. Model ZT 3583. Rated 1000 kW.",
+        "attributes": {
+          "item_key": "genset-submittal",
+          "description": "engine generator",
+          "manufacturer": "Jigen Distribution Equipment",
+          "model": "ZT-3583",
+          "rating_value": 1000,
+          "rating_unit": "kW"
+        }
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "clusters": [
+      [
+        "R001",
+        "R002",
+        "R003"
+      ],
+      [
+        "R004",
+        "R005"
+      ],
+      [
+        "R006",
+        "R007",
+        "R008",
+        "R009"
+      ],
+      [
+        "R010",
+        "R011"
+      ],
+      [
+        "R012",
+        "R013",
+        "R014"
+      ],
+      [
+        "R015",
+        "R016"
+      ],
+      [
+        "R017",
+        "R018",
+        "R019",
+        "R020"
+      ],
+      [
+        "R021",
+        "R022",
+        "R023",
+        "R024"
+      ],
+      [
+        "R025",
+        "R026",
+        "R027"
+      ]
+    ],
+    "near_miss_pairs": [
+      [
+        "R001",
+        "R004"
+      ],
+      [
+        "R002",
+        "R005"
+      ],
+      [
+        "R006",
+        "R010"
+      ],
+      [
+        "R009",
+        "R011"
+      ],
+      [
+        "R012",
+        "R015"
+      ],
+      [
+        "R013",
+        "R016"
+      ]
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.item_record_linker.build_cases",
+    "seed": 2602,
+    "sources": []
+  },
+  "notes": "6 systems, 6 items, 3 near-miss twins (same maker, other rating)."
+}

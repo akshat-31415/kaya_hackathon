@@ -1,0 +1,28 @@
+{
+ "case_id": "vd_dev_003",
+ "specialist": "vendor_discovery",
+ "split": "dev",
+ "kind": "real",
+ "trap": false,
+ "input": {
+  "need": "AISC-certified structural steel fabricators for a mid-rise building",
+  "category": "structural steel fabrication",
+  "region": "Georgia",
+  "k": 5,
+  "exclude": []
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "rubric": "A structural steel fabricator in or near Georgia that states AISC certification or building-scale structural fabrication capability. Steel service centres that do not fabricate are not relevant.",
+  "category": "structural steel fabrication",
+  "region": "Georgia"
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_discovery.build_cases",
+  "seed": 102,
+  "sources": []
+ },
+ "notes": "web research case; needs_review is accepted on non-trap cases only when web search is unavailable (the scorer marks it capability-skipped)"
+}

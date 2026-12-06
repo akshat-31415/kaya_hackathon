@@ -1,0 +1,24 @@
+{
+  "_note": "FakeLLM fixtures (synthetic, hand-written) for the WP-F specialists, used by tests/specialists/test_wp_f_mcp.py over MCP. Matched on the marker word Quartzline in the prompt.",
+  "rules": [
+    {"specialist": "item_record_linker", "result_model": "PairRulings", "match": "Quartzline",
+     "response": {"parsed": {"rulings": [{"pair": 1, "verdict": "same", "reason": "same pump and rating"}]}}},
+    {"specialist": "expediting_tracker", "result_model": "Extraction", "match": "Quartzline",
+     "response": {"parsed": {"messages": [{"message_id": "m1", "changes": [
+       {"po_number": "PO-9", "line": "1", "field": "promised_date", "new_date": "2027-03-20",
+        "quote": "delivery moves to March 20, 2027"}]}]}}},
+    {"specialist": "quote_po_reconciler", "result_model": "PairExtraction", "match": "Quartzline",
+     "response": {"parsed": {
+       "quote": {"vendor": "Quartzline Works", "lines": [{"line_label": "1", "description": "pump 25 hp", "model": "AB-100",
+                 "qty": 4, "unit_price": 100.0, "extended": 400.0, "seg_start": 2}]},
+       "po": {"vendor": "Quartzline Works", "lines": [{"line_label": "1", "description": "pump 25 hp", "model": "AB-100",
+              "qty": 5, "unit_price": 100.0, "extended": 500.0, "seg_start": 2}]}}}},
+    {"specialist": "delivery_document_matcher", "result_model": "DeliveryExtraction", "match": "Quartzline",
+     "response": {"parsed": {"is_delivery_document": true, "lines": [{"line_label": "1", "description": "pump 25 hp",
+                  "model": "AB-100", "qty": 4, "seg_start": 2}]}}},
+    {"specialist": "invoice_three_way_match", "result_model": "InvoiceExtraction", "match": "Quartzline",
+     "response": {"parsed": {"is_invoice": true, "po_reference": "PO-9", "lines": [{"line_label": "1",
+                  "description": "pump 25 hp", "model": "AB-100", "qty": 4, "unit_price": 100.0, "extended": 400.0,
+                  "seg_start": 2}], "total": {"label": "Total", "value": 400.0, "seg": 3}}}}
+  ]
+}

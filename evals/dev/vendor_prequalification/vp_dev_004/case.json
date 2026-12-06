@@ -1,0 +1,39 @@
+{
+ "case_id": "vp_dev_004",
+ "specialist": "vendor_prequalification",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "vendor": {
+   "name": "Vertiv Holdings Co",
+   "country": "United States",
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions",
+   "debarment",
+   "financial"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "overall": "pass",
+  "checks": {
+   "sanctions": "pass",
+   "debarment": "pass",
+   "financial": "pass"
+  }
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_prequalification.build_cases",
+  "seed": 53,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ]
+ },
+ "notes": "public company with cached SEC filings: financial check from the cached files"
+}

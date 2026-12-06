@@ -1,0 +1,104 @@
+{
+  "case_id": "exp_dev_001",
+  "specialist": "expediting_tracker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "state_id": "dev-exp_dev_001",
+    "pos": [
+      {
+        "po_number": "PO-10167",
+        "vendor": {
+          "name": "Ninvol Backup Power"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-10167-1",
+            "description": "switchgear lineup 15 kV",
+            "qty": 12.0,
+            "unit_price": 87000.0,
+            "promised_date": "2027-04-12",
+            "need_date": "2027-04-20"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-10167-2",
+            "description": "diesel generator set 750 kW",
+            "qty": 12.0,
+            "unit_price": 40000.0,
+            "promised_date": "2027-03-19",
+            "need_date": "2027-03-16"
+          }
+        ]
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "msg-001",
+        "received_at": "2027-01-11T15:09:00Z",
+        "from_addr": "dawo.hurberg@ninvolbackuppo.example",
+        "subject": "RE: PO-10167 status",
+        "body": "Hi,\n\nConfirming PO PO-10167 line 2 (diesel generator set 750 kW) is on schedule for 2027-03-19.\n\nDawo\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-002",
+        "received_at": "2027-01-12T13:09:00Z",
+        "from_addr": "dawo.hurberg@ninvolbackuppo.example",
+        "subject": "RE: PO-10167 delivery update",
+        "body": "Hello,\n\nWe have to revise the ship date for PO PO-10167 line 1 (switchgear lineup 15 kV) because of a quality hold on a subassembly. The new promised delivery date is 30 April 2027.\n\nRegards,\nDawo Hurberg\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-003",
+        "received_at": "2027-01-13T17:09:00Z",
+        "from_addr": "dawo.hurberg@ninvolbackuppo.example",
+        "subject": "RE: PO-10167 status",
+        "body": "Hi,\n\nConfirming PO PO-10167 line 1 (switchgear lineup 15 kV) is on schedule for 2027-04-30.\n\nDawo\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-004",
+        "received_at": "2027-01-14T08:09:00Z",
+        "from_addr": "dawo.hurberg@ninvolbackuppo.example",
+        "subject": "RE: PO-10167 status",
+        "body": "Hi,\n\nConfirming PO PO-10167 line 2 (diesel generator set 750 kW) is on schedule for 19 March 2027.\n\nDawo\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-005",
+        "received_at": "2027-01-15T09:09:00Z",
+        "from_addr": "dawo.hurberg@ninvolbackuppo.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-10167 has changed.\n\nDawo\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-006",
+        "received_at": "2027-01-18T12:09:00Z",
+        "from_addr": "dawo.hurberg@ninvolbackuppo.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-10167 has changed.\n\nDawo\n\n-- \nSynthetic test document, Kaya hackathon"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "final_promised": {
+      "PO-10167|1": "2027-04-30",
+      "PO-10167|2": "2027-03-19"
+    },
+    "slips": [
+      {
+        "po_number": "PO-10167",
+        "line": "1",
+        "slip_days": 18,
+        "flag_on_message_id": "msg-002"
+      }
+    ],
+    "restart_after_message": 3
+  },
+  "provenance": {
+    "generator": "evals.dev.expediting_tracker.build_cases",
+    "seed": 2701,
+    "sources": []
+  },
+  "notes": "1 PO, 2 lines, one absolute-date slip, confirmations."
+}

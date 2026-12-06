@@ -1,0 +1,28 @@
+{
+  "case_id": "qpr_dev_003",
+  "specialist": "quote_po_reconciler",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "quote_doc": {
+      "path": "docs/quote.xlsx"
+    },
+    "po_doc": {
+      "path": "docs/po.xlsx"
+    }
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "mismatches": []
+  },
+  "provenance": {
+    "generator": "evals.dev.quote_po_reconciler.build_cases",
+    "seed": 2803,
+    "sources": []
+  },
+  "notes": "Trap: the PO was issued to another vendor for other items; nothing can be reconciled."
+}

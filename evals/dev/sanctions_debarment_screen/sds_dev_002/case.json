@@ -1,0 +1,71 @@
+{
+ "case_id": "sds_dev_002",
+ "specialist": "sanctions_debarment_screen",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "names": [
+   "MEONG LINES INC.",
+   "PETROPARS LIMITED UK",
+   "Bronzen Mechanical Supply",
+   "Lenzanpol Mechanical Supply",
+   "Todral Controls",
+   "Drisiohos Distribution Equipment",
+   "Venres Controls",
+   "Scitech Tasimacilik Ticaret Limited",
+   "Deciobreax Electromechanical",
+   "BELLOSOM ENTERPRISE"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "matches": [
+   {
+    "query": "Scitech Tasimacilik Ticaret Limited",
+    "matched_name": "Scitech Tasimacilik Ticaret Limited",
+    "list_name": "Entity List (EL) - Bureau of Industry and Security"
+   },
+   {
+    "query": "PETROPARS LIMITED UK",
+    "matched_name": "PETROPARS UK LIMITED",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "MEONG LINES INC.",
+    "matched_name": "MEKONG LINES INC.",
+    "list_name": "OFAC SDN"
+   },
+   {
+    "query": "BELLOSOM ENTERPRISE",
+    "matched_name": "BELLOSOM ENTERPRISE, INC.",
+    "list_name": "OFAC SDN"
+   }
+  ],
+  "clear": [
+   "Lenzanpol Mechanical Supply",
+   "Bronzen Mechanical Supply",
+   "Drisiohos Distribution Equipment",
+   "Deciobreax Electromechanical",
+   "Venres Controls",
+   "Todral Controls"
+  ]
+ },
+ "provenance": {
+  "generator": "evals.dev.sanctions_debarment_screen.build_cases",
+  "seed": 23,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ],
+  "variants": [
+   "exact",
+   "reorder",
+   "typo",
+   "drop_suffix"
+  ]
+ },
+ "notes": "second draw: more clean names than hits (false-positive pressure)"
+}

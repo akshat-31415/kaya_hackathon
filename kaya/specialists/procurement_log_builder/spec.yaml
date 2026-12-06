@@ -3,18 +3,18 @@ number: 4
 name: Procurement log and long-lead flagger
 tier: 2
 wp: WP-C
-status: beta
+status: active
 version: 0.1.0
 description: >
   Builds a procurement log from items with need-on-site dates and lead-time estimates. Call it with items, an optional schedule and lead times. Returns, per item, the need-by date, latest order dates at P50 and P90 lead times, days of float, a long-lead flag and an on_track, at_risk or late status.
 input_model: kaya.specialists.procurement_log_builder.models:Input
 result_model: kaya.specialists.procurement_log_builder.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
-model_role: main
+tools: []
+model_role: light
 effort: medium
-max_tokens: 16000
-max_turns: 8
-timeout_s: 420
+max_tokens: 3000
+max_turns: 2
+timeout_s: 180
 confidence_threshold: 0.70
 consumes: [lead_time_predictor]

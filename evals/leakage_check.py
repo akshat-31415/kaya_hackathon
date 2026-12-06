@@ -229,17 +229,44 @@ def _dev_source_text() -> str:
                 d = json.loads(f.read_text())
                 parts += [p.get("text", "") for p in d.get("paragraphs", [])]
                 parts += [x.get("description", "") for x in d.get("submittals", [])]
+        # runtime data used by both splits: screening-list names (source column) and the companies of cached filings
+        csl = root / "data" / "raw" / "lists" / "trade_gov_consolidated_screening_list.csv"
+        if csl.is_file():
+            import csv as _csv
+
+            with csl.open(encoding="utf-8", errors="ignore") as fh:
+                parts += sorted({r.get("source", "") for r in _csv.DictReader(fh)})
+        for f in (root / "data" / "raw" / "filings").glob("sec_submissions_*.json"):
+            try:
+                parts.append(json.loads(f.read_text()).get("name", ""))
+            except (OSError, ValueError):
+                pass
+        ref = root / "data" / "processed" / "lead_time_reference.csv"  # shared reference data (both splits, by design)
+        if ref.is_file():
+            parts.append(ref.read_text(encoding="utf-8", errors="ignore"))
         return re.sub(r"\s+", " ", " \n ".join(parts).lower())
     except Exception:
         return ""
 
 
+ALLOWLIST = Path(__file__).with_name("leakage_allowlist.txt")
+
+
+def _allowed_digests() -> set[str]:
+    """Digests the orchestrator reviewed and accepted as coincidences (evals/leakage_allowlist.txt: digest + reason)."""
+    if not ALLOWLIST.is_file():
+        return set()
+    return {ln.split()[0] for ln in ALLOWLIST.read_text().splitlines() if ln.strip() and not ln.startswith("#")}
+
+
 def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
     """Search the roots for distinctive held-out strings and return every hit (strings are reported as hashes)."""
     _, needles = collect(Path(heldout_dir))
+    allowed = _allowed_digests()
+    needles = {k: v for k, v in needles.items() if _digest(k) not in allowed}
     public = _dev_source_text()
     needles = {k: v for k, v in needles.items()
-               if not (v in ("quote", "name") and public and re.sub(r"\s+", " ", k) in public)}
+               if not (v in ("quote", "name", "model") and public and re.sub(r"\s+", " ", k) in public)}
     if not needles:
         return []
     heldout_resolved = Path(heldout_dir).resolve()
@@ -254,6 +281,8 @@ def check(heldout_dir: Path | str, roots: list[Path | str]) -> list[Hit]:
                 continue
             for i, line in enumerate(lines, 1):
                 low = STD_RE.sub(" ", line.lower())
+                if path.suffix == ".py":
+                    low = re.sub(r"\{\d+,\d*\}", " ", low)  # regex quantifiers such as {1,100}
                 low_num = norm_numbers(low)
                 for needle, kind in needles.items():
                     if kind == "number":

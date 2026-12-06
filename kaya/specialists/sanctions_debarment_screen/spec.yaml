@@ -3,18 +3,22 @@ number: 8
 name: Sanctions and debarment screen
 tier: 2
 wp: WP-D
-status: beta
+status: active
 version: 0.1.0
 description: >
-  Screens company names against sanctions and debarment lists with fuzzy matching. Call it with names and optional countries. Returns matches with list, matched name, score, programs and country, plus the names that are clear.
+  Screens company or person names against the OFAC SDN list and the trade.gov Consolidated Screening List (BIS Entity,
+  Denied Persons and Unverified lists, State Department ITAR debarred, and others) with legal-suffix normalisation,
+  alias matching and a fuzzy score. Call it with a list of names and optionally countries. Returns the matches
+  (score at least 85, with list name, matched entry, programs and a citation of the list row) and the names with no
+  match. A light model call settles only borderline scores (85 to 95) using country and address.
 input_model: kaya.specialists.sanctions_debarment_screen.models:Input
 result_model: kaya.specialists.sanctions_debarment_screen.models:Result
 prompt: prompt.md
 tools: []
-model_role: main
+model_role: light
 effort: medium
-max_tokens: 16000
-max_turns: 8
-timeout_s: 420
+max_tokens: 4000
+max_turns: 0
+timeout_s: 300
 confidence_threshold: 0.70
 consumes: []

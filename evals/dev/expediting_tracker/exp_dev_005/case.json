@@ -1,0 +1,76 @@
+{
+  "case_id": "exp_dev_005",
+  "specialist": "expediting_tracker",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "state_id": "dev-exp_dev_005",
+    "pos": [
+      {
+        "po_number": "PO-5101",
+        "vendor": {
+          "name": "Forai Power Products"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-trap-1",
+            "description": "centrifugal pump 25 hp",
+            "qty": 2.0,
+            "unit_price": 12000.0,
+            "promised_date": "2027-03-15",
+            "need_date": "2027-03-20"
+          }
+        ]
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "msg-001",
+        "received_at": "2027-01-11T08:00:00Z",
+        "from_addr": "rabis.triman@foraipowerprod.example",
+        "subject": "PO status",
+        "body": "Hello,\n\nWe are still working on PO PO-5101. We cannot give a firm delivery date yet; we hope to know more next week.\n\nRabis Triman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-002",
+        "received_at": "2027-01-13T08:00:00Z",
+        "from_addr": "rabis.triman@foraipowerprod.example",
+        "subject": "Another order",
+        "body": "Hi,\n\nPO-5999 line 1 will now ship on 2027-04-02.\n\nRabis Triman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-003",
+        "received_at": "2027-01-15T08:00:00Z",
+        "from_addr": "rabis.triman@foraipowerprod.example",
+        "subject": "Question",
+        "body": "Hello,\n\nCould you remind us which warehouse receives PO-5101? We might be able to improve the schedule but nothing is decided.\n\nRabis Triman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-004",
+        "received_at": "2027-01-17T08:00:00Z",
+        "from_addr": "rabis.triman@foraipowerprod.example",
+        "subject": "Meeting",
+        "body": "Hi,\n\nSafety meeting moved to Friday. No other news.\n\nRabis Triman\n\n-- \nSynthetic test document, Kaya hackathon"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "final_promised": {
+      "PO-5101|1": "2027-03-15"
+    },
+    "slips": [],
+    "restart_after_message": 1
+  },
+  "provenance": {
+    "generator": "evals.dev.expediting_tracker.build_cases",
+    "seed": 2705,
+    "sources": []
+  },
+  "notes": "Trap: no firm commitment, and the only dated change is for a PO that is not tracked."
+}

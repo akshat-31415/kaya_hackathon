@@ -1,0 +1,36 @@
+{
+ "case_id": "vp_dev_001",
+ "specialist": "vendor_prequalification",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "vendor": {
+   "name": "Nesco NY, Inc.",
+   "country": null,
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions",
+   "debarment"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "overall": "fail",
+  "checks": {
+   "debarment": "fail"
+  }
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_prequalification.build_cases",
+  "seed": 41,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ]
+ },
+ "notes": "exact name of an entry on a debarred/denied list: strong match"
+}

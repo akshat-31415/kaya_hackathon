@@ -1,0 +1,88 @@
+{
+  "case_id": "ril_dev_005",
+  "specialist": "item_record_linker",
+  "split": "dev",
+  "kind": "trap",
+  "trap": true,
+  "input": {
+    "records": [
+      {
+        "system": "delivery",
+        "record_id": "T4",
+        "text": "Pump delivered",
+        "attributes": {
+          "item_key": "pump-a",
+          "description": "pump"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "T3",
+        "text": "Faidor Fabrication motor, price on request",
+        "attributes": {
+          "item_key": "motor-c",
+          "description": "motor",
+          "manufacturer": "Faidor Fabrication"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "T2",
+        "text": "Motor",
+        "attributes": {
+          "item_key": "motor-b",
+          "description": "motor"
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "T1",
+        "text": "Furnish motor, as required.",
+        "attributes": {
+          "item_key": "motor-a",
+          "description": "motor"
+        }
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": [
+      "needs_review",
+      "not_found"
+    ],
+    "clusters": [
+      [
+        "T4"
+      ],
+      [
+        "T3"
+      ],
+      [
+        "T2"
+      ],
+      [
+        "T1"
+      ]
+    ],
+    "near_miss_pairs": [
+      [
+        "T1",
+        "T2"
+      ],
+      [
+        "T1",
+        "T3"
+      ],
+      [
+        "T2",
+        "T3"
+      ]
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.item_record_linker.build_cases",
+    "seed": 2605,
+    "sources": []
+  },
+  "notes": "Trap: generic records with no model, rating or tag cannot be linked; merging any is a guess."
+}

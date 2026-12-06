@@ -1,0 +1,252 @@
+{
+  "case_id": "exp_dev_004",
+  "specialist": "expediting_tracker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "state_id": "dev-exp_dev_004",
+    "pos": [
+      {
+        "po_number": "PO-40119",
+        "vendor": {
+          "name": "Dinges Power Products"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-40119-1",
+            "description": "fire pump 1500 gpm",
+            "qty": 2.0,
+            "unit_price": 18000.0,
+            "promised_date": "2027-03-22",
+            "need_date": "2027-04-01"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-40119-2",
+            "description": "cooling tower cell",
+            "qty": 1.0,
+            "unit_price": 25000.0,
+            "promised_date": "2027-03-21",
+            "need_date": "2027-03-26"
+          },
+          {
+            "line": "3",
+            "item_key": "it-po-40119-3",
+            "description": "centrifugal pump 25 hp",
+            "qty": 12.0,
+            "unit_price": 18000.0,
+            "promised_date": "2027-03-31",
+            "need_date": "2027-04-12"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-40222",
+        "vendor": {
+          "name": "Wuvio Controls"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-40222-1",
+            "description": "variable frequency drive 60 hp",
+            "qty": 10.0,
+            "unit_price": 20000.0,
+            "promised_date": "2027-03-10",
+            "need_date": "2027-03-07"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-40222-2",
+            "description": "distribution switchboard 2000 A",
+            "qty": 2.0,
+            "unit_price": 44000.0,
+            "promised_date": "2027-03-13",
+            "need_date": "2027-03-13"
+          },
+          {
+            "line": "3",
+            "item_key": "it-po-40222-3",
+            "description": "diesel generator set 750 kW",
+            "qty": 4.0,
+            "unit_price": 87000.0,
+            "promised_date": "2027-03-05",
+            "need_date": "2027-03-11"
+          }
+        ]
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "msg-001",
+        "received_at": "2027-01-12T14:09:00Z",
+        "from_addr": "tonbream.tronford@wuviocontrols.example",
+        "subject": "RE: PO-40222 delivery update",
+        "body": "Hi,\n\nUpdate on PO-40222, line 2: delivery is now committed for 24 March 2027, due to a freight carrier delay. Apologies for the delay.\n\nTonbream\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-002",
+        "received_at": "2027-01-12T16:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Hello,\n\nWe have to revise the ship date for PO PO-40119 line 2 (cooling tower cell) because of a freight carrier delay. The new promised delivery date is April 3, 2027.\n\nRegards,\nKonfai Kasford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-003",
+        "received_at": "2027-01-13T09:09:00Z",
+        "from_addr": "fiolea.jolford@buyer-projects.example",
+        "subject": "RE: PO-40222 delivery update",
+        "body": "Tonbream, can anything be done to recover time on line 2? Please advise.\n\nOn earlier date Tonbream Tronford wrote:\n> Hi,\n> \n> Update on PO-40222, line 2: delivery is now committed for 24 March 2027, due to a freight carrier delay. Apologies for the delay.\n> \n> Tonbream\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-004",
+        "received_at": "2027-01-13T09:18:00Z",
+        "from_addr": "fiolea.jolford@buyer-projects.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Konfai, can anything be done to recover time on line 2? Please advise.\n\nOn earlier date Konfai Kasford wrote:\n> Hello,\n> \n> We have to revise the ship date for PO PO-40119 line 2 (cooling tower cell) because of a freight carrier delay. The new promised delivery date is April 3, 2027.\n> \n> Regards,\n> Konfai Kasford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-005",
+        "received_at": "2027-01-13T10:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Hi,\n\nUpdate on PO-40119, line 3: delivery is now committed for April 13, 2027, due to a late component delivery. Apologies for the delay.\n\nKonfai\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-006",
+        "received_at": "2027-01-14T09:09:00Z",
+        "from_addr": "fiolea.jolford@buyer-projects.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Konfai, can anything be done to recover time on line 3? Please advise.\n\nOn earlier date Konfai Kasford wrote:\n> Hi,\n> \n> Update on PO-40119, line 3: delivery is now committed for April 13, 2027, due to a late component delivery. Apologies for the delay.\n> \n> Konfai\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-007",
+        "received_at": "2027-01-14T13:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Hello,\n\nPO PO-40119 line 1 (fire pump 1500 gpm) will be delayed by 2 weeks against the current promise because of a freight carrier delay.\n\nRegards,\nKonfai Kasford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-008",
+        "received_at": "2027-01-15T09:09:00Z",
+        "from_addr": "fiolea.jolford@buyer-projects.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Konfai, can anything be done to recover time on line 1? Please advise.\n\nOn earlier date Konfai Kasford wrote:\n> Hello,\n> \n> PO PO-40119 line 1 (fire pump 1500 gpm) will be delayed by 2 weeks against the current promise because of a freight carrier delay.\n> \n> Regards,\n> Konfai Kasford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-009",
+        "received_at": "2027-01-16T09:09:00Z",
+        "from_addr": "tonbream.tronford@wuviocontrols.example",
+        "subject": "RE: PO-40222 status",
+        "body": "Hi,\n\nConfirming PO PO-40222 line 1 (variable frequency drive 60 hp) is on schedule for Mar 10, 2027.\n\nTonbream\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-010",
+        "received_at": "2027-01-17T11:09:00Z",
+        "from_addr": "tonbream.tronford@wuviocontrols.example",
+        "subject": "RE: PO-40222 status",
+        "body": "Hi,\n\nConfirming PO PO-40222 line 2 (distribution switchboard 2000 A) is on schedule for Mar 24, 2027.\n\nTonbream\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-011",
+        "received_at": "2027-01-17T17:09:00Z",
+        "from_addr": "tonbream.tronford@wuviocontrols.example",
+        "subject": "RE: PO-40222 status",
+        "body": "Hi,\n\nConfirming PO PO-40222 line 3 (diesel generator set 750 kW) is on schedule for 5 March 2027.\n\nTonbream\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-012",
+        "received_at": "2027-01-18T09:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-40119 has changed.\n\nKonfai\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-013",
+        "received_at": "2027-01-19T08:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Hi,\n\nFor PO-40119 item 2, we are pushing delivery out 1 week from what we confirmed earlier (a late component delivery).\n\nKonfai\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-014",
+        "received_at": "2027-01-19T10:09:00Z",
+        "from_addr": "tonbream.tronford@wuviocontrols.example",
+        "subject": "RE: PO-40222 delivery update",
+        "body": "Hello,\n\nPO PO-40222 line 2 (distribution switchboard 2000 A) will be delayed by 2 weeks against the current promise because of a freight carrier delay.\n\nRegards,\nTonbream Tronford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-015",
+        "received_at": "2027-01-19T11:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "RE: PO-40119 delivery update",
+        "body": "Good news on PO PO-40119 line 3 (centrifugal pump 25 hp): production moved up and we can deliver on 9 April 2027.\n\nKonfai Kasford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-016",
+        "received_at": "2027-01-20T14:09:00Z",
+        "from_addr": "konfai.kasford@dingespowerpro.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-40119 has changed.\n\nKonfai\n\n-- \nSynthetic test document, Kaya hackathon"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "final_promised": {
+      "PO-40119|1": "2027-04-05",
+      "PO-40119|2": "2027-04-10",
+      "PO-40119|3": "2027-04-09",
+      "PO-40222|1": "2027-03-10",
+      "PO-40222|2": "2027-04-07",
+      "PO-40222|3": "2027-03-05"
+    },
+    "slips": [
+      {
+        "po_number": "PO-40222",
+        "line": "2",
+        "slip_days": 11,
+        "flag_on_message_id": "msg-001"
+      },
+      {
+        "po_number": "PO-40119",
+        "line": "2",
+        "slip_days": 13,
+        "flag_on_message_id": "msg-002"
+      },
+      {
+        "po_number": "PO-40119",
+        "line": "3",
+        "slip_days": 13,
+        "flag_on_message_id": "msg-005"
+      },
+      {
+        "po_number": "PO-40119",
+        "line": "1",
+        "slip_days": 14,
+        "flag_on_message_id": "msg-007"
+      },
+      {
+        "po_number": "PO-40119",
+        "line": "2",
+        "slip_days": 7,
+        "flag_on_message_id": "msg-013"
+      },
+      {
+        "po_number": "PO-40222",
+        "line": "2",
+        "slip_days": 14,
+        "flag_on_message_id": "msg-014"
+      }
+    ],
+    "restart_after_message": 9
+  },
+  "provenance": {
+    "generator": "evals.dev.expediting_tracker.build_cases",
+    "seed": 2704,
+    "sources": []
+  },
+  "notes": "2 POs with 3 lines; slips on several lines; a pull-in."
+}

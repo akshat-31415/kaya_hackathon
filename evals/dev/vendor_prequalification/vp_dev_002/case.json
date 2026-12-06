@@ -1,0 +1,36 @@
+{
+ "case_id": "vp_dev_002",
+ "specialist": "vendor_prequalification",
+ "split": "dev",
+ "kind": "seeded",
+ "trap": false,
+ "input": {
+  "vendor": {
+   "name": "Xaimen Skyvrese Technology Co., Ltd.",
+   "country": "CN",
+   "identifiers": {}
+  },
+  "checks": [
+   "sanctions",
+   "debarment"
+  ]
+ },
+ "answer_key": {
+  "expected_status": [
+   "ok"
+  ],
+  "overall": "flag",
+  "checks": {
+   "sanctions": "flag"
+  }
+ },
+ "provenance": {
+  "generator": "evals.dev.vendor_prequalification.build_cases",
+  "seed": 43,
+  "sources": [
+   "data/raw/lists/ofac_sdn.csv",
+   "data/raw/lists/trade_gov_consolidated_screening_list.csv"
+  ]
+ },
+ "notes": "seeded double typo of a listed entity: borderline score, flag"
+}

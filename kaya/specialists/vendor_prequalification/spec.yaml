@@ -3,18 +3,23 @@ number: 7
 name: Vendor pre-qualification
 tier: 1
 wp: WP-D
-status: beta
+status: active
 version: 0.1.0
 description: >
-  Pre-qualifies a vendor across sanctions, debarment, safety, licence, financial and adverse-news checks. Call it with a vendor and optionally a subset of checks. Returns a scorecard with a pass, flag, fail or not_run outcome per check and an overall result; checks that cannot run never count as pass.
+  Pre-qualifies one vendor across sanctions, debarment, safety (OSHA), license, financial and adverse-news checks. Call it
+  with a vendor (name, optional country and state) and optionally a subset of checks. Returns a scorecard with pass,
+  flag, fail or not_run per check, an overall pass, flag or fail, and reasons. Sanctions and debarment are screened in
+  Python against OFAC and the trade.gov lists (a strong match fails, a borderline one flags); financial uses SEC filings
+  where available; adverse news uses web pages that are fetched and quoted. A check that cannot run is not_run and never
+  counts as a pass; two or more not_run checks, or a vendor with no web presence, return needs_review.
 input_model: kaya.specialists.vendor_prequalification.models:Input
 result_model: kaya.specialists.vendor_prequalification.models:Result
 prompt: prompt.md
-tools: [web_search, web_fetch, calculator]
-model_role: main
+tools: []
+model_role: light
 effort: high
-max_tokens: 16000
-max_turns: 12
+max_tokens: 4000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: [sanctions_debarment_screen]

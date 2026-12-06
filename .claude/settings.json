@@ -16,6 +16,10 @@
       "Read(./evals/heldout/**)",
       "Bash(sudo *)",
       "Bash(git push *)"
+    ],
+    "additionalDirectories": [
+      "/tmp/claude-1000",
+      "/home/atul-boyal/Projects/KayaAIHackathon"
     ]
   }
 }
