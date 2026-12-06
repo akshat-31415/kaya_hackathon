@@ -98,7 +98,7 @@ Speaker notes: Held-out: 166 cases, 26 specialists, single run, built by separat
 - One command: bash scripts/deploy_private.sh (checks, pulls model, creates alias, smoke test, serves MCP).
 - Offline proof: network guard raises on any non-loopback connection; violations logged to runs/private_violations.jsonl; zero violations in all private runs reported in docs/PRIVATE_DEPLOYMENT.md.
 - Models: open-weight via Ollama (qwen3.5:9b and the faster qwen3:4b); thinking off, at most 2 LLM calls per run.
-- Cloud vs private (held-out): cloud mean primary 0.7148, private 0.6, private latency p50/p95 54.76 / 1799.11 s; 13 cases.
+- Cloud vs private (held-out): cloud mean primary 0.6281, private 0.5, private latency p50/p95 106.1 / 1799.11 s; 18 cases.
 
 Speaker notes: Hardware is a small CPU-only laptop, so private runs take minutes per case; a GPU server runs the same script with a bigger model tag. Offline proof: switch networking off, run the deploy script, call a specialist; the guard log stays empty. Orchestrator: fill in the comparison from evals/results/private_vs_cloud.md when final.
 

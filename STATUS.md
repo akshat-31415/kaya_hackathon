@@ -159,3 +159,7 @@
 43. Private held-out run stopped by Claude Code (memory pressure; llama-server held ~11 GB) at ~07:10 after 13/18 cases;
     not restarted (tool instruction). Reported with n. Model unloaded (`ollama stop`). Held-out set committed (05d3f62).
 44. G4 at 07:18 UTC: HANDOFF.md written (renamed from the draft), v1.0 tagged.
+45. After hand-off (team, 10:31-11:29 UTC): the 5 private held-out cases cut by decision 43 were run with the same
+    command, model (kaya-private-fast), settings and cache (logs runs/eval_heldout_private_part2.log and _part3.log).
+    No code changed. scripts/finalize_docs.py refreshed README, HANDOFF and the deck: cloud vs private now on 18 cases
+    over 6 specialists (cloud mean 0.6281, private 0.5). The new private cases all scored 0 (4 failed, 1 needs_review).
