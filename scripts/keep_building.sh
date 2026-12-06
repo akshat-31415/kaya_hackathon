@@ -81,8 +81,8 @@ while true; do
     dialog=$((dialog+1)); same=0
     if [ "$dialog" -ge "$DIALOG_CHECKS" ] && yes_highlighted; then
       log "permission dialog open for $dialog checks: answering Yes. It asked about:"
-      tmux capture-pane -p -t "$SESSION" -S -40 2>/dev/null | grep -v '^\s*$' | sed -n '/Bash command\|Read file\|Edit file\|Write file\|Fetch\|Run shell/,/Do you want to proceed/p' \
-        | head -30 | sed 's/^/    | /' | tee -a "$LOG"
+      tmux capture-pane -p -t "$SESSION" 2>/dev/null | grep -v '^\s*$' | sed '/Do you want to proceed/q' \
+        | tail -20 | sed 's/^/    | /' | tee -a "$LOG"
       tmux send-keys -t "$SESSION" Enter
       dialog=0
     fi

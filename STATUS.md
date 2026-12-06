@@ -1,7 +1,7 @@
 # STATUS.md (orchestrator memory; plan.md 12.6)
 
 ## Now
-- **UTC:** 2026-12-06 03:06 · **Phase:** P3 (early) · active: 26 (all 10 Tier 1) · beta: #3, #12, #13, #14
+- **UTC:** 2026-12-06 03:45 · **Phase:** P3 · active: 26 · cloud held-out run 1 DONE (03:05–03:37)
 - **Stall:** Claude session limit hit ~19:20 UTC (all 6 subagents stopped), then the laptop's internet was down
   21:56–01:56 UTC. ~6.5 h lost. Last WP commits (UTC): wp-a 19:06, wp-b 19:03 (fix round committed), wp-c 18:23 (+2
   dirty), wp-d 18:02 (+4 dirty), wp-f 19:16 (+22 dirty), wp-p 18:54 (+2 dirty). WP-G/WP-H never started.
@@ -134,3 +134,13 @@
     11:00Z`, tag EVAL-HO, log runs/eval_heldout_cloud.log. `eval --specialist all` now covers active only.
 32. 03:16: held-out Tier 1 progress 46 cases (0 failed). Next: WP-P report → private held-out subset; WP-DOCS at ~08:00
     (or earlier if the eval finishes); re-run scripts/fresh_clone_test.sh on the final tree in P4.
+33. **Held-out cloud run 1 done 03:37** (180 cases, 0 run failures; schema 100%, citations 100% wherever cited). Summary in
+    evals/results/heldout_cloud_run1_summary.txt + scoreboard. Invented entities 0 everywhere except #9 (3, one real case,
+    manufacturer/model strings found in no input doc or evidence; confirmed by count-only script). Missed traps: #25 1/2,
+    #17 0/1, #27 0/1, #11 1/2. Low: #15 0.33, #1 0.33, #6 0.43, #21 0.56.
+34. **Integrity decision:** run 1 is the headline. No tuning on held-out results (CLAUDE.md: tune on dev only; the
+    orchestrator may only inspect held-out via count-only scripts, so case-level debugging is not allowed). All 26 stay
+    active (none crashes; low scorers route uncertainty to needs_review and invent nothing, except #9's 3); README/deck
+    report per-specialist held-out vs target honestly, and HANDOFF lists the weak ones. Not marking low scorers beta:
+    plan 15 rule 7 floor would then not be met and the weakness is reported, not hidden.
+35. Next: WP-P report → private held-out subset (plan 10.8, 21 cases); WP-DOCS starts now (time is available; pacing ≤3).
