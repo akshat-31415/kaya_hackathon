@@ -167,3 +167,4 @@
     Deferred work started: HANDOFF.md draft (orchestrator), README private section + deck rebuild prepared, fresh-clone test.
 41. HANDOFF drafted as HANDOFF.draft.md (the watchdog stops when HANDOFF.md exists). scripts/finalize_docs.py tested on
     partial private results (works; outputs reverted).
+42. Fresh-clone test PASSED on 17e94cf (clone, venv, pip install, kaya list, offline pytest, MCP smoke).
