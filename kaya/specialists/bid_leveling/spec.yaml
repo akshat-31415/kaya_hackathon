@@ -3,7 +3,7 @@ number: 15
 name: Bid leveling
 tier: 1
 wp: WP-A
-status: beta
+status: active
 version: 0.1.0
 description: >
   Levels 2-10 bids (PDF or XLSX) for one package against a common list of scope items. Call it with the package scope items, the bid documents and a currency. Python reads the price tables, recomputes totals, plugs each excluded or not-mentioned item with the median of the other bidders' prices (basis recorded), ranks by leveled total and sets the recommendation; the model only reads the bid letters and maps lines to scope items. Returns the scope-by-bidder matrix, exclusions with quotes, math errors, adjustments, base and leveled totals, and reasons and risks; needs_review when a bid has an unreadable price page.
