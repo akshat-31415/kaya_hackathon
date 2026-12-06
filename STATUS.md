@@ -43,7 +43,7 @@
 | WP-E | merged 19:03 (b35445a) | wp-e | #9 dev 1.0 (n=6), #10/#11 smoke 1.0. FAIL: #9 impossible-rating rule too narrow, unknown-category trap can go ok via web, scorer misses invented alternatives. #10/#11 OK |
 | WP-P | resumed 02:20 (report by 05:30) | wp-p | sonnet; cap 20; authorised to edit private-profile engine paths + pilot private path |
 | WP-F | merged 02:26 (fixes 6095981, orchestrator-checked) | wp-f | #26 0.997, #25/#23/#28/#27 1.0 on dev | wp-f | sonnet; cap 80 |
-| WP-G | review (87962e5) | wp-g | #29 1.0 (n=7, 4 traps), #18 0.963 (n=3) |
+| WP-G | fixing after review 1 FAIL (due 04:15): #29 unseen adjustment-period / excess-only wording silently wrong | wp-g | #29 1.0 (n=7), #18 0.963 (n=3) |
 | WP-H | CUT (02:30): all four stay beta (models only) | | |
 
 ## Quota
