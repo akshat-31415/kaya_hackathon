@@ -34,15 +34,36 @@
       "citation_validity": 1.0,
       "invented_entities": 0,
       "traps_handled": "4/4",
-      "median_tokens": 1802,
-      "median_cost_usd": 0.001411,
-      "latency_p50_s": 2.74,
-      "latency_p95_s": 3.35,
+      "median_tokens": 3967,
+      "median_cost_usd": 0.0,
+      "latency_p50_s": 17.7,
+      "latency_p95_s": 21.35,
+      "models": [
+        "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b"
+      ],
+      "updated_at": "2026-12-06T02:04:51Z"
+    },
+    "dev|cloud|commercial_terms_reviewer": {
+      "specialist": "commercial_terms_reviewer",
+      "tier": 2,
+      "status": "beta",
+      "split": "dev",
+      "profile": "cloud",
+      "n": 3,
+      "primary": 0.963,
+      "schema_valid": 1.0,
+      "citation_validity": 1.0,
+      "invented_entities": 0,
+      "traps_handled": "1/1",
+      "median_tokens": 5357,
+      "median_cost_usd": 0.008731,
+      "latency_p50_s": 8.8,
+      "latency_p95_s": 10.01,
       "models": [
         "gemini:gemini-3.5-flash-lite"
       ],
-      "updated_at": "2026-12-06T02:03:38Z"
+      "updated_at": "2026-12-06T02:05:40Z"
     }
   },
-  "updated_at": "2026-12-06T02:03:38Z"
+  "updated_at": "2026-12-06T02:05:40Z"
 }

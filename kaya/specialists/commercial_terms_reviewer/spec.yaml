@@ -10,11 +10,11 @@ description: >
 input_model: kaya.specialists.commercial_terms_reviewer.models:Input
 result_model: kaya.specialists.commercial_terms_reviewer.models:Result
 prompt: prompt.md
-tools: [read_document, search_documents]
+tools: []
 model_role: main
-effort: medium
-max_tokens: 16000
-max_turns: 8
+effort: low
+max_tokens: 6000
+max_turns: 3
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

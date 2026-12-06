@@ -3,7 +3,7 @@ number: 29
 name: Price escalation analyzer
 tier: 1
 wp: WP-G
-status: beta
+status: active
 version: 0.1.0
 description: >
   Tests a supplier's price escalation claim against the contract clause and published index values. Call it with the PO line price, the claim and the clause document. Returns the clause terms, index values used, justified percentage and amount computed in Python, the difference from the request and a verdict.
