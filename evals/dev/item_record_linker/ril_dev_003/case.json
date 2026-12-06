@@ -1,0 +1,352 @@
+{
+  "case_id": "ril_dev_003",
+  "specialist": "item_record_linker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "records": [
+      {
+        "system": "bid",
+        "record_id": "R020",
+        "text": "Dropail Power Equipment na-216 low-voltage switchboard 3000 A, qty 5, unit price as quoted",
+        "attributes": {
+          "item_key": "switchboard-bid",
+          "description": "low-voltage switchboard",
+          "manufacturer": "Dropail Power Equipment",
+          "model": "NA-216",
+          "rating_value": 3000,
+          "rating_unit": "A",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R010",
+        "text": "Item: adjustable speed drive - 150 hp - Bewaim Power Products, model YH8021. Quantity 4",
+        "attributes": {
+          "item_key": "drive-bid",
+          "description": "adjustable speed drive",
+          "manufacturer": "Bewaim Power Products",
+          "model": "YH-8021",
+          "rating_value": 150,
+          "rating_unit": "hp",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R016",
+        "text": "Invoice line: Meapitre Fabrication AM-9516 1000KW x3",
+        "attributes": {
+          "item_key": "genset-invoice",
+          "description": "engine generator",
+          "manufacturer": "Meapitre Fabrication",
+          "model": "AM-9516",
+          "rating_value": 1000,
+          "rating_unit": "kW",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R005",
+        "text": "centrifugal pump, Badrama Fabrication, model PH-1143, 4 ea received",
+        "attributes": {
+          "item_key": "pump-delivery",
+          "description": "centrifugal pump",
+          "manufacturer": "Badrama Fabrication",
+          "model": "PH-1143",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R011",
+        "text": "VFD, 111.9 kW, Bewaim Power Products, cat no. YH 8021",
+        "attributes": {
+          "item_key": "drive-po",
+          "description": "VFD",
+          "manufacturer": "Bewaim Power Products",
+          "model": "YH-8021",
+          "rating_value": 111.9,
+          "rating_unit": "kW",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R001",
+        "text": "Furnish dry transformer rated 500KVA, indoor, factory tested.",
+        "attributes": {
+          "item_key": "transformer-spec",
+          "description": "dry transformer",
+          "rating_value": 500,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R018",
+        "text": "Invoice line: Meapitre Fabrication PF6791 1000 kilowatts x3",
+        "attributes": {
+          "item_key": "genset-invoice",
+          "description": "diesel generator set",
+          "manufacturer": "Meapitre Fabrication",
+          "model": "PF-6791",
+          "rating_value": 1000,
+          "rating_unit": "kW",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R015",
+        "text": "generator, diesel, Meapitre Fabrication, model AM9516, 3 ea received",
+        "attributes": {
+          "item_key": "genset-delivery",
+          "description": "generator, diesel",
+          "manufacturer": "Meapitre Fabrication",
+          "model": "AM-9516",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R002",
+        "text": "XFMR dry-type, 500KVA, Hetrion Backup Power, cat no. JW 7339",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "XFMR dry-type",
+          "manufacturer": "Hetrion Backup Power",
+          "model": "JW-7339",
+          "rating_value": 500,
+          "rating_unit": "kVA",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R007",
+        "text": "Item: end-suction pump - 3.7 kW - Badrama Fabrication, model hp-3196. Quantity 2",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "end-suction pump",
+          "manufacturer": "Badrama Fabrication",
+          "model": "HP-3196",
+          "rating_value": 3.7,
+          "rating_unit": "kW",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R017",
+        "text": "PO line: Meapitre Fabrication standby genset model PF-6791 rated 1000KW",
+        "attributes": {
+          "item_key": "genset-po",
+          "description": "standby genset",
+          "manufacturer": "Meapitre Fabrication",
+          "model": "PF-6791",
+          "rating_value": 1000,
+          "rating_unit": "kW",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R013",
+        "text": "Invoice line: Bewaim Power Products YH8021 150 HP x1",
+        "attributes": {
+          "item_key": "drive-invoice",
+          "description": "variable frequency drive",
+          "manufacturer": "Bewaim Power Products",
+          "model": "YH-8021",
+          "rating_value": 150,
+          "rating_unit": "hp",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R014",
+        "text": "generator, diesel, 1000 kW, Meapitre Fabrication, cat no. AM9516",
+        "attributes": {
+          "item_key": "genset-po",
+          "description": "generator, diesel",
+          "manufacturer": "Meapitre Fabrication",
+          "model": "AM-9516",
+          "rating_value": 1000,
+          "rating_unit": "kW",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R009",
+        "text": "Provide one variable frequency drive with nominal rating 150 HP.",
+        "attributes": {
+          "item_key": "drive-spec",
+          "description": "variable frequency drive",
+          "rating_value": 150,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R019",
+        "text": "Provide one low-voltage switchboard with nominal rating 3000A.",
+        "attributes": {
+          "item_key": "switchboard-spec",
+          "description": "low-voltage switchboard",
+          "rating_value": 3000,
+          "rating_unit": "A"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R004",
+        "text": "Item: end-suction pump - 3.7 kW - Badrama Fabrication, model PH1143. Quantity 5",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "end-suction pump",
+          "manufacturer": "Badrama Fabrication",
+          "model": "PH-1143",
+          "rating_value": 3.7,
+          "rating_unit": "kW",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R008",
+        "text": "centrifugal pump 3.7 kW (Badrama Fabrication) model HP3196 qty 6",
+        "attributes": {
+          "item_key": "pump-invoice",
+          "description": "centrifugal pump",
+          "manufacturer": "Badrama Fabrication",
+          "model": "HP-3196",
+          "rating_value": 3.7,
+          "rating_unit": "kW",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R006",
+        "text": "end-suction pump 5HP (Badrama Fabrication) model PH 1143 qty 4",
+        "attributes": {
+          "item_key": "pump-invoice",
+          "description": "end-suction pump",
+          "manufacturer": "Badrama Fabrication",
+          "model": "PH-1143",
+          "rating_value": 5,
+          "rating_unit": "hp",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R021",
+        "text": "PO line: Dropail Power Equipment low-voltage switchboard model NA216 rated 3000 A",
+        "attributes": {
+          "item_key": "switchboard-po",
+          "description": "low-voltage switchboard",
+          "manufacturer": "Dropail Power Equipment",
+          "model": "NA-216",
+          "rating_value": 3000,
+          "rating_unit": "A",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R003",
+        "text": "Delivered: JW 7339 dry-type transformer x1",
+        "attributes": {
+          "item_key": "transformer-delivery",
+          "description": "dry-type transformer",
+          "manufacturer": "Hetrion Backup Power",
+          "model": "JW-7339",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R012",
+        "text": "adjustable speed drive, Bewaim Power Products, model yh-8021, 5 ea received",
+        "attributes": {
+          "item_key": "drive-delivery",
+          "description": "adjustable speed drive",
+          "manufacturer": "Bewaim Power Products",
+          "model": "YH-8021",
+          "qty": 5.0
+        }
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "clusters": [
+      [
+        "R001",
+        "R002",
+        "R003"
+      ],
+      [
+        "R004",
+        "R005",
+        "R006"
+      ],
+      [
+        "R007",
+        "R008"
+      ],
+      [
+        "R009",
+        "R010",
+        "R011",
+        "R012",
+        "R013"
+      ],
+      [
+        "R014",
+        "R015",
+        "R016"
+      ],
+      [
+        "R017",
+        "R018"
+      ],
+      [
+        "R019",
+        "R020",
+        "R021"
+      ]
+    ],
+    "near_miss_pairs": [
+      [
+        "R004",
+        "R007"
+      ],
+      [
+        "R006",
+        "R008"
+      ],
+      [
+        "R014",
+        "R017"
+      ],
+      [
+        "R016",
+        "R018"
+      ]
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.item_record_linker.build_cases",
+    "seed": 2603,
+    "sources": []
+  },
+  "notes": "5 systems; twins differ only by model number (same rating and maker)."
+}

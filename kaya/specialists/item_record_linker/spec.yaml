@@ -3,18 +3,18 @@ number: 26
 name: Item record linker
 tier: 1
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Links records about the same item across spec, bid, PO, submittal, delivery and invoice systems. Call it with the records. Returns clusters with a shared item key, unmatched records and ambiguous groups; records with different model numbers or ratings are never merged.
 input_model: kaya.specialists.item_record_linker.models:Input
 result_model: kaya.specialists.item_record_linker.models:Result
 prompt: prompt.md
-tools: [calculator]
+tools: []
 model_role: main
 effort: high
-max_tokens: 16000
-max_turns: 12
+max_tokens: 3000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: []

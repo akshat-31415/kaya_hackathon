@@ -1,0 +1,676 @@
+{
+  "case_id": "ril_dev_004",
+  "specialist": "item_record_linker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "records": [
+      {
+        "system": "po",
+        "record_id": "R022",
+        "text": "distribution switchboard, 2000 A, Trendrufos Power Products, cat no. RF234",
+        "attributes": {
+          "item_key": "switchboard-po",
+          "description": "distribution switchboard",
+          "manufacturer": "Trendrufos Power Products",
+          "model": "RF-234",
+          "rating_value": 2000,
+          "rating_unit": "A",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R016",
+        "text": "generator, diesel, Sentodrus Controls, model YZ-2884, 2 ea received",
+        "attributes": {
+          "item_key": "genset-delivery",
+          "description": "generator, diesel",
+          "manufacturer": "Sentodrus Controls",
+          "model": "YZ-2884",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R029",
+        "text": "uninterruptible power supply, Brearex Power Equipment, model EV 9817, 1 ea received",
+        "attributes": {
+          "item_key": "ups-delivery",
+          "description": "uninterruptible power supply",
+          "manufacturer": "Brearex Power Equipment",
+          "model": "EV-9817",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R025",
+        "text": "Item: main switchboard, distribution - 1600A - Trendrufos Power Products, model RG-4427. Quantity 3",
+        "attributes": {
+          "item_key": "switchboard-bid",
+          "description": "main switchboard, distribution",
+          "manufacturer": "Trendrufos Power Products",
+          "model": "RG-4427",
+          "rating_value": 1600,
+          "rating_unit": "A",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R023",
+        "text": "Submittal: Trendrufos Power Products main switchboard, distribution. Model RF234. Rated 2000 A.",
+        "attributes": {
+          "item_key": "switchboard-submittal",
+          "description": "main switchboard, distribution",
+          "manufacturer": "Trendrufos Power Products",
+          "model": "RF-234",
+          "rating_value": 2000,
+          "rating_unit": "A"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R021",
+        "text": "Trendrufos Power Products RF234 distribution switchboard 2000A, qty 6, unit price as quoted",
+        "attributes": {
+          "item_key": "switchboard-bid",
+          "description": "distribution switchboard",
+          "manufacturer": "Trendrufos Power Products",
+          "model": "RF-234",
+          "rating_value": 2000,
+          "rating_unit": "A",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R039",
+        "text": "Ctrf. pump, 20 hp, three-phase, with accessories per drawings.",
+        "attributes": {
+          "item_key": "pump-spec",
+          "description": "ctrf. pump",
+          "rating_value": 20,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R019",
+        "text": "Invoice line: Sentodrus Controls RB-252 1500KW x5",
+        "attributes": {
+          "item_key": "genset-invoice",
+          "description": "standby genset",
+          "manufacturer": "Sentodrus Controls",
+          "model": "RB-252",
+          "rating_value": 1500,
+          "rating_unit": "kW",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R027",
+        "text": "Item: uninterruptible power supply - 20 kVA - Brearex Power Equipment, model ev-9817. Quantity 6",
+        "attributes": {
+          "item_key": "ups-bid",
+          "description": "uninterruptible power supply",
+          "manufacturer": "Brearex Power Equipment",
+          "model": "EV-9817",
+          "rating_value": 20,
+          "rating_unit": "kVA",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R033",
+        "text": "Item: XFMR dry-type - 2000 kVA - Jelux Fabrication, model WB-4502. Quantity 4",
+        "attributes": {
+          "item_key": "transformer-bid",
+          "description": "XFMR dry-type",
+          "manufacturer": "Jelux Fabrication",
+          "model": "WB-4502",
+          "rating_value": 2000,
+          "rating_unit": "kVA",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R030",
+        "text": "Brearex Power Equipment xz-8412 UPS 60 kVA, qty 6, unit price as quoted",
+        "attributes": {
+          "item_key": "ups-bid",
+          "description": "UPS",
+          "manufacturer": "Brearex Power Equipment",
+          "model": "XZ-8412",
+          "rating_value": 60,
+          "rating_unit": "kVA",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R013",
+        "text": "Sentodrus Controls yz-2884 generator, diesel 750KW, qty 4, unit price as quoted",
+        "attributes": {
+          "item_key": "genset-bid",
+          "description": "generator, diesel",
+          "manufacturer": "Sentodrus Controls",
+          "model": "YZ-2884",
+          "rating_value": 750,
+          "rating_unit": "kW",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R037",
+        "text": "Furnish dry-type transformer rated 300 kVA, indoor, factory tested.",
+        "attributes": {
+          "item_key": "transformer-spec",
+          "description": "dry-type transformer",
+          "rating_value": 300,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R038",
+        "text": "dry-type transformer 300 kVA (Jelux Fabrication) model TC8174 qty 2",
+        "attributes": {
+          "item_key": "transformer-invoice",
+          "description": "dry-type transformer",
+          "manufacturer": "Jelux Fabrication",
+          "model": "TC-8174",
+          "rating_value": 300,
+          "rating_unit": "kVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R003",
+        "text": "dry-type transformer 75 kVA (Librai Switchgear Works) model JC-5469 qty 2",
+        "attributes": {
+          "item_key": "transformer-invoice",
+          "description": "dry-type transformer",
+          "manufacturer": "Librai Switchgear Works",
+          "model": "JC-5469",
+          "rating_value": 75,
+          "rating_unit": "kVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R004",
+        "text": "Provide one ctrf. pump with nominal rating 50 hp.",
+        "attributes": {
+          "item_key": "pump-spec",
+          "description": "ctrf. pump",
+          "rating_value": 50,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R042",
+        "text": "ctrf. pump, Draicis Distribution Equipment, model DX5334, 4 ea received",
+        "attributes": {
+          "item_key": "pump-delivery",
+          "description": "ctrf. pump",
+          "manufacturer": "Draicis Distribution Equipment",
+          "model": "DX-5334",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R001",
+        "text": "PO line: Librai Switchgear Works transformer, dry type model jc-5469 rated 75KVA",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "transformer, dry type",
+          "manufacturer": "Librai Switchgear Works",
+          "model": "JC-5469",
+          "rating_value": 75,
+          "rating_unit": "kVA",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R008",
+        "text": "Brawovex Power Equipment XW9307 AC drive 7.5 kW, qty 1, unit price as quoted",
+        "attributes": {
+          "item_key": "drive-bid",
+          "description": "AC drive",
+          "manufacturer": "Brawovex Power Equipment",
+          "model": "XW-9307",
+          "rating_value": 7.5,
+          "rating_unit": "kW",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R024",
+        "text": "main switchboard, distribution 2000 A (Trendrufos Power Products) model RF 234 qty 5",
+        "attributes": {
+          "item_key": "switchboard-invoice",
+          "description": "main switchboard, distribution",
+          "manufacturer": "Trendrufos Power Products",
+          "model": "RF-234",
+          "rating_value": 2000,
+          "rating_unit": "A",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R014",
+        "text": "PO line: Sentodrus Controls engine generator model yz-2884 rated 750 kilowatts",
+        "attributes": {
+          "item_key": "genset-po",
+          "description": "engine generator",
+          "manufacturer": "Sentodrus Controls",
+          "model": "YZ-2884",
+          "rating_value": 750,
+          "rating_unit": "kW",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R011",
+        "text": "VFD 7.5 kW (Brawovex Power Equipment) model XW9307 qty 3",
+        "attributes": {
+          "item_key": "drive-invoice",
+          "description": "VFD",
+          "manufacturer": "Brawovex Power Equipment",
+          "model": "XW-9307",
+          "rating_value": 7.5,
+          "rating_unit": "kW",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R031",
+        "text": "PO line: Brearex Power Equipment UPS module model xz-8412 rated 60KVA",
+        "attributes": {
+          "item_key": "ups-po",
+          "description": "UPS module",
+          "manufacturer": "Brearex Power Equipment",
+          "model": "XZ-8412",
+          "rating_value": 60,
+          "rating_unit": "kVA",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R012",
+        "text": "Engine generator, 750 kilowatts, three-phase, with accessories per drawings.",
+        "attributes": {
+          "item_key": "genset-spec",
+          "description": "engine generator",
+          "rating_value": 750,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R032",
+        "text": "Provide one transformer, dry type with nominal rating 2000KVA.",
+        "attributes": {
+          "item_key": "transformer-spec",
+          "description": "transformer, dry type",
+          "rating_value": 2000,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R017",
+        "text": "Invoice line: Sentodrus Controls YZ-2884 750KW x3",
+        "attributes": {
+          "item_key": "genset-invoice",
+          "description": "diesel generator set",
+          "manufacturer": "Sentodrus Controls",
+          "model": "YZ-2884",
+          "rating_value": 750,
+          "rating_unit": "kW",
+          "qty": 3.0
+        }
+      },
+      {
+        "system": "invoice",
+        "record_id": "R036",
+        "text": "dry-type transformer 2 MVA (Jelux Fabrication) model WB 4502 qty 5",
+        "attributes": {
+          "item_key": "transformer-invoice",
+          "description": "dry-type transformer",
+          "manufacturer": "Jelux Fabrication",
+          "model": "WB-4502",
+          "rating_value": 2.0,
+          "rating_unit": "MVA",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R010",
+        "text": "AC drive, Brawovex Power Equipment, model XW9307, 4 ea received",
+        "attributes": {
+          "item_key": "drive-delivery",
+          "description": "AC drive",
+          "manufacturer": "Brawovex Power Equipment",
+          "model": "XW-9307",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "delivery",
+        "record_id": "R035",
+        "text": "Delivered: WB4502 transformer x1",
+        "attributes": {
+          "item_key": "transformer-delivery",
+          "description": "transformer, dry type",
+          "manufacturer": "Jelux Fabrication",
+          "model": "WB-4502",
+          "qty": 1.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R020",
+        "text": "Low-voltage switchboard, 2000A, three-phase, with accessories per drawings.",
+        "attributes": {
+          "item_key": "switchboard-spec",
+          "description": "low-voltage switchboard",
+          "rating_value": 2000,
+          "rating_unit": "A"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R040",
+        "text": "Item: ctrf. pump - 20 HP - Draicis Distribution Equipment, model DX 5334. Quantity 2",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "ctrf. pump",
+          "manufacturer": "Draicis Distribution Equipment",
+          "model": "DX-5334",
+          "rating_value": 20,
+          "rating_unit": "hp",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R028",
+        "text": "PO line: Brearex Power Equipment uninterruptible power supply model EV 9817 rated 20KVA",
+        "attributes": {
+          "item_key": "ups-po",
+          "description": "uninterruptible power supply",
+          "manufacturer": "Brearex Power Equipment",
+          "model": "EV-9817",
+          "rating_value": 20,
+          "rating_unit": "kVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R041",
+        "text": "Submittal: Draicis Distribution Equipment end-suction pump. Model dx-5334. Rated 20 hp.",
+        "attributes": {
+          "item_key": "pump-submittal",
+          "description": "end-suction pump",
+          "manufacturer": "Draicis Distribution Equipment",
+          "model": "DX-5334",
+          "rating_value": 20,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R018",
+        "text": "Product data for engine generator, Sentodrus Controls, 1500KW, model RB252",
+        "attributes": {
+          "item_key": "genset-submittal",
+          "description": "engine generator",
+          "manufacturer": "Sentodrus Controls",
+          "model": "RB-252",
+          "rating_value": 1500,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R034",
+        "text": "dry transformer, 2 MVA, Jelux Fabrication, cat no. WB 4502",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "dry transformer",
+          "manufacturer": "Jelux Fabrication",
+          "model": "WB-4502",
+          "rating_value": 2.0,
+          "rating_unit": "MVA",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R007",
+        "text": "Product data for centrifugal pump, Mainbro Distribution Equipment, 50 HP, model EB-6477",
+        "attributes": {
+          "item_key": "pump-submittal",
+          "description": "centrifugal pump",
+          "manufacturer": "Mainbro Distribution Equipment",
+          "model": "EB-6477",
+          "rating_value": 50,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R015",
+        "text": "Submittal: Sentodrus Controls engine generator. Model yz-2884. Rated 750 kilowatts.",
+        "attributes": {
+          "item_key": "genset-submittal",
+          "description": "engine generator",
+          "manufacturer": "Sentodrus Controls",
+          "model": "YZ-2884",
+          "rating_value": 750,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R026",
+        "text": "distribution switchboard, 1600A, Trendrufos Power Products, cat no. RG4427",
+        "attributes": {
+          "item_key": "switchboard-po",
+          "description": "distribution switchboard",
+          "manufacturer": "Trendrufos Power Products",
+          "model": "RG-4427",
+          "rating_value": 1600,
+          "rating_unit": "A",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R006",
+        "text": "PO line: Mainbro Distribution Equipment pump, centrifugal model EB6477 rated 50HP",
+        "attributes": {
+          "item_key": "pump-po",
+          "description": "pump, centrifugal",
+          "manufacturer": "Mainbro Distribution Equipment",
+          "model": "EB-6477",
+          "rating_value": 50,
+          "rating_unit": "hp",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R009",
+        "text": "AC drive, 10 HP, Brawovex Power Equipment, cat no. XW-9307",
+        "attributes": {
+          "item_key": "drive-po",
+          "description": "AC drive",
+          "manufacturer": "Brawovex Power Equipment",
+          "model": "XW-9307",
+          "rating_value": 10,
+          "rating_unit": "hp",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R002",
+        "text": "Submittal: Librai Switchgear Works XFMR dry-type. Model JC 5469. Rated 75KVA.",
+        "attributes": {
+          "item_key": "transformer-submittal",
+          "description": "XFMR dry-type",
+          "manufacturer": "Librai Switchgear Works",
+          "model": "JC-5469",
+          "rating_value": 75,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R005",
+        "text": "Mainbro Distribution Equipment EB6477 pump, centrifugal 37.3 kW, qty 1, unit price as quoted",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "pump, centrifugal",
+          "manufacturer": "Mainbro Distribution Equipment",
+          "model": "EB-6477",
+          "rating_value": 37.3,
+          "rating_unit": "kW",
+          "qty": 1.0
+        }
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "clusters": [
+      [
+        "R001",
+        "R002",
+        "R003"
+      ],
+      [
+        "R004",
+        "R005",
+        "R006",
+        "R007"
+      ],
+      [
+        "R008",
+        "R009",
+        "R010",
+        "R011"
+      ],
+      [
+        "R012",
+        "R013",
+        "R014",
+        "R015",
+        "R016",
+        "R017"
+      ],
+      [
+        "R018",
+        "R019"
+      ],
+      [
+        "R020",
+        "R021",
+        "R022",
+        "R023",
+        "R024"
+      ],
+      [
+        "R025",
+        "R026"
+      ],
+      [
+        "R027",
+        "R028",
+        "R029"
+      ],
+      [
+        "R030",
+        "R031"
+      ],
+      [
+        "R032",
+        "R033",
+        "R034",
+        "R035",
+        "R036"
+      ],
+      [
+        "R037",
+        "R038"
+      ],
+      [
+        "R039",
+        "R040",
+        "R041",
+        "R042"
+      ]
+    ],
+    "near_miss_pairs": [
+      [
+        "R015",
+        "R018"
+      ],
+      [
+        "R017",
+        "R019"
+      ],
+      [
+        "R021",
+        "R025"
+      ],
+      [
+        "R022",
+        "R026"
+      ],
+      [
+        "R027",
+        "R030"
+      ],
+      [
+        "R028",
+        "R031"
+      ],
+      [
+        "R032",
+        "R037"
+      ],
+      [
+        "R036",
+        "R038"
+      ]
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.item_record_linker.build_cases",
+    "seed": 2604,
+    "sources": []
+  },
+  "notes": "Larger set: 8 items, 4 near-miss twins, unit variants (MVA, kW for hp)."
+}

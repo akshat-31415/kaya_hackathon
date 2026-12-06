@@ -3,18 +3,18 @@ number: 23
 name: Quote-to-PO reconciler
 tier: 2
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Compares a vendor quote with the PO issued against it. Call it with both documents. Returns mismatches in quantity, unit price, extension, model, delivery date, payment terms or incoterms, with the lines affected and citations to both.
 input_model: kaya.specialists.quote_po_reconciler.models:Input
 result_model: kaya.specialists.quote_po_reconciler.models:Result
 prompt: prompt.md
-tools: [read_document, get_table, calculator]
+tools: []
 model_role: main
 effort: medium
-max_tokens: 16000
-max_turns: 8
+max_tokens: 6000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: [item_record_linker]

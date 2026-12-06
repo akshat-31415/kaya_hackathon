@@ -1,0 +1,335 @@
+{
+  "case_id": "ril_dev_001",
+  "specialist": "item_record_linker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "records": [
+      {
+        "system": "spec",
+        "record_id": "R011",
+        "text": "Furnish VFD rated 25 HP, indoor, factory tested.",
+        "attributes": {
+          "item_key": "drive-spec",
+          "description": "VFD",
+          "rating_value": 25,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R006",
+        "text": "PO line: Ceancai Distribution Equipment dry-type transformer model ge-8141 rated 1 MVA",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "dry-type transformer",
+          "manufacturer": "Ceancai Distribution Equipment",
+          "model": "GE-8141",
+          "rating_value": 1.0,
+          "rating_unit": "MVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R017",
+        "text": "PO line: Keniobreal Controls diesel generator set model YK9987 rated 200 kilowatts",
+        "attributes": {
+          "item_key": "genset-po",
+          "description": "diesel generator set",
+          "manufacturer": "Keniobreal Controls",
+          "model": "YK-9987",
+          "rating_value": 200,
+          "rating_unit": "kW",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R015",
+        "text": "Furnish generator, diesel rated 200 kilowatts, indoor, factory tested.",
+        "attributes": {
+          "item_key": "genset-spec",
+          "description": "generator, diesel",
+          "rating_value": 200,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R005",
+        "text": "Ceancai Distribution Equipment ge-8141 dry transformer 1000 kVA, qty 2, unit price as quoted",
+        "attributes": {
+          "item_key": "transformer-bid",
+          "description": "dry transformer",
+          "manufacturer": "Ceancai Distribution Equipment",
+          "model": "GE-8141",
+          "rating_value": 1000,
+          "rating_unit": "kVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R009",
+        "text": "PO line: Ninijen Power Equipment pump, centrifugal model WN 3421 rated 10 HP",
+        "attributes": {
+          "item_key": "pump-po",
+          "description": "pump, centrifugal",
+          "manufacturer": "Ninijen Power Equipment",
+          "model": "WN-3421",
+          "rating_value": 10,
+          "rating_unit": "hp",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R016",
+        "text": "Item: engine generator - 200KW - Keniobreal Controls, model YK9987. Quantity 2",
+        "attributes": {
+          "item_key": "genset-bid",
+          "description": "engine generator",
+          "manufacturer": "Keniobreal Controls",
+          "model": "YK-9987",
+          "rating_value": 200,
+          "rating_unit": "kW",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R002",
+        "text": "Item: XFMR dry-type - 75KVA - Ceancai Distribution Equipment, model MX7181. Quantity 2",
+        "attributes": {
+          "item_key": "transformer-bid",
+          "description": "XFMR dry-type",
+          "manufacturer": "Ceancai Distribution Equipment",
+          "model": "MX-7181",
+          "rating_value": 75,
+          "rating_unit": "kVA",
+          "qty": 2.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R008",
+        "text": "Item: ctrf. pump - 10 HP - Ninijen Power Equipment, model WN3421. Quantity 6",
+        "attributes": {
+          "item_key": "pump-bid",
+          "description": "ctrf. pump",
+          "manufacturer": "Ninijen Power Equipment",
+          "model": "WN-3421",
+          "rating_value": 10,
+          "rating_unit": "hp",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R020",
+        "text": "Product data for generator, diesel, Keniobreal Controls, 500KW, model BG-3318",
+        "attributes": {
+          "item_key": "genset-submittal",
+          "description": "generator, diesel",
+          "manufacturer": "Keniobreal Controls",
+          "model": "BG-3318",
+          "rating_value": 500,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R010",
+        "text": "Product data for ctrf. pump, Ninijen Power Equipment, 10HP, model WN3421",
+        "attributes": {
+          "item_key": "pump-submittal",
+          "description": "ctrf. pump",
+          "manufacturer": "Ninijen Power Equipment",
+          "model": "WN-3421",
+          "rating_value": 10,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R003",
+        "text": "transformer, dry type, 75 kVA, Ceancai Distribution Equipment, cat no. MX 7181",
+        "attributes": {
+          "item_key": "transformer-po",
+          "description": "transformer, dry type",
+          "manufacturer": "Ceancai Distribution Equipment",
+          "model": "MX-7181",
+          "rating_value": 75,
+          "rating_unit": "kVA",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R001",
+        "text": "Furnish dry transformer rated 75 kVA, indoor, factory tested.",
+        "attributes": {
+          "item_key": "transformer-spec",
+          "description": "dry transformer",
+          "rating_value": 75,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "spec",
+        "record_id": "R007",
+        "text": "Ctrf. pump, 10 HP, three-phase, with accessories per drawings.",
+        "attributes": {
+          "item_key": "pump-spec",
+          "description": "ctrf. pump",
+          "rating_value": 10,
+          "rating_unit": "hp"
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R018",
+        "text": "Submittal: Keniobreal Controls standby genset. Model yk-9987. Rated 200KW.",
+        "attributes": {
+          "item_key": "genset-submittal",
+          "description": "standby genset",
+          "manufacturer": "Keniobreal Controls",
+          "model": "YK-9987",
+          "rating_value": 200,
+          "rating_unit": "kW"
+        }
+      },
+      {
+        "system": "po",
+        "record_id": "R013",
+        "text": "PO line: Milom Switchgear Works VFD model CT3268 rated 18.6 kW",
+        "attributes": {
+          "item_key": "drive-po",
+          "description": "VFD",
+          "manufacturer": "Milom Switchgear Works",
+          "model": "CT-3268",
+          "rating_value": 18.6,
+          "rating_unit": "kW",
+          "qty": 4.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R012",
+        "text": "Milom Switchgear Works CT 3268 variable frequency drive 25 hp, qty 5, unit price as quoted",
+        "attributes": {
+          "item_key": "drive-bid",
+          "description": "variable frequency drive",
+          "manufacturer": "Milom Switchgear Works",
+          "model": "CT-3268",
+          "rating_value": 25,
+          "rating_unit": "hp",
+          "qty": 5.0
+        }
+      },
+      {
+        "system": "bid",
+        "record_id": "R019",
+        "text": "Item: standby genset - 500 kW - Keniobreal Controls, model bg-3318. Quantity 6",
+        "attributes": {
+          "item_key": "genset-bid",
+          "description": "standby genset",
+          "manufacturer": "Keniobreal Controls",
+          "model": "BG-3318",
+          "rating_value": 500,
+          "rating_unit": "kW",
+          "qty": 6.0
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R004",
+        "text": "Submittal: Ceancai Distribution Equipment dry transformer. Model mx-7181. Rated 75KVA.",
+        "attributes": {
+          "item_key": "transformer-submittal",
+          "description": "dry transformer",
+          "manufacturer": "Ceancai Distribution Equipment",
+          "model": "MX-7181",
+          "rating_value": 75,
+          "rating_unit": "kVA"
+        }
+      },
+      {
+        "system": "submittal",
+        "record_id": "R014",
+        "text": "Product data for variable frequency drive, Milom Switchgear Works, 25 hp, model ct-3268",
+        "attributes": {
+          "item_key": "drive-submittal",
+          "description": "variable frequency drive",
+          "manufacturer": "Milom Switchgear Works",
+          "model": "CT-3268",
+          "rating_value": 25,
+          "rating_unit": "hp"
+        }
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "clusters": [
+      [
+        "R001",
+        "R002",
+        "R003",
+        "R004"
+      ],
+      [
+        "R005",
+        "R006"
+      ],
+      [
+        "R007",
+        "R008",
+        "R009",
+        "R010"
+      ],
+      [
+        "R011",
+        "R012",
+        "R013",
+        "R014"
+      ],
+      [
+        "R015",
+        "R016",
+        "R017",
+        "R018"
+      ],
+      [
+        "R019",
+        "R020"
+      ]
+    ],
+    "near_miss_pairs": [
+      [
+        "R002",
+        "R005"
+      ],
+      [
+        "R003",
+        "R006"
+      ],
+      [
+        "R016",
+        "R019"
+      ],
+      [
+        "R018",
+        "R020"
+      ]
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.item_record_linker.build_cases",
+    "seed": 2601,
+    "sources": []
+  },
+  "notes": "4 systems, 4 items, 2 rating near-misses."
+}

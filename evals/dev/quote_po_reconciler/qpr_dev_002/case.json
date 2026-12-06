@@ -1,0 +1,47 @@
+{
+  "case_id": "qpr_dev_002",
+  "specialist": "quote_po_reconciler",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "quote_doc": {
+      "path": "docs/quote.pdf"
+    },
+    "po_doc": {
+      "path": "docs/po.pdf"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "mismatches": [
+      {
+        "field": "model",
+        "line_keys": [
+          "1"
+        ]
+      },
+      {
+        "field": "delivery_date",
+        "line_keys": [
+          "4"
+        ]
+      },
+      {
+        "field": "extended",
+        "line_keys": [
+          "5"
+        ]
+      },
+      {
+        "field": "incoterms"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.quote_po_reconciler.build_cases",
+    "seed": 2802,
+    "sources": []
+  },
+  "notes": "PDF and PDF; model, delivery date, extension, incoterms."
+}

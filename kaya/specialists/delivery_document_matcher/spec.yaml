@@ -3,18 +3,18 @@ number: 27
 name: Delivery document matcher
 tier: 3
 wp: WP-F
-status: beta
+status: active
 version: 0.1.0
 description: >
   Matches the lines of a delivery ticket or packing list to open PO lines. Call it with the delivery document and POs. Returns per line the matched PO line and a status of match, qty_mismatch, model_mismatch, rating_mismatch or unknown_item.
 input_model: kaya.specialists.delivery_document_matcher.models:Input
 result_model: kaya.specialists.delivery_document_matcher.models:Result
 prompt: prompt.md
-tools: [read_document, get_table]
+tools: []
 model_role: light
 effort: low
-max_tokens: 16000
-max_turns: 6
+max_tokens: 5000
+max_turns: 0
 timeout_s: 420
 confidence_threshold: 0.70
 consumes: [item_record_linker]

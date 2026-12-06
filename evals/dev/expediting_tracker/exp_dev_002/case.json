@@ -1,0 +1,152 @@
+{
+  "case_id": "exp_dev_002",
+  "specialist": "expediting_tracker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "state_id": "dev-exp_dev_002",
+    "pos": [
+      {
+        "po_number": "PO-20173",
+        "vendor": {
+          "name": "Brunful Backup Power"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-20173-1",
+            "description": "variable frequency drive 60 hp",
+            "qty": 6.0,
+            "unit_price": 12000.0,
+            "promised_date": "2027-04-22",
+            "need_date": "2027-04-21"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-20173-2",
+            "description": "air handling unit 12000 cfm",
+            "qty": 6.0,
+            "unit_price": 13000.0,
+            "promised_date": "2027-03-28",
+            "need_date": "2027-04-01"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-20269",
+        "vendor": {
+          "name": "Dropail Power Equipment"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-20269-1",
+            "description": "switchgear lineup 15 kV",
+            "qty": 2.0,
+            "unit_price": 61000.0,
+            "promised_date": "2027-03-05",
+            "need_date": "2027-03-07"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-20269-2",
+            "description": "fire pump 1500 gpm",
+            "qty": 2.0,
+            "unit_price": 24000.0,
+            "promised_date": "2027-03-07",
+            "need_date": "2027-03-15"
+          }
+        ]
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "msg-001",
+        "received_at": "2027-01-11T08:09:00Z",
+        "from_addr": "gonri.pafield@brunfulbackupp.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-20173 has changed.\n\nGonri\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-002",
+        "received_at": "2027-01-11T15:09:00Z",
+        "from_addr": "gonri.pafield@brunfulbackupp.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-20173 has changed.\n\nGonri\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-003",
+        "received_at": "2027-01-13T15:09:00Z",
+        "from_addr": "gonri.pafield@brunfulbackupp.example",
+        "subject": "RE: PO-20173 delivery update",
+        "body": "Hi,\n\nUpdate on PO-20173, line 2: delivery is now committed for 2027-04-14, due to a quality hold on a subassembly. Apologies for the delay.\n\nGonri\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-004",
+        "received_at": "2027-01-13T15:18:00Z",
+        "from_addr": "beanmio.trelford@dropailpowereq.example",
+        "subject": "RE: PO-20269 delivery update",
+        "body": "Hi,\n\nFor PO-20269 item 2, we are pushing delivery out 2 weeks from what we confirmed earlier (a late component delivery).\n\nBeanmio\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-005",
+        "received_at": "2027-01-14T12:09:00Z",
+        "from_addr": "gonri.pafield@brunfulbackupp.example",
+        "subject": "RE: PO-20173 status",
+        "body": "Hi,\n\nConfirming PO PO-20173 line 1 (variable frequency drive 60 hp) is on schedule for Apr 22, 2027.\n\nGonri\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-006",
+        "received_at": "2027-01-14T13:09:00Z",
+        "from_addr": "gonri.pafield@brunfulbackupp.example",
+        "subject": "PO-20173 quantity change",
+        "body": "Hello,\n\nFollowing your call, the quantity on PO PO-20173 line 2 (air handling unit 12000 cfm) changes from 6 to 5.\n\nGonri Pafield\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-007",
+        "received_at": "2027-01-15T11:09:00Z",
+        "from_addr": "beanmio.trelford@dropailpowereq.example",
+        "subject": "RE: PO-20269 status",
+        "body": "Hi,\n\nConfirming PO PO-20269 line 1 (switchgear lineup 15 kV) is on schedule for March 5, 2027.\n\nBeanmio\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-008",
+        "received_at": "2027-01-18T08:09:00Z",
+        "from_addr": "gonri.pafield@brunfulbackupp.example",
+        "subject": "RE: PO-20173 status",
+        "body": "Hi,\n\nConfirming PO PO-20173 line 1 (variable frequency drive 60 hp) is on schedule for 22 April 2027.\n\nGonri\n\n-- \nSynthetic test document, Kaya hackathon"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "final_promised": {
+      "PO-20173|1": "2027-04-22",
+      "PO-20173|2": "2027-04-14",
+      "PO-20269|1": "2027-03-05",
+      "PO-20269|2": "2027-03-21"
+    },
+    "slips": [
+      {
+        "po_number": "PO-20173",
+        "line": "2",
+        "slip_days": 17,
+        "flag_on_message_id": "msg-003"
+      },
+      {
+        "po_number": "PO-20269",
+        "line": "2",
+        "slip_days": 14,
+        "flag_on_message_id": "msg-004"
+      }
+    ],
+    "restart_after_message": 4
+  },
+  "provenance": {
+    "generator": "evals.dev.expediting_tracker.build_cases",
+    "seed": 2702,
+    "sources": []
+  },
+  "notes": "2 POs; absolute and relative slips; a forward repeating a slip; a quantity change."
+}

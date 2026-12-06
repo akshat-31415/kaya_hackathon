@@ -1,0 +1,119 @@
+{
+  "case_id": "dvm_dev_001",
+  "specialist": "delivery_document_matcher",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "delivery_doc": {
+      "path": "docs/ticket.pdf"
+    },
+    "pos": [
+      {
+        "po_number": "PO-11901",
+        "vendor": {
+          "name": "Jitul Distribution Equipment"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-2901-0-0",
+            "description": "dry-type transformer, 750 kVA, model SK-5048",
+            "qty": 3.0,
+            "unit_price": 44000.0
+          },
+          {
+            "line": "2",
+            "item_key": "it-2901-0-1",
+            "description": "variable frequency drive, 100 hp, model BB-2223",
+            "qty": 6.0,
+            "unit_price": 25000.0
+          },
+          {
+            "line": "3",
+            "item_key": "it-2901-0-2",
+            "description": "centrifugal pump, 40 hp, model RZ-2649",
+            "qty": 4.0,
+            "unit_price": 61000.0
+          }
+        ]
+      },
+      {
+        "po_number": "PO-12778",
+        "vendor": {
+          "name": "Nonli Grid Equipment"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-2901-1-0",
+            "description": "UPS module, 75 kVA, model HA-6117",
+            "qty": 4.0,
+            "unit_price": 9000.0
+          },
+          {
+            "line": "2",
+            "item_key": "it-2901-1-1",
+            "description": "diesel generator set, 750 kW, model XK-3018",
+            "qty": 3.0,
+            "unit_price": 65000.0
+          },
+          {
+            "line": "3",
+            "item_key": "it-2901-1-2",
+            "description": "distribution switchboard, 2000 A, model ZY-7645",
+            "qty": 8.0,
+            "unit_price": 68000.0
+          }
+        ]
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "lines": [
+      {
+        "doc_line": "1",
+        "po_number": "PO-11901",
+        "po_line": "1",
+        "status": "match"
+      },
+      {
+        "doc_line": "2",
+        "po_number": "PO-11901",
+        "po_line": "2",
+        "status": "qty_mismatch"
+      },
+      {
+        "doc_line": "3",
+        "po_number": "PO-11901",
+        "po_line": "3",
+        "status": "model_mismatch"
+      },
+      {
+        "doc_line": "4",
+        "po_number": "PO-12778",
+        "po_line": "1",
+        "status": "rating_mismatch"
+      },
+      {
+        "doc_line": "5",
+        "po_number": "PO-12778",
+        "po_line": "2",
+        "status": "match"
+      },
+      {
+        "doc_line": "6",
+        "po_number": null,
+        "po_line": null,
+        "status": "unknown_item"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.delivery_document_matcher.build_cases",
+    "seed": 2901,
+    "sources": []
+  },
+  "notes": "PDF ticket: match, qty, model and rating mismatches and an unknown item over two POs."
+}

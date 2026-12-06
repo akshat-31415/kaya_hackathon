@@ -1,0 +1,53 @@
+{
+  "case_id": "qpr_dev_001",
+  "specialist": "quote_po_reconciler",
+  "split": "dev",
+  "kind": "seeded",
+  "trap": false,
+  "input": {
+    "quote_doc": {
+      "path": "docs/quote.pdf"
+    },
+    "po_doc": {
+      "path": "docs/po.xlsx"
+    }
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "mismatches": [
+      {
+        "field": "extended",
+        "line_keys": [
+          "2"
+        ]
+      },
+      {
+        "field": "qty",
+        "line_keys": [
+          "2"
+        ]
+      },
+      {
+        "field": "extended",
+        "line_keys": [
+          "3"
+        ]
+      },
+      {
+        "field": "unit_price",
+        "line_keys": [
+          "3"
+        ]
+      },
+      {
+        "field": "payment_terms"
+      }
+    ]
+  },
+  "provenance": {
+    "generator": "evals.dev.quote_po_reconciler.build_cases",
+    "seed": 2801,
+    "sources": []
+  },
+  "notes": "PDF quote, XLSX PO; qty, unit price and payment terms."
+}

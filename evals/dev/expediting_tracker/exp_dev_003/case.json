@@ -1,0 +1,254 @@
+{
+  "case_id": "exp_dev_003",
+  "specialist": "expediting_tracker",
+  "split": "dev",
+  "kind": "synthetic",
+  "trap": false,
+  "input": {
+    "state_id": "dev-exp_dev_003",
+    "pos": [
+      {
+        "po_number": "PO-30180",
+        "vendor": {
+          "name": "Vesehus Mechanical Supply"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-30180-1",
+            "description": "air handling unit 12000 cfm",
+            "qty": 10.0,
+            "unit_price": 17000.0,
+            "promised_date": "2027-03-09",
+            "need_date": "2027-03-10"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-30180-2",
+            "description": "fire pump 1500 gpm",
+            "qty": 4.0,
+            "unit_price": 11000.0,
+            "promised_date": "2027-04-22",
+            "need_date": "2027-04-24"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-30258",
+        "vendor": {
+          "name": "Draicis Distribution Equipment"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-30258-1",
+            "description": "switchgear lineup 15 kV",
+            "qty": 4.0,
+            "unit_price": 3000.0,
+            "promised_date": "2027-04-12",
+            "need_date": "2027-04-08"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-30258-2",
+            "description": "centrifugal pump 25 hp",
+            "qty": 1.0,
+            "unit_price": 51000.0,
+            "promised_date": "2027-03-26",
+            "need_date": "2027-03-22"
+          }
+        ]
+      },
+      {
+        "po_number": "PO-30330",
+        "vendor": {
+          "name": "Vaidobus Power Products"
+        },
+        "lines": [
+          {
+            "line": "1",
+            "item_key": "it-po-30330-1",
+            "description": "dry-type transformer 500 kVA",
+            "qty": 12.0,
+            "unit_price": 33000.0,
+            "promised_date": "2027-03-07",
+            "need_date": "2027-03-19"
+          },
+          {
+            "line": "2",
+            "item_key": "it-po-30330-2",
+            "description": "diesel generator set 750 kW",
+            "qty": 12.0,
+            "unit_price": 66000.0,
+            "promised_date": "2027-04-04",
+            "need_date": "2027-04-04"
+          }
+        ]
+      }
+    ],
+    "messages": [
+      {
+        "message_id": "msg-001",
+        "received_at": "2027-01-12T12:09:00Z",
+        "from_addr": "fiobren.breaman@draicisdistrib.example",
+        "subject": "RE: PO-30258 delivery update",
+        "body": "Hello,\n\nWe have to revise the ship date for PO PO-30258 line 1 (switchgear lineup 15 kV) because of a revised testing slot. The new promised delivery date is May 3, 2027.\n\nRegards,\nFiobren Breaman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-002",
+        "received_at": "2027-01-13T09:09:00Z",
+        "from_addr": "nuvea.saiton@buyer-projects.example",
+        "subject": "RE: PO-30258 delivery update",
+        "body": "Fiobren, can anything be done to recover time on line 1? Please advise.\n\nOn earlier date Fiobren Breaman wrote:\n> Hello,\n> \n> We have to revise the ship date for PO PO-30258 line 1 (switchgear lineup 15 kV) because of a revised testing slot. The new promised delivery date is May 3, 2027.\n> \n> Regards,\n> Fiobren Breaman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-003",
+        "received_at": "2027-01-13T15:09:00Z",
+        "from_addr": "biro.vainford@vesehusmechani.example",
+        "subject": "RE: PO-30180 status",
+        "body": "Hi,\n\nConfirming PO PO-30180 line 1 (air handling unit 12000 cfm) is on schedule for 2027-03-09.\n\nBiro\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-004",
+        "received_at": "2027-01-13T16:09:00Z",
+        "from_addr": "biro.vainford@vesehusmechani.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-30180 has changed.\n\nBiro\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-005",
+        "received_at": "2027-01-14T12:09:00Z",
+        "from_addr": "fenbul.feson@vaidobuspowerp.example",
+        "subject": "RE: PO-30330 delivery update",
+        "body": "Hi,\n\nUpdate on PO-30330, line 2: delivery is now committed for Apr 12, 2027, due to a late component delivery. Apologies for the delay.\n\nFenbul\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-006",
+        "received_at": "2027-01-15T08:09:00Z",
+        "from_addr": "biro.vainford@vesehusmechani.example",
+        "subject": "RE: PO-30180 delivery update",
+        "body": "Hello,\n\nPO PO-30180 line 2 (fire pump 1500 gpm) will be delayed by 2 weeks against the current promise because of a test bay conflict.\n\nRegards,\nBiro Vainford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-007",
+        "received_at": "2027-01-15T10:09:00Z",
+        "from_addr": "nuvea@buyer-projects.example",
+        "subject": "FW: PO-30180 delivery update",
+        "body": "Team, please see the supplier note below and let me know how we handle it.\n\n---------- Forwarded message ----------\n> Hello,\n> \n> PO PO-30180 line 2 (fire pump 1500 gpm) will be delayed by 2 weeks against the current promise because of a test bay conflict.\n> \n> Regards,\n> Biro Vainford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-008",
+        "received_at": "2027-01-15T13:09:00Z",
+        "from_addr": "fenbul.feson@vaidobuspowerp.example",
+        "subject": "PO-30330 quantity change",
+        "body": "Hello,\n\nFollowing your call, the quantity on PO PO-30330 line 1 (dry-type transformer 500 kVA) changes from 12 to 11.\n\nFenbul Feson\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-009",
+        "received_at": "2027-01-15T17:09:00Z",
+        "from_addr": "biro.vainford@vesehusmechani.example",
+        "subject": "RE: PO-30180 status",
+        "body": "Hi,\n\nConfirming PO PO-30180 line 2 (fire pump 1500 gpm) is on schedule for 2027-05-06.\n\nBiro\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-010",
+        "received_at": "2027-01-17T12:09:00Z",
+        "from_addr": "fiobren.breaman@draicisdistrib.example",
+        "subject": "RE: PO-30258 delivery update",
+        "body": "Hello,\n\nPO PO-30258 line 1 (switchgear lineup 15 kV) will be delayed by 1 week against the current promise because of a revised testing slot.\n\nRegards,\nFiobren Breaman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-011",
+        "received_at": "2027-01-17T14:09:00Z",
+        "from_addr": "fenbul.feson@vaidobuspowerp.example",
+        "subject": "RE: PO-30330 status",
+        "body": "Hi,\n\nConfirming PO PO-30330 line 2 (diesel generator set 750 kW) is on schedule for 12 April 2027.\n\nFenbul\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-012",
+        "received_at": "2027-01-19T11:09:00Z",
+        "from_addr": "biro.vainford@vesehusmechani.example",
+        "subject": "RE: PO-30180 delivery update",
+        "body": "Good news on PO PO-30180 line 1 (air handling unit 12000 cfm): production moved up and we can deliver on Mar 2, 2027.\n\nBiro Vainford\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-013",
+        "received_at": "2027-01-19T13:09:00Z",
+        "from_addr": "fenbul.feson@vaidobuspowerp.example",
+        "subject": "RE: PO-30330 delivery update",
+        "body": "Hello,\n\nPO PO-30330 line 2 (diesel generator set 750 kW) will be delayed by 1 week against the current promise because of a quality hold on a subassembly.\n\nRegards,\nFenbul Feson\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-014",
+        "received_at": "2027-01-19T15:09:00Z",
+        "from_addr": "fiobren.breaman@draicisdistrib.example",
+        "subject": "PO-30258 shipment notice",
+        "body": "Hello,\n\nPO PO-30258 line 1 (switchgear lineup 15 kV) has shipped today. Tracking follows separately.\n\nFiobren Breaman\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-015",
+        "received_at": "2027-01-19T16:09:00Z",
+        "from_addr": "biro.vainford@vesehusmechani.example",
+        "subject": "Invoice remittance and meeting",
+        "body": "Hello,\n\nPlease find our remittance advice for last month and a reminder about Thursday's safety meeting. Nothing on PO-30180 has changed.\n\nBiro\n\n-- \nSynthetic test document, Kaya hackathon"
+      },
+      {
+        "message_id": "msg-016",
+        "received_at": "2027-01-20T09:09:00Z",
+        "from_addr": "nuvea.saiton@buyer-projects.example",
+        "subject": "RE: PO-30330 delivery update",
+        "body": "Fenbul, can anything be done to recover time on line 2? Please advise.\n\nOn earlier date Fenbul Feson wrote:\n> Hello,\n> \n> PO PO-30330 line 2 (diesel generator set 750 kW) will be delayed by 1 week against the current promise because of a quality hold on a subassembly.\n> \n> Regards,\n> Fenbul Feson\n\n-- \nSynthetic test document, Kaya hackathon"
+      }
+    ]
+  },
+  "answer_key": {
+    "expected_status": "ok",
+    "final_promised": {
+      "PO-30180|1": "2027-03-02",
+      "PO-30180|2": "2027-05-06",
+      "PO-30258|1": "2027-05-10",
+      "PO-30258|2": "2027-03-26",
+      "PO-30330|1": "2027-03-07",
+      "PO-30330|2": "2027-04-19"
+    },
+    "slips": [
+      {
+        "po_number": "PO-30258",
+        "line": "1",
+        "slip_days": 21,
+        "flag_on_message_id": "msg-001"
+      },
+      {
+        "po_number": "PO-30330",
+        "line": "2",
+        "slip_days": 8,
+        "flag_on_message_id": "msg-005"
+      },
+      {
+        "po_number": "PO-30180",
+        "line": "2",
+        "slip_days": 14,
+        "flag_on_message_id": "msg-006"
+      },
+      {
+        "po_number": "PO-30258",
+        "line": "1",
+        "slip_days": 7,
+        "flag_on_message_id": "msg-010"
+      },
+      {
+        "po_number": "PO-30330",
+        "line": "2",
+        "slip_days": 7,
+        "flag_on_message_id": "msg-013"
+      }
+    ],
+    "restart_after_message": 9
+  },
+  "provenance": {
+    "generator": "evals.dev.expediting_tracker.build_cases",
+    "seed": 2703,
+    "sources": []
+  },
+  "notes": "3 POs, double slips, pull-in, shipped, quoted replies and forwards (kill-and-resume mid-thread)."
+}
