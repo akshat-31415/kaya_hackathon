@@ -9,7 +9,8 @@ Checks (each row is pass | flag | fail | not_run; not_run never counts as a pass
 - financial: from the SEC company facts cached under data/raw/filings, only for the company they cover; live EDGAR
   needs KAYA_CONTACT_EMAIL and is not implemented here, so every other company is not_run.
 - adverse_news: one web search, up to 3 fetched pages; the model proposes items, Python keeps only those whose quote
-  is verbatim in a fetched page and names the vendor. No page naming the vendor -> not_run (and the vendor is
+  is verbatim (flag only for bankruptcy, fraud, sanction or safety violation; routine lawsuits, recalls and labor items are
+  reported in the detail but pass) in a fetched page and names the vendor. No page naming the vendor -> not_run (and the vendor is
   "unidentified": it cannot pass, and the run goes to a person).
 Overall and status rules live in core.py.
 """
@@ -34,6 +35,7 @@ from kaya.specialists.vendor_prequalification.models import Input, Result, Score
 from kaya.specialists.supplier_risk_monitor.core import quote_in_text
 
 FILINGS_DIR = "data/raw/filings"
+SEVERE_TOPICS = {"bankruptcy", "fraud", "sanction", "safety_violation"}
 FACT_TAGS = {"net_income": "NetIncomeLoss", "equity": "StockholdersEquity", "assets": "Assets",
              "liabilities": "Liabilities"}
 
@@ -202,9 +204,16 @@ def _web(ctx: RunContext, inp: Input, want_news: bool) -> tuple[ScorecardRow | N
         return ScorecardRow(check="adverse_news", outcome="pass",
                             detail=f"no adverse item about the vendor in {len(named)} fetched page(s); a web search "
                                    "is not exhaustive"), True
-    detail = "; ".join(f"{it.topic}: {it.summary} ({page.url})" for it, _, page in kept[:3])
+    severe = [k for k in kept if k[0].topic in SEVERE_TOPICS]
+    shown = severe or kept
+    detail = "; ".join(f"{it.topic}: {it.summary} ({page.url})" for it, _, page in shown[:3])
+    if not severe:
+        # lawsuits, recalls and labor disputes are routine for large companies: reported, but they do not flag
+        return ScorecardRow(check="adverse_news", outcome="pass",
+                            detail="only routine items found (no bankruptcy, fraud, sanction or safety violation): "
+                                   + detail, evidence_ids=[e for _, e, _ in shown[:3]]), True
     return ScorecardRow(check="adverse_news", outcome="flag", detail=detail,
-                        evidence_ids=[e for _, e, _ in kept[:3]]), True
+                        evidence_ids=[e for _, e, _ in shown[:3]]), True
 
 
 # ------------------------------------------------------------------ run

@@ -58,7 +58,7 @@ def test_prequal_adverse_news_quote_verified(state_dir, monkeypatch, fake_llm):
     _patch_gather(monkeypatch, [("https://example.test/news", "News", page)])
     quote = "Northwind Switchgear Works was sued in 2025 over a delivery dispute"
     fake_llm.add({"parsed": {"items": [
-        {"page_index": 0, "topic": "lawsuit", "summary": "sued over a delivery dispute", "quote": quote},
+        {"page_index": 0, "topic": "safety_violation", "summary": "sued over a delivery dispute", "quote": quote},
         {"page_index": 0, "topic": "fraud", "summary": "made up", "quote": "Northwind Switchgear Works committed fraud"},
     ]}}, specialist="vendor_prequalification", result_model="AdverseItems")
     env = run_specialist("vendor_prequalification", {"vendor": {"name": "Northwind Switchgear Works"},
@@ -66,6 +66,18 @@ def test_prequal_adverse_news_quote_verified(state_dir, monkeypatch, fake_llm):
     row = env.result["scorecard"][0]
     assert row["outcome"] == "flag" and len(row["evidence_ids"]) == 1       # the invented quote is dropped
     assert env.result["overall"] == "flag" and all(e.verified for e in env.evidence)
+
+
+def test_prequal_routine_lawsuit_does_not_flag(state_dir, monkeypatch, fake_llm):
+    page = "Northwind Switchgear Works was sued in 2025 over a delivery dispute, the court filing says. " * 2
+    _patch_gather(monkeypatch, [("https://example.test/news", "News", page)])
+    fake_llm.add({"parsed": {"items": [{"page_index": 0, "topic": "lawsuit", "summary": "sued",
+                                        "quote": "Northwind Switchgear Works was sued in 2025 over a delivery dispute"}]}},
+                 specialist="vendor_prequalification", result_model="AdverseItems")
+    env = run_specialist("vendor_prequalification", {"vendor": {"name": "Northwind Switchgear Works"},
+                                                     "checks": ["adverse_news"]})
+    row = env.result["scorecard"][0]
+    assert row["outcome"] == "pass" and "routine" in row["detail"] and row["evidence_ids"]
 
 
 # ---------------------------------------------------------------- #6
